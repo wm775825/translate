@@ -3,7 +3,7 @@
   "volume": 15,
   "title": "中华人民共和国下册：1966—1982",
   "translation_order": "卷册15、14、13……；卷内按原书顺序",
-  "status": "第1章另版补译及第2—3章同版全文译齐并通过阶段PDF核验；第4章翻译进行中，全卷未完成",
+  "status": "第1章另版补译及第2—3章同版全文译齐并通过阶段PDF核验；第4章内容和章节整理完成、PDF待核验；第5章翻译进行中，全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -27,23 +27,23 @@
   },
   "editing_source": "各章中文Markdown；英文提取底稿和PDF均非中文编辑源",
   "current_chapter": {
-    "number": 4,
-    "file": "第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
-    "status": "内容与章节语言整理完成，PDF待核验",
+    "number": 5,
+    "file": "第05章 向美国开放（中文）.md",
+    "status": "翻译进行中",
     "translated_full_pdf_pages": [
-      227,
-      323
+      324,
+      345
     ],
-    "translated_partial_pdf_page": null,
+    "translated_partial_pdf_page": 346,
+    "partial_page_end": "Although such a contingency was far more remote than Kissinger implied, it furnished additional evidence to Peking that Washington deemed China’s territorial integrity and inviolability a vital underpinning of U.S. foreign policy.",
+    "last_source_sentence": "Although such a contingency was far more remote than Kissinger implied, it furnished additional evidence to Peking that Washington deemed China’s territorial integrity and inviolability a vital underpinning of U.S. foreign policy.",
     "notes_translated": [
       1,
-      337
+      47
     ],
-    "next_source": "第4章内容译齐，统一语言与术语整理完成；进行四表及原注排版核验，随后第5章324页。",
-    "partial_page_end": null,
-    "last_source_sentence": null,
-    "review": "全章逐块原文对照和中文通读后，本轮53项主谓标点/指代/语义定向整理，另6项核名修订及208/324补来源。梁效据北大校史，牛坊小学据同日同事对应（明确推定），帕金斯据复旦主办方译名。原注337、97页锚与四表分类不变；非独立专业逐句复审，PDF待核验。",
-    "markdown_sha256": "930cb1d5f9af4dd5bba01e398f0792d164136f09582ffaaa0565b726a5d81af6"
+    "next_source": "主卷PDF346／原书424，The consequences of the rapprochement for regional security…跨347。",
+    "review": "342至346公报安全后果段，逐段回看英文并通读中文。中越白皮书长引两段及阮基石指控保留来源归属，台湾与越南优先排序不混同；激进派反周而非反接近本身的限定完整。《上海公报》四项及台湾全文回译，acknowledges/ren-shih tao与不异议/主权未混写成承认中国主张。33—47原注齐；原书November/第一晚照录未静改。",
+    "markdown_sha256": "526b6f82c397441beaaca3818eb88ff227b6e27f3df6b90a3b0c1882c1634e9e"
   },
   "completed_chapters": [
     2,
@@ -82,10 +82,10 @@
     "visual_check": "技术排版代理实际查看246页全部21张联系表及35放大页；根代理实际查看1、175、225—228放大页；五图原始RGB像素一致，详见第1—3章阶段PDF校核。",
     "formal_full_volume": false,
     "translation_current": true,
-    "note": "第1章另版补译及第2—3章同版全文；当前第4章未收录。"
+    "note": "第1章另版补译及第2—3章同版全文；第4章内容已译齐但尚未收入，当前续译第5章。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF含第1章另版补译及第2—3章同版全文；当前维护稿已另行推进至第4章主卷PDF323页。",
+  "stage_scope": "阶段PDF含第1章另版补译及第2—3章同版全文；当前维护稿已另行推进至第5章主卷PDF346页部分。",
   "chapters": [
     {
       "number": 1,
@@ -151,7 +151,7 @@
         324,
         394
       ],
-      "translation_status": "尚未翻译",
+      "translation_status": "已译主源324—345页及346页部分；原注1—47；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {

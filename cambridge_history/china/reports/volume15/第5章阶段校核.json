@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-08",
+  "status": "第5章阶段译稿，原章未完成",
+  "markdown": "第十五卷/第05章 向美国开放（中文）.md",
+  "markdown_sha256": "526b6f82c397441beaaca3818eb88ff227b6e27f3df6b90a3b0c1882c1634e9e",
+  "full_pdf_pages": [
+    324,
+    345
+  ],
+  "partial_pdf_page": 346,
+  "partial_page_end": "Although such a contingency was far more remote than Kissinger implied, it furnished additional evidence to Peking that Washington deemed China’s territorial integrity and inviolability a vital underpinning of U.S. foreign policy.",
+  "notes": {
+    "references": 47,
+    "definitions": 47,
+    "display_range": [
+      1,
+      47
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 23,
+    "range": [
+      324,
+      346
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "342至346公报安全后果段，逐段回看英文并通读中文。中越白皮书长引两段及阮基石指控保留来源归属，台湾与越南优先排序不混同；激进派反周而非反接近本身的限定完整。《上海公报》四项及台湾全文回译，acknowledges/ren-shih tao与不异议/主权未混写成承认中国主张。33—47原注齐；原书November/第一晚照录未静改。",
+  "next": "主卷PDF346／原书424，The consequences of the rapprochement for regional security…跨347。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T19:27:18.145042+08:00",
+    "local_images": [],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "7476ae97fadde2a1c762fbc1dd2ec6a7feec82f342dc167ffcc69e0b96bb3f4f",
+      "full_pdf_pages": [
+        324,
+        328
+      ],
+      "partial_pdf_page": 329,
+      "partial_page_end": "To understand the interaction of these developments more fully, however, we must first review the events that prompted China's strategic reassessment in the aftermath of the Cultural Revolution.",
+      "content_review": "324章首至329政治过程小节末，逐段回看英文并通读中文；三层内部因素、各领导人的个人关系、机构资源竞争与派系论证完整。未编号作者声明单独保留；原注1—5齐，中文史料引文仍明确依英文回译，原作者时点未更新。",
+      "next": "主卷PDF329／原书407，THE ROAD TO PEKING, 1968–1972小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "1d5782231c2f7c572cb80043cc0e339a46f8220f5f63f323196fe1aa82ebf83e",
+      "full_pdf_pages": [
+        324,
+        332
+      ],
+      "partial_pdf_page": 333,
+      "partial_page_end": "It would still be more than a year before these discussions resumed.",
+      "content_review": "329新小节至333四元帅讨论组段，已逐段回看英文并通读中文。苏军威胁及中国三种反应、美国早期回应、十二中全会后短暂解冻与林周作用完整；原注6—9齐。333原印3月5日及一年多同其他页时序差异单列译校说明，不用常识静默改写。",
+      "next": "主卷PDF333／原书411，Leaders in Peking were nevertheless heartened…跨334。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "6a7b78d584c8f12e7916a1bb6018300f007910e7c8750ae02ac4b30f275d7799",
+      "full_pdf_pages": [
+        324,
+        336
+      ],
+      "partial_pdf_page": 337,
+      "partial_page_end": "Thus, Chou and Mao, but not Lin, seemed to recognize the potential dangers of remaining indefinitely on a war footing.",
+      "content_review": "333余段至337林的亲苏说讨论段，逐段回看英文并通读中文。美国政策对越/台/日的阻力、外交机构人力与政治约束、第一号令归属、林反接近证据及作者的保留判断全部译入；原注10—20齐。原书机场迎接表述和人物归因照录，未据其他史实静默改写。",
+      "next": "主卷PDF337／原书415，Lin’s larger problems concerned his standing with Mao…跨338。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c3bc41203b27b1f2903640d42957e1e89fb0513f31a6c0c052c5494fdedfc403",
+      "full_pdf_pages": [
+        324,
+        341
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "337余段至341页末，逐段回看英文并通读中文。林对资源与接班权力的利益、毛林关系与外交的互动、林批判长引及阿方文件均完整翻译，斯诺两段记录和毛选举时机判断未摘要化。21—32原注齐；30引文删节版本说明完整。原书341柬埔寨3月与前文5月冲突另注保留。",
+      "next": "主卷PDF342／原书420，This self-confidence was amply reflected…"
+    }
+  ]
+}
