@@ -1,0 +1,290 @@
+{
+  "date": "2026-11-08",
+  "operation": "剑桥中国史原书去重后移入项目",
+  "original_download_directory": "C:\\Users\\11749\\Downloads",
+  "destination_directory": "cambridge_history/china",
+  "manifest": "../data/原书清单.json",
+  "moved_files": 20,
+  "bytes": 881311778,
+  "all_sha256_unchanged": true,
+  "original_names_preserved": true,
+  "remaining_matching_download_files": 0,
+  "deduplication": {
+    "Date": "2026-11-08",
+    "Directory": "C:\\Users\\11749\\Downloads",
+    "Policy": "Remove only SHA256-identical Cambridge China files; retain one unchanged copy",
+    "Actions": [
+      {
+        "Removed": "C:\\Users\\11749\\Downloads\\The Cambridge History of China_ The Ming Dynasty, 1368-1644, -- Frederick W_ Mote, Denis Crispin Twitchett, John King -- THE CAMBRIDGE HISTORY OF -- isbn13 9780521214469 -- 9610723df55ebabdcfe083b1575f5761 -- A (1).pdf",
+        "Retained": "C:\\Users\\11749\\Downloads\\The Cambridge History of China Volume 7 The Ming Dynasty, 1368-1644, -chett, John King -- THE CAMBRIDGE HISTORY OF -- isbn13 9780521214469 -- 9610723df55ebabdcfe083b1575f5761 -- Anna’.pdf",
+        "SHA256": "fd47084a3b84e93059e929090b675f0f10af0048302f5643512698e9162a4ad1",
+        "BytesFreed": 55763923
+      },
+      {
+        "Removed": "C:\\Users\\11749\\Downloads\\The Cambridge History of China_ The Ming Dynasty, 1368-1644, -- Frederick W_ Mote, Denis Crispin Twitchett, John King -- THE CAMBRIDGE HISTORY OF -- isbn13 9780521214469 -- 9610723df55ebabdcfe083b1575f5761 -- Anna’.pdf",
+        "Retained": "C:\\Users\\11749\\Downloads\\The Cambridge History of China Volume 7 The Ming Dynasty, 1368-1644, -chett, John King -- THE CAMBRIDGE HISTORY OF -- isbn13 9780521214469 -- 9610723df55ebabdcfe083b1575f5761 -- Anna’.pdf",
+        "SHA256": "fd47084a3b84e93059e929090b675f0f10af0048302f5643512698e9162a4ad1",
+        "BytesFreed": 55763923
+      }
+    ],
+    "BytesFreed": 111527846.0,
+    "RemainingRelatedFiles": 19
+  },
+  "catalog_initial_findings": [
+    {
+      "volume": "独立卷",
+      "title_zh": "中国上古史",
+      "pdf_physical_pages": 1180,
+      "initial_findings": "已见目录、书目、索引及附图；未逐页审计"
+    },
+    {
+      "volume": "第1卷",
+      "title_zh": "秦汉",
+      "pdf_physical_pages": 961,
+      "initial_findings": "缺原书921页起的词汇索引"
+    },
+    {
+      "volume": "第2卷",
+      "title_zh": "六朝（220—589）",
+      "pdf_physical_pages": 921,
+      "initial_findings": "已见目录、书目及索引；未逐页审计"
+    },
+    {
+      "volume": "第3卷",
+      "title_zh": "隋唐上册",
+      "pdf_physical_pages": 809,
+      "initial_findings": "缺原书790页起的词汇索引"
+    },
+    {
+      "volume": "第5卷上册",
+      "title_zh": "五代与宋代",
+      "pdf_physical_pages": 1127,
+      "initial_findings": "已见索引；未逐页审计"
+    },
+    {
+      "volume": "第5卷下册",
+      "title_zh": "宋代",
+      "pdf_physical_pages": 976,
+      "initial_findings": "已见索引；文件名不能准确反映分册；未逐页审计"
+    },
+    {
+      "volume": "第6卷",
+      "title_zh": "辽、西夏、金、元",
+      "pdf_physical_pages": 805,
+      "initial_findings": "缺原书777页起的词汇索引"
+    },
+    {
+      "volume": "第7卷",
+      "title_zh": "明代上册",
+      "pdf_physical_pages": 885,
+      "initial_findings": "三份完全重复；缺原书860页起的词汇索引"
+    },
+    {
+      "volume": "第8卷",
+      "title_zh": "明代下册",
+      "pdf_physical_pages": 1109,
+      "initial_findings": "缺原书1084页起的词汇索引"
+    },
+    {
+      "volume": "第9卷上册",
+      "title_zh": "清代至1800年",
+      "pdf_physical_pages": 742,
+      "initial_findings": "缺原书715页起的词汇索引；物理末页742已看图为空白加版权页脚"
+    },
+    {
+      "volume": "第9卷下册",
+      "title_zh": "清代至1800年",
+      "pdf_physical_pages": 846,
+      "initial_findings": "已见索引；未逐页审计"
+    },
+    {
+      "volume": "第10卷",
+      "title_zh": "晚清上册",
+      "pdf_physical_pages": 700,
+      "initial_findings": "缺原书685页起的索引；词汇表保留"
+    },
+    {
+      "volume": "第11卷",
+      "title_zh": "晚清下册",
+      "pdf_physical_pages": 702,
+      "initial_findings": "缺原书683页起的词汇索引"
+    },
+    {
+      "volume": "第12卷",
+      "title_zh": "民国上册",
+      "pdf_physical_pages": 944,
+      "initial_findings": "缺原书927页起的词汇索引"
+    },
+    {
+      "volume": "第13卷",
+      "title_zh": "民国下册",
+      "pdf_physical_pages": 1034,
+      "initial_findings": "缺原书1015页起的词汇索引"
+    },
+    {
+      "volume": "第14卷",
+      "title_zh": "中华人民共和国上册（1949—1965）",
+      "pdf_physical_pages": 688,
+      "initial_findings": "缺原书671页起的词汇索引"
+    },
+    {
+      "volume": "第15卷",
+      "title_zh": "中华人民共和国下册（1966—1982）",
+      "pdf_physical_pages": 946,
+      "initial_findings": "两份PDF均缺第1章（原书1—104页）及1025页起的词汇索引；DjVu未解码"
+    }
+  ],
+  "variant_findings": [
+    {
+      "files": [
+        "84e0860"
+      ],
+      "identity": "Volume 5 Part One: The Sung Dynasty and Its Precursors, 907–1279",
+      "editors": "Denis Twitchett; Paul Jakov Smith",
+      "first_published": 2009,
+      "physical_pages": 1127,
+      "tail": "Glossary-index original p1095",
+      "index_included": true
+    },
+    {
+      "files": [
+        "d5e62f4"
+      ],
+      "identity": "Volume 5 Part Two: Sung China, 960–1279",
+      "editors": "John W. Chaffee; Denis Twitchett",
+      "first_published": 2015,
+      "physical_pages": 976,
+      "tail": "Index original p957",
+      "index_included": true,
+      "filename_issue": "File title says The Five Dynasties; actual title page identifies Sung China Part Two."
+    },
+    {
+      "files": [
+        "973879e"
+      ],
+      "identity": "Volume 9 Part One: The Ch’ing Empire to 1800",
+      "editor": "Willard J. Peterson",
+      "first_published": 2002,
+      "physical_pages": 742,
+      "contents_index_start": 715,
+      "contents_pdf_page": 12,
+      "last_substantive_pdf_page": 741,
+      "last_substantive_original_page": 713,
+      "final_pdf_page": 742,
+      "final_page_text": "Cambridge Histories Online copyright footer only",
+      "issue": "Glossary-Index from original p715 is absent; original p714 appears to be a blank separator based on text only."
+    },
+    {
+      "files": [
+        "4650e71"
+      ],
+      "identity": "Volume 9 Part Two: The Ch’ing Dynasty to 1800",
+      "editor": "Willard J. Peterson",
+      "first_published": 2016,
+      "physical_pages": 846,
+      "tail": "Glossary-index original p830",
+      "index_included": true
+    },
+    {
+      "files": [
+        "9610723"
+      ],
+      "identity": "Volume 7: The Ming Dynasty, 1368–1644, Part I",
+      "editors": "Frederick W. Mote; Denis Twitchett",
+      "physical_pages": 885,
+      "contents_pdf_page": 12,
+      "contents_index_start": 860,
+      "actual_last_pdf_page": 885,
+      "actual_last_original_page": 859,
+      "issue": "Glossary-index from original p860 absent. All three copies SHA256-identical. Copyright-page OCR says 1998 with reprints 1990/1997; publication year requires visual confirmation, not accepted from OCR."
+    },
+    {
+      "files": [
+        "66cf0ec",
+        "80d409b"
+      ],
+      "identity": "Volume 15: The People’s Republic, Part 2: Revolutions within the Chinese Revolution, 1966–1982",
+      "editors": "Roderick MacFarquhar; John K. Fairbank",
+      "first_published": 1991,
+      "physical_pages_each": 946,
+      "sha256_identical": false,
+      "contents_chapter1_pdf_page": 7,
+      "chapter1_title": "Mao Tse-tung’s thought from 1949 to 1976",
+      "chapter1_original_start": 1,
+      "first_body_chapter_pdf_page": 29,
+      "first_body_chapter": "Chapter 2: The Chinese State in Crisis",
+      "first_body_chapter_original_page": 107,
+      "part1_separator_pdf_pages": [
+        27,
+        28
+      ],
+      "missing_chapter": "Chapter 1, original pp1–104 (part separator original pp105–106 inferred from pagination)",
+      "contents_index_pdf_page": 11,
+      "contents_index_start": 1025,
+      "actual_last_pdf_page": 946,
+      "actual_last_original_page": 1024,
+      "issue": "Both PDFs omit Chapter 1 and Glossary-index. Text/content extent matches; one includes Cambridge Histories Online 2008 footer, other does not."
+    },
+    {
+      "files": [
+        "3292151"
+      ],
+      "identity": "DjVu labelled Volume 15",
+      "page_components": 948,
+      "shared_dictionary_components": 48,
+      "content_verified": false,
+      "issue": "Page count comes from parsed IFF FORM DJVU components. Cannot determine Chapter 1/index presence without decoder."
+    },
+    {
+      "files": [
+        "[Stuart_Schram]"
+      ],
+      "identity": "The Thought of Mao Tse-tung, Stuart Schram",
+      "first_published": 1989,
+      "physical_pages": 252,
+      "preface_pdf_page": 7,
+      "note": "Preface explicitly states the book body combines the Cambridge History of China Volume 13 chapter on Mao to 1949 and the Volume 15 chapter on Mao from 1949 to 1976, with minor editorial changes. Candidate alternative source, not assumed textually identical or silently substituted."
+    }
+  ],
+  "volume4_publication_check": {
+    "checked_on": "2026-11-08",
+    "conclusion": "第4卷原规划为Sui and Tang China Part II；本次查证尚未正式出版，未找到出版社确认的发行日期。",
+    "basis": "当前Cambridge Core系列目录列16册且无第4卷；2015年第5卷Part II前言明确称隋唐下册尚未出版；爱丁堡大学拟收章节记录仍为待刊。",
+    "sources": [
+      "https://www.cambridge.org/core/series/cambridge-history-of-china/A4D3D77A97EACA3F903136BBF64B9169",
+      "https://assets.cambridge.org/97805212/43308/frontmatter/9780521243308_frontmatter.pdf",
+      "https://www.research.ed.ac.uk/en/publications/the-bureaucracy/"
+    ],
+    "note": "未断言取消，也不把2018待刊记录或2015旧前言当作当前正式出版年份。"
+  },
+  "volume15_supplement_reference": "../data/第15卷补充来源.json",
+  "no_pdf_merge_or_content_edit": true,
+  "review_depth": "标题、目录、卷首、抽样正文、尾页与关键页图像初查；未逐页核查正文/原注/图表/中间页连续性；未开始翻译。",
+  "visual_review": {
+    "viewed_contact_sheets": [
+      "rendered/contact-1.jpg",
+      "rendered/contact-2.jpg",
+      "rendered/contact-3.jpg",
+      "rendered/contact-4.jpg",
+      "rendered/variants-contact-1.jpg",
+      "rendered/variants-contact-2.jpg"
+    ],
+    "notes": "已实际查看上述6张联系表内全部页面，范围见图片标注；第7卷目录依据提取文本，版权年尚需原图；不将渲染等同于逐页审计"
+  },
+  "additional_schram_visual_review": {
+    "actual_viewed_physical_pages": [
+      5,
+      7,
+      105,
+      203,
+      204,
+      205
+    ],
+    "contact_sheets": [
+      "../tmp/download-audit/schram-check/contact-1.jpg",
+      "../tmp/download-audit/schram-check/contact-2.jpg"
+    ],
+    "blank_page_confirmed": 204
+  },
+  "historical_note": "初查与去重记录中的下载目录路径为历史位置；当前文件以原书清单的file相对本书系根目录定位。"
+}
