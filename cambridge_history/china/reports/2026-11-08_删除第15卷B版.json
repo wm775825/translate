@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-08",
+  "reason": "用户明确要求删除B版，保留A版",
+  "removed_file": "15 中华人民共和国下册（英文原书·版本B·缺第1章）.pdf",
+  "bytes": 88732364,
+  "sha256": "fa45849ccfbe716bb976b3adc2456a4ec23884276b0bee143ea18671f88e68d2",
+  "recoverable_from_commit": "117dee954b9cd0c66e5b33054e648357863a8a7e",
+  "git_blob": "0212facce03d7eabba7dd6b0f848c821624d9a18",
+  "retained_file": "15 中华人民共和国下册（英文原书·版本A·缺第1章）.pdf",
+  "pdf_content_edited": false,
+  "current_pdf_count": 18,
+  "current_total_bytes": 778012713,
+  "manifest": "../data/原书清单.json",
+  "comparison_basis": "2026-11-08_第15卷版本比较与DjVu删除.json"
+}

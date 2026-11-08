@@ -2,10 +2,10 @@
   "date": "2026-11-08",
   "directory": "cambridge_history/china",
   "move_method": "移动原件并保留原文件名；没有重新编码或合并PDF",
-  "total_files": 19,
-  "pdf_files": 19,
+  "total_files": 18,
+  "pdf_files": 18,
   "djvu_files": 0,
-  "total_bytes": 866745077,
+  "total_bytes": 778012713,
   "sha256_verified_after_move": true,
   "files": [
     {
@@ -187,19 +187,6 @@
       "recommended_for_reading_and_translation": true
     },
     {
-      "file": "15 中华人民共和国下册（英文原书·版本B·缺第1章）.pdf",
-      "original_download_path": "C:\\Users\\11749\\Downloads\\The Cambridge History of China_ Volume 15, The People's -- General Editors  John K_ Fairbank, Denis Twitchett -- Volume 15, Part 2, 1991 -- Cambridge -- isbn13 9780521214469 -- 80d409b03645f5518b1748da9c2fe8ba -- A.pdf",
-      "bytes": 88732364,
-      "sha256": "fa45849ccfbe716bb976b3adc2456a4ec23884276b0bee143ea18671f88e68d2",
-      "format": "pdf",
-      "kind": "series_or_ancient_china",
-      "physical_pages": 946,
-      "original_filename": "The Cambridge History of China_ Volume 15, The People's -- General Editors  John K_ Fairbank, Denis Twitchett -- Volume 15, Part 2, 1991 -- Cambridge -- isbn13 9780521214469 -- 80d409b03645f5518b1748da9c2fe8ba -- A.pdf",
-      "current_path": "15 中华人民共和国下册（英文原书·版本B·缺第1章）.pdf",
-      "local_variant_label": "B（仅为文件对照标签，不代表出版版次）",
-      "recommended_for_reading_and_translation": false
-    },
-    {
       "file": "中国上古史（英文原书）.pdf",
       "original_download_path": "C:\\Users\\11749\\Downloads\\The Cambridge History of Ancient China - From the Origins of -- Michael Loewe & Edward L_ Shaughnessy (ed_) -- 2016 -- 6a7be272682eea76d5b37a3a34f32bbb -- Anna’s Archive.pdf",
       "bytes": 88206863,
@@ -241,8 +228,25 @@
       "removed_on": "2026-11-08",
       "reason": "用户要求删除DjVu版本",
       "recoverable_from_commit": "999b37f8fb68c953291478071eb4e0e1292bb3ef"
+    },
+    {
+      "file": "15 中华人民共和国下册（英文原书·版本B·缺第1章）.pdf",
+      "original_download_path": "C:\\Users\\11749\\Downloads\\The Cambridge History of China_ Volume 15, The People's -- General Editors  John K_ Fairbank, Denis Twitchett -- Volume 15, Part 2, 1991 -- Cambridge -- isbn13 9780521214469 -- 80d409b03645f5518b1748da9c2fe8ba -- A.pdf",
+      "bytes": 88732364,
+      "sha256": "fa45849ccfbe716bb976b3adc2456a4ec23884276b0bee143ea18671f88e68d2",
+      "format": "pdf",
+      "kind": "series_or_ancient_china",
+      "physical_pages": 946,
+      "original_filename": "The Cambridge History of China_ Volume 15, The People's -- General Editors  John K_ Fairbank, Denis Twitchett -- Volume 15, Part 2, 1991 -- Cambridge -- isbn13 9780521214469 -- 80d409b03645f5518b1748da9c2fe8ba -- A.pdf",
+      "current_path": "15 中华人民共和国下册（英文原书·版本B·缺第1章）.pdf",
+      "local_variant_label": "B（仅为文件对照标签，不代表出版版次）",
+      "recommended_for_reading_and_translation": false,
+      "removed_on": "2026-11-08",
+      "reason": "用户明确要求删除B版，保留A版",
+      "recoverable_from_commit": "117dee954b9cd0c66e5b33054e648357863a8a7e"
     }
   ],
   "volume15_preferred_pdf": "A",
-  "volume15_comparison_report": "../reports/2026-11-08_第15卷版本比较与DjVu删除.json"
+  "volume15_comparison_report": "../reports/2026-11-08_第15卷版本比较与DjVu删除.json",
+  "volume15_version_b_deletion_report": "../reports/2026-11-08_删除第15卷B版.json"
 }

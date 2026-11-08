@@ -310,5 +310,7 @@
     "../tmp/volume15-comparison/text-comparison.json",
     "../tmp/volume15-comparison/all-page-image-comparison.json",
     "../tmp/volume15-comparison/image-difference-details.json"
-  ]
+  ],
+  "subsequent_version_b_deletion_record": "2026-11-08_删除第15卷B版.json",
+  "historical_scope_note": "本报告记录比较时两份PDF的状态；随后B版按用户要求删除，当前文件以原书清单为准。"
 }
