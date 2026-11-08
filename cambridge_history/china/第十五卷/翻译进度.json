@@ -66,7 +66,7 @@
     12
   ],
   "front_matter_status": "尚未翻译",
-  "back_matter_status": "尾声、附录、书目述评、参考书目尚未翻译；词汇索引原源缺失",
+  "back_matter_status": "尾声可得全文已译待语言整理；原注4释文缺失明示。附录、书目述评、参考书目尚未译；词汇索引主源缺失，出版社候选尚未取得可逐页核验副本。",
   "professional_independent_review": false,
   "unresolved": [
     "补译与第15卷同版原章的逐句差异未知",
@@ -78,7 +78,8 @@
     "图7主源移除；已附出版方800×626低清预览，可辨说明/17城已译；未取得高清图，最高密度档1000前细符号未辨",
     "第6章地图Tukung、Tukou两地汉字未核，保留原拼",
     "第6章图11原印1984与五特区/海南标记，以及若干统计、时序差异，均保留另注",
-    "第11章物理707／原书785页白毛女情节一行前半被白块遮损，已实际核图并在正文标明，可辨部分照译；未恢复缺失英文。"
+    "第11章物理707／原书785页白毛女情节一行前半被白块遮损，已实际核图并在正文标明，可辨部分照译；未恢复缺失英文。",
+    "尾声物理798／原书876有原注号4，所见原卷本篇未列对应释文，已标明缺失，未推补。"
   ],
   "stage_pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
@@ -308,5 +309,39 @@
       ],
       "status": "分部题名已译，736空白已实际看图确认；其余分部题名待卷首整理时统一补齐"
     }
-  ]
+  ],
+  "back_matter": {
+    "epilogue": {
+      "id": "epilogue",
+      "file": "尾声 统一的重负（中文）.md",
+      "title": "尾声：统一的重负",
+      "pdf_pages": [
+        797,
+        804
+      ],
+      "printed_pages": [
+        875,
+        882
+      ],
+      "translated_full_pdf_pages": [
+        797,
+        804
+      ],
+      "status": "可得全文及9条可见原注已译，原注4释文缺失；全文中文通读后待应用语言修订、结构复核",
+      "markdown_sha256": "819f20f82e728d0fc889cc83bb3b28f2c99c05ab5520f4ea24169acb47602da6",
+      "original_note_calls": 10,
+      "visible_original_definitions": 9,
+      "missing_original_definition_numbers": [
+        4
+      ],
+      "translation_missing_note_placeholder": "epi-4",
+      "next": "整理本篇中文与结构，随后主卷805／原书883附录。"
+    }
+  },
+  "active_work": {
+    "kind": "back_matter",
+    "id": "epilogue",
+    "file": "尾声 统一的重负（中文）.md",
+    "next": "整理本篇中文与结构，随后主卷805／原书883附录。"
+  }
 }
