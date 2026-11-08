@@ -32,18 +32,18 @@
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
       604,
-      637
+      664
     ],
-    "translated_partial_pdf_page": 638,
-    "partial_page_end": "That time arrived in 1966.",
+    "translated_partial_pdf_page": null,
+    "partial_page_end": null,
     "notes_translated": [
       1,
-      48
+      78
     ],
-    "next_source": "主卷PDF638：THE CULTURAL REVOLUTION DECADE, 1966–1976。",
-    "last_source_sentence": "That time arrived in 1966.",
-    "review": "632大跃进失败评价至638中期小节末逐段回看英文并通读中文。苏联观察者整段巴士比喻和43注、官方与各群体解释、中苏决裂差异、社教/教育就业竞争/单位僵化全译；原注43至48齐，Linqvist原印与前注异拼分列，各页连续。",
-    "markdown_sha256": "57cf4b183cdd01ee1f03f2072384fe7296179143aea8f4ccf19bd51700ee19b3"
+    "next_source": "第10章正文与78原注译齐；下一步全章中文通读及结构复核，再续第11章。",
+    "last_source_sentence": null,
+    "review": "659结论至664末逐段回看英文和通读中文，全部代际比较、制度/政策与人口的多因解释、仍存支持及民族自豪的正反分析、蛋头人典故完整；原注73至78齐，660独立散文引文完整，全部跨页连续。",
+    "markdown_sha256": "daad419c651a8e202290d8ffbab91cd54b70f2c7b37f5c1d811f8db09af9d512"
   },
   "completed_chapters": [
     2,
@@ -224,7 +224,7 @@
         604,
         664
       ],
-      "translation_status": "已译主源604—637页及638页部分；原注1—48；仍在推进",
+      "translation_status": "已译主源604—664页；原注1—78；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
