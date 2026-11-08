@@ -2,38 +2,49 @@
   "date": "2026-11-08",
   "status": "第3章阶段译稿，原章未完成",
   "markdown": "第十五卷/第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md",
-  "markdown_sha256": "b802ff20bdaaeedc74854d5c67d964b03a091c8c162ddc42bd8afa951fa47e3c",
+  "markdown_sha256": "c22c7e396a6dfb9379c6f46b8cbc21ec33f5dfafc9094e4e228102718e542ab8",
   "full_pdf_pages": [
     140,
-    165
+    208
   ],
-  "partial_pdf_page": 166,
-  "partial_page_end": "China and Burma withdrew their ambassadors in midsummer, and Sino-Burmese relations did not even begin to recover until a year later.",
+  "partial_pdf_page": null,
+  "partial_page_end": null,
   "notes": {
-    "references": 76,
-    "definitions": 76,
+    "references": 215,
+    "definitions": 215,
     "display_range": [
       1,
-      76
+      215
     ],
     "missing": []
   },
   "anchors": {
-    "count": 27,
+    "count": 69,
     "range": [
       140,
-      166
+      208
     ],
     "ordered_unique": true
   },
-  "content_review": "163东南亚小节至166外交部激进化小节前，已逐段回看英文并通读中文。柬埔寨四项目标、友好协会与使馆控制问题、缅甸双重政策及三天升级和后果均译全；65—76原注齐。164页友好条约1961已实际看图，外交部数据库记1960-01-28签署，保留正文原年并单列说明。Phurissara汉字未核保留转写；外交break按决裂译，不将撤大使扩大写成正式断交。",
-  "next": "主卷PDF166／原书244，Radicalization of the Foreign Ministry小节。",
+  "content_review": "204第二阶段至208末已逐段回看英文并通读中文。毛林因素明确为林死后指控，保留可能性；中美接近/外交三角/十大和双方军力因素全译，189—215原注齐。刘新权据职务任期与外交部资料判断对应并明注原Liu Hsin-ch’ü，余湛官方核名；原注198/203/205/210日期差异按图保留。",
+  "next": "主卷PDF209／原书287，Phase three, 1974—1975小节。",
   "independent_professional_review": false,
   "formal_pdf": false,
   "automatic_structure_check": {
     "tool": "scripts/record_volume15_block.py",
-    "checked_at": "2026-11-08T17:20:29.034094+08:00",
-    "local_images": [],
+    "checked_at": "2026-11-08T17:45:16.189385+08:00",
+    "local_images": [
+      {
+        "target": "assets/map-04-source-p180.tiff",
+        "path": "第十五卷/assets/map-04-source-p180.tiff",
+        "sha256": "73139fc3e402145cd30faa1e2673822e15f37b85b393628907a261054856ad41"
+      },
+      {
+        "target": "assets/map-05-source-p181.tiff",
+        "path": "第十五卷/assets/map-05-source-p181.tiff",
+        "sha256": "a83c5470c3ef09ceec8193b4b6750d11b5227d971718c80c0a623dc2013d262b"
+      }
+    ],
     "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
   },
   "recorded_review_history": [
@@ -108,16 +119,179 @@
       "partial_page_end": "Cambodia and Burma met crises, while India, Nepal, Ceylon, Kenya, and Algeria also felt leftist-induced pressures.",
       "content_review": "160香港小节至163东南亚外溢小节前已逐段回看英文、通读中文。99%警员、约160起爆炸、三组升级手段、英国不断交的各层理由与1967/1968分期保留。原注59—64完整，作者关于北京介入、恐怖分子、外交部瓦解的判断均按原文归属，未用今天的观点替换。",
       "next": "主卷PDF163／原书241，Spillover in Southeast Asia小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "b802ff20bdaaeedc74854d5c67d964b03a091c8c162ddc42bd8afa951fa47e3c",
+      "full_pdf_pages": [
+        140,
+        165
+      ],
+      "partial_pdf_page": 166,
+      "partial_page_end": "China and Burma withdrew their ambassadors in midsummer, and Sino-Burmese relations did not even begin to recover until a year later.",
+      "content_review": "163东南亚小节至166外交部激进化小节前，已逐段回看英文并通读中文。柬埔寨四项目标、友好协会与使馆控制问题、缅甸双重政策及三天升级和后果均译全；65—76原注齐。164页友好条约1961已实际看图，外交部数据库记1960-01-28签署，保留正文原年并单列说明。Phurissara汉字未核保留转写；外交break按决裂译，不将撤大使扩大写成正式断交。",
+      "next": "主卷PDF166／原书244，Radicalization of the Foreign Ministry小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c3818d40ff7adc238c636f630e2cac9b8f4e25de1de7bf0155cbf5b7e2491849",
+      "full_pdf_pages": [
+        140,
+        169
+      ],
+      "partial_pdf_page": 170,
+      "partial_page_end": "But a change for the better had occurred.",
+      "content_review": "166外交部小节—170最低谷小节前，已逐段回看英文并通读中文。工作组/红卫兵/三结合与陈毅防守、姚登山和王力上升及9月转向的因果顺序译全；77—88原注齐，80关于黄华未核原因的推测保留。84原书413—38独立保留，不同第2章的415—58混改。",
+      "next": "主卷PDF170／原书248，The nadir of Chinese foreign policy, 1967—1968小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "3c958c1960332b2c359509849e60d208d41488e3f6c1b17d389c00faa0ddf132",
+      "full_pdf_pages": [
+        140,
+        172
+      ],
+      "partial_pdf_page": 173,
+      "partial_page_end": "This is a good example of the elementary errors into which Chinese foreign policy fell as a result of the destruction of Foreign Ministry records of its own past policies toward important foreign states.",
+      "content_review": "170最低谷小节至173日本段末已逐段回看英文并通读中文。保留作者关于1969事件可避免、冷血谋杀和毛的预期的归属与强烈措辞，未改为译者结论。89—100原注齐；95三篇/五期、96/97期号季年差异按原图单列，不靠推算重写。",
+      "next": "主卷PDF173／原书251，Toward India, Peking pulled out…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "11e86135f1db70e31526910e4c1ba516cfabe157d2b8c4d3cd3250c7e3e1334b",
+      "full_pdf_pages": [
+        140,
+        175
+      ],
+      "partial_pdf_page": 176,
+      "partial_page_end": "Only later could China develop trade as a principal instrument of policy.",
+      "content_review": "173印度段至176边境冲突小节前，已逐段回看英文、通读中文。保留中印1967相持、朝鲜领海之外原说法及可能由修路引发冲突的推测，联合国反事实不改写为定论。贸易38/37/45亿美元、4700万/1亿4500万美元及39→53%、30→20%的金额单位和基期逐项回核；101—105原注齐。",
+      "next": "主卷PDF176／原书254，The 1969 Sino-Soviet border conflict小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "d95993a80cbfee42828bea1f64b08788d873ffb053e3ae91f266c06fbe1a9871",
+      "full_pdf_pages": [
+        140,
+        178
+      ],
+      "partial_pdf_page": 179,
+      "partial_page_end": "But apparently Chinese leaders considered direct action more appropriate.",
+      "content_review": "176边境冲突小节至179首段已逐段回看英文、通读中文。区分长期边界问题与中苏分裂成因、苏方/中方指控及原作者综合判断，保留暂定解释及历史时态；兵力/后勤优势、1965—1967集结与中方调动完整。原注106—115齐，114原1966日期照源保留。",
+      "next": "主卷PDF179／原书257，On the night of 1—2 March 1969…起，跨图4/5至182页。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "a6924a448f4ecfde3999c02dbad6d8e935fdf180956818682461419ee20e3e46",
+      "full_pdf_pages": [
+        140,
+        182
+      ],
+      "partial_pdf_page": 183,
+      "partial_page_end": "The Russians lost about sixty men (including the border-post commander); and the Chinese, eight hundred - both figures probably including both dead and wounded.",
+      "content_review": "179战斗段跨180/181两图至183解释小节前，已逐段回看英文并通读中文。俘获19人及杀俘明确保留据俄方限定，3月15日起因不明与叙述各方说法分清，60/800明确可能包括死伤而非写成死亡数。两图原资产、标题、日期、比例尺及42/24项地名对照已入稿；根代理实际看图4五片、图5三片。原注116—117齐。",
+      "next": "主卷PDF183／原书261，Explaining the March 1969 border incidents小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "de0f37631f8fa105b89e39a33331c208421b037a166d1eae664e9c4278325e84",
+      "full_pdf_pages": [
+        140,
+        186
+      ],
+      "partial_pdf_page": 187,
+      "partial_page_end": "And the revolutionary forward movement of the Cultural Revolution, which was Mao's principal goal in the first place, was dissipated in useless anti-Soviet demonstrations and civil defense tunnel digging.",
+      "content_review": "183解释小节至187化解边境危机小节前，已逐段回看英文并通读中文。三类解释、地方三种/全国两种/外交三种及最终综合模型均完整，逐项保留可能、或然、作者推测与反证，不写成已证实事实。118—121原注齐；119对资料可靠性的原作者评价完整译入。184的1968年9月1日已实际看图，同前文1967差异单列。",
+      "next": "主卷PDF187／原书265，Defusing the border crisis, 1969小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "f1b3b69c7fcfe764f8f1e75ef5c7c000bc72f81affb5b6892cdea3ed35509ce0",
+      "full_pdf_pages": [
+        140,
+        190
+      ],
+      "partial_pdf_page": 191,
+      "partial_page_end": "Nonetheless, Brezhnev's post-Congress report in Kommunist brought the matter back in by asserting that Mao's policy had \"received an impressive condemnation at the conference.\"",
+      "content_review": "187化解危机至191首段已逐段回看英文、通读中文。保留苏方胁迫战略的两目标/四代价、作者承认资料不足的界限、冲突前后分期、军事实力/外交/意识形态三线施压及1969河航谈判时序。122—137原注齐，122日期与123标点按源保留，130—131解释性文字全译。",
+      "next": "主卷PDF191／原书269，The Chinese, after having put off…起，中方5月24日边界声明。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c7050eea4c8a26d2951e30b2da3e9cdd223a88bb3af0463c9fe42e989c062e97",
+      "full_pdf_pages": [
+        140,
+        193
+      ],
+      "partial_pdf_page": 194,
+      "partial_page_end": "Restoration of movement of frontier inhabitants, particularly Soviet workers in regions near the Amur River where China claims territorial rights",
+      "content_review": "191中方声明至194柯西金五点建议末，已逐段回看英文、通读中文；五项前提、双方条约立场及各自局部边界诉求、胡葬礼与机场会面时序完整。138—143原注齐，143周/柯三种执行分歧均全译，未把泄露内容说成正式签字协议。根代理实际看192、193、194图：139原2 May、rebus sic standibus拼法保留；194 n→11已由技术层据图修复。",
+      "next": "主卷PDF194／原书272，This was obviously a victory…起，跨195。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "5f7e56c69bf93cc0f10c2f78457db130259c6f30524ba73c474439a374f5d26c",
+      "full_pdf_pages": [
+        140,
+        196
+      ],
+      "partial_pdf_page": 197,
+      "partial_page_end": "The Chinese side was headed by Vice-Foreign Minister Ch'iao Kuan-hua, and also comprised seven others.",
+      "content_review": "194余段—197谈判小节前，已逐段回看英文并通读中文。保留是否达成协议的不确定性、会谈条件的不同理解、10月7/8日声明同既有建议的异同；144—152原注齐。根代理看195原图确认25 September与restriction，后者照字义译并说明；正文8日/注151的9日、six months与3—10月间隔差异均按源保留。",
+      "next": "主卷PDF197／原书275，Sino-Soviet negotiations, 1969—1975小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "92af8ccf24879070c418dc5609000e8a421bcb24e50a0996f63fe24d12687a78",
+      "full_pdf_pages": [
+        140,
+        199
+      ],
+      "partial_pdf_page": 200,
+      "partial_page_end": "The Chinese also sent more than 150,000 former Red Guards into Heilungkiang to augment the Production and Construction Corps and began a major archaeological effort to prove that border regions historically had been part of China.",
+      "content_review": "197谈判小节至200第一阶段前，已逐段回看英文并通读中文。公开报道1—3起不等于全部实际事件，1974互相指控/传言/否认均保留归属。153—163原注完整，长注158跨198—199已合并，全部来源日期定位及解释文字保留；杀牛/笼中展览、间谍和撞船说法分清各方与据称限定。根代理实际看199，Hi→Ili已据图修复；未核汉字姓名/地名保留转写。",
+      "next": "主卷PDF200／原书278，Phase one, 1969—1970小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "ca440e3a8afd06bd22348617d61eaa0f787f36852b24cc0767cb0fcda111fda3",
+      "full_pdf_pages": [
+        140,
+        203
+      ],
+      "partial_pdf_page": 204,
+      "partial_page_end": "Even then, the Chinese refused to acknowledge having signed a new annual agreement, instead (as on the previous occasion) signing their name to a \"summary\" of the proceedings.",
+      "content_review": "200第一阶段至204第二阶段前，已逐段回看英文、通读中文。保留作者资料来源及推断深度、边谈/改善总关系不同议程、库兹涅佐夫来回与撤军传闻的未证实状态、九个月总结及河航纪要/协定之别。164—188原注齐；183军方撤出仍可火力控制的解释全译，164原1960、179混列年及188 PR1970按图保留。",
+      "next": "主卷PDF204／原书282，Phase two, 1970—1973小节。"
     }
   ],
   "unresolved": [
     "原注36 Simon定位674按原图保留，疑误未擅改",
     "原注50 JAS年份卷页组合按原图保留",
     "原书155页October 1969与外交部所记9月11日有别，已保留原文并附核查链接",
-    "中文史料引文依英文回译，未核中文原典"
+    "中文史料引文依英文回译，未核中文原典",
+    "Phurissara中文汉字译名未核，保留原转写",
+    "原书184页1968年9月1日与前文1967年转向日期不同，已分别保留",
+    "原注139原2 May、140拉丁文standibus、146 restriction、151的8/9日、正文six months差异已记录，未静默改原书"
   ],
   "specific_source_visual_checks_by_root": [
     "tmp/volume15/main-visual/detail-notes-p-152.png",
-    "tmp/volume15/main-visual/p-155.png"
-  ]
+    "tmp/volume15/main-visual/p-155.png",
+    "tmp/volume15/main-visual/p-164.png",
+    "tmp/volume15/main-visual/p-184.png",
+    "tmp/volume15/main-visual/p-192.png",
+    "tmp/volume15/main-visual/p-193.png",
+    "tmp/volume15/main-visual/p-194.png",
+    "tmp/volume15/main-visual/p-195.png"
+  ],
+  "map_translation": {
+    "map4_entries": 42,
+    "map5_entries_by_panel": 24,
+    "images_original_unchanged": true,
+    "review_records": [
+      "data/volume15/map-04-chinese-labels.json",
+      "data/volume15/map-05-chinese-labels.json"
+    ],
+    "layout_check": "中文已入稿，尚未收入当前两章阶段PDF；后续须重新排版核验"
+  }
 }

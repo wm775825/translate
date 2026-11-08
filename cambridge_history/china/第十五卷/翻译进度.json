@@ -32,18 +32,18 @@
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
       140,
-      165
+      208
     ],
-    "translated_partial_pdf_page": 166,
-    "partial_page_end": "China and Burma withdrew their ambassadors in midsummer, and Sino-Burmese relations did not even begin to recover until a year later.",
+    "translated_partial_pdf_page": null,
+    "partial_page_end": null,
     "notes_translated": [
       1,
-      76
+      215
     ],
-    "last_source_sentence": "China and Burma withdrew their ambassadors in midsummer, and Sino-Burmese relations did not even begin to recover until a year later.",
-    "next_source": "主卷PDF166／原书244，Radicalization of the Foreign Ministry小节。",
-    "review": "163东南亚小节至166外交部激进化小节前，已逐段回看英文并通读中文。柬埔寨四项目标、友好协会与使馆控制问题、缅甸双重政策及三天升级和后果均译全；65—76原注齐。164页友好条约1961已实际看图，外交部数据库记1960-01-28签署，保留正文原年并单列说明。Phurissara汉字未核保留转写；外交break按决裂译，不将撤大使扩大写成正式断交。",
-    "markdown_sha256": "b802ff20bdaaeedc74854d5c67d964b03a091c8c162ddc42bd8afa951fa47e3c"
+    "last_source_sentence": "These sentiments were echoed in Chou's interview with C. L. Sulzberger in late October, and in the Chinese greetings to the Supreme Soviet (i.e., not to the CPSU Presidium) on the October Revolution anniversary.",
+    "next_source": "主卷PDF209／原书287，Phase three, 1974—1975小节。",
+    "review": "204第二阶段至208末已逐段回看英文并通读中文。毛林因素明确为林死后指控，保留可能性；中美接近/外交三角/十大和双方军力因素全译，189—215原注齐。刘新权据职务任期与外交部资料判断对应并明注原Liu Hsin-ch’ü，余湛官方核名；原注198/203/205/210日期差异按图保留。",
+    "markdown_sha256": "c22c7e396a6dfb9379c6f46b8cbc21ec33f5dfafc9094e4e228102718e542ab8"
   },
   "completed_chapters": [
     2
@@ -85,7 +85,7 @@
     "note": "覆盖第1章另版补译和第2章同版全文；在译第3章未收入。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF收录第1章另版补译99来源页/264注及第2章同版111来源页/170注；当前维护稿已另行推进至第3章主卷PDF166页部分。",
+  "stage_scope": "阶段PDF收录第1章另版补译99来源页/264注及第2章同版111来源页/170注；当前维护稿已另行推进至第3章主卷PDF208页。",
   "chapters": [
     {
       "number": 1,
@@ -123,7 +123,7 @@
         140,
         224
       ],
-      "translation_status": "已译主源140—165页及166页部分；原注1—76；仍在推进",
+      "translation_status": "已译主源140—208页；原注1—215；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {

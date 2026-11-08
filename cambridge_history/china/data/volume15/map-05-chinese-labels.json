@@ -1,0 +1,132 @@
+{
+  "map": 5,
+  "source_pdf_page": 181,
+  "source_image_sha256": "a83c5470c3ef09ceec8193b4b6750d11b5227d971718c80c0a623dc2013d262b",
+  "source_english_audit": "data/volume15/map-05-english-labels.json",
+  "translator": "当前翻译代理",
+  "entries": [
+    {
+      "panel": "左",
+      "original": "Lake Balkhash",
+      "chinese": "巴尔喀什湖"
+    },
+    {
+      "panel": "左",
+      "original": "Chuguchak",
+      "chinese": "塔城（楚古恰克）"
+    },
+    {
+      "panel": "左",
+      "original": "Druzhba",
+      "chinese": "德鲁日巴"
+    },
+    {
+      "panel": "左",
+      "original": "Ili River",
+      "chinese": "伊犁河"
+    },
+    {
+      "panel": "左",
+      "original": "Alma-Ata",
+      "chinese": "阿拉木图"
+    },
+    {
+      "panel": "左",
+      "original": "Frunze",
+      "chinese": "伏龙芝"
+    },
+    {
+      "panel": "左",
+      "original": "Lake Issyk Kul",
+      "chinese": "伊塞克湖"
+    },
+    {
+      "panel": "左",
+      "original": "CHINA",
+      "chinese": "中国"
+    },
+    {
+      "panel": "左",
+      "original": "USSR",
+      "chinese": "苏联"
+    },
+    {
+      "panel": "左",
+      "original": "Tarim River",
+      "chinese": "塔里木河"
+    },
+    {
+      "panel": "左",
+      "original": "Pamir Mts",
+      "chinese": "帕米尔山地"
+    },
+    {
+      "panel": "左",
+      "original": "AFGHANISTAN",
+      "chinese": "阿富汗"
+    },
+    {
+      "panel": "左",
+      "original": "PAKISTAN",
+      "chinese": "巴基斯坦"
+    },
+    {
+      "panel": "左",
+      "original": "KASHMIR",
+      "chinese": "克什米尔"
+    },
+    {
+      "panel": "右",
+      "original": "Khabarovsk",
+      "chinese": "哈巴罗夫斯克"
+    },
+    {
+      "panel": "右",
+      "original": "Amur (Heilung) River",
+      "chinese": "黑龙江"
+    },
+    {
+      "panel": "右",
+      "original": "Jaoho",
+      "chinese": "饶河"
+    },
+    {
+      "panel": "右",
+      "original": "Ussuri (Wusuli) River",
+      "chinese": "乌苏里江"
+    },
+    {
+      "panel": "右",
+      "original": "Chenpao (Damansky) Island",
+      "chinese": "珍宝岛（达曼斯基岛）"
+    },
+    {
+      "panel": "右",
+      "original": "CHINA",
+      "chinese": "中国"
+    },
+    {
+      "panel": "右",
+      "original": "USSR",
+      "chinese": "苏联"
+    },
+    {
+      "panel": "右",
+      "original": "Hsing-kai (Khanka) Lake",
+      "chinese": "兴凯湖"
+    },
+    {
+      "panel": "右",
+      "original": "Vladivostok",
+      "chinese": "符拉迪沃斯托克"
+    },
+    {
+      "panel": "右",
+      "original": "SEA of JAPAN",
+      "chinese": "日本海"
+    }
+  ],
+  "caption_and_scale_translated": true,
+  "source_image_unchanged": true,
+  "reading_scope": "根代理实际查看原尺寸分区PNG，图4五片，图5左右分图及底部三片；仅据原图标签翻译，未补造文字图例。"
+}
