@@ -29,21 +29,21 @@
   "current_chapter": {
     "number": 5,
     "file": "第05章 向美国开放（中文）.md",
-    "status": "翻译进行中",
+    "status": "可得内容与章节语言整理完成，PDF待核验",
     "translated_full_pdf_pages": [
       324,
-      364
+      394
     ],
-    "translated_partial_pdf_page": 365,
-    "partial_page_end": "The Carter administration’s overtures and concessions were crucial to accelerating the normalization process, but Teng’s consolidation of power at home gave him the authority without which the agreements could not have been reached and his highly successful tour of the United States in January 1979 could not have taken place.",
-    "last_source_sentence": "The Carter administration’s overtures and concessions were crucial to accelerating the normalization process, but Teng’s consolidation of power at home gave him the authority without which the agreements could not have been reached and his highly successful tour of the United States in January 1979 could not have taken place.",
+    "translated_partial_pdf_page": null,
+    "partial_page_end": null,
+    "last_source_sentence": null,
     "notes_translated": [
       1,
-      88
+      125
     ],
-    "next_source": "主卷PDF365／原书443，China’s Vietnam War小节。",
-    "review": "360余段至365正常化小节，逐段回看英文并通读中文。现代化投资6000/600—700/200亿美元按原billion逐项换算，中日条约/钓鱼岛/对台军售权与实际售出区分及建交公报全文论证完整。85两次acknowledges的作者转写差别另注保留，不冒充已核中文原典；79—88原注齐，邓权力与外交胜利因果方向保持原文。",
-    "markdown_sha256": "626b6db32e00be3a70d54e2221af45a64d7de244ae9e642d35c61a923e600f98"
+    "next_source": "第5章已译齐，章节语言与术语定向整理完成；PDF待核验，继续主卷PDF397页第6章。",
+    "review": "全章逐块原文回看及中文通读后，本轮63项定向语言/标点/指代与SALT术语整理（实际64处替换），记录data/volume15/chapter5-language-edits.json。71页锚、125原注、未编号作者声明及一原图保留；图6一个地名未核、380原印错行缺文及三处日期冲突明示，非独立专业逐句精校，PDF待核验。",
+    "markdown_sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7"
   },
   "completed_chapters": [
     2,
@@ -85,7 +85,7 @@
     "note": "第1章另版补译及第2—4章同版全文；当前在译第5章未收入。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF含第1章另版补译及第2—4章同版全文；当前维护稿已另行推进至第5章主卷PDF365页部分。",
+  "stage_scope": "阶段PDF含第1章另版补译及第2—4章同版全文；当前维护稿已另行推进至第5章主卷PDF394页。",
   "chapters": [
     {
       "number": 1,
@@ -151,7 +151,7 @@
         324,
         394
       ],
-      "translation_status": "已译主源324—364页及365页部分；原注1—88；仍在推进",
+      "translation_status": "可得324—394全文、125注、图6及17标签对照译齐（1地名未核），63项语言/术语整理完成；380原印错行缺文明确保留，PDF待核验，非独立专业精校",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -257,7 +257,8 @@
   "content_complete_chapters": [
     2,
     3,
-    4
+    4,
+    5
   ],
   "completed_supplements": [
     {

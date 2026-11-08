@@ -1,0 +1,397 @@
+{
+  "date": "2026-11-08",
+  "chapter": 5,
+  "before_sha256": "9555f02366fa0992e619819f982c7a05f7c9373b1de59e696c4c3ccca49a8dcc",
+  "after_sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7",
+  "scope": "全章逐块原文回看、中文通读后，按具体上下文定向整理主谓衔接、指代、标点和若干语义细节；非独立专业逐句精校。原注及图表/页锚不动。",
+  "edits": [
+    {
+      "before": "确立中国在世界大国中合法地位的决心",
+      "after": "使中国在世界大国之列的地位获得承认的决心",
+      "count": 1,
+      "source_pdf_page_at_or_before": 324
+    },
+    {
+      "before": "他对把中国纳入现存国际体系的长远后果，始终抱着极其矛盾的态度",
+      "after": "对于把中国纳入现存国际体系的长远后果，他始终抱着极其矛盾的态度",
+      "count": 1,
+      "source_pdf_page_at_or_before": 324
+    },
+    {
+      "before": "战略和政治上的需要，要求北京同资本主义世界和解",
+      "after": "战略和政治上的需要要求北京同资本主义世界和解",
+      "count": 1,
+      "source_pdf_page_at_or_before": 324
+    },
+    {
+      "before": "他仍然准许自己的文化大革命盟友，同那些",
+      "after": "他仍然准许自己的文化大革命盟友同那些",
+      "count": 1,
+      "source_pdf_page_at_or_before": 324
+    },
+    {
+      "before": "同美国和日本关系的长远性质问题",
+      "after": "同美国和日本的关系究竟应有何种长远性质",
+      "count": 1,
+      "source_pdf_page_at_or_before": 325
+    },
+    {
+      "before": "在各种内部因素中，有三项尤其重要",
+      "after": "各种内部因素中有三项尤其重要",
+      "count": 1,
+      "source_pdf_page_at_or_before": 326
+    },
+    {
+      "before": "在中国官员看来，个人性格与政策问题融为一体，两者的界线并非只是变得模糊",
+      "after": "在中国官员看来，个人性格与政策问题融为一体，而不只是两者界线模糊",
+      "count": 1,
+      "source_pdf_page_at_or_before": 327
+    },
+    {
+      "before": "邓明显更喜欢兹比格涅夫·布热津斯基，而不喜欢赛勒斯·万斯",
+      "after": "邓明显更偏好兹比格涅夫·布热津斯基，而非赛勒斯·万斯",
+      "count": 1,
+      "source_pdf_page_at_or_before": 327
+    },
+    {
+      "before": "这一解释的一个变体，着重强调机构之间的分歧",
+      "after": "这一解释的一个变体着重强调机构之间的分歧",
+      "count": 1,
+      "source_pdf_page_at_or_before": 328
+    },
+    {
+      "before": "下一节将探讨，林在国内地位的衰落与毛、周成功建立对美关系之间的某些联系",
+      "after": "下一节将探讨林在国内地位的衰落与毛、周成功建立对美关系之间的某些联系",
+      "count": 1,
+      "source_pdf_page_at_or_before": 328
+    },
+    {
+      "before": "上述三项内部因素，在不同时期都影响了中国外交政策的实施",
+      "after": "上述三项内部因素在不同时期都影响了中国外交政策的实施",
+      "count": 1,
+      "source_pdf_page_at_or_before": 329
+    },
+    {
+      "before": "首先必须回顾，哪些事件促使中国在文化大革命之后重新评估自己的战略",
+      "after": "首先必须回顾哪些事件促使中国在文化大革命之后重新评估自己的战略",
+      "count": 1,
+      "source_pdf_page_at_or_before": 329
+    },
+    {
+      "before": "毛提及尚未解决的领土争端，以及针对苏联的排外情绪，使苏联感到不安",
+      "after": "毛关于尚未解决的领土争端的言论，以及针对苏联的排外情绪，使苏联感到不安",
+      "count": 1,
+      "source_pdf_page_at_or_before": 330
+    },
+    {
+      "before": "避免战争的眼前关键，在于同莫斯科进行讨论",
+      "after": "当务之急是通过同莫斯科讨论来避免战争",
+      "count": 1,
+      "source_pdf_page_at_or_before": 334
+    },
+    {
+      "before": "其他本来可能被吸纳进这一过程的高级官员，正深深投入党和国家体制的重建",
+      "after": "其他本来可能参与这一过程的高级官员正全力投入党和国家体制的重建",
+      "count": 1,
+      "source_pdf_page_at_or_before": 335
+    },
+    {
+      "before": "林之所以在中国同两个超级大国的关系上，坚持把双方都视为敌手",
+      "after": "林之所以在中国同两个超级大国的关系上坚持把双方都视为敌手",
+      "count": 1,
+      "source_pdf_page_at_or_before": 338
+    },
+    {
+      "before": "中国方面的记述，只顺带提到",
+      "after": "中国方面的记述只顺带提到",
+      "count": 1,
+      "source_pdf_page_at_or_before": 341
+    },
+    {
+      "before": "周向国内听众描述的，是一个",
+      "after": "周向国内听众描述的是一个",
+      "count": 1,
+      "source_pdf_page_at_or_before": 342
+    },
+    {
+      "before": "中国方面也明确说明了自己对各项问题的轻重排序",
+      "after": "中国方面也明确说明了自己对各项问题的优先次序",
+      "count": 1,
+      "source_pdf_page_at_or_before": 343
+    },
+    {
+      "before": "到1971年春，中国与美国虽以高度秘密的方式，却已开始经常接触时",
+      "after": "到1971年春中美已开始经常接触时，虽然接触仍高度保密",
+      "count": 1,
+      "source_pdf_page_at_or_before": 344
+    },
+    {
+      "before": "毛把自己的作用大体限于幕后，保证了尼克松访问会成为周的胜利",
+      "after": "毛大体留在幕后，保证了尼克松访问会成为周的胜利",
+      "count": 1,
+      "source_pdf_page_at_or_before": 345
+    },
+    {
+      "before": "尼克松访华期间，双方花了很大精力，起草一份",
+      "after": "尼克松访华期间，双方花了很大精力起草一份",
+      "count": 1,
+      "source_pdf_page_at_or_before": 345
+    },
+    {
+      "before": "北京的政治与外交声望。最大的政治代价，涉及",
+      "after": "北京的政治与外交声望。最大的政治代价涉及",
+      "count": 1,
+      "source_pdf_page_at_or_before": 348
+    },
+    {
+      "before": "总理的退出，看来既是身体上的，也是政治上的",
+      "after": "总理的退出看来既出于健康原因，也出于政治原因",
+      "count": 1,
+      "source_pdf_page_at_or_before": 350
+    },
+    {
+      "before": "基辛格努力重新推动同莫斯科和解，反映出他始终幻想苏联的力量可以被引导改变",
+      "after": "基辛格力图重新推动同莫斯科和解，反映出他始终幻想苏联运用力量的方式可以被引导改变",
+      "count": 1,
+      "source_pdf_page_at_or_before": 351
+    },
+    {
+      "before": "基辛格郑重其事地宣布",
+      "after": "基辛格大张旗鼓地宣布",
+      "count": 1,
+      "source_pdf_page_at_or_before": 352
+    },
+    {
+      "before": "这一说法在数字上任意夸大，超过实际的两倍",
+      "after": "这一说法在数字上任意夸大，所报数目超过实际数目的两倍",
+      "count": 1,
+      "source_pdf_page_at_or_before": 354
+    },
+    {
+      "before": "但这也使邓受到政治左派的攻击",
+      "after": "但这也使邓遭到政治左派攻击",
+      "count": 1,
+      "source_pdf_page_at_or_before": 355
+    },
+    {
+      "before": "邓极不可能拥有足够的政治回旋余地，取得谈判突破",
+      "after": "邓极不可能有足够的政治回旋余地取得谈判突破",
+      "count": 1,
+      "source_pdf_page_at_or_before": 356
+    },
+    {
+      "before": "中国人对这位新总统还不了解",
+      "after": "中国人还不了解这位新总统",
+      "count": 1,
+      "source_pdf_page_at_or_before": 357
+    },
+    {
+      "before": "这些发展无疑令人不安，因为它们使中国怀疑，美国是否愿意",
+      "after": "这些发展无疑令人不安，因为它们使中国怀疑美国是否愿意",
+      "count": 1,
+      "source_pdf_page_at_or_before": 380
+    },
+    {
+      "before": "中国领导层逐渐围绕一套雄心极大的现代化方案形成共识",
+      "after": "中国领导层逐渐围绕一套极为雄心勃勃的现代化方案形成共识",
+      "count": 1,
+      "source_pdf_page_at_or_before": 360
+    },
+    {
+      "before": "中国的目标远远超出了能力",
+      "after": "中国的目标远远超出了自身能力",
+      "count": 1,
+      "source_pdf_page_at_or_before": 361
+    },
+    {
+      "before": "美国准备更紧密地支持中国的安全与发展目标",
+      "after": "美国准备在更大程度上认同中国的安全与发展目标",
+      "count": 1,
+      "source_pdf_page_at_or_before": 362
+    },
+    {
+      "before": "中国方面似乎相信，台北领导人并未从卡特政府那里得到无限度的承诺",
+      "after": "中国方面似乎相信，台北领导人并未从卡特政府那里得到没有期限和范围限制的承诺",
+      "count": 1,
+      "source_pdf_page_at_or_before": 363
+    },
+    {
+      "before": "对台湾的呼吁，始于",
+      "after": "对台湾的呼吁始于",
+      "count": 1,
+      "source_pdf_page_at_or_before": 364
+    },
+    {
+      "before": "接替毛、周的政治角逐都已真正开始",
+      "after": "围绕接替毛、周的政治角逐都已真正开始",
+      "count": 1,
+      "source_pdf_page_at_or_before": 350
+    },
+    {
+      "before": "不过，迫害华族，即华裔越南公民，也许是对中国最严重的冒犯",
+      "after": "不过，对华族，即华裔越南公民的迫害，也许是对中国最严重的冒犯",
+      "count": 1,
+      "source_pdf_page_at_or_before": 367
+    },
+    {
+      "before": "中国的战略推理，既服务于自身利益，也促使自己的预言实现",
+      "after": "中国的战略推理既服务于自身利益，也促使自己的预言实现",
+      "count": 1,
+      "source_pdf_page_at_or_before": 369
+    },
+    {
+      "before": "同苏联建立了更为纠缠、更加依赖的安全关系",
+      "after": "同苏联形成了牵连更深、依赖更重的安全关系",
+      "count": 1,
+      "source_pdf_page_at_or_before": 371
+    },
+    {
+      "before": "邓明确表示，愿意考虑由美国向中国提供装备",
+      "after": "邓明确表示愿意考虑由美国向中国提供装备",
+      "count": 1,
+      "source_pdf_page_at_or_before": 374
+    },
+    {
+      "before": "承受不起显得依赖和屈从于一个外国大国",
+      "after": "承受不起给人以依赖和屈从于一个外国大国的印象",
+      "count": 1,
+      "source_pdf_page_at_or_before": 374
+    },
+    {
+      "before": "中国也希望处于有利位置，探索列昂尼德·勃列日涅夫日益衰弱、即将出现接班之后，可能产生的任何政治机会",
+      "after": "列昂尼德·勃列日涅夫日益衰弱，苏联即将面临接班；中国也希望处于有利位置，探索这一转变可能带来的任何政治机会",
+      "count": 1,
+      "source_pdf_page_at_or_before": 390
+    },
+    {
+      "before": "中国同印度和巴基斯坦的关系，越来越按照美苏在次大陆上不同利益的框架来界定",
+      "after": "中国同印度和巴基斯坦的关系越来越按照美苏在次大陆上不同利益的框架来界定",
+      "count": 1,
+      "source_pdf_page_at_or_before": 377
+    },
+    {
+      "before": "美国选举过程的运作，已经让中国人深感困惑",
+      "after": "美国选举过程的运作已经让中国人深感困惑",
+      "count": 1,
+      "source_pdf_page_at_or_before": 380
+    },
+    {
+      "before": "中国官员暗示，在讨论未来对台军售框架时，存在一定灵活性",
+      "after": "中国官员暗示，在讨论未来对台军售框架时存在一定灵活性",
+      "count": 1,
+      "source_pdf_page_at_or_before": 386
+    },
+    {
+      "before": "随后的六个月，主要是在华盛顿与北京之间，围绕未来军售的适当安排，进行漫长而时常激烈的谈判",
+      "after": "随后六个月，华盛顿与北京主要围绕未来军售的适当安排，进行了漫长而时常激烈的谈判",
+      "count": 1,
+      "source_pdf_page_at_or_before": 387
+    },
+    {
+      "before": "F—5E",
+      "after": "F-5E",
+      "count": 1,
+      "source_pdf_page_at_or_before": 387
+    },
+    {
+      "before": "F—5G",
+      "after": "F-5G",
+      "count": 1,
+      "source_pdf_page_at_or_before": 387
+    },
+    {
+      "before": "中国领导人一再设法使日本高级官员放心，同东京的关系，不会受同华盛顿政治关系不确定性的影响",
+      "after": "中国领导人一再设法使日本高级官员放心，表明同东京的关系不会受中美政治关系不确定性的影响",
+      "count": 1,
+      "source_pdf_page_at_or_before": 388
+    },
+    {
+      "before": "中国尤其不愿，让同华盛顿的困难，迫使自己突然转向莫斯科",
+      "after": "中国尤其不愿让同华盛顿的困难迫使自己突然转向莫斯科",
+      "count": 1,
+      "source_pdf_page_at_or_before": 390
+    },
+    {
+      "before": "双方都不预期，关系会迅速或及早改善",
+      "after": "双方都不预期关系会迅速或及早改善",
+      "count": 1,
+      "source_pdf_page_at_or_before": 391
+    },
+    {
+      "before": "这一转变的结果，并非预先注定",
+      "after": "这一转变的结果并非预先注定",
+      "count": 1,
+      "source_pdf_page_at_or_before": 391
+    },
+    {
+      "before": "同北京建立关系的吸引力，会促使美国提供",
+      "after": "同北京建立关系的吸引力会促使美国提供",
+      "count": 1,
+      "source_pdf_page_at_or_before": 392
+    },
+    {
+      "before": "毛从未完全接受；他更多把对美关系，看作",
+      "after": "毛从未完全接受；他更多把对美关系看作",
+      "count": 1,
+      "source_pdf_page_at_or_before": 392
+    },
+    {
+      "before": "在这个基础上，建立起分量更重、层次更深的纽带",
+      "after": "在这个基础上建立起分量更重、层次更深的纽带",
+      "count": 1,
+      "source_pdf_page_at_or_before": 392
+    },
+    {
+      "before": "中美接近，无疑加快了这一进程",
+      "after": "中美接近无疑加快了这一进程",
+      "count": 1,
+      "source_pdf_page_at_or_before": 392
+    },
+    {
+      "before": "中国向美国开放，深刻重塑了亚洲国际关系",
+      "after": "中国向美国开放深刻重塑了亚洲国际关系",
+      "count": 1,
+      "source_pdf_page_at_or_before": 391
+    },
+    {
+      "before": "中国被排除在东亚政治与经济之外的不正常状态，正在结束",
+      "after": "中国被排除在东亚政治与经济之外的不正常状态正在结束",
+      "count": 1,
+      "source_pdf_page_at_or_before": 393
+    },
+    {
+      "before": "国际孤立所滋生的封闭心态与幻想，就迅速消散",
+      "after": "国际孤立所滋生的封闭心态与幻想就迅速消散",
+      "count": 1,
+      "source_pdf_page_at_or_before": 393
+    },
+    {
+      "before": "却没有充分解决同美国和日本的关系究竟应有何种长远性质。",
+      "after": "却未充分解决对美、对日关系在长远上如何定位的问题。",
+      "count": 1,
+      "scope": "章末定向复看"
+    },
+    {
+      "before": "到1971年春中美已开始经常接触时，虽然接触仍高度保密，中苏边境最危险的时期已经过去。",
+      "after": "到1971年春，中美已开始经常接触，只是接触高度保密；此时，中苏边境最危险的时期已经过去。",
+      "count": 1,
+      "scope": "章末定向复看"
+    },
+    {
+      "before": "第二阶段限制战略武器会谈协定",
+      "after": "第二阶段限制战略武器协定",
+      "count": 2,
+      "scope": "章末定向复看"
+    }
+  ],
+  "edit_proposals": 63,
+  "replacement_occurrences": 64,
+  "completion_status_note": {
+    "before": "当前为续译中的分章维护稿，实际完成范围见翻译进度。",
+    "after": "可得正文、图6及其图题、图例、地名对照和原注1—125已译齐；源PDF380页／原书458页原印错行与部分缺文，按可见内容标明，参照材料单列于原注107。",
+    "final_manuscript_sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7",
+    "normalized_text_sha256": "c10ed769bd8585c0c8956b8d13345d84725d89c590ca55bf8fdd49b8f1222cb8"
+  },
+  "language_text_normalized_sha256_before_completion_note": "dcfc6a8d5be62d28d579f9afac4cdb2a133f685fe65898a563bca69344a13aa1",
+  "hash_note": "before/after为实际维护稿字节SHA256；明确标normalized的历史中间值为换行归一后的文本，不冒充文件字节身份。after包含章首完成状态说明。"
+}
