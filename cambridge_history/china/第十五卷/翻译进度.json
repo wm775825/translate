@@ -66,7 +66,7 @@
     12
   ],
   "front_matter_status": "尚未翻译",
-  "back_matter_status": "尾声可得全文、附录、十二篇书目述评已译并核对，待合并PDF；尾声注4缺释文明示。已核对五段编者说明及309条参考文献，完成原书第939—954页（源PDF第861—876页）。主源索引缺失，出版社候选未取得可核副本。",
+  "back_matter_status": "尾声可得全文、附录、十二篇书目述评已译并核对，待合并PDF；尾声注4缺释文明示。已核对五段编者说明及481条参考文献，完成原书第939—962页（源PDF第861—884页）。主源索引缺失，出版社候选未取得可核副本。",
   "professional_independent_review": false,
   "unresolved": [
     "补译与第15卷同版原章的逐句差异未知",
@@ -423,19 +423,20 @@
       ],
       "translated_full_pdf_pages": [
         861,
-        876
+        884
       ],
-      "completed_entries": 309,
-      "status": "已核对五段编者说明及309条参考文献，完成原书第939—954页（源PDF第861—876页）。",
-      "markdown_sha256": "f6bbcba180ad1b2d805972c0a6db2928d90f14b63fb69130a7bedc856364a2ad",
+      "completed_entries": 481,
+      "status": "已核对五段编者说明及481条参考文献，完成原书第939—962页（源PDF第861—884页）。",
+      "markdown_sha256": "d87482ee496caa68e9e6fb7b29c94a674945eb09fb10ec58310bc5df171ff130",
       "review_record": "reports/volume15/参考书目阶段校核.json",
-      "next": "主卷877／原书955页首继续。",
+      "next": "主卷885／原书963页首继续。",
       "translated_partial_pdf_page": null,
       "range_exceptions": [
         "Bell条原卷期与两季度并列、Bradsher卷期5.3照原图保留。",
         "868页Chao-chia-pang题名第三字原图墨迹密集，尚待核读。",
         "870页Cheng Te-jung条题名印1949—89、出版年1986，书目述评另作1949—1984，均照录并说明。",
         "871页原印教學參攷；876页年報与nien-piao不一致、tang-hsiap、每年3期均照印说明。",
+        "877页 t'eng-chi 和884页费孝通书伦敦版1932照原印。",
         "作者、题名、刊名及出版定位原文照录；实质性说明及题释已译。",
         "未恢复缺失索引，未导出全卷PDF。"
       ]
@@ -445,6 +446,6 @@
     "kind": "back_matter",
     "id": "bibliography",
     "file": "参考书目（中文）.md",
-    "next": "主卷877／原书955页首继续。"
+    "next": "主卷885／原书963页首继续。"
   }
 }
