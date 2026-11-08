@@ -1,0 +1,588 @@
+{
+  "date": "2026-11-08",
+  "scope": "主卷物理106—120原图/原注/OCR技术审计；不翻译，不改中文及进度，不改历史报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "rendering": {
+    "generated_png_pdf_pages": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "resolution_dpi": 130,
+    "directory": "tmp/volume15/main-visual",
+    "body_contacts": [
+      "tmp/volume15/main-visual/main-contact-106-110.jpg",
+      "tmp/volume15/main-visual/main-contact-111-115.jpg",
+      "tmp/volume15/main-visual/main-contact-116-120.jpg"
+    ],
+    "detail_png_pdf_pages": [
+      106,
+      107,
+      110,
+      111,
+      112,
+      113,
+      114,
+      116,
+      117,
+      118,
+      119
+    ],
+    "detail_resolution_dpi": 260
+  },
+  "actual_visual_review": {
+    "body_contact_pdf_pages": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "lower_page_contact_pdf_pages": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "lower_page_contacts": [
+      "tmp/volume15/main-visual/main-lower-106-109.jpg",
+      "tmp/volume15/main-visual/main-lower-110-113.jpg",
+      "tmp/volume15/main-visual/main-lower-114-117.jpg",
+      "tmp/volume15/main-visual/main-lower-118-120.jpg"
+    ],
+    "detail_note_crop_pdf_pages": [
+      106,
+      107,
+      110,
+      111,
+      112,
+      113,
+      114,
+      116,
+      117,
+      118,
+      119
+    ],
+    "scope_limit": "正文联系表用于结构/边界；下半页和列明细图用于注号及明确OCR，非逐句语义复审。"
+  },
+  "note_inventory": [
+    {
+      "pdf_page": 106,
+      "printed_page": 184,
+      "original_note_numbers": [
+        112,
+        113,
+        114
+      ]
+    },
+    {
+      "pdf_page": 107,
+      "printed_page": 185,
+      "original_note_numbers": [
+        115
+      ]
+    },
+    {
+      "pdf_page": 108,
+      "printed_page": 186,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 109,
+      "printed_page": 187,
+      "original_note_numbers": [
+        116
+      ]
+    },
+    {
+      "pdf_page": 110,
+      "printed_page": 188,
+      "original_note_numbers": [
+        117,
+        118,
+        119
+      ]
+    },
+    {
+      "pdf_page": 111,
+      "printed_page": 189,
+      "original_note_numbers": [
+        120,
+        121
+      ]
+    },
+    {
+      "pdf_page": 112,
+      "printed_page": 190,
+      "original_note_numbers": [
+        122
+      ]
+    },
+    {
+      "pdf_page": 113,
+      "printed_page": 191,
+      "original_note_numbers": [
+        123,
+        124,
+        125,
+        126
+      ]
+    },
+    {
+      "pdf_page": 114,
+      "printed_page": 192,
+      "original_note_numbers": [
+        127,
+        128,
+        129,
+        130
+      ]
+    },
+    {
+      "pdf_page": 115,
+      "printed_page": 193,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 116,
+      "printed_page": 194,
+      "original_note_numbers": [
+        131,
+        132,
+        133
+      ]
+    },
+    {
+      "pdf_page": 117,
+      "printed_page": 195,
+      "original_note_numbers": [
+        134,
+        135
+      ]
+    },
+    {
+      "pdf_page": 118,
+      "printed_page": 196,
+      "original_note_numbers": [
+        136
+      ]
+    },
+    {
+      "pdf_page": 119,
+      "printed_page": 197,
+      "original_note_numbers": [
+        137
+      ]
+    },
+    {
+      "pdf_page": 120,
+      "printed_page": 198,
+      "original_note_numbers": [
+        138
+      ]
+    }
+  ],
+  "note_result": {
+    "first": 112,
+    "last": 138,
+    "definitions": 27,
+    "gaps": [],
+    "duplicate_definitions": 0,
+    "cross_page_note_definitions": []
+  },
+  "section_boundaries": [
+    {
+      "pdf_page": 107,
+      "printed_page": 185,
+      "title": "The purge of Yang Ch’eng-wu and the suppression of the Red Guards",
+      "position": "页中斜体小节"
+    },
+    {
+      "pdf_page": 111,
+      "printed_page": 189,
+      "title": "The reconstruction of the political system",
+      "position": "页中大节；页首仍接110页下乡段落"
+    },
+    {
+      "pdf_page": 112,
+      "printed_page": 190,
+      "title": "Mao’s “strategic plan”",
+      "position": "页中居中小节"
+    },
+    {
+      "pdf_page": 115,
+      "printed_page": 193,
+      "title": "The Twelfth Plenum",
+      "position": "页中居中小节"
+    },
+    {
+      "pdf_page": 118,
+      "printed_page": 196,
+      "title": "The Ninth Party Congress",
+      "position": "页中居中小节；上方仍续117页末段"
+    }
+  ],
+  "correction_layer": {
+    "path": "data/volume15/volume15-extraction-corrections.json",
+    "sha256": "88fa9633bffd6c9e40d26c7d6b62afcf5fc45164fb33869babdb532b8239b22d",
+    "applied_in_this_range": [
+      {
+        "pdf_page": 106,
+        "find": "' 9 7 ' ) . 'O29-S3-",
+        "replace": "1971), 1029-53.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-106.png，原注112；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 107,
+        "find": "11 j Accounts",
+        "replace": "115 Accounts",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 107,
+        "find": "488—jo",
+        "replace": "488-50",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 107,
+        "find": "Hsin-huajih-pao",
+        "replace": "Hsin-hua jih-pao",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 107,
+        "find": "China, ; November",
+        "replace": "China, 5 November",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 107,
+        "find": "aan-pao",
+        "replace": "wan-pao",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 107,
+        "find": "12 April 198;",
+        "replace": "12 April 1985",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 107,
+        "find": "an organisational study",
+        "replace": "an organizational study",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 107,
+        "find": "People's liberation Army",
+        "replace": "People's Liberation Army",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 109,
+        "find": "LJ-shib cbiang-i",
+        "replace": "Li-shih chiang-i",
+        "evidence": "tmp/volume15/main-visual/p-109.png，原注116；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 110,
+        "find": "C h ' e n , Maopapers, IOJ.",
+        "replace": "Ch'en, Mao papers, 105.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-110.png，原注118；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 110,
+        "find": "PR, • 1 -35 ( 3 ° A u g u s t 1968), 3 - 6 .",
+        "replace": "PR, 11.35 (30 August 1968), 3-6.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-110.png，原注119；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 111,
+        "find": "wu-ch'i kan-hsiad",
+        "replace": "wu-ch'i kan-hsiao",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-111.png，已看图正文；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 111,
+        "find": "down to tbt villages",
+        "replace": "down to the villages",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-111.png，原注120；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 111,
+        "find": "5 7—j 8.",
+        "replace": "57-58.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-111.png，原注120；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 111,
+        "find": "Organising China",
+        "replace": "Organizing China",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-111.png，原注121；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 112,
+        "find": "122 CLC",
+        "replace": "122 CLG",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-112.png，原注122；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 113,
+        "find": "12 3 Nelsen",
+        "replace": "123 Nelsen",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-113.png，原注123；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 113,
+        "find": "1*4 Philip",
+        "replace": "124 Philip",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-113.png，原注124；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 113,
+        "find": "1970), j .",
+        "replace": "1970), 5.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-113.png，原注124；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 113,
+        "find": "i2j Chieh",
+        "replace": "125 Chieh",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-113.png，原注125；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 113,
+        "find": "PR, 1 I.J",
+        "replace": "PR, 11.5",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-113.png，原注125；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 114,
+        "find": "Miscellany ojMao",
+        "replace": "Miscellany of Mao",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-114.png，原注128；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 116,
+        "find": "2. j j ;",
+        "replace": "2.55;",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-116.png，原注131；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 116,
+        "find": "Deng Xiaoping (1971—1982)",
+        "replace": "Deng Xiaoping (1975-1982)",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-116.png，原注131；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 116,
+        "find": "11.44 0 November",
+        "replace": "11.44 (1 November",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-116.png，原注132；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 116,
+        "find": "13} The text",
+        "replace": "133 The text",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-116.png，原注133；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 116,
+        "find": "September 1916-April",
+        "replace": "September 1956-April",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-116.png，原注133；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 117,
+        "find": "craitor.and",
+        "replace": "traitor, and",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-117.png，原注134；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 117,
+        "find": "LJ-ibib chiang-i",
+        "replace": "Li-shih chiang-i",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-117.png，原注135；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 118,
+        "find": "The draftingof",
+        "replace": "The drafting of",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-118.png，原注136；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 118,
+        "find": "(Documents), j .",
+        "replace": "(Documents), 5.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-118.png，原注136；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 120,
+        "find": "13 8 For analyses",
+        "replace": "138 For analyses",
+        "evidence": "tmp/volume15/main-visual/p-120.png，原注138；实际查看原图，不按外部书目推算"
+      }
+    ],
+    "raw_fields_preserved": true
+  },
+  "detail_numeric_readings": [
+    {
+      "pdf_page": 106,
+      "note": 112,
+      "reading": "CB844(10January1968)；Asian Survey11.11(November1971),1029–53"
+    },
+    {
+      "pdf_page": 106,
+      "note": 113,
+      "reading": "SCMP4026(22September1967),1–2"
+    },
+    {
+      "pdf_page": 106,
+      "note": 114,
+      "reading": "Ibid.,4069(29November1967),1–9"
+    },
+    {
+      "pdf_page": 107,
+      "note": 115,
+      "reading": "Lin Piao488–50；Hsin-hua jih-pao9/10October1984，FBIS5November1984,K18–21；Pei-ching wan-pao12April1985，FBIS1May1985,K9–10；Chinese military system97–101"
+    },
+    {
+      "pdf_page": 109,
+      "note": 116,
+      "reading": "Li-shih chiang-i2.270–71"
+    },
+    {
+      "pdf_page": 110,
+      "note": 118,
+      "reading": "Mao papers105"
+    },
+    {
+      "pdf_page": 110,
+      "note": 119,
+      "reading": "PR11.35(30August1968),3–6"
+    },
+    {
+      "pdf_page": 111,
+      "note": 120,
+      "reading": "57–58"
+    },
+    {
+      "pdf_page": 112,
+      "note": 122,
+      "reading": "CLG2.1(Spring1969),3–12"
+    },
+    {
+      "pdf_page": 113,
+      "note": 124,
+      "reading": "CQ41(January–March1970),5"
+    },
+    {
+      "pdf_page": 113,
+      "note": 125,
+      "reading": "PR11.5(2February1968),8–9；Mao papers146"
+    },
+    {
+      "pdf_page": 114,
+      "note": 128,
+      "reading": "Miscellany2.453–54"
+    },
+    {
+      "pdf_page": 116,
+      "note": 131,
+      "reading": "2.55；Selected works of Deng Xiaoping(1975–1982),290"
+    },
+    {
+      "pdf_page": 116,
+      "note": 132,
+      "reading": "PR11.44(1November1968),supplement,v–viii"
+    },
+    {
+      "pdf_page": 116,
+      "note": 133,
+      "reading": "September1956–April1969,235–42"
+    },
+    {
+      "pdf_page": 117,
+      "note": 134,
+      "reading": "Documents of the Central Committee243–50"
+    },
+    {
+      "pdf_page": 117,
+      "note": 135,
+      "reading": "Li-shih chiang-i2.274；K20–21"
+    },
+    {
+      "pdf_page": 118,
+      "note": 136,
+      "reading": "PR12.18(30April1969),16–35；The Tenth National Congress... (Documents),5；Hu57"
+    },
+    {
+      "pdf_page": 119,
+      "note": 137,
+      "reading": "PR12.18(30April1969),36–39；URI1–30"
+    }
+  ],
+  "source_cautions": [
+    {
+      "pdf_page": 107,
+      "printed_page": 185,
+      "kind": "原书印刷拼字，非OCR错误",
+      "visible_text": "It is highly plasusible that Ch’en Po-ta began to work",
+      "handling": "原图多出s的plasusible在源层保留。"
+    },
+    {
+      "pdf_page": 112,
+      "printed_page": 190,
+      "kind": "原书可见标点",
+      "visible_text": "willing to. testify",
+      "handling": "原图to后确有点，源层未静默删除。"
+    }
+  ],
+  "remaining_technical_uncertainties": [
+    {
+      "pdf_page": 116,
+      "note": 131,
+      "item": "长篇汉语转写题名仍有OCR（Cbung/sbih等），本轮只据明确字形修数字及年份，未将不确定附加符号一并规范化。"
+    }
+  ],
+  "limits": [
+    "原注编号连续只证明展示结构，不证明正文语义及译文完整。",
+    "原PDF、中文稿、翻译进度及历史报告未改。"
+  ]
+}

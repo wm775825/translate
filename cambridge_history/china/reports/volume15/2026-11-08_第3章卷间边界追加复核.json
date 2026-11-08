@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-08",
+  "scope": "主卷222—227物理页追加边界复核；不改既有章节分配、进度或历史报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "generated_pdf_pages": [
+    222,
+    223,
+    224,
+    225,
+    226,
+    227
+  ],
+  "resolution_dpi": 130,
+  "actual_viewed_full_png_pdf_pages": [
+    222,
+    223,
+    224,
+    225,
+    226,
+    227
+  ],
+  "image_directory": "tmp/volume15/main-visual",
+  "pages": [
+    {
+      "pdf_page": 222,
+      "printed_page": 300,
+      "content": "章内附录，Table3:Soviet and Chinese nuclear delivery vehicles,1969–1976；表后正文及原注253。"
+    },
+    {
+      "pdf_page": 223,
+      "printed_page": 301,
+      "content": "章内附录末页，最后正文句末heavily in favour of the Soviet Union。无新原注。"
+    },
+    {
+      "pdf_page": 224,
+      "nominal_printed_page": 302,
+      "content": "章末空白，仅重复在线版权页脚，不是漏页。"
+    },
+    {
+      "pdf_page": 225,
+      "nominal_printed_page": 303,
+      "content": "PART II / THE CULTURAL REVOLUTION:THE STRUGGLE FOR THE SUCCESSION,1969–1982分部题页。"
+    },
+    {
+      "pdf_page": 226,
+      "nominal_printed_page": 304,
+      "content": "分部后空白，仅重复在线版权页脚，不是漏页。"
+    },
+    {
+      "pdf_page": 227,
+      "printed_page": 305,
+      "content": "CHAPTER4 / THE SUCCESSION TO MAO AND THE END OF MAOISM / INTRODUCTION。"
+    }
+  ],
+  "chapter03_allocation_retained": {
+    "pdf_pages": [
+      140,
+      224
+    ],
+    "printed_pages": [
+      218,
+      302
+    ],
+    "includes_closing_blank_pdf_page": 224,
+    "last_text_pdf_page": 223,
+    "last_text_printed_page": 301
+  },
+  "separate_part02_material": {
+    "pdf_pages": [
+      225,
+      226
+    ],
+    "nominal_printed_pages": [
+      303,
+      304
+    ]
+  },
+  "corrected_message": "先前将第3章称作218—304是按下章305反推的错误表述，已撤回；目录只给章首218，不给章末304。",
+  "changes": "没有因连续模板扩展第3章范围；没有改page-map/source-audit/中文/进度/历史报告。",
+  "limits": "本轮用于末尾章界与空白归属；表3仅确认存在和位置，未逐格数据审计。"
+}

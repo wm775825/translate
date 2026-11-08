@@ -1,40 +1,43 @@
 {
   "date": "2026-11-08",
-  "status": "第2章阶段译稿，原章未完成",
+  "status": "第2章可得内容已译齐并完成章节语言整理；当前合并阶段PDF核验待完成",
   "markdown": "第十五卷/第02章 危机中的中国政权（中文）.md",
-  "markdown_sha256": "60443375ca85254a85ccd06db15f1beb675efcb7028db9e1f7509620ee1f37cc",
+  "markdown_sha256": "f3a292f28bbbd4bef6e0cfc584ea885256600fded5a3c23f15c76682c0554267",
   "full_pdf_pages": [
     29,
-    94
+    139
   ],
   "partial_pdf_page": null,
   "partial_page_end": null,
   "notes": {
-    "references": 96,
-    "definitions": 96,
+    "references": 170,
+    "definitions": 170,
     "display_range": [
       1,
-      96
+      170
     ],
     "missing": []
   },
   "anchors": {
-    "count": 66,
+    "count": 111,
     "range": [
       29,
-      94
+      139
     ],
     "ordered_unique": true
   },
-  "content_review": "当前译文按完整段落回看英文、通读中文；保留干部、群众组织与军队网络各自利益及内部裂痕的完整论证。原注87据原图为3898、83为165—312，其余疑似OCR数字也已据图核定。图1—3原图、图例、97项图1地名及100组图2/3对应译名已保留；图3残字依双图互证作中文对应，未补造英文源拼写。",
+  "content_review": "全章正文、170条原注及三图已译齐；逐块回看英文、通读中文后，对中文标点候选句作章节定向复核并记录122处整理。新增图1六项可辨名称，103项地名或主词的边界说明已同步。不是独立专业逐句精校；当前合并PDF仍待核验。",
   "quotation_policy": "中文史料据英文回译；未核中文原典。",
   "unresolved": [
-    "图1少数过小或被阴影遮挡的字尚未辨明，原图保留；97项清晰地名已有中文对照",
+    "图1少数过小或被阴影遮挡的字尚未辨明，原图保留；103项可辨地名或主词已有中文对照，未定缩写、下行及变音符明确注明",
     "原书Chia-ch’ing送气号与明代人物不合，已单列说明",
     "原注31 PR10.25与2 June 1967按原图并存，未擅改",
-    "原图3少数字形残缺，未补造英文源标签"
+    "原图3少数字形残缺，未补造英文源标签",
+    "Chin Cheng-huan汉字未核，保留原书转写",
+    "原文January 1962、January上海公社、three episodes、following spring等时间或计数差异已在正文单列译校说明，未静默改原书",
+    "原注115页码488–50按原图保留，末页疑误未擅自扩补"
   ],
-  "next": "主卷PDF95／原书173，The shifting balance（不断变化的力量平衡）起。",
+  "next": "第2章内容及章节语言整理完成，待两章合并阶段PDF核验；随后主卷PDF140／原书218，第3章。",
   "independent_professional_review": false,
   "formal_pdf": false,
   "recorded_review_history": [
@@ -49,11 +52,335 @@
       "partial_page_end": "In essence, the army became a national work team, with responsibility for deciding not only which cadres would survive the Cultural Revolution, but also which mass organizations deserved representation on the revolutionary committees.",
       "content_review": "各分块均按完整段落回看英文并通读中文，保留上海反向动员、夺权、三结合与公社模式的完整论证；跨75—80双地图接续已连贯。原注71据图88—105、73期号10.5、80为2.451—455及44—45、82为253均已核定。图2/3原始压缩图保留，中文地名对照待补。",
       "next": "主卷PDF87/原书165，The overthrow of the Party committees…起"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "60443375ca85254a85ccd06db15f1beb675efcb7028db9e1f7509620ee1f37cc",
+      "full_pdf_pages": [
+        29,
+        94
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "当前译文按完整段落回看英文、通读中文；保留干部、群众组织与军队网络各自利益及内部裂痕的完整论证。原注87据原图为3898、83为165—312，其余疑似OCR数字也已据图核定。图1—3原图、图例、97项图1地名及100组图2/3对应译名已保留；图3残字依双图互证作中文对应，未补造英文源拼写。",
+      "next": "主卷PDF95／原书173，The shifting balance（不断变化的力量平衡）起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "517235b14e498c37e7bbdc40154b398d701925fa66ad7e68fd2d838e0a0b5129",
+      "full_pdf_pages": [
+        29,
+        97
+      ],
+      "partial_pdf_page": 98,
+      "partial_page_end": "Disgruntled elements of the work force, notably contract workers, temporary laborers, and workers who had been transferred to jobs in border regions, were told that they should stay at their posts and that their demands would be dealt with at a later stage of the Cultural Revolution.",
+      "content_review": "95—97及98至原注102已逐段回看英文并通读中文，保留四条政治稳定措施的全部列项及跨页引文；原书前列四个转折后称三次事件的数目差异照译并另注；原注99的54—55及152—153已由当前代理实际查看放大原图核定。",
+      "next": "主卷PDF98／原书176，末段Encouraged by these developments…起，接99。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "4232b591044cb2d9ae676b3846927ca3b4bfd042f6883f8bc898761393241077",
+      "full_pdf_pages": [
+        29,
+        101
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "98末—101已逐段回看英文并通读中文，保留老干部会议、毛的反应及同庐山会议比较的全部论证，保留陈毅故事可能杜撰的限定。原注98已由当前代理实际看97页放大图修为22；103末章号据图5，105刊名Ko-ming-shih tzu-liao及定位均据图核定。",
+      "next": "主卷PDF102／原书180，When the PLA was ordered…起，继续武汉事件。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "92c741d1793431eae9574f98f1d6866d26ded508714ecb40c43e87a3c4f3bc33",
+      "full_pdf_pages": [
+        29,
+        103
+      ],
+      "partial_pdf_page": 104,
+      "partial_page_end": "Chen himself has attributed this to the goodwill of Mao and Chou En-lai, but one also wonders about the degree to which Lin Piao would have welcomed the complete humiliation of a regional commander, even a recalcitrant one, at the hands of the Cultural Revolution Group.",
+      "content_review": "102—103及104至清除五一六集团标题前已逐段回看英文、通读中文；85%的分母明确为武汉党员而非百万雄师成员。区分陈再道自述、作者推测及被殴打的不确定性，原注106定位据图核定。",
+      "next": "主卷PDF104／原书182，The purge of the 516 Group起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "ab6759e54576b2d014212c72ccdab467b925f66ac37d29843161bc9067daf3b1",
+      "full_pdf_pages": [
+        29,
+        106
+      ],
+      "partial_pdf_page": 107,
+      "partial_page_end": "It is highly plasusible that Chen Po-ta began to work more closely with Lin Piao in late 1967, offering the ghostwriting services he had earlier provided to Mao and the Cultural Revolution Group.",
+      "content_review": "104后段—106及107前两段已逐段回看英文、通读中文；完整保留外交和军队受冲击、三方共同反对升级、江青讲话及陈伯达选择林彪的论证。明确叙述者对合作起点的推测语气。原注107—114逐项保留，112刊期与页码据图核定。",
+      "next": "主卷PDF107／原书185，The purge of Yang Cheng-wu and the suppression of the Red Guards起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "a62fe339f17c842cceea57e244e436212735e6b7c26afde7e7c3b8eb9b98ba48",
+      "full_pdf_pages": [
+        29,
+        108
+      ],
+      "partial_pdf_page": 109,
+      "partial_page_end": "Lin was now in a position to staff this crucial body with five people personally loyal to him: Wu Fa-hsien; Huang Yung-sheng, the commander of the Canton Military Region who now replaced Yang Cheng-wu as chief of staff; Li Tso-peng, the political commissar of the navy; Chiu Hui-tso, the head of military logistics; and Yeh Chun, Lins own wife.",
+      "content_review": "107新小节—108及109首段已逐段回看英文并通读中文，保留省内派性、周与文革小组关系及军内野战军派系三方面解释。傅崇碧职务与官方大事记对照后另注，正文不静默改原文；原注115的488—50经当前代理实际看原图按原样保留疑点。",
+      "next": "主卷PDF109／原书187，The second consequence of the Yang Cheng-wu affair…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "d0d9a1e16ea9f96cf63c6e62ae25c8ccfdc503cf8c3f28b270671b2cd31aefeb",
+      "full_pdf_pages": [
+        29,
+        110
+      ],
+      "partial_pdf_page": 111,
+      "partial_page_end": "Few had any hope that they would ever be able to return to their homes.",
+      "content_review": "109后段—110及111首段已逐段回看英文并通读中文；清华武斗、毛的跨页长引文、宣传队和1968年底下乡动员全文保留。540万时间点与1970年末对应，不改为1968年末；原注117—120与数字均据原图核定。军委Administrative Office依语境和官方名称统一为军委办事组。",
+      "next": "主卷PDF111／原书189，THE RECONSTRUCTION OF THE POLITICAL SYSTEM起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "12e7377c5fb63ff5ef1f11990cf3bc18b13f21aa7279993833f0d5b4457879dd",
+      "full_pdf_pages": [
+        29,
+        112
+      ],
+      "partial_pdf_page": 113,
+      "partial_page_end": "The importance Mao assigned to the army was reflected in his reluctance to see the PLA become a target of general criticism after the dismissal of Yang Cheng-wu the following spring.",
+      "content_review": "111重建大节—112及113首段已逐段回看英文并通读中文；结构与人员构成两层区别、二十九省级单位/已六个的时间范围以及三支两军五项均保留。原文此处following spring与前段七月遣散有时间差，已照译并另注；原注121—124定位已据图核定。",
+      "next": "主卷PDF113／原书191，As a second guideline…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "a24ea1a3bc8ff5437810ddbcc60090e94a6587090ab1def2f558d70c996fc324",
+      "full_pdf_pages": [
+        29,
+        114
+      ],
+      "partial_pdf_page": 115,
+      "partial_page_end": "Their task was to begin a purification of the ranks of Party members, expelling those who had been shown to be revisionist, and absorbing fresh blood from the activists of the Cultural Revolution.",
+      "content_review": "113后段—114及115十二中全会前已逐段回看英文、通读中文。统计区分全部182名主任副主任中的61名群众代表，与主任/第一副主任两类职务中无群众代表，避免误读分母。三种三结合、两份党文件修改和一贯道在共产党史学中的原作者归属均保留，原注125—130已对应。",
+      "next": "主卷PDF115／原书193，The Twelfth Plenum起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "23117db2dfda0c796f83161ecb2c628f4c5b3dd366d4e1d2b35c94567b9c2ea6",
+      "full_pdf_pages": [
+        29,
+        115
+      ],
+      "partial_pdf_page": 116,
+      "partial_page_end": "And, with an eye to the future, the plenum adopted a new draft Party constitution and announced that the Ninth Party Congress would be held at an appropriate time.",
+      "content_review": "115十二中全会起—116至原注133已逐段回看英文、通读中文；五十四名正式委员的分母限定为尚存成员，激进派两个目标与实际结果明确区分。原注131保留据图核定的长转写及作者题释，132罗马页码v—viii、133范围均据图核定。",
+      "next": "主卷PDF116／原书194，In perhaps its most important decision…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "65607bf847565be37be423c90298a663aa0f43ddb8f04744312665191684c113",
+      "full_pdf_pages": [
+        29,
+        117
+      ],
+      "partial_pdf_page": 118,
+      "partial_page_end": "The Cultural Revolution may have been intended to repudiate some of the economic and social policies of the early 1960s that Mao regarded as revisionist, but the plenum indicated that no new revolutionary policies had yet been established to replace them.",
+      "content_review": "116后段—117及118首句已逐段回看英文、通读中文；对刘指控的官方归属、证明材料在西方可见范围的限制和作者推断均保留；毛闭幕讲话与公报反二月措辞的差异及对邓提议的处理未压缩。原注134—135完整。",
+      "next": "主卷PDF118／原书196，The Ninth Party Congress起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "f9d78548824485f256f0f941e9cd2910114451b1cf49733c09546448ef5b2b6c",
+      "full_pdf_pages": [
+        29,
+        118
+      ],
+      "partial_pdf_page": 119,
+      "partial_page_end": "Thus, the organizational structure for the Party that emerged from the Ninth Party Congress was significantly more flexible, less institutionalized, and therefore more open to manipulation by elements of the top leadership, than had been the case before the Cultural Revolution.",
+      "content_review": "118九大起—119党章结构段末已逐段回看英文、通读中文。保留林政治报告内容与缺失政策细节的比较、1956/1969入党标准和十二条/五分之一的篇幅比较；原注136报告起草的两种不同说法完整翻译，137文献定位保留。",
+      "next": "主卷PDF119／原书197，The Ninth Party Congress also selected…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "0935f8ccbc213c13760c917cb84ee763b2bf440efaa37f6e96a08967bfaa37c5",
+      "full_pdf_pages": [
+        29,
+        120
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "119中央领导层段—120全文已逐段回看英文、通读中文。区分1500代表约三分之二穿军装的影像观察与中央委员45%军方代表的统计；完整保留19%群众代表、文职约三分之一、1956年38%与1969年三分之二的不同对象和时间点。原注138保留全部书目说明。",
+      "next": "主卷PDF121／原书199，Third, the Ninth Central Committee…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "213cf779ca18b26e95de21ef1feafb147bb7dda14b8360246afbcd510b4bd8f2",
+      "full_pdf_pages": [
+        29,
+        121
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "121全文已逐段回看英文、通读中文。保留正式委员170/136与正式候补合计279/225两组分母；平均年龄约60与1956当选时和刚被取代时分开比较。25名政治局正式候补委员的各分类数目合计25，全部保留，未省去权力碎裂及林彪结局的因果判断。",
+      "next": "主卷PDF122／原书200，CONCLUSIONS起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "11b509bee5a0ab3efc0b2bfc4ee7afb1c993ff1b29bd102c1c4981d685611807",
+      "full_pdf_pages": [
+        29,
+        122
+      ],
+      "partial_pdf_page": 123,
+      "partial_page_end": "Nonetheless, what is now known about the Cultural Revolution suggests the following assessment of the origins and consequences of the movement.",
+      "content_review": "122结论起—123起因标题前已逐段回看英文、通读中文。中国和西方不同时期评价均保留原书归属，1977/1979/1981时间分清；作者写作距事件不到二十年的时间指称未改为今天。communitarian、egalitarian、populist三种价值、至少十年的限定及139—144全部原注均保留，注143据图而非误识为145。",
+      "next": "主卷PDF123／原书201，Origins起，首句跨124。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "1abc78b0b6f74c068356b7cefb0756e5960bb71c115d37179fc63d5302d28fc0",
+      "full_pdf_pages": [
+        29,
+        124
+      ],
+      "partial_pdf_page": 125,
+      "partial_page_end": "But there is still time to prepare.",
+      "content_review": "123起因起—124及125前两段已逐段回看英文、通读中文；保留现实弊病的四组不平等比较及毛对阶级斗争的分期变化。January1962十中全会按原图照译，官方日期另注分开。原注145跨124—125完整合并，末页353据图；146为356，不混用。",
+      "next": "主卷PDF125／原书203，末段Mao strategy for dealing起，跨126。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "adc54a0ee3d04e72452bc40ca57e5195fef404e0a2b496cf447e4a2ec383c430",
+      "full_pdf_pages": [
+        29,
+        126
+      ],
+      "partial_pdf_page": 127,
+      "partial_page_end": "Without a Mao, there could not have been a Cultural Revolution.",
+      "content_review": "125末—126及127至Without a Mao句已逐段回看英文、通读中文；保留毛对青年怀疑与动员青年之间的张力、两种策略特征、三项党内传统加第四项集体领导规范的完整论证。147—150原注保留，不把政策意见不应受罚的作者规范判断改写成事实断言。",
+      "next": "主卷PDF127／原书205，But if Mao was a necessary condition…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "08f972e41625f5e0bfe5ec2b18dd5259dae2cce8e485976dbb7fa2d21387a13f",
+      "full_pdf_pages": [
+        29,
+        127
+      ],
+      "partial_pdf_page": 128,
+      "partial_page_end": "They provided political support to the Chairman in early 1966, gave logistical assistance to the Red Guard movement later that year, overthrew the Party establishment in early 1967, and then undertook the restoration of order between mid-1967 and mid-1969.",
+      "content_review": "127后段及128首段已逐段回看英文、通读中文；保留必要条件与充分条件的区别，群众支持的四种态度及三组参与动机、80年代改革类比和群众责任这一原作者判断。军队支持的四个阶段及时间点均保留，原注151完整。",
+      "next": "主卷PDF128／原书206，But responsibility must also be assigned…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "caf3042a3e3fa6d9289ae82199b25702b099a7550df65b5ea78a7a74966c4b97",
+      "full_pdf_pages": [
+        29,
+        129
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "128后段—129全文已逐段回看英文、通读中文。保留周恩来多阶段支持、两种动机解释、其他高层配合及党史决议沉默的作者判断；个人魅力权威和当时选择林彪的三项理由均译全。152—156原注解释及作者、机构和定位完整保留。",
+      "next": "主卷PDF130／原书208，Just as Mao can be held accountable…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "06276898d9339172959460944ddb60302299e824dbae7dcf3aa5b5d1f638fc8a",
+      "full_pdf_pages": [
+        29,
+        130
+      ],
+      "partial_pdf_page": 131,
+      "partial_page_end": "To the end of his life, he continued to believe that the Cultural Revolution was a timely, necessary, and appropriate device for ensuring that China would follow a truly revolutionary course after his death.",
+      "content_review": "130及131后果小节前已逐段回看英文、通读中文。保留可预见与必然的区分、半场革命及1911比较，以及为毛辩护的反向论证和其限度；未把作者对毛仍相信文革的描述改成译者结论。157指示五类被禁行为及158原注完整。",
+      "next": "主卷PDF131／原书209，Consequences起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "36529fb20c84ca580bc161b49aae5a4157a28e8c3eaf9f777be5a67de686f8c5",
+      "full_pdf_pages": [
+        29,
+        131
+      ],
+      "partial_pdf_page": 132,
+      "partial_page_end": "Allowing for a bit of exaggeration, we can regard Hu figure as a reasonably accurate indication of the comprehensive impact of the Cultural Revolution on urban China.",
+      "content_review": "131后果小节及132至原注160已逐段回看英文、通读中文。231为报刊报道地点样本，不写成全部受波及公社；42%、22%、不足15%的距离/郊县口径保留。胡耀邦1亿涵盖反右、文革和其他毛式运动，脚注对西方误归为文革单一运动的批评完整译出。",
+      "next": "主卷PDF132／原书210，Economically, China suffered…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "794182c8497713a40efac8d11fbb8414046d6104800c9575a0576fcb2d7764f8",
+      "full_pdf_pages": [
+        29,
+        132
+      ],
+      "partial_pdf_page": 133,
+      "partial_page_end": "Many of these effects were not fully remedied until well after the death of Mao Tse-tung in 1976.",
+      "content_review": "132经济段—133前两段已逐段回看英文、通读中文。区分1969粮食回1966水平、1969工业超过1966、1970财政收入支出投资跟进，与1971恢复原增长趋势预测水平。农业天气因素、1966停课至1970少量招生、1969后课程政策与物理破坏均译全。161—163原注包含数据来源及定位。",
+      "next": "主卷PDF133／原书211，The most serious impact…起，第三段跨134。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "1efeaeb8cfe8d44617707abe204441430c14f5625c11c01675bc22f5ebb65613",
+      "full_pdf_pages": [
+        29,
+        133
+      ],
+      "partial_pdf_page": 134,
+      "partial_page_end": "This may have represented as much as 20 percent of a bureaucracy of 15 million to 20 million officials.",
+      "content_review": "133末—134至原注166已逐段回看英文、通读中文。起诉书四组职业人数及未明死亡人数保留归属；大区、省级、中央的不同清除比例和任职人数分清；300万/1500—2000万及可能高达20%的估计限定未丢。原注164—166完整。",
+      "next": "主卷PDF134／原书212，末段The Cultural Revolution was not characterized…起，跨135。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "2fe23293785a76ba84d6298363c3b8b3a4c6db84231110a813967483f0591ffc",
+      "full_pdf_pages": [
+        29,
+        135
+      ],
+      "partial_pdf_page": 136,
+      "partial_page_end": "It might not be unreasonable to estimate that approximately half a million Chinese, of an urban population of around 135 million in 1967, died as a direct result of the Cultural Revolution.",
+      "content_review": "134末—135及136第一段已逐段回看英文、通读中文。729511/34800明确属于四人帮起诉书名单，40万为引述估计、70—85万为高暴力省份外推、约50万为原作者带保留估计，未并为确定总数。保留干部子女及家属遭遇和allegedly限定；Chin Cheng-huan已对照原图，汉字未核而保留转写。167—169完整。",
+      "next": "主卷PDF136／原书214，Beyond the immediate effects…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "8da4ff7af3996112c026b6e95d225c49ae50cd9a39c7ad9558df50da10b5552f",
+      "full_pdf_pages": [
+        29,
+        136
+      ],
+      "partial_pdf_page": 137,
+      "partial_page_end": "Such conflict seriously reduced the effectiveness of political institutions by making both policy decisions and personnel appointments captives of factional considerations.",
+      "content_review": "136后段—137派性长期后果段末已逐段回看英文、通读中文；保留四类权力持有者、军政关系/政策方向/接班三重斗争及1969后七年半至1976和1978的原文分期。派性产生、在三结合代表制中保存、因平反加强的三层机制均译全。",
+      "next": "主卷PDF137／原书215，Second, the events of the late 1960s…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "1f71dea58e3c9670010c2b291a191182b88490be461e496c162f605876296fe2",
+      "full_pdf_pages": [
+        29,
+        137
+      ],
+      "partial_pdf_page": 138,
+      "partial_page_end": "In ten short days, my world outlook had been challenged by the reality of peasant life and attitudes.",
+      "content_review": "137青年信心段—138长引文末已逐段回看英文、通读中文，并实际看138原图确认两段引文、省略号及原注170。保留1968—1969四百多万与先前截至1970五百四十万不同时间范围；rustification已据原图修复为下乡，不沿用OCR ratification。170原注已齐但138后段及139正文仍未完成。",
+      "next": "主卷PDF138／原书216，The effects of that disillusionment…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "73ff0f2c85637b7643f87a2c2aa8e523094634bb7f931a9a462766773f8cd014",
+      "full_pdf_pages": [
+        29,
+        139
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "138余段—139全页已逐段回看英文并通读中文。保留幻灭的两种不同结果、文革与改革关系的反事实判断及80年代视角限定；末段先例/免疫两种可能和四项改革条件完整保留，不改写为今天的预测或结论。现29—139全部正文、170条原注和三图均已译入，章节整理及当前PDF核验仍待完成。",
+      "next": "第2章内容已译齐，先作章节语言/术语及完整PDF核验；随后主卷PDF140／原书218，第3章。"
     }
   ],
   "automatic_structure_check": {
     "tool": "scripts/record_volume15_block.py",
-    "checked_at": "2026-11-08T16:10:44.058347+08:00",
+    "checked_at": "2026-11-08T17:07:46.909203+08:00",
     "local_images": [
       {
         "target": "assets/map-01-source-p031.jpg",
@@ -74,10 +401,12 @@
     "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
   },
   "map_translation": {
-    "map1_clear_names": 97,
+    "map1_clear_names": 103,
     "map2_map3_paired_names": 100,
     "map3_anomalous_source_labels": 6,
     "source_labels_silently_completed": false,
-    "map3_chinese_basis": "图2同位置清晰标签及图3图例互证；保留图3可见残字"
-  }
+    "map3_chinese_basis": "图2同位置清晰标签及图3图例互证；保留图3可见残字",
+    "map1_scope": "地名或可辨主词；乌鲁木齐变音符、乌兰巴托下行、喀喇昆仑后缀、青海末尾缩写等未辨处明确保留"
+  },
+  "language_review_record": "data/volume15/chapter2-language-edits.json"
 }

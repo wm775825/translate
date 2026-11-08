@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-08",
+  "scope": "物理116原注131长题名及132拼字的追加技术复核，不改上一轮报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "generated_detail_pdf_pages": [
+    116
+  ],
+  "resolution_dpi": 520,
+  "generated_full_image": "tmp/volume15/main-visual/detail520-p-116.png",
+  "actual_viewed_image": "tmp/volume15/main-visual/detail-note131-title-520.png",
+  "resolves_previous_record": "reports/volume15/2026-11-08_主卷原书审计_106-120.json#remaining_technical_uncertainties",
+  "note131_reading": "Chung-kung shih-i-chieh san-chung ch'üan-hui i-lai chung-yang shou-yao chiang-hua chi wen-chien hsuan-pien",
+  "recorded_correction": {
+    "pdf_page": 116,
+    "find": "Cbung-kung sbih-i-cbieb san-chung\n      ch'uan-htti i-lai chung-yang shou-yao chiang-hua cbi wen-cbien bsttan-pien",
+    "replace": "Chung-kung shih-i-chieh san-chung\n      ch'üan-hui i-lai chung-yang shou-yao chiang-hua chi wen-chien hsuan-pien",
+    "evidence": "tmp/volume15/main-visual/detail-note131-title-520.png；本轮实际查看520dpi长题名裁片，保留可见ch’üan-hui与hsuan-pien差异，不按外部书名推算。"
+  },
+  "correction_layer_sha256": "afaaccd4f709a936ae02d2a360e18c295577bbff973cd82aed6f4fc41d3eaea9",
+  "source_cautions": [
+    {
+      "note": 132,
+      "visible_text": "Twelfth Pienum",
+      "handling": "520dpi图中第二词i有点，原书拼误，源层保留Pienum，未修为Plenum。"
+    }
+  ],
+  "limits": "只实际查看列明的原注裁片，不表示该页逐字或语义复核。"
+}

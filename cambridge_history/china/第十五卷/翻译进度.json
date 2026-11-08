@@ -29,21 +29,21 @@
   "current_chapter": {
     "number": 2,
     "file": "第02章 危机中的中国政权（中文）.md",
-    "status": "翻译进行中",
+    "status": "第2章可得内容及章节语言整理完成；两章合并阶段PDF核验待完成",
     "translated_full_pdf_pages": [
       29,
-      94
+      139
     ],
     "translated_partial_pdf_page": null,
     "partial_page_end": null,
-    "last_source_sentence": "In addition, Mao and his representatives could label particular organizations as either revolutionary or counterrevolutionary, depending on their subservience to central directives, and could give local military units the authority to suppress and disband mass organizations that had been deemed counterrevolutionary.",
+    "last_source_sentence": "The issue is whether the post-Mao reforms will create sufficient political institutionalization, economic prosperity, social stability, and cultural modernization such that the Cultural Revolution will have little appeal even after the inoculatory effects have worn off.",
     "notes_translated": [
       1,
-      96
+      170
     ],
-    "next_source": "主卷PDF95／原书173，The shifting balance（不断变化的力量平衡）起。",
-    "review": "当前译文按完整段落回看英文、通读中文；保留干部、群众组织与军队网络各自利益及内部裂痕的完整论证。原注87据原图为3898、83为165—312，其余疑似OCR数字也已据图核定。图1—3原图、图例、97项图1地名及100组图2/3对应译名已保留；图3残字依双图互证作中文对应，未补造英文源拼写。",
-    "markdown_sha256": "60443375ca85254a85ccd06db15f1beb675efcb7028db9e1f7509620ee1f37cc"
+    "next_source": "第2章内容及章节语言整理完成，待两章合并阶段PDF核验；随后主卷PDF140／原书218，第3章。",
+    "review": "全章正文、170条原注及三图已译齐；逐块回看英文、通读中文后，对中文标点候选句作章节定向复核并记录122处整理。新增图1六项可辨名称，103项地名或主词的边界说明已同步。不是独立专业逐句精校；当前合并PDF仍待核验。",
+    "markdown_sha256": "f3a292f28bbbd4bef6e0cfc584ea885256600fded5a3c23f15c76682c0554267"
   },
   "completed_chapters": [],
   "pending_chapters": [
@@ -68,7 +68,7 @@
     "全卷正文、原注、地图和表格仍需随翻译逐页核对",
     "Shou-shih生产队名称汉字尚未核定，保留原书转写",
     "原书相邻段落1952/1951年文本修订日期差异，已据图保留并说明",
-    "图1少数细字尚未完全辨明；97项清晰地名已附中文对照，其余仍保留原图"
+    "图1少数细字尚未完全辨明；103项地名或可辨主词已附中文对照，其余仍保留原图"
   ],
   "stage_pdf": {
     "pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
@@ -84,7 +84,7 @@
     "note": "此PDF覆盖完整的第1章另版补译；当前第2章正在另行翻译，不含于此文件。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF为第1章另版补译全文，99来源页、264注；当前维护稿已另行推进至第2章主卷PDF94页。",
+  "stage_scope": "阶段PDF为第1章另版补译全文，99来源页、264注；当前维护稿已另行推进至第2章主卷PDF139页。",
   "chapters": [
     {
       "number": 1,
@@ -108,7 +108,7 @@
         29,
         139
       ],
-      "translation_status": "已译主源29—94页；原注1—96；仍在推进",
+      "translation_status": "主卷PDF29—139全文、原注1—170及三图已译齐；章节语言整理完成，合并阶段PDF核验待完成",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -253,7 +253,9 @@
     }
   ],
   "continuation_instruction": "2026-11-08用户要求继续并翻译完整本书；持续到第15卷全部可得目标内容译完、校订、PDF导出核验，不以单章或阶段稿视作任务完成。",
-  "content_complete_chapters": [],
+  "content_complete_chapters": [
+    2
+  ],
   "completed_supplements": [
     {
       "chapter": 1,

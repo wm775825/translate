@@ -3,7 +3,7 @@
   "source_pdf_page": 31,
   "source_image_sha256": "457fc6c7d65360e02dd4634bee97aebe7505197bd6b163b198a9a939b4d985c5",
   "translator": "当前翻译代理",
-  "scope": "原图清晰可辨的97项地名，保留原书英文旧拼写与写作时代用名；不把未辨明的细字补造为标签。",
+  "scope": "103项地名或可辨名称主词；新增6项，区分完整名称、单行、主词和未定变音符。保留英文旧拼写和历史用名，不补造未辨字。",
   "entries": [
     {
       "original": "U.S.S.R.",
@@ -106,8 +106,9 @@
       "chinese": "塔里木河"
     },
     {
-      "original": "Tsinghai L.",
-      "chinese": "青海湖"
+      "original": "Tsinghai〔末尾缩写未辨〕",
+      "chinese": "青海湖",
+      "reading_note": "追加原像素复查只能确认Tsinghai，原先登记的末尾L.不再计为已辨清；中文据湖形位置。"
     },
     {
       "original": "Kerulen R.",
@@ -392,20 +393,51 @@
     {
       "original": "Hainan",
       "chinese": "海南"
+    },
+    {
+      "original": "Irkutsk",
+      "chinese": "伊尔库茨克",
+      "source_audit": "data/volume15/map-01-english-labels-additional-2026-11-08.json"
+    },
+    {
+      "original": "Nerchinsk",
+      "chinese": "尼布楚",
+      "source_audit": "data/volume15/map-01-english-labels-additional-2026-11-08.json"
+    },
+    {
+      "original": "Kiakhta",
+      "chinese": "恰克图",
+      "source_audit": "data/volume15/map-01-english-labels-additional-2026-11-08.json"
+    },
+    {
+      "original": "Ulan Bator〔仅此行〕",
+      "chinese": "乌兰巴托",
+      "source_audit": "data/volume15/map-01-english-labels-additional-2026-11-08.json"
+    },
+    {
+      "original": "Karakoram〔仅主词〕",
+      "chinese": "喀喇昆仑",
+      "source_audit": "data/volume15/map-01-english-labels-additional-2026-11-08.json"
+    },
+    {
+      "original": "Urumchi〔变音符未定〕",
+      "chinese": "乌鲁木齐",
+      "source_audit": "data/volume15/map-01-english-labels-additional-2026-11-08.json"
     }
   ],
   "unresolved": [
     {
-      "location": "northwest",
-      "reason": "Urumchi一带小字的变音符和标点未能确定；未据现代拼写补写。"
-    },
-    {
-      "location": "north of Mongolia",
-      "reason": "若干小城市名称及旧拼写未能逐字确定。"
-    },
-    {
-      "location": "mountain belts",
-      "reason": "天山、藏东等山地的部分细小或被地形阴影压住的标注未逐字读清。"
+      "location": "地图1细字",
+      "reason": "乌鲁木齐变音符、乌兰巴托下行、喀喇昆仑后缀、青海末尾缩写、准噶尔关口中段、天山/藏东等细字仍未读清；详见追加审计。"
     }
+  ],
+  "root_actually_viewed_crops": [
+    "irkutsk-nearest4.png",
+    "nerchinsk-nearest4.png",
+    "kiakhta-nearest4.png",
+    "ulan-bator-nearest4.png",
+    "karakoram-nearest4.png",
+    "urumchi-nearest3.png",
+    "tsinghai-lake-nearest3.png"
   ]
 }

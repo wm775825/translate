@@ -2,7 +2,7 @@
   "source_key": "volume15",
   "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
   "date": "2026-11-08",
-  "scope": "只修本轮已看图的35—90页所列OCR；raw_layout_text保持不变，不表示整页/正文已逐字校净。",
+  "scope": "只修已看图的35—185页所列OCR；含原注/标题的技术核对，raw_layout_text保持不变，不表示正文已逐字或语义校净。",
   "corrections": [
     {
       "pdf_page": 35,
@@ -483,6 +483,1080 @@
       "find": "LJ-shih chiang-i",
       "replace": "Li-shih chiang-i",
       "evidence": "tmp/volume15/main-visual/detail-notes-p-89.png，原注84，实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 91,
+      "find": "Tbefongrevolution,103.",
+      "replace": "The long revolution, 103.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-91.png，原注89；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 92,
+      "find": "A study by Jiirgen Domes",
+      "replace": "A study by Jürgen Domes",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-92.png，该页已看图正文/标题；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 92,
+      "find": "90 See Jiirgen Domes",
+      "replace": "90 See Jürgen Domes",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-92.png，原注90；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 92,
+      "find": "63; Jiirgen Domes",
+      "replace": "63; Jürgen Domes",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-92.png，原注90；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 93,
+      "find": "The locus classical",
+      "replace": "The locus classicus",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-93.png，原注92；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 93,
+      "find": "China's jading revolution",
+      "replace": "China's fading revolution",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-93.png，原注92；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 93,
+      "find": "1)67-68;",
+      "replace": "1967-68;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-93.png，原注92；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 93,
+      "find": "9J CLG",
+      "replace": "95 CLG",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-93.png，原注95；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 97,
+      "find": "(12 February 1970), 11.",
+      "replace": "(12 February 1970), 22.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-97.png，原注98；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 98,
+      "find": "H~55-",
+      "replace": "54-55.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-98.png，原注99；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 98,
+      "find": "Uu Sbao-ch'i, 1 j 2—j 3.",
+      "replace": "Liu Shao-ch'i, 152-53.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-98.png，原注99；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 99,
+      "find": "Hsin-buajih-pao",
+      "replace": "Hsin-hua jih-pao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-99.png，原注103；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 99,
+      "find": "Politics 0] the",
+      "replace": "Politics of the",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-99.png，原注103；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 99,
+      "find": "History ojthe",
+      "replace": "History of the",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-99.png，原注103；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 99,
+      "find": "ch.(.",
+      "replace": "ch. 5.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-99.png，原注103；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 99,
+      "find": "{erh-jueh ni-liu)",
+      "replace": "(erh-yueh ni-liu)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-99.png，该页已看图正文/标题；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 101,
+      "find": "Ka-ming-\n    sbib tyliao",
+      "replace": "Ko-ming-\n    shih tzu-liao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-101.png，原注105；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 102,
+      "find": "U J - I 6 .",
+      "replace": "115-16.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-102.png，原注106；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 104,
+      "find": "\" JI6\" Group",
+      "replace": "\"516\" Group",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-104.png，该页已看图正文/标题；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 104,
+      "find": "[wen-kung wu-a>ei).m",
+      "replace": "(wen-kung wu-wei).107",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-104.png，原注107；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 105,
+      "find": "n o HC,",
+      "replace": "110 HC,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-105.png，原注110；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 105,
+      "find": "i n Daubier, History ofthe",
+      "replace": "111 Daubier, History of the",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-105.png，原注111；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 106,
+      "find": "' 9 7 ' ) . 'O29-S3-",
+      "replace": "1971), 1029-53.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-106.png，原注112；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 107,
+      "find": "11 j Accounts",
+      "replace": "115 Accounts",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 107,
+      "find": "488—jo",
+      "replace": "488-50",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 107,
+      "find": "Hsin-huajih-pao",
+      "replace": "Hsin-hua jih-pao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 107,
+      "find": "China, ; November",
+      "replace": "China, 5 November",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 107,
+      "find": "aan-pao",
+      "replace": "wan-pao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 107,
+      "find": "12 April 198;",
+      "replace": "12 April 1985",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 107,
+      "find": "an organisational study",
+      "replace": "an organizational study",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 107,
+      "find": "People's liberation Army",
+      "replace": "People's Liberation Army",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-107.png，原注115；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 109,
+      "find": "LJ-shib cbiang-i",
+      "replace": "Li-shih chiang-i",
+      "evidence": "tmp/volume15/main-visual/p-109.png，原注116；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 110,
+      "find": "C h ' e n , Maopapers, IOJ.",
+      "replace": "Ch'en, Mao papers, 105.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-110.png，原注118；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 110,
+      "find": "PR, • 1 -35 ( 3 ° A u g u s t 1968), 3 - 6 .",
+      "replace": "PR, 11.35 (30 August 1968), 3-6.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-110.png，原注119；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 111,
+      "find": "wu-ch'i kan-hsiad",
+      "replace": "wu-ch'i kan-hsiao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-111.png，已看图正文；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 111,
+      "find": "down to tbt villages",
+      "replace": "down to the villages",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-111.png，原注120；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 111,
+      "find": "5 7—j 8.",
+      "replace": "57-58.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-111.png，原注120；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 111,
+      "find": "Organising China",
+      "replace": "Organizing China",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-111.png，原注121；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 112,
+      "find": "122 CLC",
+      "replace": "122 CLG",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-112.png，原注122；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 113,
+      "find": "12 3 Nelsen",
+      "replace": "123 Nelsen",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-113.png，原注123；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 113,
+      "find": "1*4 Philip",
+      "replace": "124 Philip",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-113.png，原注124；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 113,
+      "find": "1970), j .",
+      "replace": "1970), 5.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-113.png，原注124；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 113,
+      "find": "i2j Chieh",
+      "replace": "125 Chieh",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-113.png，原注125；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 113,
+      "find": "PR, 1 I.J",
+      "replace": "PR, 11.5",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-113.png，原注125；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 114,
+      "find": "Miscellany ojMao",
+      "replace": "Miscellany of Mao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-114.png，原注128；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 116,
+      "find": "2. j j ;",
+      "replace": "2.55;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-116.png，原注131；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 116,
+      "find": "Deng Xiaoping (1971—1982)",
+      "replace": "Deng Xiaoping (1975-1982)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-116.png，原注131；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 116,
+      "find": "11.44 0 November",
+      "replace": "11.44 (1 November",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-116.png，原注132；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 116,
+      "find": "13} The text",
+      "replace": "133 The text",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-116.png，原注133；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 116,
+      "find": "September 1916-April",
+      "replace": "September 1956-April",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-116.png，原注133；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 117,
+      "find": "craitor.and",
+      "replace": "traitor, and",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-117.png，原注134；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 117,
+      "find": "LJ-ibib chiang-i",
+      "replace": "Li-shih chiang-i",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-117.png，原注135；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 118,
+      "find": "The draftingof",
+      "replace": "The drafting of",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-118.png，原注136；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 118,
+      "find": "(Documents), j .",
+      "replace": "(Documents), 5.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-118.png，原注136；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 120,
+      "find": "13 8 For analyses",
+      "replace": "138 For analyses",
+      "evidence": "tmp/volume15/main-visual/p-120.png，原注138；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 122,
+      "find": "1969), z i .",
+      "replace": "1969), 21.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-122.png，原注139；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 122,
+      "find": "(Documents), j 1—j 2.",
+      "replace": "(Documents), 51-52.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-122.png，原注140；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 122,
+      "find": "1979, i j , 18, 19.",
+      "replace": "1979, 15, 18, 19.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-122.png，原注141；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 123,
+      "find": "145 These quotations",
+      "replace": "143 These quotations",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-123.png，原注143；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 123,
+      "find": "China, i July",
+      "replace": "China, 1 July",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-123.png，原注142；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 123,
+      "find": "By \"destroying]",
+      "replace": "By \"destroy[ing]",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-123.png，已看图正文；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 123,
+      "find": "wipfing]",
+      "replace": "wip[ing]",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-123.png，已看图正文；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 123,
+      "find": "wrecking]",
+      "replace": "wreck[ing]",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-123.png，已看图正文；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 124,
+      "find": "{chieh-chi ken-",
+      "replace": "(chieh-chi ken-",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-124.png，已看图正文；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 124,
+      "find": "Kuan-yii",
+      "replace": "Kuan-yü",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-124.png，原注145；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 125,
+      "find": "Tang-shih bui-ipao-kao-cbi",
+      "replace": "Tang-shih hui-i pao-kao-chi",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-125.png，原注145；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 125,
+      "find": "3H-",
+      "replace": "353.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-125.png，原注145；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 125,
+      "find": "Kuan-yii",
+      "replace": "Kuan-yü",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-125.png，原注146；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 126,
+      "find": "IJO Frederick",
+      "replace": "150 Frederick",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-126.png，原注150；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 126,
+      "find": "andconflict",
+      "replace": "and conflict",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-126.png，原注150；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 127,
+      "find": "1 j 1 Liang",
+      "replace": "151 Liang",
+      "evidence": "tmp/volume15/main-visual/main-lower-125-128.jpg，PDF127下半页，原注151；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 128,
+      "find": "1; 2 JMJP",
+      "replace": "152 JMJP",
+      "evidence": "tmp/volume15/main-visual/main-lower-125-128.jpg，PDF128下半页，原注152；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 128,
+      "find": "1 j 3 Teng",
+      "replace": "153 Teng",
+      "evidence": "tmp/volume15/main-visual/main-lower-125-128.jpg，PDF128下半页，原注153；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 128,
+      "find": "1J4 Lieberthal",
+      "replace": "154 Lieberthal",
+      "evidence": "tmp/volume15/main-visual/main-lower-125-128.jpg，PDF128下半页，原注154；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 129,
+      "find": "15 j Chin",
+      "replace": "155 Chin",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-129.png，原注155；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 129,
+      "find": "chueh-ichuan-chi",
+      "replace": "chueh-i chuan-chi",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-129.png，原注155；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 129,
+      "find": "1)9-60",
+      "replace": "159-60",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-129.png，原注155；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 131,
+      "find": "1 j 8 Witke",
+      "replace": "158 Witke",
+      "evidence": "tmp/volume15/main-visual/main-lower-129-132.jpg，PDF131下半页，原注158；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 132,
+      "find": "Cultural devolution",
+      "replace": "Cultural Revolution",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-132.png，原注159；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 132,
+      "find": "1980, Li.",
+      "replace": "1980, L1.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-132.png，原注160；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 133,
+      "find": "16—4J.",
+      "replace": "16-45.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-133.png，原注163；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 134,
+      "find": "China's Higkth",
+      "replace": "China's Eighth",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-134.png，原注165；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 134,
+      "find": "CQ, 4*",
+      "replace": "CQ, 42",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-134.png，原注166；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 135,
+      "find": "Hat Jut",
+      "replace": "Hai Jui",
+      "evidence": "tmp/volume15/main-visual/main-lower-133-136.jpg，PDF135下半页，已看图正文；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 135,
+      "find": "GangofFour",
+      "replace": "Gang of Four",
+      "evidence": "tmp/volume15/main-visual/main-lower-133-136.jpg，PDF135下半页，原注167；实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 116,
+      "find": "Cbung-kung sbih-i-cbieb san-chung\n      ch'uan-htti i-lai chung-yang shou-yao chiang-hua cbi wen-cbien bsttan-pien",
+      "replace": "Chung-kung shih-i-chieh san-chung\n      ch'üan-hui i-lai chung-yang shou-yao chiang-hua chi wen-chien hsuan-pien",
+      "evidence": "tmp/volume15/main-visual/detail-note131-title-520.png；本轮实际查看520dpi长题名裁片，保留可见ch’üan-hui与hsuan-pien差异，不按外部书名推算。"
+    },
+    {
+      "pdf_page": 140,
+      "find": "China and japan",
+      "replace": "China and Japan",
+      "evidence": "tmp/volume15/main-visual/p-140.png，原注1；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 141,
+      "find": "PRC since if 70",
+      "replace": "PRC since 1970",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-141.png，原注2；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 141,
+      "find": "evolution in the /f/or",
+      "replace": "evolution in the 1970s",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-141.png，原注2；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 143,
+      "find": "if j6- if 61",
+      "replace": "1956-1961",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-143.png，原注4；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 143,
+      "find": "1)64—196)",
+      "replace": "1964-1965",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-143.png，原注4；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 143,
+      "find": "if6i-if6y",
+      "replace": "1961-1963",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-143.png，原注4；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 143,
+      "find": "if49- ifjf.",
+      "replace": "1949-1979:",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-143.png，原注5；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 144,
+      "find": "(1949-196!)",
+      "replace": "(1949-1968)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-144.png，原注6；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 144,
+      "find": "ofpolity processes",
+      "replace": "of policy processes",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-144.png，原注7；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 144,
+      "find": "19JO—196;",
+      "replace": "1950-1965",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-144.png，原注7；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 144,
+      "find": "Chang Cb'un-cb'iao",
+      "replace": "Chang Ch'un-ch'iao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-144.png，原注9；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 144,
+      "find": "Ssu-cb'ing",
+      "replace": "Ssu-ch'ing",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-144.png，原注9；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 145,
+      "find": "MoscowjPeking/Hanoi",
+      "replace": "Moscow/Peking/Hanoi",
+      "evidence": "tmp/volume15/main-visual/p-145.png，原注11；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 146,
+      "find": "Solidarity Organisation,\n\n",
+      "replace": "Solidarity Organization,\n   1957-1967.\n\n",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-146.png，原注12；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 146,
+      "find": "15 Allen S. Whiting",
+      "replace": "13 Allen S. Whiting",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-146.png，原注13；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 146,
+      "find": "Strategic Survey i$66",
+      "replace": "Strategic Survey 1966",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-146.png，原注15；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 146,
+      "find": "J46ff.",
+      "replace": "546ff.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-146.png，原注16；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 147,
+      "find": "China'spolicies",
+      "replace": "China's policies",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-147.png，原注18；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 147,
+      "find": "affairs, 18 j",
+      "replace": "affairs, 185",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-147.png，原注19；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 147,
+      "find": "August ! 966",
+      "replace": "August 1966",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-147.png，原注19；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 148,
+      "find": "25 Arthur J. Dommen",
+      "replace": "23 Arthur J. Dommen",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-148.png，原注23；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 148,
+      "find": "CQ, 2j",
+      "replace": "CQ, 25",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-148.png，原注23；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 149,
+      "find": "dismissedfrom office",
+      "replace": "dismissed from office",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-149.png，原注27；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 149,
+      "find": "Cbieh-fang-cb'im pao",
+      "replace": "Chieh-fang-chün pao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-149.png，原注27；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 150,
+      "find": "supportfor wars",
+      "replace": "support for wars",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-150.png，原注29；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 150,
+      "find": "(1 September 1965),\n\n",
+      "replace": "(1 September 1965),\n   1-11.\n\n",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-150.png，原注31；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 151,
+      "find": "311 — 32",
+      "replace": "321-32",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-151.png，原注32；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 151,
+      "find": "19)9-196;",
+      "replace": "1959-1965",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-151.png，原注36；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 152,
+      "find": "(4 November 1969), i-iy",
+      "replace": "(4 November 1969), 1-15",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-152.png，原注36；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 152,
+      "find": "1)49-1067",
+      "replace": "1949-1967",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-152.png，原注36；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 152,
+      "find": "Orhis",
+      "replace": "Orbis",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-152.png，原注36；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 152,
+      "find": "19)9-1967",
+      "replace": "1959-1967",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-152.png，原注39；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 155,
+      "find": "Phase one, ip6j—1966",
+      "replace": "Phase one, 1965-1966",
+      "evidence": "tmp/volume15/main-visual/p-155.png，小节标题；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 156,
+      "find": "White Houseyears",
+      "replace": "White House years",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-156.png，原注44；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 157,
+      "find": "Mi^an",
+      "replace": "Mizan",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注48；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 157,
+      "find": "North Vietnam ana3 Sino-Soviet tension",
+      "replace": "North Vietnam and Sino-Soviet tension",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注48；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 157,
+      "find": "modernisa-\n   tion",
+      "replace": "moderniza-\n   tion",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注49；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 157,
+      "find": "i860—if So",
+      "replace": "1860-1980",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注49；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 157,
+      "find": "andforeign policy",
+      "replace": "and foreign policy",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注49；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 157,
+      "find": "Sutler, Porter",
+      "replace": "Sutter, Porter",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注49；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 157,
+      "find": "jo Donald Hindley",
+      "replace": "50 Donald Hindley",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注50；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 157,
+      "find": "October 196;",
+      "replace": "October 1965",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注50；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 159,
+      "find": "Daily Ktport",
+      "replace": "Daily Report",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-159.png，原注52；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 159,
+      "find": "Ibid., Q 2 ,",
+      "replace": "Ibid., CQ,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-159.png，原注54；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 159,
+      "find": "tpjj-rp/o",
+      "replace": "1945-1970",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-159.png，原注55；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 160,
+      "find": "J7 Any issue",
+      "replace": "57 Any issue",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-160.png，原注57；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 138,
+      "find": "ratification programs",
+      "replace": "rustification programs",
+      "evidence": "tmp/volume15/main-visual/detail-p-138.png；实际查看260dpi整页，页首第二行明确rustification programs，不按语境推造原词。"
+    },
+    {
+      "pdf_page": 161,
+      "find": ")9 William",
+      "replace": "59 William",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-161.png，原注59；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 165,
+      "find": "196); Frank",
+      "replace": "1965; Frank",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-165.png，原注71；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 166,
+      "find": "Radicali^ation of the Foreign Ministry",
+      "replace": "Radicalization of the Foreign Ministry",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-166.png，正文/小节标题；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 167,
+      "find": "3 2 2 - 2 ; .",
+      "replace": "322-25.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-167.png，原注79；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 168,
+      "find": "352-36.",
+      "replace": "332-36.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-168.png，原注82；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 169,
+      "find": "85 Ibid., 347;",
+      "replace": "83 Ibid., 347;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-169.png，原注83；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 169,
+      "find": "Tie Cultural Revolution in China, 259-6).",
+      "replace": "The Cultural Revolution in China, 259-65.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-169.png，原注83；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 169,
+      "find": "8) Gurtov",
+      "replace": "85 Gurtov",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-169.png，原注85；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 169,
+      "find": "Hung-wtipao, IJ September",
+      "replace": "Hung-wei pao, 15 September",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-169.png，原注86；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 170,
+      "find": "Jiirgen Domes",
+      "replace": "Jürgen Domes",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-170.png，原注87；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 170,
+      "find": "The internalpoliticsojChina, 1949-/971",
+      "replace": "The internal politics of China, 1949-1972",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-170.png，原注87；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 171,
+      "find": "Alexander Dubcek",
+      "replace": "Alexander Dubček",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-171.png，正文/小节标题；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 171,
+      "find": "documents 42; and 439",
+      "replace": "documents 425 and 439",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-171.png，原注90；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 171,
+      "find": "J 6 8 - 8 I",
+      "replace": "568-81",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-171.png，原注91；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 171,
+      "find": "China Report, j.3",
+      "replace": "China Report, 5.3",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-171.png，原注91；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 171,
+      "find": "6}—8 5",
+      "replace": "65-85",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-171.png，原注91；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 171,
+      "find": "Issues <i? Studies",
+      "replace": "Issues & Studies",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-171.png，原注91；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 171,
+      "find": "CQ, 3 j (July",
+      "replace": "CQ, 35 (July",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-171.png，原注92；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 172,
+      "find": "Kontmimist",
+      "replace": "Kommunist",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-172.png，原注95；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 172,
+      "find": "9J-108",
+      "replace": "95-108",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-172.png，原注95；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 172,
+      "find": "]M]P, 28 December",
+      "replace": "JMJP, 28 December",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-172.png，原注98；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 172,
+      "find": "7 ( ^ a v ) > ' ° 3 ~ ' 4 ; 8",
+      "replace": "7 (May), 103-14; 8",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-172.png，原注95；技术复核子代理实际查看260dpi原注/标题裁片，不按外部书目推算"
+    },
+    {
+      "pdf_page": 173,
+      "find": "CQ, 3J",
+      "replace": "CQ, 35",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-173.png，原注99；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 173,
+      "find": "1968), 19J.",
+      "replace": "1968), 195.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-173.png，原注101；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 174,
+      "find": "10} Carol Bell",
+      "replace": "103 Carol Bell",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-174.png，原注103；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 174,
+      "find": "1918—if? t.",
+      "replace": "1958-1975.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-174.png，原注103；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 175,
+      "find": "andworld order",
+      "replace": "and world order",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-175.png，原注104；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 175,
+      "find": "99—IOJ.",
+      "replace": "99-105.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-175.png，原注104；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 175,
+      "find": "IOJ A. H. Usack",
+      "replace": "105 A. H. Usack",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-175.png，原注105；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 176,
+      "find": "n. j8.",
+      "replace": "n. 58.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-176.png，原注106；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 176,
+      "find": "The world andthe great power triangler,",
+      "replace": "The world and the great power triangle;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-176.png，原注107；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 176,
+      "find": "Delia W. Sheldon",
+      "replace": "Della W. Sheldon",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-176.png，原注107；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 177,
+      "find": "Ibid., j8-90.",
+      "replace": "Ibid., 58-90.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-177.png，原注109；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 177,
+      "find": "n o Robinson",
+      "replace": "110 Robinson",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-177.png，原注110；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 178,
+      "find": "Ai-10",
+      "replace": "A1-10",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-178.png，原注111；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 178,
+      "find": "\"The Sino-Soviet border dispute, \"118 3—8 5.",
+      "replace": "\"The Sino-Soviet border dispute,\" 1183-85.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-178.png，原注112；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 179,
+      "find": "JPRS, 56.136",
+      "replace": "JPRS, 36.136",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-179.png，原注114；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 179,
+      "find": "internationalcommunist developments",
+      "replace": "international communist developments",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-179.png，原注114；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 179,
+      "find": "8jz(June",
+      "replace": "852 (June",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-179.png，原注114；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 179,
+      "find": "esp. 15-14.",
+      "replace": "esp. 13-14.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-179.png，原注114；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 179,
+      "find": "11 j Chiang",
+      "replace": "115 Chiang",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-179.png，原注115；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 179,
+      "find": "Tsukiio",
+      "replace": "Tsu-kuo",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-179.png，原注115；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 183,
+      "find": "Explaining the March 19 69 border incidents",
+      "replace": "Explaining the March 1969 border incidents",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-183.png，正文/小节标题；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 183,
+      "find": "on z March",
+      "replace": "on 2 March",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-183.png，正文/小节标题；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 184,
+      "find": "rpjo-ip?/",
+      "replace": "1950-1971",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-184.png，原注119；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 185,
+      "find": "ch. n ,",
+      "replace": "ch. 11,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-185.png，原注120；本代理实际查看原图，不按外部书目推算"
     }
   ],
   "source_cautions_preserved": [

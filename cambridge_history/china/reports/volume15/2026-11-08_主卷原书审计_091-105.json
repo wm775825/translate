@@ -1,0 +1,495 @@
+{
+  "date": "2026-11-08",
+  "scope": "主卷物理91—105原图/原注/OCR技术审计；不翻译，不改中文及进度，不改历史报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "rendering": {
+    "generated_png_pdf_pages": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "resolution_dpi": 130,
+    "directory": "tmp/volume15/main-visual",
+    "body_contacts": [
+      "tmp/volume15/main-visual/main-contact-91-95.jpg",
+      "tmp/volume15/main-visual/main-contact-96-100.jpg",
+      "tmp/volume15/main-visual/main-contact-101-105.jpg"
+    ],
+    "detail_png_pdf_pages": [
+      91,
+      92,
+      93,
+      94,
+      97,
+      98,
+      99,
+      101,
+      102,
+      104,
+      105
+    ],
+    "detail_resolution_dpi": 260
+  },
+  "actual_visual_review": {
+    "body_contact_pdf_pages": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "lower_page_contact_pdf_pages": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "lower_page_contacts": [
+      "tmp/volume15/main-visual/main-lower-91-94.jpg",
+      "tmp/volume15/main-visual/main-lower-95-98.jpg",
+      "tmp/volume15/main-visual/main-lower-99-102.jpg",
+      "tmp/volume15/main-visual/main-lower-103-105.jpg"
+    ],
+    "detail_note_crop_pdf_pages": [
+      91,
+      92,
+      93,
+      94,
+      97,
+      98,
+      99,
+      101,
+      102,
+      104
+    ],
+    "full_detail_png_pdf_pages": [
+      105
+    ],
+    "additional_detail_images": [
+      "tmp/volume15/main-visual/detail-note87-89-lines-nearest.png"
+    ],
+    "scope_limit": "正文联系表用于结构/边界；下半页和列明细图用于注号及明确OCR，非逐句语义复审。"
+  },
+  "note_inventory": [
+    {
+      "pdf_page": 91,
+      "printed_page": 169,
+      "original_note_numbers": [
+        87,
+        88,
+        89
+      ]
+    },
+    {
+      "pdf_page": 92,
+      "printed_page": 170,
+      "original_note_numbers": [
+        90,
+        91
+      ]
+    },
+    {
+      "pdf_page": 93,
+      "printed_page": 171,
+      "original_note_numbers": [
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "pdf_page": 94,
+      "printed_page": 172,
+      "original_note_numbers": [
+        96
+      ]
+    },
+    {
+      "pdf_page": 95,
+      "printed_page": 173,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 96,
+      "printed_page": 174,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 97,
+      "printed_page": 175,
+      "original_note_numbers": [
+        97,
+        98
+      ]
+    },
+    {
+      "pdf_page": 98,
+      "printed_page": 176,
+      "original_note_numbers": [
+        99,
+        100,
+        101,
+        102
+      ]
+    },
+    {
+      "pdf_page": 99,
+      "printed_page": 177,
+      "original_note_numbers": [
+        103
+      ]
+    },
+    {
+      "pdf_page": 100,
+      "printed_page": 178,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 101,
+      "printed_page": 179,
+      "original_note_numbers": [
+        104,
+        105
+      ]
+    },
+    {
+      "pdf_page": 102,
+      "printed_page": 180,
+      "original_note_numbers": [
+        106
+      ]
+    },
+    {
+      "pdf_page": 103,
+      "printed_page": 181,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 104,
+      "printed_page": 182,
+      "original_note_numbers": [
+        107
+      ]
+    },
+    {
+      "pdf_page": 105,
+      "printed_page": 183,
+      "original_note_numbers": [
+        108,
+        109,
+        110,
+        111
+      ]
+    }
+  ],
+  "note_result": {
+    "first": 87,
+    "last": 111,
+    "definitions": 25,
+    "gaps": [],
+    "duplicate_definitions": 0,
+    "cross_page_note_definitions": []
+  },
+  "section_boundaries": [
+    {
+      "pdf_page": 95,
+      "printed_page": 173,
+      "title": "The shifting balance",
+      "position": "页中大节"
+    },
+    {
+      "pdf_page": 96,
+      "printed_page": 174,
+      "title": "The February Adverse Current",
+      "position": "页中斜体小节"
+    },
+    {
+      "pdf_page": 101,
+      "printed_page": 179,
+      "title": "The Wuhan Incident",
+      "position": "页中斜体小节"
+    },
+    {
+      "pdf_page": 104,
+      "printed_page": 182,
+      "title": "The purge of the “516” Group",
+      "position": "页中斜体小节；raw JI6为OCR"
+    }
+  ],
+  "correction_layer": {
+    "path": "data/volume15/volume15-extraction-corrections.json",
+    "sha256": "c46334fec4c686be730853f89a455fc60b2e8a6e6f0c7df5845d3763e69c0169",
+    "applied_in_this_range": [
+      {
+        "pdf_page": 91,
+        "find": "Tbefongrevolution,103.",
+        "replace": "The long revolution, 103.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-91.png，原注89；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 92,
+        "find": "A study by Jiirgen Domes",
+        "replace": "A study by Jürgen Domes",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-92.png，该页已看图正文/标题；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 92,
+        "find": "90 See Jiirgen Domes",
+        "replace": "90 See Jürgen Domes",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-92.png，原注90；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 92,
+        "find": "63; Jiirgen Domes",
+        "replace": "63; Jürgen Domes",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-92.png，原注90；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 93,
+        "find": "The locus classical",
+        "replace": "The locus classicus",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-93.png，原注92；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 93,
+        "find": "China's jading revolution",
+        "replace": "China's fading revolution",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-93.png，原注92；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 93,
+        "find": "1)67-68;",
+        "replace": "1967-68;",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-93.png，原注92；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 93,
+        "find": "9J CLG",
+        "replace": "95 CLG",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-93.png，原注95；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 97,
+        "find": "(12 February 1970), 11.",
+        "replace": "(12 February 1970), 22.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-97.png，原注98；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 98,
+        "find": "H~55-",
+        "replace": "54-55.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-98.png，原注99；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 98,
+        "find": "Uu Sbao-ch'i, 1 j 2—j 3.",
+        "replace": "Liu Shao-ch'i, 152-53.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-98.png，原注99；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 99,
+        "find": "Hsin-buajih-pao",
+        "replace": "Hsin-hua jih-pao",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-99.png，原注103；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 99,
+        "find": "Politics 0] the",
+        "replace": "Politics of the",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-99.png，原注103；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 99,
+        "find": "History ojthe",
+        "replace": "History of the",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-99.png，原注103；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 99,
+        "find": "ch.(.",
+        "replace": "ch. 5.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-99.png，原注103；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 99,
+        "find": "{erh-jueh ni-liu)",
+        "replace": "(erh-yueh ni-liu)",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-99.png，该页已看图正文/标题；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 101,
+        "find": "Ka-ming-\n    sbib tyliao",
+        "replace": "Ko-ming-\n    shih tzu-liao",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-101.png，原注105；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 102,
+        "find": "U J - I 6 .",
+        "replace": "115-16.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-102.png，原注106；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 104,
+        "find": "\" JI6\" Group",
+        "replace": "\"516\" Group",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-104.png，该页已看图正文/标题；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 104,
+        "find": "[wen-kung wu-a>ei).m",
+        "replace": "(wen-kung wu-wei).107",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-104.png，原注107；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 105,
+        "find": "n o HC,",
+        "replace": "110 HC,",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-105.png，原注110；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 105,
+        "find": "i n Daubier, History ofthe",
+        "replace": "111 Daubier, History of the",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-105.png，原注111；实际查看原图，不按外部书目推算"
+      }
+    ],
+    "raw_fields_preserved": true
+  },
+  "detail_numeric_readings": [
+    {
+      "pdf_page": 91,
+      "note": 87,
+      "reading": "SCMP,3898 (14March1967),4–7"
+    },
+    {
+      "pdf_page": 91,
+      "note": 89,
+      "reading": "The long revolution,103"
+    },
+    {
+      "pdf_page": 92,
+      "note": 90,
+      "reading": "349–63;112–45;444–74;372–95；Jürgen（ü）"
+    },
+    {
+      "pdf_page": 93,
+      "note": 92,
+      "reading": "China’s fading revolution:army dissent and military divisions,1967–68"
+    },
+    {
+      "pdf_page": 93,
+      "note": 95,
+      "reading": "CLG6.2(Summer1973),96–99"
+    },
+    {
+      "pdf_page": 94,
+      "note": 96,
+      "reading": "2.451–55；44–45"
+    },
+    {
+      "pdf_page": 97,
+      "note": 98,
+      "reading": "22"
+    },
+    {
+      "pdf_page": 98,
+      "note": 99,
+      "reading": "54–55；Liu Shao-ch’i,152–53"
+    },
+    {
+      "pdf_page": 98,
+      "note": 100,
+      "reading": "56,61,66,71–72,78–79,and89"
+    },
+    {
+      "pdf_page": 98,
+      "note": 101,
+      "reading": "Ibid.,84"
+    },
+    {
+      "pdf_page": 98,
+      "note": 102,
+      "reading": "Ibid.,72,82,83,85,and87–88"
+    },
+    {
+      "pdf_page": 99,
+      "note": 103,
+      "reading": "Hsin-hua jih-pao；E7–20；K21–24；Lee ch.6；Daubier ch.5"
+    },
+    {
+      "pdf_page": 101,
+      "note": 105,
+      "reading": "Ko-ming-shih tzu-liao,2(September1981),7–45；CQ47(July–September1971),415–58"
+    },
+    {
+      "pdf_page": 102,
+      "note": 106,
+      "reading": "111–12,115–16"
+    },
+    {
+      "pdf_page": 105,
+      "note": 110,
+      "reading": "HC12(August1967),43–47"
+    },
+    {
+      "pdf_page": 105,
+      "note": 111,
+      "reading": "Daubier,207"
+    }
+  ],
+  "source_cautions": [
+    {
+      "pdf_page": 94,
+      "printed_page": 172,
+      "kind": "原书内部时间表述差异，非OCR修正",
+      "visible_text": "Some of Mao’s statements in January about the Shanghai Commune",
+      "handling": "原书此处确为January；与物理86所述2月19日前会谈的时间关系由译校说明处理，不在源修复层改为February。"
+    }
+  ],
+  "review_correction": {
+    "pdf_page": 91,
+    "note": 87,
+    "earlier_message_misread": "5898",
+    "confirmed_reading": "3898",
+    "evidence": "tmp/volume15/main-visual/detail-note87-89-lines-nearest.png；与同页103的末位3字形对照。原始提取3898正确，从未应用5898修复。"
+  },
+  "limits": [
+    "原注编号连续只证明展示结构，不证明正文语义及译文完整。",
+    "原PDF、中文稿、翻译进度及历史报告未改。"
+  ]
+}

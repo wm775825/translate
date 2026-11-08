@@ -1,0 +1,88 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_pdf_page": 180,
+  "directory_map_number": 4,
+  "directory_printed_page": 258,
+  "nominal_inserted_printed_page": 258,
+  "caption": "Map4.The Sino-Soviet border",
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/CCITTFaxDecode",
+  "xobject_indirect_id": 2568,
+  "xobject_color_space": "/DeviceGray",
+  "bits_per_component": 1,
+  "pixel_dimensions": [
+    2571,
+    1855
+  ],
+  "mode": "1",
+  "asset": "第十五卷/assets/map-04-source-p180.tiff",
+  "asset_bytes": 23716,
+  "asset_sha256": "73139fc3e402145cd30faa1e2673822e15f37b85b393628907a261054856ad41",
+  "original_xobject_stream_bytes": 23608,
+  "original_xobject_stream_sha256": "5cf17f2cb86b377ab8f30b3b1b899d7953094717251728be748df5c844270c2d",
+  "tiff_strip_sha256": "5cf17f2cb86b377ab8f30b3b1b899d7953094717251728be748df5c844270c2d",
+  "tiff_strip_bytes_equal_original_xobject_stream": true,
+  "tiff_compression_tag": 4,
+  "decoded_pixels_sha256": "b0f13116b7846d749ce13652cb32f4852d21689d11820edd683152886e9e043e",
+  "decode_parameters": {
+    "/K": "-1",
+    "/Columns": "2571",
+    "/Rows": "1855",
+    "/BlackIs1": "False",
+    "/EndOfLine": "False",
+    "/EncodedByteAlign": "False"
+  },
+  "exact_encoded_stream_preserved": true,
+  "resampled": false,
+  "image_recompressed": false,
+  "extraction": "CCITTFaxDecode.decode仅给原Group4流加TIFF容器头；重新打开验证条带字节与原XObject._data逐字节相同。",
+  "review_derivatives": {
+    "NW": {
+      "path": "tmp/volume15/main-visual/map-04-NW-native-crop.png",
+      "crop_box": [
+        0,
+        0,
+        1365,
+        1007
+      ]
+    },
+    "NE": {
+      "path": "tmp/volume15/main-visual/map-04-NE-native-crop.png",
+      "crop_box": [
+        1205,
+        0,
+        2571,
+        1007
+      ]
+    },
+    "SW": {
+      "path": "tmp/volume15/main-visual/map-04-SW-native-crop.png",
+      "crop_box": [
+        0,
+        847,
+        1365,
+        1855
+      ]
+    },
+    "SE": {
+      "path": "tmp/volume15/main-visual/map-04-SE-native-crop.png",
+      "crop_box": [
+        1205,
+        847,
+        2571,
+        1855
+      ]
+    },
+    "bottom": {
+      "path": "tmp/volume15/main-visual/map-04-bottom-native-crop.png",
+      "crop_box": [
+        0,
+        1505,
+        2571,
+        1855
+      ]
+    }
+  },
+  "note": "保留完整原始XObject；重复在线版权页脚不属该图流，未纳入。页码数字及标签可读性另由视觉审计记录，不从邻页猜底图数字。"
+}
