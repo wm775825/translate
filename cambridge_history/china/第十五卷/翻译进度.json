@@ -403,16 +403,18 @@
         12
       ],
       "current_numbered_essay": null,
-      "status": "十二篇书目述评可得全文译齐，逐块原文回看及中文回读完成；全篇语言整理、结构复核与PDF待办",
-      "markdown_sha256": "831dc8d6aacc29f46c8120f35f37c58a8797ccc4417453e80c79375d85b464df",
+      "status": "十二篇书目述评可得全文译齐，146中文单元通读、380项语言整理与结构复核完成；待合并PDF",
+      "markdown_sha256": "d1148a7623c2ae1cd869e9f89b30cd7a7003a56a33e814c2501d00e0e31be34a",
       "notes_in_current_range": 0,
-      "next": "书目述评全篇中文语言整理和结构复核，随后主卷861／原书939参考书目。"
+      "next": "主卷861／原书939，参考书目审计及整理；随后卷首、分部页与全卷校订、PDF。",
+      "language_review": "146中文单元全文通读，120单元380项定向修订；外文文献在翻译分块已逐项对照，非独立专业逐句复审",
+      "structure_review": "reports/volume15/2026-11-09_书目述评根代理结构复核.json"
     }
   },
   "active_work": {
     "kind": "back_matter",
     "id": "bibliographical_essays",
     "file": "书目述评（中文）.md",
-    "next": "书目述评全篇中文语言整理和结构复核，随后主卷861／原书939参考书目。"
+    "next": "主卷861／原书939，参考书目审计及整理；随后卷首、分部页与全卷校订、PDF。"
   }
 }
