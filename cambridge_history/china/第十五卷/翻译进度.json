@@ -384,10 +384,10 @@
       ],
       "translated_full_pdf_pages": [
         811,
-        849
+        860
       ],
-      "translated_partial_pdf_page": 850,
-      "partial_page_end": "and Old Madam Yin.",
+      "translated_partial_pdf_page": null,
+      "partial_page_end": null,
       "numbered_essays_content_complete": [
         1,
         2,
@@ -397,19 +397,22 @@
         6,
         7,
         8,
-        9
+        9,
+        10,
+        11,
+        12
       ],
-      "current_numbered_essay": 10,
-      "status": "前九篇全文及第十篇至850战前城市研究段已译；分块回读完成，全篇语言整理待后续",
-      "markdown_sha256": "8bdbb12bba7d6c9cf4140e141be7bf1d318a22417fc11d6b4b12ed1c57efc61a",
+      "current_numbered_essay": null,
+      "status": "十二篇书目述评可得全文译齐，逐块原文回看及中文回读完成；全篇语言整理、结构复核与PDF待办",
+      "markdown_sha256": "831dc8d6aacc29f46c8120f35f37c58a8797ccc4417453e80c79375d85b464df",
       "notes_in_current_range": 0,
-      "next": "主卷850／原书928，Several scholars have focused on post-1949 changes段，接851。"
+      "next": "书目述评全篇中文语言整理和结构复核，随后主卷861／原书939参考书目。"
     }
   },
   "active_work": {
     "kind": "back_matter",
     "id": "bibliographical_essays",
     "file": "书目述评（中文）.md",
-    "next": "主卷850／原书928，Several scholars have focused on post-1949 changes段，接851。"
+    "next": "书目述评全篇中文语言整理和结构复核，随后主卷861／原书939参考书目。"
   }
 }
