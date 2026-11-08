@@ -1,8 +1,8 @@
 {
   "date": "2026-11-08",
-  "status": "阶段译稿；第1章和全卷均未完成",
+  "status": "第1章另版补译全文完成；第2章进行中，全卷未完成",
   "editing_source": "第十五卷/第01章 毛泽东思想：1949—1976（补译·中文）.md",
-  "markdown_sha256": "d38729069083942d62bbb016da0f7c144e00d527cfff30ce7fe0e6e7766dca30",
+  "markdown_sha256": "78598df78a150f04a0e329586c3c50d02ab66d3aa3a06cf91df6555827e98268",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -24,102 +24,90 @@
     "authorization": "2026-11-08用户明确采用对应部分，单独标注补译",
     "edition_status": "作者称作过少量编辑修改；未取得原卷同版原章逐句核对"
   },
-  "scope": "第1章补译开头、统治模式、发展模式；补充源物理105—125页及126页首段／书内95—115页及116页首段；原注1—50",
+  "scope": "第1章另版补译全文；补充源物理105—203页／书内95—193页；原注1—264。整卷其余内容尚未完成。",
   "translated_full_supplement_pdf_pages": [
     105,
-    125
+    203
   ],
-  "translated_partial_supplement_pdf_page": 126,
-  "partial_page_end": "首段最后一句：Because of the importance which class struggle was to assume from 1957 to 1976, this theme merits detailed discussion in a separate section.",
-  "next_start": "PDF126／书内116，People, classes and contradictions（人民、阶级与矛盾）标题处",
-  "completed_chapters": 0,
-  "completed_subsections": [
-    "开头导论",
-    "统治模式",
-    "发展模式"
-  ],
+  "translated_partial_supplement_pdf_page": null,
+  "same_edition_original_chapter_restored": false,
+  "completed_same_edition_chapters": 0,
+  "completed_supplements": 1,
+  "next_start": "主卷PDF44/原书122，Just as students were divided…起，继续群众基础；地图中文地名对照待补",
   "content_review": {
-    "scope": "以上当前译文全文，按完整段落回看英文；保留条件、比较、引文和50条原注的解释文字",
-    "reviewer": "当前翻译代理；没有使用其他翻译代理或外部翻译服务",
+    "scope": "99个来源页和264条原注已随分块逐段翻译并回看英文；重点核对长引文、辩证法概念及跨页原注130和189。没有将内容缩写为摘要。",
+    "reviewer": "当前翻译代理；未使用其他翻译代理或外部翻译服务",
     "independent_professional_review": false,
     "chinese_original_quotations_verified": false,
     "quote_policy": "据英文回译，章首已说明；不冒充恢复中文原典"
   },
   "chinese_language_review": {
-    "scope": "当前已译中文全部通读；重点处理长句、指代、否定、比较和跨页接续",
-    "corrections": [
-      "将1951年12月语境中的previous spring明确为同年春天",
-      "将政策动议的语义从不自然的“政策动力”修订为“政策动议”",
-      "保留“被认为”的限定；对1949年的强调重心不夸大为完全放弃直接选举"
-    ]
+    "scope": "分块中文通读后作章节语言整理和术语一致性检查；34项定向语言编辑及何汉理姓名校正",
+    "edits": "data/volume15/chapter1-language-edits.json"
   },
   "structure": {
-    "anchors": 22,
+    "anchors": 99,
     "anchor_range": [
       105,
-      126
+      203
     ],
     "anchor_prefix": "schram-pdf-",
-    "notes": 50,
-    "note_references": 50,
+    "notes": 264,
+    "note_references": 264,
     "missing_definitions": [],
     "unreferenced_definitions": [],
-    "duplicate_ids": [],
-    "full_page_126_claimed_complete": false
+    "duplicate_ids": []
   },
   "source_visual": {
-    "actually_viewed_contact_sheets": [
-      "tmp/volume15/schram-visual/schram-contact-1.jpg",
-      "tmp/volume15/schram-visual/schram-contact-2.jpg",
-      "tmp/volume15/schram-visual/schram-contact-3.jpg",
-      "tmp/volume15/schram-visual/schram-contact-4.jpg",
-      "tmp/volume15/schram-visual/schram-contact-5.jpg"
-    ],
-    "contact_sheet_page_scope": [
-      105,
-      126
-    ],
-    "actually_viewed_enlarged_pdf_pages": [
-      108,
-      110,
-      111,
-      114,
-      115,
-      116,
-      125
+    "audit_records": [
+      "reports/volume15/补充来源审计.json",
+      "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+      "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+      "reports/volume15/2026-11-08_补充原书审计_原注132.json"
     ],
     "raw_extraction_preserved": true,
-    "known_ocr_corrections": "data/volume15/extraction-corrections.json"
+    "known_ocr_corrections": "data/volume15/extraction-corrections.json",
+    "special_corrections": [
+      "原注132据原图补回末尾247—263",
+      "原注226据原图核定277，非猜测页码",
+      "原书1952/1951修订时间差异保留，另作说明"
+    ]
   },
   "pdf": {
     "pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
-    "sha256": "4df7d1d913abca1bf35df870a4230253bd2c05bd71f5ee0f8b4bb100000930c2",
-    "bytes": 493879,
-    "pages": 21,
-    "scope": "第1章补译开头、统治模式、发展模式；补充源物理105—125页及126页首段／书内95—115页及116页首段；原注1—50"
+    "sha256": "25e24ef00cbcabfd4ade463ee3c1ccf9b3fe73562e6d0728aee331a8fd870f13",
+    "bytes": 1017309,
+    "pages": 87,
+    "scope": "第1章另版补译全文；补充源物理105—203页／书内95—193页；原注1—264。整卷其余内容尚未完成。",
+    "path_from_progress": "../tmp/volume15/pdfs/15-阶段译稿.pdf",
+    "automatic_check": "通过：706个独立Markdown文字单元全部进入PDF，99个页锚、264条原注、561条内部链接，问题0",
+    "visual_check": "87页基线全部联系表及代表放大页已实际查看；修订仅影响目录第2页，已放大复查；其余86页文字及45dpi像素逐页相同。详见章节校核记录。",
+    "formal_full_volume": false,
+    "translation_current": true,
+    "note": "此PDF覆盖完整的第1章另版补译；当前第2章正在另行翻译，不含于此文件。"
   },
   "automatic_pdf_check": {
     "schema": 1,
     "pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
-    "sha256": "4df7d1d913abca1bf35df870a4230253bd2c05bd71f5ee0f8b4bb100000930c2",
-    "bytes": 493879,
-    "pages": 21,
+    "sha256": "25e24ef00cbcabfd4ade463ee3c1ccf9b3fe73562e6d0728aee331a8fd870f13",
+    "bytes": 1017309,
+    "pages": 87,
     "manifest": "tmp/volume15/pdfs/15-阶段译稿.build.json",
-    "manifest_sha256": "42c2ac3ba68bf4d98f8512e0b79c2d8a74e31323af84f441b3d88702d5455af1",
-    "scope": "第1章补译开头、统治模式、发展模式；补充源物理105—125页及126页首段／书内95—115页及116页首段；原注1—50",
+    "manifest_sha256": "683bb16abbd2e03202b9612de534bc2becdd8daeb7f70f0f64365eaa26d09bbc",
+    "scope": "第1章另版补译全文；补充源物理105—203页／书内95—193页；原注1—264。整卷其余内容尚未完成。",
     "passed": true,
     "issues": [],
-    "text_units_checked": 162,
+    "text_units_checked": 723,
     "text_units_not_found": 0,
-    "source_markdown_units_checked": 150,
+    "source_markdown_units_checked": 706,
     "source_markdown_units_not_found": 0,
-    "source_anchors": 22,
-    "named_destinations": 128,
-    "notes": 50,
-    "note_references": 50,
+    "source_anchors": 99,
+    "named_destinations": 644,
+    "notes": 264,
+    "note_references": 264,
     "links": {
-      "total": 110,
-      "internal": 110,
+      "total": 561,
+      "internal": 561,
       "external": 0
     },
     "font_resources": {
@@ -163,6 +151,21 @@
         "to_unicode": true,
         "subtype": "/TrueType"
       },
+      "/AAAAAF+SimSun-0": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
+      "/AAAAAG+SimSun-0": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
+      "/AAAAAI+SimSun-0": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
       "/AAAAAA+TimesNewRomanPS-BoldMT": {
         "embedded": true,
         "to_unicode": true,
@@ -187,59 +190,146 @@
     "limitations": "结构、文本进入PDF和几何边界检查，不证明语义准确、完整翻译或视觉排版已通过；须另记实际看页范围。"
   },
   "visual_pdf_check": {
-    "pdf_sha256": "4df7d1d913abca1bf35df870a4230253bd2c05bd71f5ee0f8b4bb100000930c2",
-    "all_pages_rendered": [
+    "review_kind": "技术排版视觉检查；不含翻译或语义校核",
+    "current_pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
+    "current_pdf_sha256": "25e24ef00cbcabfd4ade463ee3c1ccf9b3fe73562e6d0728aee331a8fd870f13",
+    "current_pages": 87,
+    "current_bytes": 1017309,
+    "actually_viewed_current_enlarged_pages": [
+      2
+    ],
+    "current_enlarged_images": [
+      "tmp/volume15/pdfs/chapter1-review/toc-fix-changed-pages/p-002.png"
+    ],
+    "previous_baseline_pdf_sha256": "7df7e62e0ec13fa6b7fb61e23f14c15fded2367fa3e97d39323a1c190f0c7e1f",
+    "previous_baseline_actually_viewed_contact_pages": [
+      [
+        1,
+        12
+      ],
+      [
+        13,
+        24
+      ],
+      [
+        25,
+        36
+      ],
+      [
+        37,
+        48
+      ],
+      [
+        49,
+        60
+      ],
+      [
+        61,
+        72
+      ],
+      [
+        73,
+        84
+      ],
+      [
+        85,
+        87
+      ]
+    ],
+    "previous_baseline_actually_viewed_enlarged_pages": [
       1,
       2,
       3,
-      4,
-      5,
-      6,
-      7,
-      8,
       9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
+      31,
+      33,
+      34,
+      57,
+      62,
+      74,
+      80,
+      83,
+      87
     ],
-    "actually_viewed_contact_sheets": [
-      "tmp/volume15/pdfs/contact-1.jpg",
-      "tmp/volume15/pdfs/contact-2.jpg"
+    "current_to_baseline_comparison": {
+      "page_count_unchanged": true,
+      "source_markdown_unchanged": true,
+      "all_87_page_text_compared": true,
+      "page_text_changed": [
+        2
+      ],
+      "all_87_pages_rendered_at_45dpi_and_pixel_compared": true,
+      "pixel_changed_pages": [
+        2
+      ],
+      "other_86_pages_text_and_pixels_identical": true,
+      "evidence": "tmp/volume15/pdfs/chapter1-review/toc-fix-comparison.json"
+    },
+    "observations": [
+      "修订前已实际查看全87页的8张联系表，以及所列13张放大页；未发现正文、长引文或原注的重叠、裁切、异常空白或可见缺字方框。",
+      "目录长条目由根代理要求改为冒号后换行；本轮实际放大查看最新第2页，续行缩进和内收的页码列清楚，未见文字、点线与页码重叠。",
+      "八行口诀在第9页完整成块；最长引文第33—34页正常跨页；原注130、189、264分别在80、83、87页可见且无裁切。以上页除目录外在新版逐页文本与45dpi像素比较中均未改变。"
     ],
-    "actually_viewed_enlarged_pages": [
+    "limitations": [
+      "没有把旧版联系表或放大图标成新版重新实际查看。",
+      "新版采用已验证局部改动检查范围：实际查看全部变化页，并以逐页文字及像素一致性核实其余86页未变。",
+      "本记录不证明全卷翻译已经完成，不构成独立专业译者精校。"
+    ],
+    "root_actually_viewed_baseline_contact_pages": [
+      [
+        1,
+        12
+      ],
+      [
+        13,
+        24
+      ],
+      [
+        25,
+        36
+      ],
+      [
+        37,
+        48
+      ],
+      [
+        49,
+        60
+      ],
+      [
+        61,
+        72
+      ],
+      [
+        73,
+        84
+      ],
+      [
+        85,
+        87
+      ]
+    ],
+    "root_actually_viewed_baseline_enlarged_pages": [
       1,
       2,
-      3,
-      8,
-      9,
-      14,
-      18,
-      19,
-      20,
-      21
+      33,
+      34,
+      80,
+      83,
+      87
     ],
-    "findings": [
-      "已查看完整21页联系表；所看范围无明显重叠、裁切、缺字或异常空白",
-      "八行口诀原先跨8—9页；已改为整块排于第9页，并重建、重做自动与视觉检查",
-      "目录页码与书签层级已核对；注18保留两段，50条注释均保留"
+    "root_actually_viewed_current_enlarged_pages": [
+      2
     ],
     "passed_for_recorded_scope": true
   },
   "limitations": [
-    "原卷同版第1章及词汇索引仍缺失",
-    "未完成第1章其余内容和第2—12章、卷首卷末",
+    "原卷同版第1章及词汇索引仍缺失；补译不等于恢复同版原文",
+    "第2—12章、卷首卷末仍需继续翻译",
     "未核中文史料原典",
     "未进行独立专业逐句复审",
-    "自动检查的visual_review_completed为false表示自动脚本不作视觉判断；实际视觉范围单列于本报告"
+    "自动报告visual_review_completed=false，因为脚本不作视觉判断；实际看页单列"
   ],
-  "publication": "仅tmp内阶段PDF，尚无output/pdf内正式全卷中文成品"
+  "publication": "仅tmp内阶段PDF，尚无output/pdf内正式全卷中文成品",
+  "history": "上一轮21页记录已由Git保留；本记录只对应当前87页PDF与当前Markdown身份。"
 }

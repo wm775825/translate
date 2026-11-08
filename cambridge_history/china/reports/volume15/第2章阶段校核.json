@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-08",
+  "status": "第2章阶段译稿，原章未完成",
+  "markdown": "第十五卷/第02章 危机中的中国政权（中文）.md",
+  "markdown_sha256": "5b42d15271f4016aeeb696301dc1329d9ba25e21d0895de45d40b27119d6e0bc",
+  "full_pdf_pages": [
+    29,
+    55
+  ],
+  "partial_pdf_page": 56,
+  "partial_page_end": "Rather than appeasing Mao, in other words, each purge simply made it easier for him to escalate his assault on revisionism in the Party.",
+  "notes": {
+    "references": 36,
+    "definitions": 36,
+    "display_range": [
+      1,
+      36
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 28,
+    "range": [
+      29,
+      56
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "本章当前译文按完整段落回看英文并通读中文；跨地图、跨页接续已检查。吴晗事件与二月提纲/纪要的论证、原注解释文字均保留。原注28定位据原图为3，33为207；原书Chia-ch’ing转写疑误已单列译校说明；原注31期号/日期按原图并存，不据推算改。",
+  "quotation_policy": "中文史料据英文回译；未核中文原典。",
+  "unresolved": [
+    "图1清晰地名中文对照待补，部分细字须继续核图",
+    "原书Chia-ch’ing送气号与明代人物不合，已单列说明",
+    "原注31 PR10.25与2 June 1967按原图并存，未擅改"
+  ],
+  "next": "主卷PDF56/原书134，The Fifty Days起；地图中文地名对照待补",
+  "independent_professional_review": false,
+  "formal_pdf": false
+}

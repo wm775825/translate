@@ -27,45 +27,23 @@
   },
   "editing_source": "各章中文Markdown；英文提取底稿和PDF均非中文编辑源",
   "current_chapter": {
-    "number": 1,
-    "file": "第01章 毛泽东思想：1949—1976（补译·中文）.md",
-    "status": "另版补译内容已译齐；章节整理及当前PDF核验待完成",
+    "number": 2,
+    "file": "第02章 危机中的中国政权（中文）.md",
+    "status": "翻译进行中",
     "translated_full_pdf_pages": [
-      105,
-      203
+      29,
+      55
     ],
-    "translated_partial_pdf_page": null,
-    "last_source_sentence": "None the less, the task, though seemingly impossible, must somehow be attempted.",
+    "translated_partial_pdf_page": 56,
+    "partial_page_end": "Rather than appeasing Mao, in other words, each purge simply made it easier for him to escalate his assault on revisionism in the Party.",
+    "last_source_sentence": "Rather than appeasing Mao, in other words, each purge simply made it easier for him to escalate his assault on revisionism in the Party.",
     "notes_translated": [
       1,
-      264
+      36
     ],
-    "next_source": "主卷PDF29/原书107，第2章The Chinese state in crisis；第1章还需章节整理与当前PDF核验",
-    "review": "本次新增150—155已回看英文并通读中文；保留对传统与马克思主义关系的整段论证；古典引文仍据英文回译。",
-    "completed_subsections": [
-      "开头导论",
-      "统治模式",
-      "发展模式",
-      "人民、阶级与矛盾",
-      "决定论与乌托邦构想：大跃进的理论",
-      "综合还是折衷：中国因素与马克思主义因素",
-      "非斯大林化与现代修正主义",
-      "内部敌人：对阶级斗争的执念",
-      "专政、造反与精神改造",
-      "马克思与秦始皇：含混的遗产",
-      "探寻毛泽东的思想遗产"
-    ],
-    "markdown_sha256": "a827ecec53e8eb0bac11f5b047f9609949d80da6adc0e6beb46d6d3e044537c6",
-    "cross_page_notes_completed": {
-      "c01s-130": [
-        148,
-        149
-      ],
-      "c01s-189": [
-        171,
-        172
-      ]
-    }
+    "next_source": "主卷PDF56/原书134，The Fifty Days起；地图中文地名对照待补",
+    "review": "本章当前译文按完整段落回看英文并通读中文；跨地图、跨页接续已检查。吴晗事件与二月提纲/纪要的论证、原注解释文字均保留。原注28定位据原图为3，33为207；原书Chia-ch’ing转写疑误已单列译校说明；原注31期号/日期按原图并存，不据推算改。",
+    "markdown_sha256": "5b42d15271f4016aeeb696301dc1329d9ba25e21d0895de45d40b27119d6e0bc"
   },
   "completed_chapters": [],
   "pending_chapters": [
@@ -93,19 +71,19 @@
   ],
   "stage_pdf": {
     "pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
-    "sha256": "4df7d1d913abca1bf35df870a4230253bd2c05bd71f5ee0f8b4bb100000930c2",
-    "bytes": 493879,
-    "pages": 21,
-    "scope": "第1章补译开头、统治模式、发展模式；补充源物理105—125页及126页首段／书内95—115页及116页首段；原注1—50",
+    "sha256": "25e24ef00cbcabfd4ade463ee3c1ccf9b3fe73562e6d0728aee331a8fd870f13",
+    "bytes": 1017309,
+    "pages": 87,
+    "scope": "第1章另版补译全文；补充源物理105—203页／书内95—193页；原注1—264。整卷其余内容尚未完成。",
     "path_from_progress": "../tmp/volume15/pdfs/15-阶段译稿.pdf",
-    "automatic_check": "通过：150个独立Markdown文字单元全部进入PDF，22个页锚、50条原注、110条内部链接，问题0",
-    "visual_check": "已查看最新21页全部联系表，放大查看1、2、3、8、9、14、18、19、20、21页；修复八行口诀跨页后重新导出并查看。",
+    "automatic_check": "通过：706个独立Markdown文字单元全部进入PDF，99个页锚、264条原注、561条内部链接，问题0",
+    "visual_check": "87页基线全部联系表及代表放大页已实际查看；修订仅影响目录第2页，已放大复查；其余86页文字及45dpi像素逐页相同。详见章节校核记录。",
     "formal_full_volume": false,
-    "translation_current": false,
-    "note": "此为上一轮已核验版本，当前中文稿已推进，不能作为最新译文范围的核验依据。"
+    "translation_current": true,
+    "note": "此PDF覆盖完整的第1章另版补译；当前第2章正在另行翻译，不含于此文件。"
   },
   "formal_pdf": null,
-  "stage_scope": "第1章另版补译全文；补充源物理105—203页／书内95—193页；原注1—264。整卷其余内容尚未完成。",
+  "stage_scope": "阶段PDF为第1章另版补译全文，99来源页、264注；当前维护稿已另行推进至第2章主卷PDF56页首段。",
   "chapters": [
     {
       "number": 1,
@@ -115,7 +93,7 @@
         104
       ],
       "main_source_pdf_pages": null,
-      "translation_status": "另版补译内容已译齐；章节整理及当前PDF核验待完成",
+      "translation_status": "另版补译已完成并通过阶段PDF检查；原卷同版缺章状态保留",
       "same_edition_original_status": "missing"
     },
     {
@@ -129,7 +107,7 @@
         29,
         139
       ],
-      "translation_status": "尚未翻译",
+      "translation_status": "已译主源29—55页及56页首段；原注1—36；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -274,7 +252,23 @@
     }
   ],
   "continuation_instruction": "2026-11-08用户要求继续并翻译完整本书；持续到第15卷全部可得目标内容译完、校订、PDF导出核验，不以单章或阶段稿视作任务完成。",
-  "content_complete_chapters": [
-    1
+  "content_complete_chapters": [],
+  "completed_supplements": [
+    {
+      "chapter": 1,
+      "file": "第01章 毛泽东思想：1949—1976（补译·中文）.md",
+      "pdf_pages": [
+        105,
+        203
+      ],
+      "printed_pages": [
+        95,
+        193
+      ],
+      "notes": 264,
+      "status": "另版补译全文完成，分块原文回看及中文通读、术语整理、结构校核和阶段PDF自动与实际视觉检查完成；非独立专业精校",
+      "markdown_sha256": "78598df78a150f04a0e329586c3c50d02ab66d3aa3a06cf91df6555827e98268",
+      "same_edition_original_restored": false
+    }
   ]
 }
