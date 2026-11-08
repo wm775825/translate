@@ -66,7 +66,7 @@
     12
   ],
   "front_matter_status": "尚未翻译",
-  "back_matter_status": "尾声可得全文、附录、十二篇书目述评已译并核对，待合并PDF；尾声注4缺释文明示。已核对五段编者说明及648条参考文献，完成原书第939—970页（源PDF第861—892页）。主源索引缺失，出版社候选未取得可核副本。",
+  "back_matter_status": "尾声可得全文、附录、十二篇书目述评已译并核对，待合并PDF；尾声注4缺释文明示。已核对五段编者说明及765条参考文献，完成原书第939—976页（源PDF第861—898页）。主源索引缺失，出版社候选未取得可核副本。",
   "professional_independent_review": false,
   "unresolved": [
     "补译与第15卷同版原章的逐句差异未知",
@@ -423,13 +423,13 @@
       ],
       "translated_full_pdf_pages": [
         861,
-        892
+        898
       ],
-      "completed_entries": 648,
-      "status": "已核对五段编者说明及648条参考文献，完成原书第939—970页（源PDF第861—892页）。",
-      "markdown_sha256": "3afd73489e07244988dfb97f543e9efaf3e267996f2f611e5d8959ce382a631d",
+      "completed_entries": 765,
+      "status": "已核对五段编者说明及765条参考文献，完成原书第939—976页（源PDF第861—898页）。",
+      "markdown_sha256": "356d7f8ba210c807ecd37d2dc6a5521528379bdcb58957b9496868393c599870",
       "review_record": "reports/volume15/参考书目阶段校核.json",
-      "next": "主卷893／原书971页首继续。",
+      "next": "主卷899／原书977页首继续。",
       "translated_partial_pdf_page": null,
       "range_exceptions": [
         "Bell条原卷期与两季度并列、Bradsher卷期5.3照原图保留。",
@@ -438,6 +438,7 @@
         "871页原印教學參攷；876页年報与nien-piao不一致、tang-hsiap、每年3期均照印说明。",
         "877页 t'eng-chi 和884页费孝通书伦敦版1932照原印。",
         "886页Furuya条Chunming Chang后保留原问号；888页Goldman题名原印advise照录。",
+        "893—898页原印 documentay、Chian、Bundoor、Standford、高皐与嚴家其、Kim卷期13.4等，照录并说明。",
         "作者、题名、刊名及出版定位原文照录；实质性说明及题释已译。",
         "未恢复缺失索引，未导出全卷PDF。"
       ]
@@ -447,6 +448,6 @@
     "kind": "back_matter",
     "id": "bibliography",
     "file": "参考书目（中文）.md",
-    "next": "主卷893／原书971页首继续。"
+    "next": "主卷899／原书977页首继续。"
   }
 }

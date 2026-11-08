@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-09",
+  "section": "bibliography",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    893,
+    894,
+    895,
+    896,
+    897,
+    898
+  ],
+  "source_pdf_printed_pages": [
+    971,
+    976
+  ],
+  "source_images": {
+    "893": {
+      "path": "tmp/volume15/backmatter-native/p-893.png",
+      "sha256": "4b02af376bd8b73fa51298ca2db165c0be34e5fbe1ef543326d4702a2133c29d"
+    },
+    "894": {
+      "path": "tmp/volume15/backmatter-native/p-894.png",
+      "sha256": "e9daa18d600a01499f24f081beb2f7f40ebd12c8d7adda975ec8ff5b0784fd52"
+    },
+    "895": {
+      "path": "tmp/volume15/backmatter-native/p-895.png",
+      "sha256": "9749b96341dc9cf5caa1e68f10fc46c63e1df625424907f48323825f04092828"
+    },
+    "896": {
+      "path": "tmp/volume15/backmatter-native/p-896.png",
+      "sha256": "0625d55f7fb2721274d10cd5bf0fea0549c08fc111946ba45e5cd940156e3fff"
+    },
+    "897": {
+      "path": "tmp/volume15/backmatter-native/p-897.png",
+      "sha256": "d5b7f7b6dade7e9efab6746a34f922906eadaac1fa93571b38e76d8d6488a27c"
+    },
+    "898": {
+      "path": "tmp/volume15/backmatter-native/p-898.png",
+      "sha256": "64e8c905b070ea49da9aa27d18c48c870ca1ea483d4988bd2705bda61d573bce"
+    }
+  },
+  "extra_images_actually_viewed": [
+    "p-893-bib-hsueh.png",
+    "p-893-bib-hu.png",
+    "p-894-bib-huang.png",
+    "p-898-bib-kao.png"
+  ],
+  "source_pages_json_sha256": "f19d5f7b32f1d995186af2bca9f6d574c4e08f6fe082210c222162ab91c73997",
+  "source_raw_layer_changed": false,
+  "complete_entries_including_previous_page_continuation": 118,
+  "joined_entries": [
+    {
+      "id": "bib-892-20",
+      "pdf_page": 892,
+      "continues_on_pdf_page": 893
+    },
+    {
+      "id": "bib-895-19",
+      "pdf_page": 895,
+      "continues_on_pdf_page": 896
+    }
+  ],
+  "source_repairs": [
+    "892→893：《新华文摘》条跨页，补齐1979—81年刊名沿革并保留原ID。",
+    "893：恢复熊玠、許綽雲、許芥煜、薛暮橋、薛治生、胡喬木、胡華、胡惠強、胡萬春及标题；核正1950–1980、1981和断词。 documentay 为原印，照录。",
+    "894：恢复胡耀邦、華國鋒、黃見秋等汉字；原图补齐谈爱情缺提取行(1965),59–61；核正页码、1973、11th。",
+    "895：恢复优秀短篇小说选集汉字，核正Izvestia、Mazu、苏联刊名与1955；索引说明全译。",
+    "895→896：完整接续 Jacobs 等条，Bundoor 原印保留；896核回任谷平、书刊题名、1959–1967与断词。",
+    "897：JPRS的完整说明及8个缩进子目顺序保存，Standford照原印；恢复改革书题名，核正1958–1981。",
+    "898：恢复敢有歌唫動地哀、高皐、嚴家其、高玉寶、高英茂等，核正1959、1955、1895–1945、1684和Kim Ilpyong；JAS卷期照原印。"
+  ],
+  "manuscript_sha256": "356d7f8ba210c807ecd37d2dc6a5521528379bdcb58957b9496868393c599870",
+  "scope": "以逐条清单保留原始提取段及核图后的中文维护稿；核对字形、数字、书刊定位和跨页接续。原始提取层保持不变。译注由当前翻译代理对照原图和原段整理。",
+  "independent_professional_review": false
+}
