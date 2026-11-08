@@ -15,7 +15,7 @@
   "english_manuscripts": [
     {
       "path": "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md",
-      "sha256": "bb5c6a6d4ff1c9a10b953954e7c7ab18503d0a2d901e240170b004b370d0c7a0"
+      "sha256": "566c8f7b6202ae17be6b501df08f9a71ad2b75b62f9e110a96a8971b6945a955"
     },
     {
       "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·英文）.md",
@@ -30,7 +30,7 @@
     {
       "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
       "scope": "Only explicitly recorded corrections are applied; all other text remains unreviewed. This is not a whole-page review status.",
-      "applied_count": 259,
+      "applied_count": 406,
       "applied_corrections": [
         {
           "id": "volume15-p35-ocr-70aa3a370b",
@@ -1326,10 +1326,745 @@
           "id": "volume15-p185-ocr-72eba41dcb",
           "pdf_page": 185,
           "evidence": "tmp/volume15/main-visual/detail-notes-p-185.png，原注120；本代理实际查看原图，不按外部书目推算"
+        },
+        {
+          "id": "volume15-p188-ocr-7c354c4911",
+          "pdf_page": 188,
+          "evidence": "tmp/volume15/main-visual/p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p188-ocr-1dcf2dd19d",
+          "pdf_page": 188,
+          "evidence": "tmp/volume15/main-visual/p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p188-ocr-691ee75985",
+          "pdf_page": 188,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p188-ocr-31237976c8",
+          "pdf_page": 188,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p188-ocr-2c8548c954",
+          "pdf_page": 188,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p188-ocr-171d1527e2",
+          "pdf_page": 188,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p188-ocr-4093724097",
+          "pdf_page": 188,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p188-ocr-5ab553b011",
+          "pdf_page": 188,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p188-ocr-5d9f3692a2",
+          "pdf_page": 188,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p189-ocr-e3491c1af3",
+          "pdf_page": 189,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-189.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p189-ocr-face93bab9",
+          "pdf_page": 189,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-189.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p189-ocr-e601a9829c",
+          "pdf_page": 189,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-189.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p189-ocr-d1c4f29938",
+          "pdf_page": 189,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-189.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p189-ocr-b695df8814",
+          "pdf_page": 189,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-189.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p190-ocr-1dbc035364",
+          "pdf_page": 190,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-190.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p190-ocr-a3985571ef",
+          "pdf_page": 190,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-190.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p191-ocr-eefbb050a2",
+          "pdf_page": 191,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-191.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p191-ocr-d1c4f29938",
+          "pdf_page": 191,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-191.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p191-ocr-1a3fa954c4",
+          "pdf_page": 191,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-191.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p191-ocr-cd6f3e9d08",
+          "pdf_page": 191,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-191.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p191-ocr-6bc6288a78",
+          "pdf_page": 191,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-191.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p193-ocr-f33c2c076b",
+          "pdf_page": 193,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-193.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p193-ocr-5dbb8c9780",
+          "pdf_page": 193,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-193.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p194-ocr-ddf61b2653",
+          "pdf_page": 194,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-194.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p194-ocr-02b271072d",
+          "pdf_page": 194,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-194.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p195-ocr-106cd112a9",
+          "pdf_page": 195,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-195.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p196-ocr-27ef7d3b9d",
+          "pdf_page": 196,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-196.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-a4753acf14",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-d436d9e605",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-8878aeab04",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-c5d029c448",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-e7e9f0e344",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-8826182693",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-daad277621",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-7ba7d6892a",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-ac50b4a447",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-26f0164acb",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-5517f2e3bf",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-6ec8594cc0",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p197-ocr-076b082a71",
+          "pdf_page": 197,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p198-ocr-d0f4dc733e",
+          "pdf_page": 198,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p198-ocr-094c71d2a1",
+          "pdf_page": 198,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p198-ocr-ba32c29e3f",
+          "pdf_page": 198,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p198-ocr-a4a6a64ae1",
+          "pdf_page": 198,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p198-ocr-77f9aa274d",
+          "pdf_page": 198,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p198-ocr-b55d0b2c0e",
+          "pdf_page": 198,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-a2e914dff3",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-230c504345",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-8f037fa229",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-f0b37626ce",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-a297b6bf1d",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-c906f9705c",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-c80fdcfef5",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-25930ecae9",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-3a9db163af",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-e89fc266fc",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-9ae60a10c2",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p199-ocr-eb2956859c",
+          "pdf_page": 199,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p200-ocr-d836c18a09",
+          "pdf_page": 200,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-200.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p200-ocr-da5fb0add8",
+          "pdf_page": 200,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-200.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p201-ocr-204e37ef51",
+          "pdf_page": 201,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-201.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p202-ocr-7eb6002363",
+          "pdf_page": 202,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-202.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p202-ocr-913e4cd12c",
+          "pdf_page": 202,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-202.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p202-ocr-16de6c7bc8",
+          "pdf_page": 202,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-202.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p202-ocr-2ca27b83df",
+          "pdf_page": 202,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-202.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p203-ocr-f49a1d523e",
+          "pdf_page": 203,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-203.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p203-ocr-f33cc803a8",
+          "pdf_page": 203,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-203.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p203-ocr-7cc4041fdf",
+          "pdf_page": 203,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-203.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p204-ocr-082f088cbc",
+          "pdf_page": 204,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-204.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p204-ocr-032682fbdc",
+          "pdf_page": 204,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-204.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p204-ocr-6bc79e4daf",
+          "pdf_page": 204,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-204.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p204-ocr-257924e878",
+          "pdf_page": 204,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-204.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p205-ocr-f1f3712e44",
+          "pdf_page": 205,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-205.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p205-ocr-c4c4dc9ddc",
+          "pdf_page": 205,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-205.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p205-ocr-48f695d6c4",
+          "pdf_page": 205,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-205.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p206-ocr-70875a40e6",
+          "pdf_page": 206,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-206.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p206-ocr-84662b24b6",
+          "pdf_page": 206,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-206.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p206-ocr-5150167e18",
+          "pdf_page": 206,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-206.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p206-ocr-2287e51756",
+          "pdf_page": 206,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-206.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p206-ocr-0180888a02",
+          "pdf_page": 206,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-206.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p207-ocr-ffce5c1eba",
+          "pdf_page": 207,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-207.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p207-ocr-c16cd5a1e8",
+          "pdf_page": 207,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-207.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p207-ocr-b8fb6799e6",
+          "pdf_page": 207,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-207.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p208-ocr-70daa209bd",
+          "pdf_page": 208,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-208.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p208-ocr-c3ff9e3db8",
+          "pdf_page": 208,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-208.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p208-ocr-079525f5ec",
+          "pdf_page": 208,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-208.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p208-ocr-9da82060f2",
+          "pdf_page": 208,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-208.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p209-ocr-9d43b49e1e",
+          "pdf_page": 209,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p209-ocr-31bb8386be",
+          "pdf_page": 209,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p209-ocr-33bb2b81b6",
+          "pdf_page": 209,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p209-ocr-6e7cd54823",
+          "pdf_page": 209,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p209-ocr-3bd32d26f1",
+          "pdf_page": 209,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p209-ocr-651f571bd4",
+          "pdf_page": 209,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p209-ocr-c7f5ff98d3",
+          "pdf_page": 209,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p209-ocr-25daf5b765",
+          "pdf_page": 209,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p210-ocr-645d4bcd35",
+          "pdf_page": 210,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-210.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p210-ocr-33bb2b81b6",
+          "pdf_page": 210,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-210.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p211-ocr-d5c630eb59",
+          "pdf_page": 211,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-211.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p211-ocr-f1cb753774",
+          "pdf_page": 211,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-211.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p211-ocr-7f14e7871c",
+          "pdf_page": 211,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-211.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p211-ocr-7e0956bb51",
+          "pdf_page": 211,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-211.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p212-ocr-955c28c1ac",
+          "pdf_page": 212,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-212.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p212-ocr-33bb2b81b6",
+          "pdf_page": 212,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-212.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p212-ocr-09eeecf396",
+          "pdf_page": 212,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-212.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p212-ocr-82c386f14d",
+          "pdf_page": 212,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-212.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p212-ocr-fb706a3774",
+          "pdf_page": 212,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-212.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p213-ocr-de548914d6",
+          "pdf_page": 213,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-213.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p213-ocr-3517d85240",
+          "pdf_page": 213,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-213.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p213-ocr-4246550714",
+          "pdf_page": 213,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-213.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p213-ocr-2bc4b3d80c",
+          "pdf_page": 213,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-213.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p213-ocr-98a4dce4f1",
+          "pdf_page": 213,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-213.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p214-ocr-47218ad3ac",
+          "pdf_page": 214,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p214-ocr-20b5daa09d",
+          "pdf_page": 214,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p214-ocr-8eb1e8bc32",
+          "pdf_page": 214,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p214-ocr-0b7b3577bf",
+          "pdf_page": 214,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p214-ocr-6ebb7a044e",
+          "pdf_page": 214,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p214-ocr-2afb935b23",
+          "pdf_page": 214,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p215-ocr-dcbc9cfb03",
+          "pdf_page": 215,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p215-ocr-61d5b12346",
+          "pdf_page": 215,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p215-ocr-6ebb7a044e",
+          "pdf_page": 215,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p215-ocr-089d7d8343",
+          "pdf_page": 215,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p215-ocr-8658ab3f3c",
+          "pdf_page": 215,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p215-ocr-8fde438266",
+          "pdf_page": 215,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p215-ocr-a8d06d8f95",
+          "pdf_page": 215,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p215-ocr-a6cdafb6c6",
+          "pdf_page": 215,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p215-ocr-d35c3b6832",
+          "pdf_page": 215,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p215-ocr-24fec5466c",
+          "pdf_page": 215,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p215-ocr-a78a588540",
+          "pdf_page": 215,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p216-ocr-492e22bae0",
+          "pdf_page": 216,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p216-ocr-6ebb7a044e",
+          "pdf_page": 216,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p216-ocr-8eb1e8bc32",
+          "pdf_page": 216,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p216-ocr-ba2635f2f5",
+          "pdf_page": 216,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p216-ocr-ad92136462",
+          "pdf_page": 216,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p216-ocr-b67b7833c2",
+          "pdf_page": 216,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p217-ocr-cdd5f6a186",
+          "pdf_page": 217,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-217.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p219-ocr-038b6abd73",
+          "pdf_page": 219,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-219.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p219-ocr-7398c0178b",
+          "pdf_page": 219,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-219.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p220-ocr-95ad6c9cf1",
+          "pdf_page": 220,
+          "evidence": "tmp/volume15/main-visual/detail-p-220.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p222-ocr-23d7aa2b63",
+          "pdf_page": 222,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-222.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p223-ocr-0d94c5ce1b",
+          "pdf_page": 223,
+          "evidence": "tmp/volume15/main-visual/detail-p-223.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p223-ocr-b02ae65717",
+          "pdf_page": 223,
+          "evidence": "tmp/volume15/main-visual/detail-p-223.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p223-ocr-95ad923965",
+          "pdf_page": 223,
+          "evidence": "tmp/volume15/main-visual/detail-p-223.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p223-ocr-6e4b15ed9f",
+          "pdf_page": 223,
+          "evidence": "tmp/volume15/main-visual/detail-p-223.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p223-ocr-b282f12501",
+          "pdf_page": 223,
+          "evidence": "tmp/volume15/main-visual/detail-p-223.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+        },
+        {
+          "id": "volume15-p219-ocr-6162704f73",
+          "pdf_page": 219,
+          "evidence": "第十五卷/assets/table-01-source-p219.png；本代理与技术复核子代理逐格核对。按已核JSON恢复行列及[a]等原表注标；空格格留空，保留原表疑误，不重算。"
+        },
+        {
+          "id": "volume15-p221-ocr-093ce95044",
+          "pdf_page": 221,
+          "evidence": "第十五卷/assets/table-02-source-p221.png；本代理与技术复核子代理逐格核对。按已核JSON恢复行列及[a]等原表注标；空格格留空，保留原表疑误，不重算。 分组横表头以明确标为Layout的说明保留，不把排版说明冒充作者正文。"
+        },
+        {
+          "id": "volume15-p222-ocr-d30589a3a8",
+          "pdf_page": 222,
+          "evidence": "第十五卷/assets/table-03-source-p222.png；本代理与技术复核子代理逐格核对。按已核JSON恢复行列及[a]等原表注标；空格格留空，保留原表疑误，不重算。"
         }
       ],
       "data_file": "data/volume15/volume15-extraction-corrections.json",
-      "data_sha256": "7269d4eb0a5acb538c0df252b50983e1ad2dff9c4cd29c6b559868e141650033",
+      "data_sha256": "9cbc2541d170d5f7b0145346b53223c92337c6e420102e2676168a418c3856d2",
       "applies_to_this_source": true,
       "cross_page_notes_preserved": [],
       "source_cautions_preserved": [

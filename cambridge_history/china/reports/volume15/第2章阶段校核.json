@@ -1,6 +1,6 @@
 {
   "date": "2026-11-08",
-  "status": "第2章可得内容已译齐并完成章节语言整理；当前合并阶段PDF核验待完成",
+  "status": "第2章可得全文及章节语言整理完成，173页两章阶段PDF自动与实际视觉检查通过",
   "markdown": "第十五卷/第02章 危机中的中国政权（中文）.md",
   "markdown_sha256": "f3a292f28bbbd4bef6e0cfc584ea885256600fded5a3c23f15c76682c0554267",
   "full_pdf_pages": [
@@ -408,5 +408,19 @@
     "map3_chinese_basis": "图2同位置清晰标签及图3图例互证；保留图3可见残字",
     "map1_scope": "地名或可辨主词；乌鲁木齐变音符、乌兰巴托下行、喀喇昆仑后缀、青海末尾缩写等未辨处明确保留"
   },
-  "language_review_record": "data/volume15/chapter2-language-edits.json"
+  "language_review_record": "data/volume15/chapter2-language-edits.json",
+  "stage_pdf": {
+    "pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
+    "sha256": "e40a9e949672c1517d7f83eb6500b8d162c3ae14920d9e2072ae599f9ff942c8",
+    "bytes": 2452378,
+    "pages": 173,
+    "scope": "收录第1章另版补译（补充源物理105—203页／书95—193页）及第2章同版全文（主源物理29—139页／原书107—217页），共434条原注。全卷其余内容仍在翻译。",
+    "path_from_progress": "../tmp/volume15/pdfs/15-阶段译稿.pdf",
+    "automatic_check": "通过：1757个独立Markdown文字探针、434条原注、210来源页锚及5图表锚、951内部/3外部链接，问题0",
+    "visual_check": "173页全部15张联系表已实际查看；技术排版代理另放大26页，根代理另放大1、89、160、173页。图1表末行已修，三幅原图像素一致；详见第1—2章阶段PDF校核。",
+    "formal_full_volume": false,
+    "translation_current": true,
+    "note": "覆盖第1章另版补译和第2章同版全文；在译第3章未收入。"
+  },
+  "stage_pdf_technical_report": "reports/volume15/第1—2章阶段PDF校核.json"
 }

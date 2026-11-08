@@ -350,10 +350,13 @@ class Renderer:
         if ncol == 3 and headers[-1] == "中文" and all("原文" in cell for cell in headers[:2]):
             widths = [BODY_WIDTH * ratio for ratio in [.37, .37, .26]]
         elif ncol == 4 and headers[1] == headers[3] == "中文":
-            widths = [BODY_WIDTH * ratio for ratio in [.27, .23, .27, .23]]
+            widths = [BODY_WIDTH * ratio for ratio in [.28, .22, .28, .22]]
         else:
             widths = [BODY_WIDTH / ncol] * ncol
-        result = Table(rows, colWidths=widths, repeatRows=1, hAlign="LEFT", rowSplitRange=(2, -2) if len(rows) > 4 else None)
+        # A repeated header is itself a row: leave at least two data rows in
+        # the final fragment, rather than counting a header plus one lone row.
+        result = Table(rows, colWidths=widths, repeatRows=1, hAlign="LEFT", rowSplitRange=(2, -3) if len(rows) > 5 else None)
+        vertical_padding = 3 if ncol == 4 and headers[1] == headers[3] == "中文" else 3.5
         result.setStyle(TableStyle([
             ("VALIGN", (0, 0), (-1, -1), "TOP"),
             ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#edf1f4")),
@@ -361,8 +364,8 @@ class Renderer:
             ("LINEBELOW", (0, 1), (-1, -1), .25, RULE),
             ("LEFTPADDING", (0, 0), (-1, -1), 4),
             ("RIGHTPADDING", (0, 0), (-1, -1), 4),
-            ("TOPPADDING", (0, 0), (-1, -1), 3.5),
-            ("BOTTOMPADDING", (0, 0), (-1, -1), 3.5),
+            ("TOPPADDING", (0, 0), (-1, -1), vertical_padding),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), vertical_padding),
         ]))
         return result
 

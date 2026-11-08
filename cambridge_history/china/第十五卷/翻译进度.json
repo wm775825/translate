@@ -27,27 +27,28 @@
   },
   "editing_source": "各章中文Markdown；英文提取底稿和PDF均非中文编辑源",
   "current_chapter": {
-    "number": 2,
-    "file": "第02章 危机中的中国政权（中文）.md",
-    "status": "第2章可得内容及章节语言整理完成；两章合并阶段PDF核验待完成",
+    "number": 3,
+    "file": "第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md",
+    "status": "翻译进行中",
     "translated_full_pdf_pages": [
-      29,
-      139
+      140,
+      165
     ],
-    "translated_partial_pdf_page": null,
-    "partial_page_end": null,
-    "last_source_sentence": "The issue is whether the post-Mao reforms will create sufficient political institutionalization, economic prosperity, social stability, and cultural modernization such that the Cultural Revolution will have little appeal even after the inoculatory effects have worn off.",
+    "translated_partial_pdf_page": 166,
+    "partial_page_end": "China and Burma withdrew their ambassadors in midsummer, and Sino-Burmese relations did not even begin to recover until a year later.",
     "notes_translated": [
       1,
-      170
+      76
     ],
-    "next_source": "第2章内容及章节语言整理完成，待两章合并阶段PDF核验；随后主卷PDF140／原书218，第3章。",
-    "review": "全章正文、170条原注及三图已译齐；逐块回看英文、通读中文后，对中文标点候选句作章节定向复核并记录122处整理。新增图1六项可辨名称，103项地名或主词的边界说明已同步。不是独立专业逐句精校；当前合并PDF仍待核验。",
-    "markdown_sha256": "f3a292f28bbbd4bef6e0cfc584ea885256600fded5a3c23f15c76682c0554267"
+    "last_source_sentence": "China and Burma withdrew their ambassadors in midsummer, and Sino-Burmese relations did not even begin to recover until a year later.",
+    "next_source": "主卷PDF166／原书244，Radicalization of the Foreign Ministry小节。",
+    "review": "163东南亚小节至166外交部激进化小节前，已逐段回看英文并通读中文。柬埔寨四项目标、友好协会与使馆控制问题、缅甸双重政策及三天升级和后果均译全；65—76原注齐。164页友好条约1961已实际看图，外交部数据库记1960-01-28签署，保留正文原年并单列说明。Phurissara汉字未核保留转写；外交break按决裂译，不将撤大使扩大写成正式断交。",
+    "markdown_sha256": "b802ff20bdaaeedc74854d5c67d964b03a091c8c162ddc42bd8afa951fa47e3c"
   },
-  "completed_chapters": [],
+  "completed_chapters": [
+    2
+  ],
   "pending_chapters": [
-    2,
     3,
     4,
     5,
@@ -72,19 +73,19 @@
   ],
   "stage_pdf": {
     "pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
-    "sha256": "25e24ef00cbcabfd4ade463ee3c1ccf9b3fe73562e6d0728aee331a8fd870f13",
-    "bytes": 1017309,
-    "pages": 87,
-    "scope": "第1章另版补译全文；补充源物理105—203页／书内95—193页；原注1—264。整卷其余内容尚未完成。",
+    "sha256": "e40a9e949672c1517d7f83eb6500b8d162c3ae14920d9e2072ae599f9ff942c8",
+    "bytes": 2452378,
+    "pages": 173,
+    "scope": "收录第1章另版补译（补充源物理105—203页／书95—193页）及第2章同版全文（主源物理29—139页／原书107—217页），共434条原注。全卷其余内容仍在翻译。",
     "path_from_progress": "../tmp/volume15/pdfs/15-阶段译稿.pdf",
-    "automatic_check": "通过：706个独立Markdown文字单元全部进入PDF，99个页锚、264条原注、561条内部链接，问题0",
-    "visual_check": "87页基线全部联系表及代表放大页已实际查看；修订仅影响目录第2页，已放大复查；其余86页文字及45dpi像素逐页相同。详见章节校核记录。",
+    "automatic_check": "通过：1757个独立Markdown文字探针、434条原注、210来源页锚及5图表锚、951内部/3外部链接，问题0",
+    "visual_check": "173页全部15张联系表已实际查看；技术排版代理另放大26页，根代理另放大1、89、160、173页。图1表末行已修，三幅原图像素一致；详见第1—2章阶段PDF校核。",
     "formal_full_volume": false,
     "translation_current": true,
-    "note": "此PDF覆盖完整的第1章另版补译；当前第2章正在另行翻译，不含于此文件。"
+    "note": "覆盖第1章另版补译和第2章同版全文；在译第3章未收入。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF为第1章另版补译全文，99来源页、264注；当前维护稿已另行推进至第2章主卷PDF139页。",
+  "stage_scope": "阶段PDF收录第1章另版补译99来源页/264注及第2章同版111来源页/170注；当前维护稿已另行推进至第3章主卷PDF166页部分。",
   "chapters": [
     {
       "number": 1,
@@ -108,7 +109,7 @@
         29,
         139
       ],
-      "translation_status": "主卷PDF29—139全文、原注1—170及三图已译齐；章节语言整理完成，合并阶段PDF核验待完成",
+      "translation_status": "主卷PDF29—139全文、170条原注与三图译齐；章节语言整理及合并阶段PDF自动、实际视觉检查完成；非独立专业精校",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -122,7 +123,7 @@
         140,
         224
       ],
-      "translation_status": "尚未翻译",
+      "translation_status": "已译主源140—165页及166页部分；原注1—76；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {

@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-08",
+  "status": "第3章阶段译稿，原章未完成",
+  "markdown": "第十五卷/第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md",
+  "markdown_sha256": "b802ff20bdaaeedc74854d5c67d964b03a091c8c162ddc42bd8afa951fa47e3c",
+  "full_pdf_pages": [
+    140,
+    165
+  ],
+  "partial_pdf_page": 166,
+  "partial_page_end": "China and Burma withdrew their ambassadors in midsummer, and Sino-Burmese relations did not even begin to recover until a year later.",
+  "notes": {
+    "references": 76,
+    "definitions": 76,
+    "display_range": [
+      1,
+      76
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 27,
+    "range": [
+      140,
+      166
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "163东南亚小节至166外交部激进化小节前，已逐段回看英文并通读中文。柬埔寨四项目标、友好协会与使馆控制问题、缅甸双重政策及三天升级和后果均译全；65—76原注齐。164页友好条约1961已实际看图，外交部数据库记1960-01-28签署，保留正文原年并单列说明。Phurissara汉字未核保留转写；外交break按决裂译，不将撤大使扩大写成正式断交。",
+  "next": "主卷PDF166／原书244，Radicalization of the Foreign Ministry小节。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T17:20:29.034094+08:00",
+    "local_images": [],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "76838f6fa27d713115bc497fbc26f184c3a0f5387a2848ff7f57127c1615441b",
+      "full_pdf_pages": [
+        140,
+        144
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "140—144页已逐段回看英文并通读中文，原注1—9齐。保留作者关于珍宝岛突袭及苏方反应的归属、revisionist研究路径与意识形态修正主义的不同含义，以及由苏联经验推及中国的整段逻辑。跨140—141、141—142、142—143、143—144接续连续。",
+      "next": "主卷PDF145／原书223，The international atmosphere, however…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "0f637374dfacbf4cc529c84c24001fe43f06b218259a87e858b75d996d5c5a10",
+      "full_pdf_pages": [
+        140,
+        148
+      ],
+      "partial_pdf_page": 149,
+      "partial_page_end": "The Lin Piao article on people's war, issued in early September, was therefore the signal that the issue had been resolved - that there would be no direct Chinese intervention in Vietnam, that there would be no compromise with the Soviet Union, and that foreign policy henceforth would be a secondary concern.",
+      "content_review": "145—148及149首句已逐段回看英文、通读中文。保留两国内/两国外过程、反修/越战/军事与民用资源的不同立场，以及作者明言改革实际也是修正主义的归属，未软化原判断。原注10—24完整；12、16的版本定位和交叉指引保留。",
+      "next": "主卷PDF149／原书227，The Lin Piao article (which even Lin himself admitted…起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "61bcd28753782a22c07f8e37e287ad8f7a62876f3b829ad460df5e176ee4174f",
+      "full_pdf_pages": [
+        140,
+        152
+      ],
+      "partial_pdf_page": 153,
+      "partial_page_end": "For the most part, revolutionary activity was mothballed along with most of the other components of Peking's foreign policy.",
+      "content_review": "149余段—152及153外交政策小节前已逐段回看英文并通读中文。保留非洲/南亚/印尼/古巴/加纳各事例、作者论断和限定，包括印尼物质援助some say与原文within days，不补充成今天的结论。原注25—40已齐，36跨151—152合并；根代理实际看152注图确认原定位674，已标明按原书保留。",
+      "next": "主卷PDF153／原书231，Foreign policy at the start of the Cultural Revolution, 1965—1967小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "588096fc9e9e707e9548db859d1df5484b6ee4b31b04d1ff8407de5550e081dd",
+      "full_pdf_pages": [
+        140,
+        157
+      ],
+      "partial_pdf_page": 158,
+      "partial_page_end": "As in China's relations with the Soviet Union, the United States, and Vietnam, the only option available was to react verbally to initiatives taken by others and to international events and decisions over which Peking had no say.",
+      "content_review": "153外交小节至158第一阶段末已逐段回看英文并通读中文；保留三阶段及内外联系重建的完整论证，越南/苏联/印尼三线及原注41—51齐。原书155页October 1969已实际看图确认；外交部官方史料记9月11日，正文保留原月份、单列出处和差异。原注50卷年页异常按原图未改。",
+      "next": "主卷PDF158／原书236，Phase two, 1966—1967小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "54538ebdef7bbd22a92d269704ebf8a5dad8512eac5c8af3ce10e7f342484418",
+      "full_pdf_pages": [
+        140,
+        159
+      ],
+      "partial_pdf_page": 160,
+      "partial_page_end": "The most important was in Hong Kong.",
+      "content_review": "158第二阶段至160香港小节前已逐段回看英文、通读中文。原注52—58齐，保留作者对红场事件、苏方家属受袭与1969延迟报复的归属和措辞；外交部陷落原月份June照原文，不与其他阶段时间线强行统一。",
+      "next": "主卷PDF160／原书238，Riots in Hong Kong小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "f5f31cc4452cf1ab896a0f1cb7ad347a4c62b6044a055f5469167587aeb3bc4d",
+      "full_pdf_pages": [
+        140,
+        162
+      ],
+      "partial_pdf_page": 163,
+      "partial_page_end": "Cambodia and Burma met crises, while India, Nepal, Ceylon, Kenya, and Algeria also felt leftist-induced pressures.",
+      "content_review": "160香港小节至163东南亚外溢小节前已逐段回看英文、通读中文。99%警员、约160起爆炸、三组升级手段、英国不断交的各层理由与1967/1968分期保留。原注59—64完整，作者关于北京介入、恐怖分子、外交部瓦解的判断均按原文归属，未用今天的观点替换。",
+      "next": "主卷PDF163／原书241，Spillover in Southeast Asia小节。"
+    }
+  ],
+  "unresolved": [
+    "原注36 Simon定位674按原图保留，疑误未擅改",
+    "原注50 JAS年份卷页组合按原图保留",
+    "原书155页October 1969与外交部所记9月11日有别，已保留原文并附核查链接",
+    "中文史料引文依英文回译，未核中文原典"
+  ],
+  "specific_source_visual_checks_by_root": [
+    "tmp/volume15/main-visual/detail-notes-p-152.png",
+    "tmp/volume15/main-visual/p-155.png"
+  ]
+}

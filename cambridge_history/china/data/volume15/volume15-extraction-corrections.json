@@ -2,7 +2,7 @@
   "source_key": "volume15",
   "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
   "date": "2026-11-08",
-  "scope": "只修已看图的35—185页所列OCR；含原注/标题的技术核对，raw_layout_text保持不变，不表示正文已逐字或语义校净。",
+  "scope": "只修已看图的35—224页所列OCR及三张已逐格核对的表格提取。raw_layout_text保持不变；未宣称正文逐字或语义校净，原书可见疑误保留。",
   "corrections": [
     {
       "pdf_page": 35,
@@ -1557,6 +1557,888 @@
       "find": "ch. n ,",
       "replace": "ch. 11,",
       "evidence": "tmp/volume15/main-visual/detail-notes-p-185.png，原注120；本代理实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 188,
+      "find": "doaens",
+      "replace": "dozens",
+      "evidence": "tmp/volume15/main-visual/p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 188,
+      "find": "before n September 1969",
+      "replace": "before 11 September 1969",
+      "evidence": "tmp/volume15/main-visual/p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 188,
+      "find": "S July:",
+      "replace": "8 July:",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 188,
+      "find": "Ajo—A32",
+      "replace": "A30-A32",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 188,
+      "find": "ij August:",
+      "replace": "13 August:",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 188,
+      "find": "14, I J , 16",
+      "replace": "14, 15, 16",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 188,
+      "find": "USSR, 1 j\n    August",
+      "replace": "USSR, 15\n    August",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 188,
+      "find": "I^yestia",
+      "replace": "Izvestia",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 188,
+      "find": "Tie Chinese high command",
+      "replace": "The Chinese high command",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-188.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 189,
+      "find": "lyyestia",
+      "replace": "Izvestia",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-189.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 189,
+      "find": "1969,3-j",
+      "replace": "1969,3-5",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-189.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 189,
+      "find": "1969, Al.",
+      "replace": "1969, A1.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-189.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 189,
+      "find": "l^yestia",
+      "replace": "Izvestia",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-189.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 189,
+      "find": "Daily Report. USSR",
+      "replace": "Daily Report: USSR",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-189.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 190,
+      "find": "1 j 3 NYT",
+      "replace": "133 NYT",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-190.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 190,
+      "find": "'969, 3-\"'7. and",
+      "replace": "1969, 3-17, and",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-190.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 191,
+      "find": "13 j CDSP",
+      "replace": "135 CDSP",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-191.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 191,
+      "find": "l^yestia",
+      "replace": "Izvestia",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-191.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 191,
+      "find": "DailyReport: USSR",
+      "replace": "Daily Report: USSR",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-191.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 191,
+      "find": "Kommunist, n (July",
+      "replace": "Kommunist, 11 (July",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-191.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 191,
+      "find": "26 May 1 9 6 9 ^ 1 - 1 0",
+      "replace": "26 May 1969, A1-10",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-191.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 193,
+      "find": "{rebus sic standibus)",
+      "replace": "(rebus sic standibus)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-193.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 193,
+      "find": "NYT, 11 and ij September",
+      "replace": "NYT, 12 and 13 September",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-193.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 194,
+      "find": "I O - I i November",
+      "replace": "10-11 November",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-194.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 194,
+      "find": "status q u o",
+      "replace": "status quo",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-194.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 195,
+      "find": "Reuters, 50 September",
+      "replace": "Reuters, 30 September",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-195.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 196,
+      "find": "1969), 8-1 j",
+      "replace": "1969), 8-15",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-196.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "l^ycstia",
+      "replace": "Izvestia",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "50 and 27",
+      "replace": "30 and 27",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "43 (2; October 1969), 4-).",
+      "replace": "43 (25 October 1969), 4-5.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "IJ3 See NYT",
+      "replace": "153 See NYT",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "Mingpao",
+      "replace": "Ming pao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "of 1; 1 \"military exercises\"",
+      "replace": "of 151 \"military exercises\"",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "FB1S",
+      "replace": "FBIS",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "USSR, Dy)",
+      "replace": "USSR, D7)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "Turkmenskaya lskra, ;\n    February",
+      "replace": "Turkmenskaya Iskra, 5\n    February",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "ij February 1974",
+      "replace": "15 February 1974",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "achnowledged",
+      "replace": "acknowledged",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "1974, Ci; and Yumjagin",
+      "replace": "1974, C1; and Yumjagin",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 197,
+      "find": "1J4 After",
+      "replace": "154 After",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-197.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 198,
+      "find": "15 5 This",
+      "replace": "155 This",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 198,
+      "find": "1974, Ci).",
+      "replace": "1974, C1).",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 198,
+      "find": "1J7 NCNA",
+      "replace": "157 NCNA",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 198,
+      "find": "February 1975, 1 j -",
+      "replace": "February 1975, 15-",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 198,
+      "find": "IJ8 The helicopter",
+      "replace": "158 The helicopter",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 198,
+      "find": "29 March 1974, j)",
+      "replace": "29 March 1974, 5)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-198.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "Ci; ) April, C1-2;",
+      "replace": "C1; 5 April, C1-2;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "; 6 May, Ci;",
+      "replace": "; 6 May, C1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "May, Ci-10; 16 May, C j - 6 ;",
+      "replace": "May, C1-10; 16 May, C5-6;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "24 June, Ci; 28 June, Ci and C2;",
+      "replace": "24 June, C1; 28 June, C1 and C2;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "April 1974, 6; -66;",
+      "replace": "April 1974, 65-66;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "IJ9 CDSP",
+      "replace": "159 CDSP",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "Pravdaof 14 May",
+      "replace": "Pravda of 24 May",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "China, 19 April, Ai)",
+      "replace": "China, 19 April, A1)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "fTASS. \\ 1 March)",
+      "replace": "(TASS, 31 March)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "197314 April\n    '975, NCNA",
+      "replace": "1973; 4 April\n    1975, NCNA",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "NYT, s August",
+      "replace": "NYT, 5 August",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 199,
+      "find": "Sharqiy Turkstan",
+      "replace": "Sharqiy Türkstan",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-199.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 200,
+      "find": "E j - 6 .",
+      "replace": "E5-6.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-200.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 200,
+      "find": "1969, A l .",
+      "replace": "1969, A1.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-200.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 201,
+      "find": "PEER, 4 December",
+      "replace": "FEER, 4 December",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-201.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 202,
+      "find": "1970, A l )",
+      "replace": "1970, A1)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-202.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 202,
+      "find": "1970, A i ;",
+      "replace": "1970, A1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-202.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 202,
+      "find": "N I T , 8 March",
+      "replace": "NYT, 8 March",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-202.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 202,
+      "find": "17; Ibid.",
+      "replace": "175 Ibid.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-202.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 203,
+      "find": "1 and 1 j April",
+      "replace": "1 and 15 April",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-203.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 203,
+      "find": "JMJP, 2j April",
+      "replace": "JMJP, 25 April",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-203.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 203,
+      "find": "Los Angtles Times",
+      "replace": "Los Angeles Times",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-203.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 204,
+      "find": "Phase two, 1970-197}",
+      "replace": "Phase two, 1970-1973",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-204.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 204,
+      "find": "1970, A i ; F E E R",
+      "replace": "1970, A1; F E E R",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-204.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 204,
+      "find": "Daily Report-. China",
+      "replace": "Daily Report: China",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-204.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 204,
+      "find": "December 1970, A i ;",
+      "replace": "December 1970, A1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-204.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 205,
+      "find": "1970, A i ; PR",
+      "replace": "1970, A1; PR",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-205.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 205,
+      "find": "IJ January 1971",
+      "replace": "15 January 1971",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-205.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 205,
+      "find": "1971, A i .",
+      "replace": "1971, A1.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-205.png；技术复核子代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 206,
+      "find": "Pravda, i July",
+      "replace": "Pravda, 1 July",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-206.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 206,
+      "find": "CSM, jo September",
+      "replace": "CSM, 30 September",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-206.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 206,
+      "find": "1972, A i ;",
+      "replace": "1972, A1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-206.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 206,
+      "find": "1972, D i ;",
+      "replace": "1972, D1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-206.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 206,
+      "find": "1972, Aj.",
+      "replace": "1972, A5.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-206.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 207,
+      "find": "20J PR",
+      "replace": "205 PR",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-207.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 207,
+      "find": "1972, Di;",
+      "replace": "1972, D1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-207.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 207,
+      "find": "1972, Ai.",
+      "replace": "1972, A1.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-207.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 208,
+      "find": "1973, D i .",
+      "replace": "1973, D1.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-208.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 208,
+      "find": "2; September",
+      "replace": "25 September",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-208.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 208,
+      "find": "5 (May 197J)",
+      "replace": "5 (May 1973)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-208.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 208,
+      "find": "CDSP, j December",
+      "replace": "CDSP, 5 December",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-208.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 209,
+      "find": "has Angtlis Times",
+      "replace": "Los Angeles Times",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 209,
+      "find": "USSR, 2; June",
+      "replace": "USSR, 25 June",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 209,
+      "find": "1974, Ci;",
+      "replace": "1974, C1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 209,
+      "find": "1974, Ai;",
+      "replace": "1974, A1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 209,
+      "find": "CSM, 1; February",
+      "replace": "CSM, 15 February",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 209,
+      "find": "1972, Ci.",
+      "replace": "1972, C1.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 209,
+      "find": "1974, A i ;",
+      "replace": "1974, A1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 209,
+      "find": "•974). 7-",
+      "replace": "1974), 7.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-209.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 210,
+      "find": "good faith [I]t",
+      "replace": "good faith.... [I]t",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-210.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 210,
+      "find": "1974, Ci;",
+      "replace": "1974, C1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-210.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 211,
+      "find": "satisfied   Such a position",
+      "replace": "satisfied.... Such a position",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-211.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 211,
+      "find": "CDSP, 2j December",
+      "replace": "CDSP, 25 December",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-211.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 211,
+      "find": "ATVTand CSM",
+      "replace": "NYT and CSM",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-211.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 211,
+      "find": "USSR, 1 j November",
+      "replace": "USSR, 15 November",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-211.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 212,
+      "find": "Li-shihyen-cbiu",
+      "replace": "Li-shih yen-chiu",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-212.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 212,
+      "find": "1974, Ci;",
+      "replace": "1974, C1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-212.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 212,
+      "find": "PR, 4 (24 January 1975). *5;",
+      "replace": "PR, 4 (24 January 1975), 25;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-212.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 212,
+      "find": "LSYC, 197J 1.",
+      "replace": "LSYC, 1975 1.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-212.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 212,
+      "find": "\"TheConstitutionofthePeople'sRepublicofChina,\"\"Preamble,\"inPR,4(24january 1975), 12.",
+      "replace": "\"The Constitution of the People's Republic of China,\" \"Preamble,\" in PR, 4 (24 January 1975), 12.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-212.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 213,
+      "find": "1975, I - J .",
+      "replace": "1975, 1-5.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-213.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 213,
+      "find": "1975, j ;",
+      "replace": "1975, 5;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-213.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 213,
+      "find": "February J974",
+      "replace": "February 1974",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-213.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 213,
+      "find": "1975, Al.",
+      "replace": "1975, A1.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-213.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 213,
+      "find": "197$, Ci.",
+      "replace": "1975, C1.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-213.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 214,
+      "find": "54} —5 j",
+      "replace": "545-55",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 214,
+      "find": "Webr und Wirtscbajt",
+      "replace": "Wehr und Wirtschaft",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 214,
+      "find": "Le Monde, j September",
+      "replace": "Le Monde, 5 September",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 214,
+      "find": "Aviation Weekend",
+      "replace": "Aviation Week and",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 214,
+      "find": "Krasnaya Zve^da",
+      "replace": "Krasnaya Zvezda",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 214,
+      "find": "j March 1970",
+      "replace": "5 March 1970",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-214.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 215,
+      "find": "NYT, 2 j July",
+      "replace": "NYT, 25 July",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 215,
+      "find": "24J Krasnaya",
+      "replace": "245 Krasnaya",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 215,
+      "find": "Krasnaya Zve^da",
+      "replace": "Krasnaya Zvezda",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 215,
+      "find": "2; February",
+      "replace": "25 February",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 215,
+      "find": "1974, Ci.",
+      "replace": "1974, C1.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 215,
+      "find": "1969,Gt;",
+      "replace": "1969,G1;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 215,
+      "find": "2 June \"973. > 4 - i j",
+      "replace": "2 June 1973, 14-15",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 215,
+      "find": "1974, Ki,",
+      "replace": "1974, K1,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 215,
+      "find": "LijFEER",
+      "replace": "L1; FEER",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 215,
+      "find": "N y T",
+      "replace": "NYT",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 215,
+      "find": "21 June, j and 20 July",
+      "replace": "21 June, 5 and 20 July",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-215.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 216,
+      "find": "JJO NYT",
+      "replace": "250 NYT",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 216,
+      "find": "Krasnaya Zve^da",
+      "replace": "Krasnaya Zvezda",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 216,
+      "find": "Le Monde, j September",
+      "replace": "Le Monde, 5 September",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 216,
+      "find": "Litcraturnaya Ga^eta",
+      "replace": "Literaturnaya Gazeta",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 216,
+      "find": "1 j May 1974",
+      "replace": "15 May 1974",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 216,
+      "find": "1974, Ci)",
+      "replace": "1974, C1)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-216.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 217,
+      "find": "White Houseyears",
+      "replace": "White House years",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-217.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 219,
+      "find": "Tables i and 2.252",
+      "replace": "Tables 1 and 2.252",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-219.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 219,
+      "find": "In Table i,",
+      "replace": "In Table 1,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-219.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 220,
+      "find": "90 to n o .",
+      "replace": "90 to 110.",
+      "evidence": "tmp/volume15/main-visual/detail-p-220.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 222,
+      "find": "25 3 For details",
+      "replace": "253 For details",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-222.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 223,
+      "find": "MiG-i9s",
+      "replace": "MiG-19s",
+      "evidence": "tmp/volume15/main-visual/detail-p-223.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 223,
+      "find": "MiG-2is",
+      "replace": "MiG-21s",
+      "evidence": "tmp/volume15/main-visual/detail-p-223.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 223,
+      "find": "F-9S",
+      "replace": "F-9s",
+      "evidence": "tmp/volume15/main-visual/detail-p-223.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 223,
+      "find": "II-28S",
+      "replace": "Il-28s",
+      "evidence": "tmp/volume15/main-visual/detail-p-223.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 223,
+      "find": "Tu-i6s",
+      "replace": "Tu-16s",
+      "evidence": "tmp/volume15/main-visual/detail-p-223.png；本代理实际查看原图，只修明确OCR，不按外部文献推算。"
+    },
+    {
+      "pdf_page": 219,
+      "find": "                                              TABLE I\n                       Soviet and Chinese force levels, 1969-1976\"\n\n             Total      Total        Total                                         Air-     Border\nYear         Force      Army^      Divisions         Infantry    Mechanized       borne    Troops\n\n                                               Soviet Union\nI969—70        3.30        2.00        •47                 90                        1       25°\n                                                                      5°\n1970-71        3-3°        2.00        •57                100         5°             7       230\n1971-72        3.38        2.00        160                 102        !•                     300\n•972-73        3.38        2.00        164                106         51                     300\n•973-74        3.42        2.05        164                107         5°                     300\n•974-75        3-52        2.30        167                no          5°             7       300\n1975-76        3.58        2.32        166                 no        49                      300\nChange       + 0.28     + 0.32        + .9                + 20       — 1           +c         +0\n                                                  China\n1969-70        2.82        2.50         118'               108         8                      300\n1970-71        2.78        2-45         118                108         8                      300\n1971-72        2.88        2-55         120                110         8                      300\n1972-73        2.88        2.50         130                120         8                      300\n•973-74        2.90        2.50         130                120         8                      300\n•974-75        3.00        2-5°         136                119        11             (>      300\n1975-76        3-25        2.80         142                •25        11             (>      300\nChange       + 0.43      + 0.30       + 24                + •7       +3            + t,       +0\n\n\" Total forces and total army in millions. Border troops in thousands.\n* Includes air defense forces.\n' Includes main forces divisions only, not local forces divisions.\nSource: The Military Balance (London: International Institute for Strategic Studies [IISS], yearly), and\nauthor's conversations with American, Chinese, and Soviet officials, 1974-84.",
+      "replace": "TABLE 1\nSoviet and Chinese force levels,1969-1976[a]\n\nSoviet Union\nYear | Total Force | Total Army[b] | Total Divisions | Infantry | Mechanized | Airborne | Border Troops\n1969-70 | 3.30 | 2.00 | 147 | 90 | 50 | 7 | 250\n1970-71 | 3.30 | 2.00 | 157 | 100 | 50 | 7 | 230\n1971-72 | 3.38 | 2.00 | 160 | 102 | 51 | 7 | 300\n1972-73 | 3.38 | 2.00 | 164 | 106 | 51 | 7 | 300\n1973-74 | 3.42 | 2.05 | 164 | 107 | 50 | 7 | 300\n1974-75 | 3.52 | 2.30 | 167 | 110 | 50 | 7 | 300\n1975-76 | 3.58 | 2.32 | 166 | 110 | 49 | 7 | 300\nChange | +0.28 | +0.32 | +19 | +20 | -1 | +0 | +0\n\nChina\nYear | Total Force | Total Army[b] | Total Divisions | Infantry | Mechanized | Airborne | Border Troops\n1969-70 | 2.82 | 2.50 | 118[c] | 108 | 8 | 2 | 300\n1970-71 | 2.78 | 2.45 | 118 | 108 | 8 | 2 | 300\n1971-72 | 2.88 | 2.55 | 120 | 110 | 8 | 2 | 300\n1972-73 | 2.88 | 2.50 | 130 | 120 | 8 | 2 | 300\n1973-74 | 2.90 | 2.50 | 130 | 120 | 8 | 2 | 300\n1974-75 | 3.00 | 2.50 | 136 | 119 | 11 | 6 | 300\n1975-76 | 3.25 | 2.80 | 142 | 125 | 11 | 6 | 300\nChange | +0.43 | +0.30 | +24 | +17 | +3 | +4 | +0\n\n[a] Total forces and total army in millions.Border troops in thousands.\n[b] Includes air defense forces.\n[c] Includes main forces divisions only,not local forces divisions.\nSource: The Military Balance(London:International Institute for Strategic Studies[IISS],yearly),and author’s conversations with American,Chinese,and Soviet officials,1974-84.",
+      "evidence": "第十五卷/assets/table-01-source-p219.png；本代理与技术复核子代理逐格核对。按已核JSON恢复行列及[a]等原表注标；空格格留空，保留原表疑误，不重算。"
+    },
+    {
+      "pdf_page": 221,
+      "find": "                                                                               TABLE 2\n                                                   Soviet and Chinese force dispositions, 1969—1976 (divisions)\n\n                                                                                Soviet Union\n                                                                                                                                                      Soviet Far East\nYear              Eastern Eu rope                   European USSR                    Centra]1USSR                     South USSR                 (including Trans-Baikal)\n\n1968—69                                                                                                                                            22\n1969-70                  32                               60                                  8                             '9                     28   (2 in Mongolia)\n1970-71                  31                               60                                  8                             21                     37   (3 in Mongolia)\n1971-72                  3'                               60                                  8                             21                     40   (2 in Mongolia)\n1972-73                  3'                               60                                  8                             21                     44   (2 in Mongolia)\n1973-74                  31                               60                                  5                             23                     45   (2 in Mongolia)\n'974-75                  3'                              63                                   5                             23                     45   (2 in Mongolia)\n1975-76                  3'                              63                                   6                             23                     43   (2 in Mongolia)\nChange                   - 1                             +3                                  • 2                           +4                      21\n\n                                                                                     China\n\n                                                                                                                 Sino-Soviet border\n\n                                                                                                    Peking,                                            Total\n                               Canton/                                                             ]Mortheast,                                     Si no-Soviet\nYear           Fukien          Wuhan        Hainan         Southwest         Tibet           Inner Mongolia            Lanchow        Sinkiang        border\n\n1969-70           28                25          3               12              3                       32                 11             4              47\n1970-71           28                25          3               12              3                       32                 11             4              47\n1971-72           28                25          3               12              3                       33                 11             5\"             49\n1972-73           25                '7          3               12              8\"                      40                 15            10\"             65\n1973-74           20                '7          3               12              8°                      45                 15            10\"             7°\n1974-75           25                '7          3               12              6°                      5°                 15             8\"             73\n1975-76           25                18          3               12              6                       55                 M              8              78\nChange           -3              -7            0                 0            +5                      + 23                +4           +4               + 31\n\n\" The IISS Military Balance for these years combines the divisional location listings for the Tibet and Sinkiang Military Regions. We assume the ratio is the same during pre-\nvious years, i.e., 3 Tibet and 4 Sinkiang.",
+      "replace": "TABLE 2\nSoviet and Chinese force dispositions,1969-1976(divisions)\n\nSoviet Union\nYear | Eastern Europe | European USSR | Central USSR | South USSR | Soviet Far East(including Trans-Baikal)\n1968-69 |  |  |  |  | 22\n1969-70 | 32 | 60 | 8 | 19 | 28(2 in Mongolia)\n1970-71 | 31 | 60 | 8 | 21 | 37(3 in Mongolia)\n1971-72 | 31 | 60 | 8 | 21 | 40(2 in Mongolia)\n1972-73 | 31 | 60 | 8 | 21 | 44(2 in Mongolia)\n1973-74 | 31 | 60 | 5 | 23 | 45(2 in Mongolia)\n1974-75 | 31 | 63 | 5 | 23 | 45(2 in Mongolia)\n1975-76 | 31 | 63 | 6 | 23 | 43(2 in Mongolia)\nChange | -1 | +3 | -2 | +4 | 21\n\nChina\n[Layout: the grouped heading \"Sino-Soviet border\" spans the Peking,Northeast,Inner Mongolia; Lanchow; and Sinkiang columns.]\nYear | Fukien | Canton/Wuhan | Hainan | Southwest | Tibet | Peking,Northeast,Inner Mongolia | Lanchow | Sinkiang | Total Sino-Soviet border\n1969-70 | 28 | 25 | 3 | 12 | 3 | 32 | 11 | 4 | 47\n1970-71 | 28 | 25 | 3 | 12 | 3 | 32 | 11 | 4 | 47\n1971-72 | 28 | 25 | 3 | 12 | 3 | 33 | 11 | 5[a] | 49\n1972-73 | 25 | 17 | 3 | 12 | 8[a] | 40 | 15 | 10[a] | 65\n1973-74 | 20 | 17 | 3 | 12 | 8[a] | 45 | 15 | 10[a] | 70\n1974-75 | 25 | 17 | 3 | 12 | 6[a] | 50 | 15 | 8[a] | 73\n1975-76 | 25 | 18 | 3 | 12 | 6 | 55 | 15 | 8 | 78\nChange | -3 | -7 | 0 | 0 | +5 | +23 | +4 | +4 | +31\n\n[a] The IISS Military Balance for these years combines the divisional location listings for the Tibet and Sinkiang Military Regions.We assume the ratio is the same during previous years,i.e.,3 Tibet and4 Sinkiang.",
+      "evidence": "第十五卷/assets/table-02-source-p221.png；本代理与技术复核子代理逐格核对。按已核JSON恢复行列及[a]等原表注标；空格格留空，保留原表疑误，不重算。 分组横表头以明确标为Layout的说明保留，不把排版说明冒充作者正文。"
+    },
+    {
+      "pdf_page": 222,
+      "find": "                                               TABLE 3\n                   Soviet and Chinese nuclear delivery vehicles, 1969—1976\n\n                                                Soviet Union\n                                               TU-2O,\n                         MRBM/                 Tu-95,\nYear        ICBM          IRBM      SLBM       Mya-4       Tu-16       Tu-22      SSM\"        Total*\n\n1969—70      1050            700       '59        150          600       150           900     3709\n1970-71      1300            700       280        140          5 5O      150           900     4020\n1971-72      1510            700       44°        140          500       200           900     4390\n'972-73      1530            600       ; 60       140          JOO       200           900     443°\n'973-74      1527            600       628        140          ; 00      200           900     4495\n1974-7!       '575           600       720        140          JOO       200           900     4635\n1975-76       1618          600        784        '35          475       170       1000         4782\nChange      + 568          — 100     + 625       -'!        -125        + 20      + IOO       + 1073\n                                                   China\nYear        ICBM         MRBM       IRBM       SLBM         II-28      Tu-16       SSM        Total\n\n1969—70        -             _         -          _            15°        -            -          150\n1970-71        -             -         -          -            150      10—20          -       120-60\n1971-72        -             c.20      -          -            150       c.30          -          200\n\n1972-73        -           20—30     1 j—20       -            200      c. 100         -       335-5O\n'973-74        -             c.50    IS-20        -            200      C. IOO         -       365-70\n'974-75        -             c.50    20-30        -            200      C. IOO         -       370-80\n1975-76            2         c.50    20-30        -            300        C.60         -       432-42\nChange        +2            + 50      + 30                  + 150        + 60          —     + 282-92\n\n\nNote: Calculating China's totals at 20% of Soviet totals for 1975 would give the following figures:\nICBM, 329; MRBM/IRBM, 125; SLBM, 175; Mya-4, 27; Tu-16, 95; Tu-22, 34; SSM, 200; total, 985.\n\" SSM = surface-to-surface missiles: the IISS figure. These are integral to ground units. Tactical\nnuclear warheads, other than SSMs, are not listed as there is no accurate estimate, aside from the\nIISS figure of 3,500 for 1970-71, which would include the 900 SSMs.\n'Totals do not include any Soviet fighter-bomber aircraft, such as MiG-i7s, -19s, -21s, -23s, etc.,\nmost of which are nuclear-capable. It is assumed that all these aircraft, like comparable Chinese\nplanes, are devoted to interceptor duty or non-nuclear tactical air support.",
+      "replace": "TABLE 3\nSoviet and Chinese nuclear delivery vehicles,1969-1976\n\nSoviet Union\nYear | ICBM | MRBM/IRBM | SLBM | Tu-20,Tu-95,Mya-4 | Tu-16 | Tu-22 | SSM[a] | Total[b]\n1969-70 | 1050 | 700 | 159 | 150 | 600 | 150 | 900 | 3709\n1970-71 | 1300 | 700 | 280 | 140 | 550 | 150 | 900 | 4020\n1971-72 | 1510 | 700 | 440 | 140 | 500 | 200 | 900 | 4390\n1972-73 | 1530 | 600 | 560 | 140 | 500 | 200 | 900 | 4430\n1973-74 | 1527 | 600 | 628 | 140 | 500 | 200 | 900 | 4495\n1974-75 | 1575 | 600 | 720 | 140 | 500 | 200 | 900 | 4635\n1975-76 | 1618 | 600 | 784 | 135 | 475 | 170 | 1000 | 4782\nChange | +568 | -100 | +625 | -15 | -125 | +20 | +100 | +1073\n\nChina\nYear | ICBM | MRBM | IRBM | SLBM | Il-28 | Tu-16 | SSM | Total\n1969-70 | - | - | - | - | 150 | - | - | 150\n1970-71 | - | - | - | - | 150 | 10-20 | - | 120-60\n1971-72 | - | c.20 | - | - | 150 | c.30 | - | 200\n1972-73 | - | 20-30 | 15-20 | - | 200 | c.100 | - | 335-50\n1973-74 | - | c.50 | 15-20 | - | 200 | c.100 | - | 365-70\n1974-75 | - | c.50 | 20-30 | - | 200 | c.100 | - | 370-80\n1975-76 | 2 | c.50 | 20-30 | - | 300 | c.60 | - | 432-42\nChange | +2 | +50 | +30 | - | +150 | +60 | - | +282-92\n\nNote: Calculating China’s totals at20% of Soviet totals for1975 would give the following figures:ICBM,329;MRBM/IRBM,125;SLBM,175;Mya-4,27;Tu-16,95;Tu-22,34;SSM,200;total,985.\n[a] SSM=surface-to-surface missiles:the IISS figure.These are integral to ground units.Tactical nuclear warheads,other than SSMs,are not listed as there is no accurate estimate,aside from the IISS figure of3,500 for1970-71,which would include the900 SSMs.\n[b] Totals do not include any Soviet fighter-bomber aircraft,such as MiG-17s,-19s,-21s,-23s,etc.,most of which are nuclear-capable.It is assumed that all these aircraft,like comparable Chinese planes,are devoted to interceptor duty or non-nuclear tactical air support.",
+      "evidence": "第十五卷/assets/table-03-source-p222.png；本代理与技术复核子代理逐格核对。按已核JSON恢复行列及[a]等原表注标；空格格留空，保留原表疑误，不重算。"
     }
   ],
   "source_cautions_preserved": [

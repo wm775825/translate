@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-08",
+  "scope": "对186—224报告所留214页原注243末定位VI/V1字形疑点作追加复核，不改上一轮历史报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page": 214,
+  "original_page": 292,
+  "original_note": 243,
+  "confirmed_reading": "1974. VI.",
+  "finding": "末码第二个字形是大写字母I，原始提取VI正确，不是数字1。",
+  "evidence": {
+    "technical_helper": "verify_chapter3_early_notes",
+    "helper_actual_viewed": [
+      "tmp/volume15/main-visual/detail-notes-p-214.png",
+      "tmp/volume15/main-visual/detail-note243-p214-520.png"
+    ],
+    "helper_comparison": "末I与同注FBIS中的I均为大写高度，上下横衬线对称；同注1 November、1971及1974的数字1较矮，顶端衬线不对称。",
+    "principal_actual_viewed": [
+      "tmp/volume15/main-visual/detail-note243-p214-520.png"
+    ],
+    "new_crop_resolution_dpi": 520
+  },
+  "resolves": "reports/volume15/2026-11-08_主卷原书审计_186-224.json#remaining_technical_uncertainties",
+  "handling": "保留VI；没有据FBIS惯用定位格式猜作V1，也没有新增源修复或重建数据。",
+  "changes": "仅新增本追加复核报告及tmp细图；原PDF、源raw、修复清单、中文、进度、README和历史报告均未改。",
+  "limits": "仅就所问字形作技术结论，不表示该原注引用内容或外部文献定位已核真。"
+}
