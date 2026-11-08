@@ -11,42 +11,74 @@
   ],
   "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
   "markdown": "第十五卷/参考书目（中文）.md",
-  "markdown_sha256": "093811afd0a11953b37d2587557fb5f2fe61708cb756744ae39336ae7b207cf5",
+  "markdown_sha256": "c256c2c04c874a168ca13d13c0ee2179df8072b32e462a054ccb957fb5a60135",
   "translated_full_pdf_pages": [
     861,
-    864
+    869
   ],
   "entry_counts_by_source_page": {
     "861": 3,
     "862": 24,
     "863": 21,
-    "864": 19
+    "864": 19,
+    "865": 20,
+    "866": 16,
+    "867": 23,
+    "868": 18,
+    "869": 20,
+    "870": 20
   },
-  "completed_entries": 67,
+  "completed_entries": 184,
   "original_intro_paragraphs_translated": 5,
   "original_notes": 0,
   "source_pages_actually_read_and_viewed_for_translation": [
     861,
     862,
     863,
-    864
+    864,
+    865,
+    866,
+    867,
+    868,
+    869,
+    870
   ],
   "layout_only_extra_pages_actually_viewed": [
     904,
     945,
     946
   ],
-  "layout_finding": "所看首段、中部、尾部均为单栏悬挂缩进书目；首四页67条已逐项对应，按原字母及原页顺序，不能据此断言其余页已通过阅读或文字校核。946原印末页1024，词汇索引仍缺。",
+  "layout_finding": "已处理页为单栏悬挂缩进书目。末页946原印1024；主源索引仍缺。",
   "source_ocr_corrections_in_first_four_pages": 21,
-  "chinese_review": "五段编者说明及条目译注已通读，说明作8项标点整理；作者、题名、书刊和定位保留原文。原印汉字据图回填，不从错误OCR猜字。",
+  "chinese_review": "编者说明五段、861—870现有各条原文和译注已对读；原印汉字、定位、版本和语义性说明逐项核对，865—870另查看三处放大图。",
   "range_exceptions": [
-    "Bell条原卷期与两季度并列照原图保留",
-    "作者及原题名保留原文，因此英文参考书目内容不是漏译；题释、交叉参照、刊期性质及实质性说明已译",
-    "未恢复缺失索引，未导出全卷PDF"
+    "Bell条原卷期与两季度并列、Bradsher卷期5.3照原图保留。",
+    "868页Chao-chia-pang题名第三字原图墨迹密集，尚待核读。",
+    "870页Cheng Te-jung条题名印1949—89、出版年1986，书目述评另作1949—1984，均照录并说明。",
+    "作者、题名、刊名及出版定位原文照录；实质性说明及题释已译。",
+    "未恢复缺失索引，未导出全卷PDF。"
   ],
   "inventory": "data/volume15/bibliography-entry-inventory.json",
-  "inventory_sha256": "1c23c8b40899250dac3c4cee7fcc4ffe9ec9d57f32df4ee5926c35b350f2d330",
+  "inventory_sha256": "9b66fd54f4adf1ee9bfdb8923de5c899e23b976296e484034936f2b3ae3837cc",
   "independent_professional_review": false,
   "pdf_verified": false,
-  "next": "主卷865／原书943，Birch条起，参考书目继续。"
+  "next": "主卷870／原书948末行江青条，接871页续文后完成该条，再续译。",
+  "history": [
+    {
+      "markdown_sha256": "093811afd0a11953b37d2587557fb5f2fe61708cb756744ae39336ae7b207cf5",
+      "inventory_sha256": "1c23c8b40899250dac3c4cee7fcc4ffe9ec9d57f32df4ee5926c35b350f2d330",
+      "translated_full_pdf_pages": [
+        861,
+        864
+      ],
+      "completed_entries": 67,
+      "next": "主卷865／原书943，Birch条起，参考书目继续。"
+    }
+  ],
+  "translated_partial_pdf_page": 870,
+  "source_ocr_corrections_total_to_date": 102,
+  "source_review_reports": [
+    "reports/volume15/2026-11-09_参考书目源页861-864原图复核.json",
+    "reports/volume15/2026-11-09_参考书目源页865-870原图复核.json"
+  ]
 }
