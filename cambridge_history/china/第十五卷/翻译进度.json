@@ -29,25 +29,43 @@
   "current_chapter": {
     "number": 1,
     "file": "第01章 毛泽东思想：1949—1976（补译·中文）.md",
-    "status": "补译进行中，非已完成章节",
+    "status": "另版补译内容已译齐；章节整理及当前PDF核验待完成",
     "translated_full_pdf_pages": [
       105,
-      125
+      203
     ],
-    "translated_partial_pdf_page": 126,
-    "last_source_sentence": "Because of the importance which class struggle was to assume from 1957 to 1976, this theme merits detailed discussion in a separate section.",
+    "translated_partial_pdf_page": null,
+    "last_source_sentence": "None the less, the task, though seemingly impossible, must somehow be attempted.",
     "notes_translated": [
       1,
-      50
+      264
     ],
-    "next_source": "PDF126/书内116：People, classes and contradictions（人民、阶级与矛盾）",
-    "review": "当前已译范围逐段对照所见英文、中文通读及重点原图核对；页锚和50条原注结构已检查。非全章完成，非独立专业逐句复审。",
+    "next_source": "主卷PDF29/原书107，第2章The Chinese state in crisis；第1章还需章节整理与当前PDF核验",
+    "review": "本次新增150—155已回看英文并通读中文；保留对传统与马克思主义关系的整段论证；古典引文仍据英文回译。",
     "completed_subsections": [
       "开头导论",
       "统治模式",
-      "发展模式"
+      "发展模式",
+      "人民、阶级与矛盾",
+      "决定论与乌托邦构想：大跃进的理论",
+      "综合还是折衷：中国因素与马克思主义因素",
+      "非斯大林化与现代修正主义",
+      "内部敌人：对阶级斗争的执念",
+      "专政、造反与精神改造",
+      "马克思与秦始皇：含混的遗产",
+      "探寻毛泽东的思想遗产"
     ],
-    "markdown_sha256": "d38729069083942d62bbb016da0f7c144e00d527cfff30ce7fe0e6e7766dca30"
+    "markdown_sha256": "a827ecec53e8eb0bac11f5b047f9609949d80da6adc0e6beb46d6d3e044537c6",
+    "cross_page_notes_completed": {
+      "c01s-130": [
+        148,
+        149
+      ],
+      "c01s-189": [
+        171,
+        172
+      ]
+    }
   },
   "completed_chapters": [],
   "pending_chapters": [
@@ -69,7 +87,9 @@
   "unresolved": [
     "补译与第15卷同版原章的逐句差异未知",
     "所有中文史料引文目前据英文回译，尚未核中文原典",
-    "全卷正文、原注、地图和表格仍需随翻译逐页核对"
+    "全卷正文、原注、地图和表格仍需随翻译逐页核对",
+    "Shou-shih生产队名称汉字尚未核定，保留原书转写",
+    "原书相邻段落1952/1951年文本修订日期差异，已据图保留并说明"
   ],
   "stage_pdf": {
     "pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
@@ -80,10 +100,12 @@
     "path_from_progress": "../tmp/volume15/pdfs/15-阶段译稿.pdf",
     "automatic_check": "通过：150个独立Markdown文字单元全部进入PDF，22个页锚、50条原注、110条内部链接，问题0",
     "visual_check": "已查看最新21页全部联系表，放大查看1、2、3、8、9、14、18、19、20、21页；修复八行口诀跨页后重新导出并查看。",
-    "formal_full_volume": false
+    "formal_full_volume": false,
+    "translation_current": false,
+    "note": "此为上一轮已核验版本，当前中文稿已推进，不能作为最新译文范围的核验依据。"
   },
   "formal_pdf": null,
-  "stage_scope": "第1章补译开头、统治模式、发展模式；补充源物理105—125页及126页首段／书内95—115页及116页首段；原注1—50",
+  "stage_scope": "第1章另版补译全文；补充源物理105—203页／书内95—193页；原注1—264。整卷其余内容尚未完成。",
   "chapters": [
     {
       "number": 1,
@@ -93,7 +115,7 @@
         104
       ],
       "main_source_pdf_pages": null,
-      "translation_status": "补译进行中，尚未完成",
+      "translation_status": "另版补译内容已译齐；章节整理及当前PDF核验待完成",
       "same_edition_original_status": "missing"
     },
     {
@@ -250,5 +272,9 @@
       "translation_status": "尚未翻译",
       "same_edition_original_status": "present, not semantically audited"
     }
+  ],
+  "continuation_instruction": "2026-11-08用户要求继续并翻译完整本书；持续到第15卷全部可得目标内容译完、校订、PDF导出核验，不以单章或阶段稿视作任务完成。",
+  "content_complete_chapters": [
+    1
   ]
 }

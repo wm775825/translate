@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-08",
+  "source_file": "补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+  "source_sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+  "pdf_page": 149,
+  "printed_page": 139,
+  "original_note": 132,
+  "trigger": "主代理发现layout提取在Mao’s philosophical system,之后终止，要求核原图，不推测补数字。",
+  "raw_extracted_note": "Problems of dialectics, 199-217, especially pp.212-13; Mao's philosophical system,",
+  "visible_original_note": "Problems of dialectics, 199–217, especially pp.212–13; Mao’s philosophical system, 247–63.",
+  "visible_missing_tail": "247–63.",
+  "finding": "149页原图末行明确可见247–63.，该行处于正常页脚区域，距离底边仍有留白；150页无新注。不是依据他处书目推补数字。",
+  "actually_viewed_full_png": "tmp/volume15/schram-visual/p-149.png",
+  "actually_viewed_note_contact_sheet": "tmp/volume15/schram-visual/schram-notes-148-153-v2.jpg",
+  "raw_data_checked": "data/volume15/schram-pages.json中pdf_page149的raw_layout_text与layout_text_with_recorded_corrections均未含该尾部定位。",
+  "handling": "可据原图修复提取稿，并保留原始提取字段；本审计代理未改修正表、英文底稿或中文稿。",
+  "historical_reports_modified": false
+}

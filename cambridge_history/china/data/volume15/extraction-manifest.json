@@ -19,7 +19,7 @@
     },
     {
       "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·英文）.md",
-      "sha256": "e45e16c97ca6a716c2f59b2592031b36cff133f37077704969f0ea2b09c452c9"
+      "sha256": "9e067461a4624db09c1da215eb0d291076d944a21e497b1c0b862369692d3caf"
     }
   ],
   "raw_page_json": [
@@ -33,14 +33,14 @@
       "applied_count": 0,
       "applied_corrections": [],
       "data_file": "data/volume15/extraction-corrections.json",
-      "data_sha256": "941bb691ba4adb4c796777e884487656e49c0480265fe9ada9839a3e5ae965fc",
+      "data_sha256": "411cf2d371f1cd4a88c2b030499635bb95cbbbb54652ad0cf961455e46692bfa",
       "applies_to_this_source": false,
       "status": "Recorded data refers to a different source; no corrections applied."
     },
     {
       "source_file": "补充 施拉姆《毛泽东思想》（英文原书）.pdf",
       "scope": "Only explicitly recorded corrections are applied; all other text remains unreviewed. This is not a whole-page review status.",
-      "applied_count": 7,
+      "applied_count": 33,
       "applied_corrections": [
         {
           "id": "schram-p110-ocr-1ae5c12fc4",
@@ -76,11 +76,257 @@
           "id": "schram-p125-ocr-a1a1d4ed95",
           "pdf_page": 125,
           "evidence": "tmp/volume15/schram-visual/p-125.png，原注50，已放大查看"
+        },
+        {
+          "id": "schram-p127-ocr-46e687bc08",
+          "pdf_page": 127,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+            "tmp/volume15/schram-visual/p-127.png"
+          ]
+        },
+        {
+          "id": "schram-p130-ocr-81ad825ace",
+          "pdf_page": 130,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+            "tmp/volume15/schram-visual/p-130.png"
+          ]
+        },
+        {
+          "id": "schram-p131-ocr-283cad0699",
+          "pdf_page": 131,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+            "tmp/volume15/schram-visual/p-131.png"
+          ]
+        },
+        {
+          "id": "schram-p131-ocr-ba57ca55c5",
+          "pdf_page": 131,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+            "tmp/volume15/schram-visual/p-131.png"
+          ]
+        },
+        {
+          "id": "schram-p133-ocr-15ffec9026",
+          "pdf_page": 133,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+            "tmp/volume15/schram-visual/p-133.png"
+          ]
+        },
+        {
+          "id": "schram-p133-ocr-0b9ac53810",
+          "pdf_page": 133,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+            "tmp/volume15/schram-visual/p-133.png"
+          ]
+        },
+        {
+          "id": "schram-p134-ocr-7962f243de",
+          "pdf_page": 134,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+            "tmp/volume15/schram-visual/p-134.png"
+          ]
+        },
+        {
+          "id": "schram-p134-ocr-1c1edc7e57",
+          "pdf_page": 134,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+            "tmp/volume15/schram-visual/p-134.png"
+          ]
+        },
+        {
+          "id": "schram-p139-ocr-11801c39fe",
+          "pdf_page": 139,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-136-141-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p139-ocr-8bea427ab7",
+          "pdf_page": 139,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-136-141-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p139-ocr-57c4d82db0",
+          "pdf_page": 139,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-136-141-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p143-ocr-ea6e6db0c3",
+          "pdf_page": 143,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-142-147-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p145-ocr-172fa56a16",
+          "pdf_page": 145,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-142-147-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p149-ocr-1f7e779d44",
+          "pdf_page": 149,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_原注132.json",
+            "tmp/volume15/schram-visual/p-149.png"
+          ]
+        },
+        {
+          "id": "schram-p151-ocr-652c57c2ad",
+          "pdf_page": 151,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-148-153-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p151-ocr-897e50fb8f",
+          "pdf_page": 151,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-148-153-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p151-ocr-605c018f48",
+          "pdf_page": 151,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-148-153-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p155-ocr-830bc26820",
+          "pdf_page": 155,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-154-159-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p169-ocr-5764665ed8",
+          "pdf_page": 169,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-166-171-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p177-ocr-c514690fec",
+          "pdf_page": 177,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-172-177-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p180-ocr-7dd218e629",
+          "pdf_page": 180,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-178-183-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p182-ocr-5f6bc432f0",
+          "pdf_page": 182,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/p-182.png"
+          ]
+        },
+        {
+          "id": "schram-p198-ocr-decc3ef453",
+          "pdf_page": 198,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-196-201-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p198-ocr-62eadadcbb",
+          "pdf_page": 198,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-196-201-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p201-ocr-8a12f5636b",
+          "pdf_page": 201,
+          "evidence": [
+            "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+            "tmp/volume15/schram-visual/schram-notes-196-201-v2.jpg"
+          ]
+        },
+        {
+          "id": "schram-p183-ocr-6738b38bad",
+          "pdf_page": 183,
+          "evidence": "tmp/volume15/schram-visual/p-183.png，原注226"
         }
       ],
       "data_file": "data/volume15/extraction-corrections.json",
-      "data_sha256": "941bb691ba4adb4c796777e884487656e49c0480265fe9ada9839a3e5ae965fc",
+      "data_sha256": "411cf2d371f1cd4a88c2b030499635bb95cbbbb54652ad0cf961455e46692bfa",
       "applies_to_this_source": true,
+      "cross_page_notes_preserved": [
+        {
+          "note": 130,
+          "starts_pdf_page": 148,
+          "continues_pdf_page": 149,
+          "continuation_start": "devoted explicitly to Mao’s thought",
+          "continuation_ends_before_new_note": 131,
+          "evidence": "tmp/volume15/schram-visual/schram-notes-148-153-v2.jpg"
+        },
+        {
+          "note": 189,
+          "starts_pdf_page": 171,
+          "continues_pdf_page": 172,
+          "continuation_start": "makes use of it in criticizing",
+          "continuation_ends_before_new_note": 190,
+          "evidence": [
+            "tmp/volume15/schram-visual/p-171.png",
+            "tmp/volume15/schram-visual/p-172.png"
+          ]
+        }
+      ],
+      "source_cautions_preserved": [
+        {
+          "pdf_pages": [
+            126,
+            127
+          ],
+          "source_dates": [
+            "1952",
+            "1951"
+          ],
+          "handling": "原图两年份明确可见，保持作者文字，不以OCR修复统一。",
+          "evidence": "reports/volume15/2026-11-08_补充原书审计_127-150.json"
+        },
+        {
+          "pdf_page": 162,
+          "original_note": 169,
+          "handling": "保留作者对our great-nation chauvinism及可能误植的原注讨论，不以OCR修复选定一种读法。",
+          "evidence": "reports/volume15/2026-11-08_补充原书审计_151-203.json"
+        }
+      ],
       "status": "Applied all listed, uniquely matched, source-hash-bound corrections. Remaining text is not certified reviewed."
     }
   ],

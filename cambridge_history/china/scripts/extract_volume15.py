@@ -119,6 +119,8 @@ def apply_recorded_corrections(doc: dict, source_key: str) -> None:
         return
     if manual.get("source_sha256") != doc["source_sha256"]:
         raise ValueError(f"Correction data source SHA256 does not match {doc['source_file']}")
+    layer["cross_page_notes_preserved"] = manual.get("cross_page_notes_preserved", [])
+    layer["source_cautions_preserved"] = manual.get("source_cautions_preserved", [])
     ids = set()
     for correction in manual.get("corrections", []):
         number = correction.get("pdf_page")
@@ -217,6 +219,10 @@ def build_supplement(doc: dict) -> Path:
         output.append(
             f"人工修复数据：`../{layer['data_file']}`；SHA256：`{layer['data_sha256']}`；已应用{layer['applied_count']}条。仅这些条目据原图修复，不表示整页或其他文字已逐字校净。原始raw及原去页脚字段不变，修复另存`layout_text_with_recorded_corrections`及`applied_correction_ids`。"
         )
+        for note in layer.get("cross_page_notes_preserved", []):
+            output.append(
+                f"跨页原注提示：原注{note['note']}从PDF物理{note['starts_pdf_page']}页续至{note['continues_pdf_page']}页，续文在原注{note['continuation_ends_before_new_note']}之前结束。保留页锚和原布局，不将续文另立为新注；技术依据见`../data/volume15/schram-note-inventory-136-203.json`。"
+            )
     for row in doc["pages"][104:203]:
         physical = row["pdf_page"]
         output += [

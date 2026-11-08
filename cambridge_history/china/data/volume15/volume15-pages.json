@@ -8543,7 +8543,7 @@
     "applied_count": 0,
     "applied_corrections": [],
     "data_file": "data/volume15/extraction-corrections.json",
-    "data_sha256": "941bb691ba4adb4c796777e884487656e49c0480265fe9ada9839a3e5ae965fc",
+    "data_sha256": "411cf2d371f1cd4a88c2b030499635bb95cbbbb54652ad0cf961455e46692bfa",
     "applies_to_this_source": false,
     "status": "Recorded data refers to a different source; no corrections applied."
   }

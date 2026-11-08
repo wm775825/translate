@@ -1,0 +1,315 @@
+{
+  "date": "2026-11-08",
+  "scope": "本轮追加原图与技术审计；不改上一轮历史报告、不翻译、不改中文维护源。",
+  "source_file": "补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+  "source_sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+  "source_pdf_pages": 252,
+  "rendering": {
+    "tool": "Poppler pdftoppm",
+    "resolution_dpi": 130,
+    "generated_png_pdf_pages": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "existing_files_overwritten": false,
+    "output_pattern": "tmp/volume15/schram-visual/p-{physical_page}.png",
+    "generated_contact_sheets": [
+      "tmp/volume15/schram-visual/schram-contact-127-131.jpg",
+      "tmp/volume15/schram-visual/schram-contact-132-136.jpg",
+      "tmp/volume15/schram-visual/schram-contact-137-141.jpg",
+      "tmp/volume15/schram-visual/schram-contact-142-146.jpg",
+      "tmp/volume15/schram-visual/schram-contact-147-150.jpg"
+    ]
+  },
+  "actual_visual_review": {
+    "full_png_pdf_pages": [
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "contact_sheet_pdf_pages": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "contact_sheets": [
+      "tmp/volume15/schram-visual/schram-contact-127-131.jpg",
+      "tmp/volume15/schram-visual/schram-contact-132-136.jpg",
+      "tmp/volume15/schram-visual/schram-contact-137-141.jpg",
+      "tmp/volume15/schram-visual/schram-contact-142-146.jpg",
+      "tmp/volume15/schram-visual/schram-contact-147-150.jpg"
+    ],
+    "scope": "126—135逐页放大检查年份、注号、注释书目定位与小节边界；127—150联系表检查排布/页序/标题。未做全99页逐字或语义审查。"
+  },
+  "section_boundaries": [
+    {
+      "title": "People, classes and contradictions",
+      "starts_pdf_page": 126,
+      "starts_printed_page": 116,
+      "ends_pdf_page": 135,
+      "end_location": "MAO’S SEARCH FOR A ‘CHINESE ROAD’标题前",
+      "last_notes": [
+        85,
+        86,
+        87
+      ],
+      "review_basis": "126与135放大原图"
+    },
+    {
+      "title": "MAO’S SEARCH FOR A ‘CHINESE ROAD’",
+      "starts_pdf_page": 135,
+      "starts_printed_page": 125,
+      "location": "页中，前节尾段之后；一段大节引言后另起下面小标题",
+      "review_basis": "135放大原图"
+    },
+    {
+      "title": "Determinism and utopian visions: the theory of the ‘Great Leap Forward’",
+      "starts_pdf_page": 135,
+      "starts_printed_page": 125,
+      "ends_pdf_page": 144,
+      "end_location": "Synthesis or eclecticism标题前",
+      "review_basis": "135放大原图、142—146联系表"
+    },
+    {
+      "title": "Synthesis or eclecticism: Chinese and Marxist elements in Mao’s thought",
+      "starts_pdf_page": 144,
+      "starts_printed_page": 134,
+      "location": "页中",
+      "continues_at_least_through_pdf_page": 150,
+      "review_basis": "142—146与147—150联系表；后续范围未在本轮展开"
+    }
+  ],
+  "note_inventory_visually_confirmed": [
+    {
+      "pdf_page": 126,
+      "printed_page": 116,
+      "notes": [
+        51,
+        52
+      ]
+    },
+    {
+      "pdf_page": 127,
+      "printed_page": 117,
+      "notes": [
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "pdf_page": 128,
+      "printed_page": 118,
+      "notes": [
+        57
+      ]
+    },
+    {
+      "pdf_page": 129,
+      "printed_page": 119,
+      "notes": [
+        58,
+        59
+      ]
+    },
+    {
+      "pdf_page": 130,
+      "printed_page": 120,
+      "notes": [
+        60,
+        61,
+        62,
+        63,
+        64
+      ]
+    },
+    {
+      "pdf_page": 131,
+      "printed_page": 121,
+      "notes": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "pdf_page": 132,
+      "printed_page": 122,
+      "notes": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    },
+    {
+      "pdf_page": 133,
+      "printed_page": 123,
+      "notes": [
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "pdf_page": 134,
+      "printed_page": 124,
+      "notes": [
+        81,
+        82,
+        83,
+        84
+      ]
+    },
+    {
+      "pdf_page": 135,
+      "printed_page": 125,
+      "notes": [
+        85,
+        86,
+        87
+      ]
+    }
+  ],
+  "confirmed_extraction_issues": [
+    {
+      "pdf_page": 127,
+      "note": 56,
+      "raw_ocr": "Selected letter\\r",
+      "image_reading": "Selected letters",
+      "locator": "441–3",
+      "evidence": "tmp/volume15/schram-visual/p-127.png"
+    },
+    {
+      "pdf_page": 130,
+      "note": 64,
+      "raw_ocr": "正文呼应6*",
+      "image_reading": "64",
+      "qualification": "页底定义同为64；不是新注或星号注",
+      "evidence": "tmp/volume15/schram-visual/p-130.png"
+    },
+    {
+      "pdf_page": 131,
+      "note": 65,
+      "raw_ocr": "10— n",
+      "image_reading": "10–11",
+      "evidence": "tmp/volume15/schram-visual/p-131.png"
+    },
+    {
+      "pdf_page": 131,
+      "note": 70,
+      "raw_ocr": "Mao, J\"IF 5.3 5 9-8 3",
+      "image_reading": "Mao, SW 5.359–83",
+      "evidence": "tmp/volume15/schram-visual/p-131.png"
+    },
+    {
+      "pdf_page": 133,
+      "note": 77,
+      "raw_ocr": "1-1 Mao, W 5.393",
+      "image_reading": "77 Mao, SW 5.393",
+      "evidence": "tmp/volume15/schram-visual/p-133.png"
+    },
+    {
+      "pdf_page": 133,
+      "note": 80,
+      "raw_ocr": "定义编号m",
+      "image_reading": "80",
+      "evidence": "tmp/volume15/schram-visual/p-133.png"
+    },
+    {
+      "pdf_page": 134,
+      "note": 82,
+      "raw_ocr": "Jen-minjih-pao, z May 1957",
+      "image_reading": "Jen-min jih-pao, 2 May 1957",
+      "evidence": "tmp/volume15/schram-visual/p-134.png"
+    },
+    {
+      "pdf_page": 134,
+      "note": 84,
+      "raw_ocr": "定义编号M",
+      "image_reading": "84 Ibid. 395",
+      "evidence": "tmp/volume15/schram-visual/p-134.png"
+    }
+  ],
+  "source_date_difference": {
+    "pdf_pages": [
+      126,
+      127
+    ],
+    "printed_pages": [
+      116,
+      117
+    ],
+    "first_phrase": "In the revised version of 1952",
+    "next_page_phrase": "the line laid down was not significantly altered in 1951",
+    "finding": "两年份均在原图中明确可见，非本轮OCR把1951/1952混淆；暂列相邻叙述年代差异，保留作者文字。未作外部事实核查，未认定其必然为原书错误。",
+    "handling": "中文保留原文所写年份，另列译校疑点；不得静默统一。",
+    "evidence": [
+      "tmp/volume15/schram-visual/p-126.png",
+      "tmp/volume15/schram-visual/p-127.png"
+    ]
+  },
+  "limits": [
+    "原始PDF保持不变。",
+    "未改提取修正表，由主代理按实际读译范围决定合并。",
+    "注号和版面符合不证明每条注释都已完整译出。",
+    "136—150的注释细字本轮仅联系表检查，翻译时仍须放大核对。"
+  ]
+}
