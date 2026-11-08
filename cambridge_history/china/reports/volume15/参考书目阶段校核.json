@@ -11,10 +11,10 @@
   ],
   "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
   "markdown": "第十五卷/参考书目（中文）.md",
-  "markdown_sha256": "356d7f8ba210c807ecd37d2dc6a5521528379bdcb58957b9496868393c599870",
+  "markdown_sha256": "dd36b3deb554c7c215d143d919e0721449c5d845a09d705afb95e9a52882f3ca",
   "translated_full_pdf_pages": [
     861,
-    898
+    906
   ],
   "entry_counts_by_source_page": {
     "861": 3,
@@ -54,9 +54,17 @@
     "895": 19,
     "896": 23,
     "897": 14,
-    "898": 22
+    "898": 22,
+    "899": 23,
+    "900": 19,
+    "901": 18,
+    "902": 18,
+    "903": 21,
+    "904": 21,
+    "905": 19,
+    "906": 15
   },
-  "completed_entries": 765,
+  "completed_entries": 919,
   "original_intro_paragraphs_translated": 5,
   "original_notes": 0,
   "source_pages_actually_read_and_viewed_for_translation": [
@@ -97,7 +105,15 @@
     895,
     896,
     897,
-    898
+    898,
+    899,
+    900,
+    901,
+    902,
+    903,
+    904,
+    905,
+    906
   ],
   "layout_only_extra_pages_actually_viewed": [
     904,
@@ -106,7 +122,7 @@
   ],
   "layout_finding": "已处理页为单栏悬挂缩进书目。末页946原印1024；主源索引仍缺。",
   "source_ocr_corrections_in_first_four_pages": 21,
-  "chinese_review": "现有条目及译注对照原图与提取文本；892页《新华文摘》续文补齐并保留原ID。871—898的修复记在逐条清单中，原始页提取层未改写。",
+  "chinese_review": "现有条目及译注对照原图与提取文本；跨页条目保留起始页定位及续页记录。871—906的修复记在逐条清单中，原始页提取层未改写。",
   "range_exceptions": [
     "Bell条原卷期与两季度并列、Bradsher卷期5.3照原图保留。",
     "868页Chao-chia-pang题名第三字原图墨迹密集，尚待核读。",
@@ -115,14 +131,15 @@
     "877页 t'eng-chi 和884页费孝通书伦敦版1932照原印。",
     "886页Furuya条Chunming Chang后保留原问号；888页Goldman题名原印advise照录。",
     "893—898页原印 documentay、Chian、Bundoor、Standford、高皐与嚴家其、Kim卷期13.4等，照录并说明。",
+    "901页龚育之篇题的傳代和案語、905页原印張明謝、906页Lieberthal页码293—395照录并说明。",
     "作者、题名、刊名及出版定位原文照录；实质性说明及题释已译。",
     "未恢复缺失索引，未导出全卷PDF。"
   ],
   "inventory": "data/volume15/bibliography-entry-inventory.json",
-  "inventory_sha256": "de191221c712bd249498a23cce4775d698aaa9b6f73de806f0f5b4a015e9da9e",
+  "inventory_sha256": "60883c4a54c7b554eabdddf3fa578809b496bcaee1c95be5dc20a942693f7fb9",
   "independent_professional_review": false,
   "pdf_verified": false,
-  "next": "主卷899／原书977页首继续。",
+  "next": "主卷907／原书985页首继续。",
   "history": [
     {
       "markdown_sha256": "093811afd0a11953b37d2587557fb5f2fe61708cb756744ae39336ae7b207cf5",
@@ -173,6 +190,16 @@
       ],
       "completed_entries": 648,
       "next": "主卷893／原书971页首继续。"
+    },
+    {
+      "markdown_sha256": "356d7f8ba210c807ecd37d2dc6a5521528379bdcb58957b9496868393c599870",
+      "inventory_sha256": "de191221c712bd249498a23cce4775d698aaa9b6f73de806f0f5b4a015e9da9e",
+      "translated_full_pdf_pages": [
+        861,
+        898
+      ],
+      "completed_entries": 765,
+      "next": "主卷899／原书977页首继续。"
     }
   ],
   "translated_partial_pdf_page": null,
@@ -183,6 +210,7 @@
     "reports/volume15/2026-11-09_参考书目源页871-876原图复核.json",
     "reports/volume15/2026-11-09_参考书目源页877-884原图复核.json",
     "reports/volume15/2026-11-09_参考书目源页885-892原图复核.json",
-    "reports/volume15/2026-11-09_参考书目源页893-898原图复核.json"
+    "reports/volume15/2026-11-09_参考书目源页893-898原图复核.json",
+    "reports/volume15/2026-11-09_参考书目源页899-906原图复核.json"
   ]
 }

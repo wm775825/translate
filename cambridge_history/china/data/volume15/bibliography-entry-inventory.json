@@ -2,11 +2,11 @@
   "date": "2026-11-09",
   "source_pdf_pages": [
     861,
-    898
+    906
   ],
   "original_printed_pages": [
     939,
-    976
+    984
   ],
   "single_column_original_pages_actually_viewed": [
     861,
@@ -46,11 +46,19 @@
     895,
     896,
     897,
-    898
+    898,
+    899,
+    900,
+    901,
+    902,
+    903,
+    904,
+    905,
+    906
   ],
   "layout_strategy": "据实际原图校核单栏悬挂缩进，按原页及条目次序维护；跨页条目挂在起始源页，续页单列定位。所看样本不代表其余页已核验。",
   "translated_intro_paragraphs": 5,
-  "entry_count": 765,
+  "entry_count": 919,
   "entries": [
     {
       "id": "bib-861-01",
@@ -6178,10 +6186,1245 @@
       "page_entry_order": 22,
       "source_layout_entry": "Kim, Upyong J. \"Chinese Communist relations with North Korea: continuity\n  and change.\" JAS, 13.4 (December 1970), 59-78.",
       "manuscript_entry": "Kim, Ilpyong J. \"Chinese Communist relations with North Korea: continuity and change.\" JAS, 13.4 (December 1970), 59-78."
+    },
+    {
+      "id": "bib-899-01",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 1,
+      "source_layout_entry": "Kim, Roy U. T. \"Sino-North Korean relations.\" Asian Survey, 8 (August 1968),\n  17-25.",
+      "manuscript_entry": "Kim, Roy U. T. \"Sino-North Korean relations.\" Asian Survey, 8 (August 1968), 17-25."
+    },
+    {
+      "id": "bib-899-02",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 2,
+      "source_layout_entry": "Kim, Samuel S. China, the United Nations, and world order. Princeton, N.J.:\n  Princeton University Press, 1979.",
+      "manuscript_entry": "Kim, Samuel S. China, the United Nations, and world order. Princeton, N.J.: Princeton University Press, 1979."
+    },
+    {
+      "id": "bib-899-03",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 3,
+      "source_layout_entry": "Kim, Samuel S., ed. China and the world: Chinese foreign policy in the post-Mao era.\n  Boulder, Colo.: Westview Press, 1984.",
+      "manuscript_entry": "Kim, Samuel S., ed. China and the world: Chinese foreign policy in the post-Mao era. Boulder, Colo.: Westview Press, 1984."
+    },
+    {
+      "id": "bib-899-04",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 4,
+      "source_layout_entry": "Kim, Samuel S. \"Chinese world policy in transition.\" World Policy Journal, 1.3\n  (Spring 1984), 603-33.",
+      "manuscript_entry": "Kim, Samuel S. \"Chinese world policy in transition.\" World Policy Journal, 1.3 (Spring 1984), 603-33."
+    },
+    {
+      "id": "bib-899-05",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 5,
+      "source_layout_entry": "Kinkley, Jeffrey C , ed. After Mao: Chinese literature and society, 1978-1981.\n  Cambridge, Mass.: Council on East Asian Studies, Harvard University, 1985.",
+      "manuscript_entry": "Kinkley, Jeffrey C., ed. After Mao: Chinese literature and society, 1978-1981. Cambridge, Mass.: Council on East Asian Studies, Harvard University, 1985."
+    },
+    {
+      "id": "bib-899-06",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 6,
+      "source_layout_entry": "Kintner, William R., and Copper, John F. A matter of two Chinas: the\n  China- Taiwan issue in U.S. foreign policy. Philadelphia: Foreign Policy Research\n  Institute, 1979.",
+      "manuscript_entry": "Kintner, William R., and Copper, John F. A matter of two Chinas: the China-Taiwan issue in U.S. foreign policy. Philadelphia: Foreign Policy Research Institute, 1979."
+    },
+    {
+      "id": "bib-899-07",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 7,
+      "source_layout_entry": "Kirkby, Richard. Urbanisation in China: town and country in a developing economy,\n  1949-2000 A.D. New York: Columbia University Press, 1985.",
+      "manuscript_entry": "Kirkby, Richard. Urbanization in China: town and country in a developing economy, 1949-2000 A.D. New York: Columbia University Press, 1985."
+    },
+    {
+      "id": "bib-899-08",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 8,
+      "source_layout_entry": "Kissinger, Henry. White Houseyears. Boston: Little, Brown, 1979.",
+      "manuscript_entry": "Kissinger, Henry. White House years. Boston: Little, Brown, 1979."
+    },
+    {
+      "id": "bib-899-09",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 9,
+      "source_layout_entry": "Kissinger, Henry. Years of upheaval. Boston: Little, Brown, 1982.",
+      "manuscript_entry": "Kissinger, Henry. Years of upheaval. Boston: Little, Brown, 1982."
+    },
+    {
+      "id": "bib-899-10",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 10,
+      "source_layout_entry": "Kitai: obshchestvo i gosudarstvo (China: society and the state). Moscow: Nauka,\n   1973-",
+      "manuscript_entry": "Kitai: obshchestvo i gosudarstvo （中国：社会与国家）. Moscow: Nauka, 1973."
+    },
+    {
+      "id": "bib-899-11",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 11,
+      "source_layout_entry": "Kitai: poiski putei sotsial'nogo ra^yitiia (China: the search for the path of socialist\n  development). Moscow: Nauka, 1979.",
+      "manuscript_entry": "Kitai: poiski putei sotsial'nogo razvitiia （中国：探索社会主义发展道路）. Moscow: Nauka, 1979."
+    },
+    {
+      "id": "bib-899-12",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 12,
+      "source_layout_entry": "Kitai: traditsii i sovremennost' (China: traditions and the present). Moscow: Nauka,\n   1976.",
+      "manuscript_entry": "Kitai: traditsii i sovremennost' （中国：传统与现状）. Moscow: Nauka, 1976."
+    },
+    {
+      "id": "bib-899-13",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 13,
+      "source_layout_entry": "Kitai isosedi (China and its neighbors ). Moscow: Nauka, 1982.",
+      "manuscript_entry": "Kitai i sosedi（中国与邻国）. Moscow: Nauka, 1982."
+    },
+    {
+      "id": "bib-899-14",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 14,
+      "source_layout_entry": "Kitaiskaia Narodnaia Respublika 197) (-1979). (The People's Republic of China\n   1973 [-1979]. Annual. Moscow: Nauka, 1975—81.",
+      "manuscript_entry": "Kitaiskaia Narodnaia Respublika 1973 (–1979)（中华人民共和国，1973〔至1979〕）. 年刊。Moscow: Nauka, 1975–81."
+    },
+    {
+      "id": "bib-899-15",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 15,
+      "source_layout_entry": "Kiuzazhian, L. S. Ideologicheskie kampanii v KNR 1949-1966 (Ideological\n  campaigns in the PRC 1949-1966). Moscow: Nauka, 1970.",
+      "manuscript_entry": "Kiuzazhian, L. S. Ideologicheskie kampanii v KNR 1949-1966 （中华人民共和国的意识形态运动，1949—1966）. Moscow: Nauka, 1970."
+    },
+    {
+      "id": "bib-899-16",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 16,
+      "source_layout_entry": "Klein, Donald W. \"The State Council and the Cultural Revolution,\" in John W.\n  Lewis, ed., Party leadership and revolutionary power in China, 351-72.",
+      "manuscript_entry": "Klein, Donald W. \"The State Council and the Cultural Revolution,\" in John W. Lewis, ed., Party leadership and revolutionary power in China, 351-72."
+    },
+    {
+      "id": "bib-899-17",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 17,
+      "source_layout_entry": "Klein, Donald W. \"Peking's diplomats in Africa.\" Current Scene, 2.36 (1 July\n  1964), 1-9.",
+      "manuscript_entry": "Klein, Donald W. \"Peking's diplomats in Africa.\" Current Scene, 2.36 (1 July 1964), 1-9."
+    },
+    {
+      "id": "bib-899-18",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 18,
+      "source_layout_entry": "Klein, Donald W., and Clark, Anne B. Biographic dictionary of Chinese communism,\n  1921-196;. 2 vols. Cambridge, Mass.: Harvard University Press, 1971.",
+      "manuscript_entry": "Klein, Donald W., and Clark, Anne B. Biographic dictionary of Chinese communism, 1921–1965. 2卷。 Cambridge, Mass.: Harvard University Press, 1971."
+    },
+    {
+      "id": "bib-899-19",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 19,
+      "source_layout_entry": "Klein, Donald W., and Hager, Lois B. \"The Ninth Central Committee.\" CQ, 45\n  (January—March 1971), 37—56.",
+      "manuscript_entry": "Klein, Donald W., and Hager, Lois B. \"The Ninth Central Committee.\" CQ, 45 (January—March 1971), 37—56."
+    },
+    {
+      "id": "bib-899-20",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 20,
+      "source_layout_entry": "Klenner, Makiko. Literaturkritik und politische Kritik in China: die Auseinander-\n  setv^ungen urn die Literaturpolitik Zhou Yangs. Bochum: Studienverlag Brock-\n  meyer, 1979.                 1",
+      "manuscript_entry": "Klenner, Makiko. Literaturkritik und politische Kritik in China: die Auseinandersetzungen um die Literaturpolitik Zhou Yangs. Bochum: Studienverlag Brockmeyer, 1979."
+    },
+    {
+      "id": "bib-899-21",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 21,
+      "source_layout_entry": "Klochko, Mikhail A. Soviet scientist in Red China. Trans. Andrew MacAndrew.\n  New York: Praeger, 1964.",
+      "manuscript_entry": "Klochko, Mikhail A. Soviet scientist in Red China. Andrew MacAndrew译。 New York: Praeger, 1964."
+    },
+    {
+      "id": "bib-899-22",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 22,
+      "source_layout_entry": "KMJP. Kuang-mingjih-pao.",
+      "manuscript_entry": "KMJP. Kuang-ming jih-pao."
+    },
+    {
+      "id": "bib-899-23",
+      "pdf_page": 899,
+      "printed_page": 977,
+      "page_entry_order": 23,
+      "source_layout_entry": "Knight, Nick. Mao Zedong's \"On contradiction\": an annotated translation of the\n  pre-liberation text. Griffith Asian Papers Series. Nathan, Queensland: Griffith\n  University, 1981.",
+      "manuscript_entry": "Knight, Nick. Mao Zedong's \"On contradiction\": an annotated translation of the pre-liberation text. Griffith Asian Papers Series. Nathan, Queensland: Griffith University, 1981."
+    },
+    {
+      "id": "bib-900-01",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 1,
+      "source_layout_entry": "Knight, Nick. \"Mao Zedong's On contradiction and On practice: pre-liberation\n  texts.\" CQ, 84 (December 1980), 641-68.",
+      "manuscript_entry": "Knight, Nick. \"Mao Zedong's On contradiction and On practice: pre-liberation texts.\" CQ, 84 (December 1980), 641-68."
+    },
+    {
+      "id": "bib-900-02",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 2,
+      "source_layout_entry": "KoCh'ingsp. \"Hai-yen\" jg.l (Stormy petrel). Jen-min wen-hsueh, 3 (1958), 31-50.",
+      "manuscript_entry": "Ko Ch'in 葛琴. \"Hai-yen\" 海燕. Jen-min wen-hsueh, 3 (1958), 31–50."
+    },
+    {
+      "id": "bib-900-03",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 3,
+      "source_layout_entry": "Ko-ming shih ch'ao 3£cj?s$iJ> (A transcript of revolutionary poems). 2 vols. Peking:\n  Ti-erh wai-kuo-yu'hsueh-yuan, 1977.",
+      "manuscript_entry": "Ko-ming shih ch'ao 革命詩鈔（革命诗钞）. 2卷。Peking: Ti-erh wai-kuo-yü hsueh-yuan, 1977."
+    },
+    {
+      "id": "bib-900-04",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 4,
+      "source_layout_entry": "Ko-ming-shih t^u-liao ¥ $ S S 8 (Reference materials of revolutionary history).\n  Quarterly. Shanghai: 1979- . Formerly Tang-sbih t^u-liao JK£W*4 (Reference\n  materials of Party history).",
+      "manuscript_entry": "Ko-ming-shih tzu-liao 革命史資料（革命史资料）. 季刊。Shanghai: 1979– . 原名 Tang-shih tzu-liao 黨史資料（党史资料）。"
+    },
+    {
+      "id": "bib-900-05",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 5,
+      "source_layout_entry": "Ko Pi-chou ;&®#. Pei-mang-shan hsin-hsing ssu-shou ittBiiiSf frBii (Four new songs\n  of Pei-mang Mountain). JMJP, 24 March 1962.",
+      "manuscript_entry": "Ko Pi-chou 戈壁舟. Pei-mang-shan hsin-hsing ssu-shou 北邙山新行四首. JMJP, 24 March 1962."
+    },
+    {
+      "id": "bib-900-06",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 6,
+      "source_layout_entry": "K'o-chijih-pao Plft B$g (Science and technology news). 3/week. Peking: 1986—",
+      "manuscript_entry": "K'o-chi jih-pao 科技日報（科技日报）. 每周3期。Peking: 1986– ."
+    },
+    {
+      "id": "bib-900-07",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 7,
+      "source_layout_entry": "K'o-hsueh wen-bua pao ^JgXftsIB (Scientific culture news). 3/week. Canton:\n   1984- .",
+      "manuscript_entry": "K'o-hsueh wen-hua pao 科學文化報（科学文化报）. 每周3期。Canton: 1984– ."
+    },
+    {
+      "id": "bib-900-08",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 8,
+      "source_layout_entry": "Koen, Ross Y. The China lobby in American politics. Ed. with an introduction by\n  Richard C. Kagan. New York: Octagon Books, 1974; New York: Macmillan,\n   i960.",
+      "manuscript_entry": "Koen, Ross Y. The China lobby in American politics. Richard C. Kagan编辑并作导论。 New York: Octagon Books, 1974; New York: Macmillan, 1960."
+    },
+    {
+      "id": "bib-900-09",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 9,
+      "source_layout_entry": "Kokubun, Ryosei. \"The politics of foreign economic policy-making in\n  China: the case of plant cancellations with Japan.\" C£), 105 (March 1986),\n   19-44.",
+      "manuscript_entry": "Kokubun, Ryosei. \"The politics of foreign economic policy-making in China: the case of plant cancellations with Japan.\" CQ, 105 (March 1986), 19-44."
+    },
+    {
+      "id": "bib-900-10",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 10,
+      "source_layout_entry": "Kommunist. 18/yr. Moscow: Pravda Tsentral'nogo Komiteta KPSS, 1924- .\n  [Until 1952 published as Bolshevik.]",
+      "manuscript_entry": "Kommunist. 每年18期。 Moscow: Pravda Tsentral'nogo Komiteta KPSS, 1924- . 〔1952年以前以 Bolshevik 为刊名。〕"
+    },
+    {
+      "id": "bib-900-11",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 11,
+      "source_layout_entry": "Komsomolskaya Pravda. 300/yr. Moscow: Central Committee of the YCL,\n  1925- .",
+      "manuscript_entry": "Komsomolskaya Pravda. 每年300期。 Moscow: Central Committee of the YCL, 1925- ."
+    },
+    {
+      "id": "bib-900-12",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 12,
+      "source_layout_entry": "Koo, Anthony Y. C. The role of land reform in economic development: a case study of\n  Taiwan. New York: Praeger, 1968.",
+      "manuscript_entry": "Koo, Anthony Y. C. The role of land reform in economic development: a case study of Taiwan. New York: Praeger, 1968."
+    },
+    {
+      "id": "bib-900-13",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 13,
+      "source_layout_entry": "Krasnaia Zve^da (Red star). Daily. Moscow: 1924- . [Central organ of the\n  Ministry of Defense of the USSR.]",
+      "manuscript_entry": "Krasnaia Zvezda（红星报）. 日报。Moscow: 1924– . 〔苏联国防部中央机关报。〕"
+    },
+    {
+      "id": "bib-900-14",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 14,
+      "source_layout_entry": "Kraus, Richard Curt. Class conflict in Chinese socialism. New York: Columbia\n  University Press, 1981.",
+      "manuscript_entry": "Kraus, Richard Curt. Class conflict in Chinese socialism. New York: Columbia University Press, 1981."
+    },
+    {
+      "id": "bib-900-15",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 15,
+      "source_layout_entry": "Krivtsov, Vfladimir] A[leksaevich]; Markova, S. D.; and Sorokin, V. F., eds.\n  Sud'by kul'tury KNR 1949-1974 (The fate of culture in the People's Republic\n  of China 1949-1974). Moscow: Nauka, 1978.",
+      "manuscript_entry": "Krivtsov, V[ladimir] A[leksaevich]; Markova, S. D.; and Sorokin, V. F., eds. Sud'by kul'tury KNR 1949–1974（中华人民共和国文化的命运，1949—1974）. Moscow: Nauka, 1978."
+    },
+    {
+      "id": "bib-900-16",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 16,
+      "source_layout_entry": "i,Kuan-yu chien-kuo-i-lai tang-tijo-kan li-shih wen-t'i ti chueh-fj) chu-shih-pen (hsiu-ting).\n  «MK5tB#J!5*#i:B:i1E£rafflft»»es#(«£&T) (Revised annotated edition of the\n  resolution on certain questions in the history of our party since the founding\n  of the People's Republic). Peking: Jen-min, 1985.",
+      "manuscript_entry": "《Kuan-yü chien-kuo-i-lai tang-ti jo-kan li-shih wen-t'i ti chueh-i》 chu-shih-pen (hsiu-ting). 《關於建國以來黨的若干歷史問題決議》註釋本（修訂）（《关于建国以来党的若干历史问题决议》注释本，修订版）. Peking: Jen-min, 1985."
+    },
+    {
+      "id": "bib-900-17",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 17,
+      "source_layout_entry": "\"Kuan-yii kuo-min-tang tsao-yao wu-mieh ti teng-tsai so-wei 'Wu Hao ch'i-shih'\n  wen-t'i ti wen-chien\" BS»BK*i6tg®«%g«mBB\"ffiaE&»\"ii>1l@W3:fr (Docu-\n  ment on the problems of the Kuomintang maliciously concocting and\n  publishing the so-called 'Wu Hao notice'). Tang-shihyen-chiu, 1 (1980), 8.",
+      "manuscript_entry": "\"Kuan-yü kuo-min-tang tsao-yao wu-mieh ti teng-tsai so-wei 'Wu Hao ch'i-shih' wen-t'i ti wen-chien\" 關於國民黨造謠誣衊地登載所謂“伍豪啟事”問題的文件（关于国民党造谣诬蔑地登载所谓“伍豪启事”问题的文件）. Tang-shih yen-chiu, 1 (1980), 8."
+    },
+    {
+      "id": "bib-900-18",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 18,
+      "source_layout_entry": "\"Kuan-yu'wo-kuo ti tui-wai ching-chi kuan-hsi wen-t'i\" BSSJffiHWI^^SSIKIiiKS\n  (On the question of our country's external economic relations). Editorial\n  Department. HC, 8(16 April 1982 ), 2-10.",
+      "manuscript_entry": "\"Kuan-yü wo-kuo ti tui-wai ching-chi kuan-hsi wen-t'i\" 關於我國的對外經濟關係問題（关于我国的对外经济关系问题）. 编辑部。HC, 8 (16 April 1982), 2–10."
+    },
+    {
+      "id": "bib-900-19",
+      "pdf_page": 900,
+      "printed_page": 978,
+      "page_entry_order": 19,
+      "source_layout_entry": "Kuang-chou wen-i gf#IS:S! (Canton literature and art). Monthly. Canton: 1973- .\n  Formerly Kung-nung-ping wen-i 3LWk5k~XM (Worker-peasant-soldier literature and\n  art).",
+      "manuscript_entry": "Kuang-chou wen-i 廣州文藝（广州文艺）. 月刊。Canton: 1973– . 原名 Kung-nung-ping wen-i 工農兵文藝（工农兵文艺）。",
+      "continues_on_pdf_page": 901
+    },
+    {
+      "id": "bib-901-01",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 1,
+      "source_layout_entry": "Kuang-mingjih-pao Jtaj Hffi. (Enlightenment daily). Peking: 1949- .",
+      "manuscript_entry": "Kuang-ming jih-pao 光明日報（光明日报）. Peking: 1949– ."
+    },
+    {
+      "id": "bib-901-02",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 2,
+      "source_layout_entry": "Kubin, Wolfgang, and Wagner, Rudolf G., eds. Essays in modern Chinese literature\n  and literary criticism: papers of the Berlin Conference, 1978. Bochum: Germany: N.\n  Brockmeyer, 1982.",
+      "manuscript_entry": "Kubin, Wolfgang, and Wagner, Rudolf G., eds. Essays in modern Chinese literature and literary criticism: papers of the Berlin Conference, 1978. Bochum: Germany: N. Brockmeyer, 1982."
+    },
+    {
+      "id": "bib-901-03",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 3,
+      "source_layout_entry": "Kuhn, Philip A. Rebellion and its enemies in late imperial China: militarisation and\n  social structure, 1796-1E64. Cambridge, Mass.: Harvard University Press, 1970;\n  paperback ed. with new preface, 1980.",
+      "manuscript_entry": "Kuhn, Philip A. Rebellion and its enemies in late imperial China: militarization and social structure, 1796–1864. Cambridge, Mass.: Harvard University Press, 1970; 1980年增补新序言的平装版。"
+    },
+    {
+      "id": "bib-901-04",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 4,
+      "source_layout_entry": "Kun, Joseph C. \"North Korea: between Moscow and Peking.\" CQ, 31 (July-\n  September 1967), 48-58.",
+      "manuscript_entry": "Kun, Joseph C. \"North Korea: between Moscow and Peking.\" CQ, 31 (July–September 1967), 48-58."
+    },
+    {
+      "id": "bib-901-05",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 5,
+      "source_layout_entry": "Kung Yu:chih PW£. \"Fa-chan k'o-hsueh pi-yu chih lu - chieh-shao Mao\n  Tse-tung t'ung-chih wei ch'uan-tai 'Ts'ung i-ch'uan hsueh t'an pai-chia\n  cheng-ming' i wen hsieh ti hsin ho an-yii\" »S^*£>*^B-/rffl€i**l31S.&Wtt\n  \"«£«»«SSi5i?*!S\"-S:J3Wm»3gB§ (The way which the development of\n  science must follow - presenting Comrade Mao Tse-tung's letter and anno-\n  tation relating to the republication of \"Let a hundred schools of thought\n  contend viewed from the perspective of genetics\"). Kuang-ming jih-pao, 28\n  December 1983.",
+      "manuscript_entry": "Kung Yü-chih 龔育之. \"Fa-chan k'o-hsueh pi-yu chih lu – chieh-shao Mao Tse-tung t'ung-chih wei ch'uan-tai 'Ts'ung i-ch'uan hsueh t'an pai-chia cheng-ming' i wen hsieh ti hsin ho an-yü\" 發展科學必由之路—介紹毛澤東同志為傳代“從遺傳學談百家爭鳴”一文寫的信和案語（发展科学必由之路——介绍毛泽东同志为转载《从遗传学谈百家争鸣》一文写的信和按语）. Kuang-ming jih-pao, 28 December 1983."
+    },
+    {
+      "id": "bib-901-06",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 6,
+      "source_layout_entry": "Kung Yii-chih. \"Mao Tse-tung yu\" tzu-jan k'o-hsueh\" €J*sKliiI@$f4* (Mao\n  Tse-tung and the natural sciences), in Kung Yii-chih et al., eds., Mao Tse-tung\n  ti tu-shu sheng-huo, 83-114.",
+      "manuscript_entry": "Kung Yü-chih. \"Mao Tse-tung yü tzu-jan k'o-hsueh\" 毛澤東與自然科學（毛泽东与自然科学）, in Kung Yü-chih et al., eds., Mao Tse-tung ti tu-shu sheng-huo, 83–114."
+    },
+    {
+      "id": "bib-901-07",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 7,
+      "source_layout_entry": "Kung Yu-chih. \"'Shih-chien lun' san t'i\" \"jr®lft\"H® (Three points regarding\n  \"On practice\"), in Lun Mao Tse-tung che-hsueh ssu-hsiang, 66—86.",
+      "manuscript_entry": "Kung Yü-chih. \"'Shih-chien lun' san t'i\" “實踐論”三題（《实践论》三题）, in Lun Mao Tse-tung che-hsueh ssu-hsiang, 66–86."
+    },
+    {
+      "id": "bib-901-08",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 8,
+      "source_layout_entry": "Kung Yii-chih, P'ang Hsien-chih Sftffl, and Shih Chung-ch'iian Ef+ll. Mao\n  Tse-tung ti tu-shu sheng-huo 3sj$WWsMlf:£S (Mao Tse-tung's reading activities).\n  Peking: San-lien shu-tien, 1986.",
+      "manuscript_entry": "Kung Yü-chih, P'ang Hsien-chih 逄先知, and Shih Chung-ch'üan 石仲泉. Mao Tse-tung ti tu-shu sheng-huo 毛澤東的讀書生活（毛泽东的读书生活）. Peking: San-lien shu-tien, 1986."
+    },
+    {
+      "id": "bib-901-09",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 9,
+      "source_layout_entry": "Kun-lun Kifc (Kunlun literary bimonthly). Bimonthly. Peking: 1982- .",
+      "manuscript_entry": "Kun-lun 崑崙（昆仑文学双月刊）. 双月刊。Peking: 1982– ."
+    },
+    {
+      "id": "bib-901-10",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 10,
+      "source_layout_entry": "Kuo-chi wen-t'i yen-chiu BPSfiflfflW?E (Journal of international studies). Quarterly.\n  Peking: 1959—",
+      "manuscript_entry": "Kuo-chi wen-t'i yen-chiu 國際問題研究（国际问题研究）. 季刊。Peking: 1959– ."
+    },
+    {
+      "id": "bib-901-11",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 11,
+      "source_layout_entry": "Kuo Hsiao-ch'uan fli'WH. Kan-che-lin VWM (Sugarcane forest). Peking: Tso-chia,\n  1963.",
+      "manuscript_entry": "Kuo Hsiao-ch'uan 郭小川. Kan-che-lin 甘蔗林. Peking: Tso-chia, 1963."
+    },
+    {
+      "id": "bib-901-12",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 12,
+      "source_layout_entry": "Kuo Mo-jo « « £ . Li Poj'u Tu Fu gsai&Sttit (Li T'ai-po and Tu Fu). Peking:\n  Jen-min wen-hsueh, 1971.",
+      "manuscript_entry": "Kuo Mo-jo 郭沫若. Li Po yü Tu Fu 李白與杜甫（李白与杜甫）. Peking: Jen-min wen-hsueh, 1971."
+    },
+    {
+      "id": "bib-901-13",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 13,
+      "source_layout_entry": "Kuo Mo-jo. Mo-jo shi-t^'u hsuan £t=^SS»l8 (Selected poems of [Kuo] Mo-jo).\n  Peking: Jen-min wen-hsueh, 1977.",
+      "manuscript_entry": "Kuo Mo-jo. Mo-jo shih-tz'u hsuan 沫若詩詞選（〔郭〕沫若诗词选）. Peking: Jen-min wen-hsueh, 1977."
+    },
+    {
+      "id": "bib-901-14",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 14,
+      "source_layout_entry": "Kuo Mo-jo. \"Chiu mu-ch'ien ch'uang-tso chung ti chi-ko wen-t'i\" gtBffil6lJf1:4'Wft\n  WHS (Some current problems in creative writing). Jen-min wen-hsueh, 1 (1959),\n  4-9-",
+      "manuscript_entry": "Kuo Mo-jo. \"Chiu mu-ch'ien ch'uang-tso chung ti chi-ko wen-t'i\" 就目前創作中的幾個問題（就目前创作中的几个问题）. Jen-min wen-hsueh, 1 (1959), 4–9."
+    },
+    {
+      "id": "bib-901-15",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 15,
+      "source_layout_entry": "Kuo Mo-jo. \"Three poems.\" Chinese Literature, 1 (1972), 50-52.",
+      "manuscript_entry": "Kuo Mo-jo. \"Three poems.\" Chinese Literature, 1 (1972), 50-52."
+    },
+    {
+      "id": "bib-901-16",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 16,
+      "source_layout_entry": "Kuo Mo-jo. \"On seeing 'The monkey subdues the demon.' \" Chinese Literature, 4\n  (1976), 44.",
+      "manuscript_entry": "Kuo Mo-jo. \"On seeing 'The monkey subdues the demon.' \" Chinese Literature, 4 (1976), 44."
+    },
+    {
+      "id": "bib-901-17",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 17,
+      "source_layout_entry": "Kuo Mo-jo. \"Kuo Mo-jo's poem.\" Chinese Literature, 4 (1976), 50.",
+      "manuscript_entry": "Kuo Mo-jo. \"Kuo Mo-jo's poem.\" Chinese Literature, 4 (1976), 50."
+    },
+    {
+      "id": "bib-901-18",
+      "pdf_page": 901,
+      "printed_page": 979,
+      "page_entry_order": 18,
+      "source_layout_entry": "Kuo Mo-jo and Chou Yang, comps. Hung-ch'i ko-yaofflfflRB(Songs of the red\n  flag). Peking: Hung-ch'i tsa-chih she, 1959. Trans. A. C. Barnes. Songs of the red\n flag. Peking: FLP, 1961.",
+      "manuscript_entry": "Kuo Mo-jo and Chou Yang, comps. Hung-ch'i ko-yao 紅旗歌謠（红旗歌谣）. Peking: Hung-ch'i tsa-chih she, 1959. A. C. Barnes译。 Songs of the red flag. Peking: FLP, 1961.",
+      "continues_on_pdf_page": 902
+    },
+    {
+      "id": "bib-902-01",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 1,
+      "source_layout_entry": "Kuo, Shirley W. Y. The Taiwan economy in transition. Boulder, Colo.: Westview\n  Press, 1983.",
+      "manuscript_entry": "Kuo, Shirley W. Y. The Taiwan economy in transition. Boulder, Colo.: Westview Press, 1983."
+    },
+    {
+      "id": "bib-902-02",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 2,
+      "source_layout_entry": "Kwangtung-sbeng t'ung-chi nien-chkn JS&^SEtr^SS (Kwangtung province statistical\n  yearbook). Kwangtung Statistical Office, 1985— .",
+      "manuscript_entry": "Kwangtung-sheng t'ung-chi nien-chien 廣東省統計年鑒（广东省统计年鉴）. Kwangtung Statistical Office, 1985– ."
+    },
+    {
+      "id": "bib-902-03",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 3,
+      "source_layout_entry": "Kwong, Julia. Chinese education in transition: prelude to the Cultural Revolution.\n  Montreal: McGill-Queen's University Press, 1979.",
+      "manuscript_entry": "Kwong, Julia. Chinese education in transition: prelude to the Cultural Revolution. Montreal: McGill-Queen's University Press, 1979."
+    },
+    {
+      "id": "bib-902-04",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 4,
+      "source_layout_entry": "Kwong, Julia. Cultural Revolution in China's schools, May 1966 - April 1969.\n  Stanford, Calif.: Hoover Institution Press, 1988.",
+      "manuscript_entry": "Kwong, Julia. Cultural Revolution in China's schools, May 1966 - April 1969. Stanford, Calif.: Hoover Institution Press, 1988."
+    },
+    {
+      "id": "bib-902-05",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 5,
+      "source_layout_entry": "Kyodo. News service.",
+      "manuscript_entry": "Kyodo. 共同通讯社。"
+    },
+    {
+      "id": "bib-902-06",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 6,
+      "source_layout_entry": "Kyoto Daigaku Jimbun Kagaku Kenkyusho ^ai*#AS:f4^W?E0T. Mb Takut'o\n  chosaku nenpy'o 3kffiMiBft%-ii (Chronological table of Mao Tse-tung's works).\n  Vol. 2. Goi sakuin (Glossary and index). Kyoto: Kyoto Daigaku Jimbun\n  Kagaku Kenkyusho, 1980.",
+      "manuscript_entry": "Kyoto Daigaku Jimbun Kagaku Kenkyusho 京都大學人文科學研究所. Mō Takutō chosaku nenpyō 毛澤東著作年表（毛泽东著作年表）. 第2卷：Goi sakuin（词汇与索引）。Kyoto: Kyoto Daigaku Jimbun Kagaku Kenkyūsho, 1980."
+    },
+    {
+      "id": "bib-902-07",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 7,
+      "source_layout_entry": "Kyriak, Theodore, ed. Bibliography-index to U.S. JPRS research translations, vols.\n  1-8. Annapolis, Md.: Research and Microfilm Publications, 1962- .",
+      "manuscript_entry": "Kyriak, Theodore, ed. Bibliography-index to U.S. JPRS research translations, 第1—8卷。 Annapolis, Md.: Research and Microfilm Publications, 1962- ."
+    },
+    {
+      "id": "bib-902-08",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 8,
+      "source_layout_entry": "Ladany, Laszlo. The Communist Party of China and Marxism, 1921—198J: a\n  self-portrait. Stanford, Calif.: Hoover Institution Press. 1988.",
+      "manuscript_entry": "Ladany, Laszlo. The Communist Party of China and Marxism, 1921–1985: a self-portrait. Stanford, Calif.: Hoover Institution Press. 1988."
+    },
+    {
+      "id": "bib-902-09",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 9,
+      "source_layout_entry": "Lai Chih-yen SiSfjf, ed. Chieb-kuan ch'eng-shih tikung-tso ching-yen SclriSrfiWlffglia\n  (Experience in the takeover work in cities). Peking: Jen-min, 1949.",
+      "manuscript_entry": "Lai Chih-yen 賴志衍, ed. Chieh-kuan ch'eng-shih ti kung-tso ching-yen 接管城市的工作經驗（接管城市的工作经验）. Peking: Jen-min, 1949."
+    },
+    {
+      "id": "bib-902-10",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 10,
+      "source_layout_entry": "Lampton, David M. Policy implementation in post-Mao China. Berkeley: University\n  of California Press, 1987 [1985].",
+      "manuscript_entry": "Lampton, David M. Policy implementation in post-Mao China. Berkeley: University of California Press, 1987 [1985]."
+    },
+    {
+      "id": "bib-902-11",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 11,
+      "source_layout_entry": "Lan Ch'eng-tung jg/$S and Chang Chung-ju fgflife. \"Aspirations and\n  inclinations of this year's senior high school graduates: a survey of three high\n  schools in Shanghai.\" Trans. Chinese Sociology and Anthropology, 16.1-2 (Fall-\n  Winter 1983—84), 159—69.",
+      "manuscript_entry": "Lan Ch'eng-tung 藍成東 and Chang Chung-ju 張鍾汝. \"Aspirations and inclinations of this year's senior high school graduates: a survey of three high schools in Shanghai.\" 译载Chinese Sociology and Anthropology, 16.1–2 (Fall–Winter 1983–84), 159–69."
+    },
+    {
+      "id": "bib-902-12",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 12,
+      "source_layout_entry": "Lang, Olga. Chinese family and society. New Haven, Conn.: Yale University Press;\n  London: G. Cumberlege, Oxford University Press, 1946. Published under the\n  auspices of the International Secretariat, Institute of Pacific Relations and the\n  Institute of Social Research.",
+      "manuscript_entry": "Lang, Olga. Chinese family and society. New Haven, Conn.: Yale University Press; London: G. Cumberlege, Oxford University Press, 1946. 由太平洋关系学会国际秘书处及社会研究所赞助出版。"
+    },
+    {
+      "id": "bib-902-13",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 13,
+      "source_layout_entry": "Lao She %.%. Wo je-ai hsin Pei-ching SgsSSfdfcBf (I love new Peking). Peking:\n  Peking ch'u-pan-she, 1979.",
+      "manuscript_entry": "Lao She 老舍. Wo je-ai hsin Pei-ching 我熱愛新北京（我热爱新北京）. Peking: Peking ch'u-pan-she, 1979."
+    },
+    {
+      "id": "bib-902-14",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 14,
+      "source_layout_entry": "Lapwood, Ralph, and Lapwood, Nancy. Through the Chinese revolution. London:\n  Spalding & Levy, 1954.",
+      "manuscript_entry": "Lapwood, Ralph, and Lapwood, Nancy. Through the Chinese revolution. London: Spalding & Levy, 1954."
+    },
+    {
+      "id": "bib-902-15",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 15,
+      "source_layout_entry": "Lardy, Nicholas R. Economic growth and distribution in China. Cambridge: Cam-\n  bridge University Press, 1978.",
+      "manuscript_entry": "Lardy, Nicholas R. Economic growth and distribution in China. Cambridge: Cambridge University Press, 1978."
+    },
+    {
+      "id": "bib-902-16",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 16,
+      "source_layout_entry": "Lardy, Nicholas R. Agriculture in China's modern economic development. Cambridge:\n  Cambridge University Press, 1983.",
+      "manuscript_entry": "Lardy, Nicholas R. Agriculture in China's modern economic development. Cambridge: Cambridge University Press, 1983."
+    },
+    {
+      "id": "bib-902-17",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 17,
+      "source_layout_entry": "Lardy, Nicholas. \"Prices, markets and the Chinese peasant.\" Center Discussion\n  Paper, no. 428. New Haven, Conn.: Yale Economic Growth Center,\n  December 1982.",
+      "manuscript_entry": "Lardy, Nicholas. \"Prices, markets and the Chinese peasant.\" Center Discussion Paper, no. 428. New Haven, Conn.: Yale Economic Growth Center, December 1982."
+    },
+    {
+      "id": "bib-902-18",
+      "pdf_page": 902,
+      "printed_page": 980,
+      "page_entry_order": 18,
+      "source_layout_entry": "Lardy, Nicholas. \"Agricultural prices in China.\" World Bank Staff Working\n  Paper, no. 606. Washington, D.C.: The World Bank, 1983.",
+      "manuscript_entry": "Lardy, Nicholas. \"Agricultural prices in China.\" World Bank Staff Working Paper, no. 606. Washington, D.C.: The World Bank, 1983."
+    },
+    {
+      "id": "bib-903-01",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 1,
+      "source_layout_entry": "Lardy, Nicholas R. \"The Chinese economy under stress, 1958-1965.\" CHOC,\n  14.360-97.",
+      "manuscript_entry": "Lardy, Nicholas R. \"The Chinese economy under stress, 1958-1965.\" CHOC, 14.360-97."
+    },
+    {
+      "id": "bib-903-02",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 2,
+      "source_layout_entry": "Lardy, Nicholas R., and Lieberthal, Kenneth, eds. Chen Yun's strategy for China's\n  development: a non-Maoist alternative. Trans. Ma Fong and Du Anxia; introduc-\n  tion by the editors. Armonk, N.Y.: M. E. Sharpe, 1983.",
+      "manuscript_entry": "Lardy, Nicholas R., and Lieberthal, Kenneth, eds. Chen Yun's strategy for China's development: a non-Maoist alternative. Ma Fong和Du Anxia译，编者作导论。 Armonk, N.Y.: M. E. Sharpe, 1983."
+    },
+    {
+      "id": "bib-903-03",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 3,
+      "source_layout_entry": "Larkin, Bruce D. China and Africa, 1949-1970: the foreign policy of the People's\n  Republic of China. Berkeley: University of California Press, 1971.",
+      "manuscript_entry": "Larkin, Bruce D. China and Africa, 1949-1970: the foreign policy of the People's Republic of China. Berkeley: University of California Press, 1971."
+    },
+    {
+      "id": "bib-903-04",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 4,
+      "source_layout_entry": "Lasater, Martin L. The Taiwan issue in Sino-American strategic relations. Boulder,\n  Colo.: Westview Press, 1984.",
+      "manuscript_entry": "Lasater, Martin L. The Taiwan issue in Sino-American strategic relations. Boulder, Colo.: Westview Press, 1984."
+    },
+    {
+      "id": "bib-903-05",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 5,
+      "source_layout_entry": "Lasater, Martin L. Taiwan: facing mounting threats. Washington, D.C.: Heritage\n  Foundation, 1984 [rev. 1987].",
+      "manuscript_entry": "Lasater, Martin L. Taiwan: facing mounting threats. Washington, D.C.: Heritage Foundation, 1984 〔1987年修订〕."
+    },
+    {
+      "id": "bib-903-06",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 6,
+      "source_layout_entry": "Latham, Richard J. \"The implications of rural reforms for grass-roots cadres,\" in\n  Elizabeth J. Perry and Christine Wong, eds., The political economy of reform in\n  post-Mao China, 157-73.",
+      "manuscript_entry": "Latham, Richard J. \"The implications of rural reforms for grass-roots cadres,\" in Elizabeth J. Perry and Christine Wong, eds., The political economy of reform in post-Mao China, 157-73."
+    },
+    {
+      "id": "bib-903-07",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 7,
+      "source_layout_entry": "Lau, D. C. Mencius. Harmondsworth: Penguin Books, 1970.",
+      "manuscript_entry": "Lau, D. C. Mencius. Harmondsworth: Penguin Books, 1970."
+    },
+    {
+      "id": "bib-903-08",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 8,
+      "source_layout_entry": "Lau, Joseph S. M. \"The concepts of time and reality in modern Chinese fiction.\"\n   Tamkang Review, 4.1 (1973), 25-40.",
+      "manuscript_entry": "Lau, Joseph S. M. \"The concepts of time and reality in modern Chinese fiction.\" Tamkang Review, 4.1 (1973), 25-40."
+    },
+    {
+      "id": "bib-903-09",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 9,
+      "source_layout_entry": "Lau, Joseph S. M. \" 'How much truth can a blade of grass carry?': Ch'en\n  Ying-chen and the emergence of native Taiwan writers.\" JAS, 32.4 (1973),\n  623-38.",
+      "manuscript_entry": "Lau, Joseph S. M. \" 'How much truth can a blade of grass carry?': Ch'en Ying-chen and the emergence of native Taiwan writers.\" JAS, 32.4 (1973), 623-38."
+    },
+    {
+      "id": "bib-903-10",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 10,
+      "source_layout_entry": "Lau, Joseph S. M. \" 'Crowded hours' revisited: the evocation of the past in\n   Taipeijen\" JAS, }y\\ (1975), 31-47-",
+      "manuscript_entry": "Lau, Joseph S. M. \"'Crowded hours' revisited: the evocation of the past in Taipei jen.\" JAS, 35.1 (1975), 31–47."
+    },
+    {
+      "id": "bib-903-11",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 11,
+      "source_layout_entry": "Lau, Joseph S. M., and Ross, Timothy A., eds. Chinese stories from Taiwan,\n  1960-1970. Foreword by C. T. Hsia. New York: Columbia University Press,\n   1976.",
+      "manuscript_entry": "Lau, Joseph S. M., and Ross, Timothy A., eds. Chinese stories from Taiwan, 1960-1970. 夏志清作序。 New York: Columbia University Press, 1976."
+    },
+    {
+      "id": "bib-903-12",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 12,
+      "source_layout_entry": "Lau, Lawrence J., ed. Models of development: a comparative study of economic growth in\n  South Korea and Taiwan. San Francisco: Institute for Contemporary Studies\n  Press, 1986.",
+      "manuscript_entry": "Lau, Lawrence J., ed. Models of development: a comparative study of economic growth in South Korea and Taiwan. San Francisco: Institute for Contemporary Studies Press, 1986."
+    },
+    {
+      "id": "bib-903-13",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 13,
+      "source_layout_entry": "Lavely, W. R. \"The rural Chinese fertility transition: a report from Shifang Xian,\n  Sichuan.\" Population Studies, 38 (1984), 365-84.",
+      "manuscript_entry": "Lavely, W. R. \"The rural Chinese fertility transition: a report from Shifang Xian, Sichuan.\" Population Studies, 38 (1984), 365-84."
+    },
+    {
+      "id": "bib-903-14",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 14,
+      "source_layout_entry": "Lawson, Eugene K. The Sino- Vietnamese conflict. New York: Praeger, 1984.",
+      "manuscript_entry": "Lawson, Eugene K. The Sino-Vietnamese conflict. New York: Praeger, 1984."
+    },
+    {
+      "id": "bib-903-15",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 15,
+      "source_layout_entry": "Lawson, Eugene K., ed. U.S.-China trade: problems and prospects. New York:\n  Praeger, 1988.",
+      "manuscript_entry": "Lawson, Eugene K., ed. U.S.-China trade: problems and prospects. New York: Praeger, 1988."
+    },
+    {
+      "id": "bib-903-16",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 16,
+      "source_layout_entry": "Le Monde. Daily. Paris: 19 December 1944—",
+      "manuscript_entry": "Le Monde. 日报。 Paris: 19 December 1944– ."
+    },
+    {
+      "id": "bib-903-17",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 17,
+      "source_layout_entry": "Lee, Chae-jin. Japan faces China: political and economic relations in the postwar era.\n  Baltimore: Johns Hopkins University Press, 1976.",
+      "manuscript_entry": "Lee, Chae-jin. Japan faces China: political and economic relations in the postwar era. Baltimore: Johns Hopkins University Press, 1976."
+    },
+    {
+      "id": "bib-903-18",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 18,
+      "source_layout_entry": "Lee, Chae-jin. China and Japan: new economic diplomacy. Stanford, Calif.: Hoover\n  Institution Press, 1984.",
+      "manuscript_entry": "Lee, Chae-jin. China and Japan: new economic diplomacy. Stanford, Calif.: Hoover Institution Press, 1984."
+    },
+    {
+      "id": "bib-903-19",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 19,
+      "source_layout_entry": "Lee, Edward Bing-Shuey [Li Ping-jui]. Modern Canton. Shanghai: Mercury Press,\n   1936.",
+      "manuscript_entry": "Lee, Edward Bing-Shuey [Li Ping-jui]. Modern Canton. Shanghai: Mercury Press, 1936."
+    },
+    {
+      "id": "bib-903-20",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 20,
+      "source_layout_entry": "Lee, Hong Yung. The politics of the Chinese Cultural Revolution: a case study.\n  Berkeley: University of California Press, 1978.",
+      "manuscript_entry": "Lee, Hong Yung. The politics of the Chinese Cultural Revolution: a case study. Berkeley: University of California Press, 1978."
+    },
+    {
+      "id": "bib-903-21",
+      "pdf_page": 903,
+      "printed_page": 981,
+      "page_entry_order": 21,
+      "source_layout_entry": "Lee, Hong Yung. Research guide to Red Guard publications, 1966-1969. Armonk,\n  N.Y.: M. E. Sharpe, 1991.",
+      "manuscript_entry": "Lee, Hong Yung. Research guide to Red Guard publications, 1966-1969. Armonk, N.Y.: M. E. Sharpe, 1991."
+    },
+    {
+      "id": "bib-904-01",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 1,
+      "source_layout_entry": "Lee, Leo Ou-fan ^RJl. \"Modernism and romanticism in Taiwanese literature,\"\n  in Jeannette L. Faurot, ed., Chinesefictionfrom Taiwan, 6-30.",
+      "manuscript_entry": "Lee, Leo Ou-fan 李歐凡. \"Modernism and romanticism in Taiwanese literature,\" in Jeannette L. Faurot, ed., Chinese fiction from Taiwan, 6-30."
+    },
+    {
+      "id": "bib-904-02",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 2,
+      "source_layout_entry": "Lee, Leo Ou-fan. \"Dissent literature from the Cultural Revolution.\" CLEAR\n  [Chinese Literature: essays, articles, reviews], 1 (January 1979), 59—79.",
+      "manuscript_entry": "Lee, Leo Ou-fan. \"Dissent literature from the Cultural Revolution.\" CLEAR [Chinese Literature: essays, articles, reviews]（中国文学：随笔、论文、书评）, 1 (January 1979), 59—79."
+    },
+    {
+      "id": "bib-904-03",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 3,
+      "source_layout_entry": "Lee Yee $te, ed. The new realism: writings from China after the Cultural Revolution.\n  New York: Hippocrene Books, 1983.",
+      "manuscript_entry": "Lee Yee 李怡, ed. The new realism: writings from China after the Cultural Revolution. New York: Hippocrene Books, 1983."
+    },
+    {
+      "id": "bib-904-04",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 4,
+      "source_layout_entry": "Legge, James, trans. The Chinese classics. 5 vols. Reprinted Hong Kong: Hong\n  Kong University Press, i960 [1866].",
+      "manuscript_entry": "Legge, James, 译。 The Chinese classics. 5卷。重印版：Hong Kong: Hong Kong University Press, 1960 [1866]."
+    },
+    {
+      "id": "bib-904-05",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 5,
+      "source_layout_entry": "Lei Wen I S . \"Hsiao-shih i-shu\" 'MS—Si (A handful of poems). Shih-k'an, 12\n  0979). 5 6.",
+      "manuscript_entry": "Lei Wen 雷雯. \"Hsiao-shih i-shu\" 小詩一束（小诗一束）. Shih-k'an, 12 (1979), 56."
+    },
+    {
+      "id": "bib-904-06",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 6,
+      "source_layout_entry": "Leifer, Michael. Cambodia: the search for security. New York: Praeger, 1967.",
+      "manuscript_entry": "Leifer, Michael. Cambodia: the search for security. New York: Praeger, 1967."
+    },
+    {
+      "id": "bib-904-07",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 7,
+      "source_layout_entry": "Leifer, Michael. \"Cambodia and China: neutralism, 'neutrality,' and national\n  security, \" in A. M. Halpern, ed., Policies toward China: views from six continents,\n  329-47-",
+      "manuscript_entry": "Leifer, Michael. \"Cambodia and China: neutralism, 'neutrality,' and national security, \" in A. M. Halpern, ed., Policies toward China: views from six continents, 329–47."
+    },
+    {
+      "id": "bib-904-08",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 8,
+      "source_layout_entry": "Lenin, Vladimir I. \"The state and revolution,\" in Henry M. Christman, ed.,\n  Essential works of Lenin. New York: Bantam Books, 1966, 271—364.",
+      "manuscript_entry": "Lenin, Vladimir I. \"The state and revolution,\" in Henry M. Christman, ed., Essential works of Lenin. New York: Bantam Books, 1966, 271—364."
+    },
+    {
+      "id": "bib-904-09",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 9,
+      "source_layout_entry": "Lerman, Arthur J. Taiwan's politics: the provincial assemblyman's world. Washington,\n  D.C.: University Press of America, 1978.",
+      "manuscript_entry": "Lerman, Arthur J. Taiwan's politics: the provincial assemblyman's world. Washington, D.C.: University Press of America, 1978."
+    },
+    {
+      "id": "bib-904-10",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 10,
+      "source_layout_entry": "\"Letter of the Central Committee of the Party of Labour of Albania and the\n  Council of Ministers of the P. S. R. of Albania to the Central Committee of the\n  Communist Party of China and the State Council of the People's Republic of\n  China on July 29, 1978.\" Zeri i Popullit, 30 July 1978, in FBIS Daily Report:\n  Eastern Europe, 1 August 1978, Bi-24.",
+      "manuscript_entry": "\"Letter of the Central Committee of the Party of Labour of Albania and the Council of Ministers of the P. S. R. of Albania to the Central Committee of the Communist Party of China and the State Council of the People's Republic of China on July 29, 1978.\" Zeri i Popullit, 30 July 1978, in FBIS Daily Report: Eastern Europe, 1 August 1978, B1–24."
+    },
+    {
+      "id": "bib-904-11",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 11,
+      "source_layout_entry": "Leung, C. K., and Ginsburg, Norton, eds. China: urbanisation and national develop-\n  ment. Chicago: Department of Geography, University of Chicago, 1980.",
+      "manuscript_entry": "Leung, C. K., and Ginsburg, Norton, eds. China: urbanization and national development. Chicago: Department of Geography, University of Chicago, 1980."
+    },
+    {
+      "id": "bib-904-12",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 12,
+      "source_layout_entry": "Lewis, John Wilson, ed. Party leadership and revolutionary power in China. Cam-\n  bridge: Cambridge University Press, 1970.",
+      "manuscript_entry": "Lewis, John Wilson, ed. Party leadership and revolutionary power in China. Cambridge: Cambridge University Press, 1970."
+    },
+    {
+      "id": "bib-904-13",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 13,
+      "source_layout_entry": "Lewis, John Wilson, ed. The city in Communist China. Stanford, Calif.: Stanford\n  University Press, 1971.",
+      "manuscript_entry": "Lewis, John Wilson, ed. The city in communist China. Stanford, Calif.: Stanford University Press, 1971."
+    },
+    {
+      "id": "bib-904-14",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 14,
+      "source_layout_entry": "Lewis, John Wilson. \"China and Vietnam,\" in University of Chicago Center for\n  Policy Studies, China briefing, 53-56.",
+      "manuscript_entry": "Lewis, John Wilson. \"China and Vietnam,\" in University of Chicago Center for Policy Studies, China briefing, 53-56."
+    },
+    {
+      "id": "bib-904-15",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 15,
+      "source_layout_entry": "Leyda, Jay. Dianying: an account of films and the film audience in China. Cambridge,\n  Mass.: MIT Press, 1972.",
+      "manuscript_entry": "Leyda, Jay. Dianying: an account of films and the film audience in China. Cambridge, Mass.: MIT Press, 1972."
+    },
+    {
+      "id": "bib-904-16",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 16,
+      "source_layout_entry": "Leys, Simon. The Chairman's new clothes: Mao and the Cultural Revolution. London:\n  Allison & Busby, 1977.",
+      "manuscript_entry": "Leys, Simon. The Chairman's new clothes: Mao and the Cultural Revolution. London: Allison & Busby, 1977."
+    },
+    {
+      "id": "bib-904-17",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 17,
+      "source_layout_entry": "Leys, Simon. Chinese shadows. Harmondsworth: Penguin Books, 1978.",
+      "manuscript_entry": "Leys, Simon. Chinese shadows. Harmondsworth: Penguin Books, 1978."
+    },
+    {
+      "id": "bib-904-18",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 18,
+      "source_layout_entry": "Leys, Simon. Broken images: essays on Chinese culture and politics. London: Allison\n   & Busby, 1979.",
+      "manuscript_entry": "Leys, Simon. Broken images: essays on Chinese culture and politics. London: Allison & Busby, 1979."
+    },
+    {
+      "id": "bib-904-19",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 19,
+      "source_layout_entry": "Li Chi ¥ $ . Wang Kuei yu Li Hsiang-hsiang 3L ft !«?¥## (Wang Kuei and Li\n  Hsiang-hsiang). Peking: Chung-kuo jen-min wen-i ts'ung-shu, 1949.",
+      "manuscript_entry": "Li Chi 李季. Wang Kuei yü Li Hsiang-hsiang 王貴與李香香（王贵与李香香）. Peking: Chung-kuo jen-min wen-i ts'ung-shu, 1949."
+    },
+    {
+      "id": "bib-904-20",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 20,
+      "source_layout_entry": "Li Hsi-fan ^HsH. \"Intellectuals of a bygone age.\" Chinese Literature, 12 (Decem-\n  ber 1972), 24-32.",
+      "manuscript_entry": "Li Hsi-fan 李希凡. \"Intellectuals of a bygone age.\" Chinese Literature, 12 (December 1972), 24-32."
+    },
+    {
+      "id": "bib-904-21",
+      "pdf_page": 904,
+      "printed_page": 982,
+      "page_entry_order": 21,
+      "source_layout_entry": "Li Hung-k'uan. \"Ode to the constitution,\" in David S. G. Goodman, Beijing\n  street voices: the poetry and politics of China's democracy movement, 70.",
+      "manuscript_entry": "Li Hung-k'uan. \"Ode to the constitution,\" in David S. G. Goodman, Beijing street voices: the poetry and politics of China's democracy movement, 70."
+    },
+    {
+      "id": "bib-905-01",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 1,
+      "source_layout_entry": "Li Jui ^gj. Lun San-hsia kung-cb'eng ISHWxe (On the Three Gorges project).\n   Changsha: Hunan k'o-hsueh chi-shu, 1985.",
+      "manuscript_entry": "Li Jui 李銳. Lun San-hsia kung-ch'eng 論三峽工程（论三峡工程）. Changsha: Hunan k'o-hsueh chi-shu, 1985."
+    },
+    {
+      "id": "bib-905-02",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 2,
+      "source_layout_entry": "Li Jui. \"Ch'ung tu Chang Wen-t'ien ti 'Lu-shan ti fa-yen'\" fiM55M3jW\"BiijWS\n   W\"(On rereading Chang Wen-t'ien's intervention at Lu-shan). Tu-shu, 8\n   (1985), 28-38.",
+      "manuscript_entry": "Li Jui. \"Ch'ung tu Chang Wen-t'ien ti 'Lu-shan ti fa-yen'\" 重讀張聞天的“廬山的發言”（重读张闻天的“庐山的发言”）. Tu-shu, 8 (1985), 28–38."
+    },
+    {
+      "id": "bib-905-03",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 3,
+      "source_layout_entry": "Li, K. T. [Kuo-ting] $Sffl. The experience ofdynamic economic growth on Taiwan.\n   Taipei: Mei Ya Publications, 1976.",
+      "manuscript_entry": "Li, K. T. [Kuo-ting] 李國鼎. The experience of dynamic economic growth on Taiwan. Taipei: Mei Ya Publications, 1976."
+    },
+    {
+      "id": "bib-905-04",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 4,
+      "source_layout_entry": "Li Sheng-p'ing $ i ¥ and Chang Ming-shu 18988}, eds. 1976-1986: Shih-nien\n   cheng-chih ta-shih-cbi 1976-1986: -f-^Btte^ipte (A record of the great political\n   events of the ten years 1976-1986). Peking: Kuang-ming jih-pao, 1988.",
+      "manuscript_entry": "Li Sheng-p'ing 李盛平 and Chang Ming-shu 張明謝, eds. 1976–1986: Shih-nien cheng-chih ta-shih-chi 1976–1986：十年政治大事記（1976—1986：十年政治大事记）. Peking: Kuang-ming jih-pao, 1988."
+    },
+    {
+      "id": "bib-905-05",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 5,
+      "source_layout_entry": "Li-shih-ti shen-p'an BO.MSE^J (A historic trial). Peking: Ch'iin-chung, 1981.",
+      "manuscript_entry": "Li-shih-ti shen-p'an 歷史的審判（历史的审判）. Peking: Ch'ün-chung, 1981."
+    },
+    {
+      "id": "bib-905-06",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 6,
+      "source_layout_entry": "Li-shihyen-chiu BO.W??. (Historical research). Bimonthly. Peking: 1954- •",
+      "manuscript_entry": "Li-shih yen-chiu 歷史研究（历史研究）. 双月刊。Peking: 1954– ."
+    },
+    {
+      "id": "bib-905-07",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 7,
+      "source_layout_entry": "Li, Victor H. De-recognising Taiwan: the legal problems. Washington, D.C.: Carne-\n   gie Endowment for International Peace, 1977.",
+      "manuscript_entry": "Li, Victor H. De-recognizing Taiwan: the legal problems. Washington, D.C.: Carnegie Endowment for International Peace, 1977."
+    },
+    {
+      "id": "bib-905-08",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 8,
+      "source_layout_entry": "Li, Victor H., ed. The future of Taiwan: a difference of opinion: a dialogue [among\n   Trong R. Chai et al.] White Plains, N.Y.: M. E. Sharpe, 1980.",
+      "manuscript_entry": "Li, Victor H., ed. The future of Taiwan: a difference of opinion: a dialogue 〔Trong R. Chai等人的对话〕 White Plains, N.Y.: M. E. Sharpe, 1980."
+    },
+    {
+      "id": "bib-905-09",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 9,
+      "source_layout_entry": "Li Ying $5&. Tsao-lin ts'un-chi {g#tt^ (Jujube village collection). Peking:\n   Jen-min, 1972.",
+      "manuscript_entry": "Li Ying 李瑛. Tsao-lin ts'un-chi 棗林村集（枣林村集）. Peking: Jen-min, 1972."
+    },
+    {
+      "id": "bib-905-10",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 10,
+      "source_layout_entry": "Li Ying. \"Hsiao\" ?? (Laughter), in Li Ying, Tsao-lin ts'un-chi, 71-73. Trans, in\n   Chinese Literature, 8 (August 1972), 33-35.",
+      "manuscript_entry": "Li Ying. \"Hsiao\" 笑, in Li Ying, Tsao-lin ts'un-chi, 71–73. 译载Chinese Literature, 8 (August 1972), 33–35."
+    },
+    {
+      "id": "bib-905-11",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 11,
+      "source_layout_entry": "Li Yung-ch'un $J1C#, Shih Yuan-ch'in £j§>r, and Kuo Hsiu-chih 91S3f3i, eds.\n   Shih-i chieh san chung ch'uan-kui i-lai cheng-chih t'i-chih kai-ko ta-shih-chi t - i H ^ i\n   #«S5@:?feSiS!am*»ffi (A record of the major events of the reform of the\n   political system since the Third Plenum of the n t h Central Committee).\n   Peking: Ch'un-ch'iu, 1987.",
+      "manuscript_entry": "Li Yung-ch'un 李永春, Shih Yuan-ch'in 史遠芹, and Kuo Hsiu-chih 郭秀芝, eds. Shih-i chieh san chung ch'üan-hui i-lai cheng-chih t'i-chih kai-ko ta-shih-chi 十一屆三中全會以來政治體製改革大事紀（十一届三中全会以来政治体制改革大事纪）. Peking: Ch'un-ch'iu, 1987."
+    },
+    {
+      "id": "bib-905-12",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 12,
+      "source_layout_entry": "Liang Heng StS and Shapiro, Judith. Son of the revolution. New York: Vintage,\n   1984; New York: Knopf, 1983.",
+      "manuscript_entry": "Liang Heng 梁恒 and Shapiro, Judith. Son of the revolution. New York: Vintage, 1984; New York: Knopf, 1983."
+    },
+    {
+      "id": "bib-905-13",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 13,
+      "source_layout_entry": "Liang Hsiao 85». \"Yen-chiu Ju-Fa tou-cheng ti li-shih ching-yen\" W?£<Sffin*6-j\n   (S£Sia (Study the historical experience of the struggle between the Confucian\n   and Legalist schools). HC, 10 (1974), 56-70.",
+      "manuscript_entry": "Liang Hsiao 梁效. \"Yen-chiu Ju-Fa tou-cheng ti li-shih ching-yen\" 研究儒法鬥爭的歷史經驗（研究儒法斗争的历史经验）. HC, 10 (1974), 56–70."
+    },
+    {
+      "id": "bib-905-14",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 14,
+      "source_layout_entry": "Liang Shang-ch'uan 3?±S. K'ai hua ti kuo-t'u |?ST£WH± (Flowering homeland).\n   Peking: Chung-kuo ch'ing-nien, 1957.",
+      "manuscript_entry": "Liang Shang-ch'üan 梁上泉. K'ai hua ti kuo-t'u 開花的國土（开花的国土）. Peking: Chung-kuo ch'ing-nien, 1957."
+    },
+    {
+      "id": "bib-905-15",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 15,
+      "source_layout_entry": "Liang Shang-ch'u'an. Shan-ch'uan chi dJ&Jfi (Mountain spring poems). Peking:\n   Tso-chia, 1963.",
+      "manuscript_entry": "Liang Shang-ch'üan. Shan-ch'üan chi 山泉集. Peking: Tso-chia, 1963."
+    },
+    {
+      "id": "bib-905-16",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 16,
+      "source_layout_entry": "Liang yung jen-ts'ai pao BMA#S (Dual purpose personnel news). Weekly.\n   Chengtu: 1984- .",
+      "manuscript_entry": "Liang yung jen-ts'ai pao 兩用人材報（两用人才报）. 周刊。Chengtu: 1984– ."
+    },
+    {
+      "id": "bib-905-17",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 17,
+      "source_layout_entry": "Liao Kai-lung | ! i g . Ch'uan-mien chien-she she-hui-chu-i ti tao-lu £BSSS&#±£W\n   StK (The road to building socialism in an all-round way). Yun-nan she-hui\n   k'o-hsueh, 2 (March 1982), 1-8, and Peking: Chung-kung chung-yang\n   tang-hsiao, 1983.",
+      "manuscript_entry": "Liao Kai-lung 廖蓋隆. Ch'üan-mien chien-she she-hui-chu-i ti tao-lu 全面建設社會主義的道路（全面建设社会主义的道路）. Yun-nan she-hui k'o-hsueh, 2 (March 1982), 1–8；另见 Peking: Chung-kung chung-yang tang-hsiao, 1983."
+    },
+    {
+      "id": "bib-905-18",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 18,
+      "source_layout_entry": "Liao Kai-lung. Tang-shih t'an-so K&.&M (Explorations in Party history). Peking:\n   Chung-kung chung-yang tang-hsiao, 1983.",
+      "manuscript_entry": "Liao Kai-lung. Tang-shih t'an-so 黨史探索（党史探索）. Peking: Chung-kung chung-yang tang-hsiao, 1983."
+    },
+    {
+      "id": "bib-905-19",
+      "pdf_page": 905,
+      "printed_page": 983,
+      "page_entry_order": 19,
+      "source_layout_entry": "Liao Kai-lung. \"Kuan-yu\" hsueh-hsi 'chueh-i' chung t'i-ch'u ti i-hsieh wen-t'i ti\n   chieh-ta\" RJK*S mm} *»UJW-*raH«l»S (Answers and explanations\n  regarding some questions which have been posed in connection with the study\n  of the \"Resolution [of 27 June 1981]\"). Yuri-nan she-hui k'o-bsueh, 2 (March\n  1982), 101—10.",
+      "manuscript_entry": "Liao Kai-lung. \"Kuan-yü hsueh-hsi 'chueh-i' chung t'i-ch'u ti i-hsieh wen-t'i ti chieh-ta\" 關於學習《決議》中提出的一些問題的解答（关于学习〔1981年6月27日〕《决议》中提出的一些问题的解答）. Yun-nan she-hui k'o-hsueh, 2 (March 1982), 101–10.",
+      "continues_on_pdf_page": 906
+    },
+    {
+      "id": "bib-906-01",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 1,
+      "source_layout_entry": "Liao Kai-lung. \"Kuan-yii Mao Tse-tung kung-kuo p'ing-chia ho she-hui-chu-i\n  kao-tu min-chu - tui Shih-la-mu chiao-shou lun Mao Tse-tung ti chi p'ien\n  wen-chang ti p'ing-shu\" |»€$Je#jSI¥tfrfatt#±SieiSg±-»fffi&»ft$gtt*if\n  iK#j$»:£*W»yt (Regarding the evaluation of Mao Tse-tung's merits and\n  faults, and high-level socialist democracy - a commentary and evaluation on\n  several articles by Professor Schram on Mao Tse-tung), in Liao Kai-lung,\n  Ch'uan-mien ..., 319-37.",
+      "manuscript_entry": "Liao Kai-lung. \"Kuan-yü Mao Tse-tung kung-kuo p'ing-chia ho she-hui-chu-i kao-tu min-chu – tui Shih-la-mu chiao-shou lun Mao Tse-tung ti chi p'ien wen-chang ti p'ing-shu\" 關於毛澤東功過評價和社會主義高度民主—對施拉姆教授論毛澤東的幾篇文章的評述（关于毛泽东功过评价和社会主义高度民主——对施拉姆教授论毛泽东的几篇文章的评述）, in Liao Kai-lung, Ch'üan-mien …, 319–37."
+    },
+    {
+      "id": "bib-906-02",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 2,
+      "source_layout_entry": "Liao Kai-lung. \"Li-shih ti ching-yen ho wo-men ti fa-chan tao-lu\" gi^KjSfdfnS\n  ffiMSBitBS (The experience of history and the path of our development).\n   CKYC, 9 (September 1981), 101-77.",
+      "manuscript_entry": "Liao Kai-lung. \"Li-shih ti ching-yen ho wo-men ti fa-chan tao-lu\" 歷史的經驗和我們的發展道路（历史的经验和我们的发展道路）. CKYC, 9 (September 1981), 101–77."
+    },
+    {
+      "id": "bib-906-03",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 3,
+      "source_layout_entry": "Liao Kai-lung. \"She-hui-chu-i she-hui chung ti chieh-chi tou-cheng ho jen-min\n   nei-pu mao-tun wen-t'i\" tt*£*tt*«tIW®IRn#fiiAgftgB3ljf WH (The prob-\n   lem of class struggle and of contradictions among the people in socialist\n   society), in Liao Kai-lung, Ch'uan-mien ..., 229-83.",
+      "manuscript_entry": "Liao Kai-lung. \"She-hui-chu-i she-hui chung ti chieh-chi tou-cheng ho jen-min nei-pu mao-tun wen-t'i\" 社會主義社會中的階級鬥爭和人民內部矛盾問題（社会主义社会中的阶级斗争和人民内部矛盾问题）, in Liao Kai-lung, Ch'üan-mien …, 229–83."
+    },
+    {
+      "id": "bib-906-04",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 4,
+      "source_layout_entry": "Liao Kuang-sheng. Antiforeignism and modernisation in China, 1860—1980: linkage\n   between domestic politics and foreign policy. Foreword by Allen S. Whiting. Hong\n   Kong: Chinese University Press; New York: St. Martin's Press, 1984.",
+      "manuscript_entry": "Liao Kuang-sheng. Antiforeignism and modernization in China, 1860—1980: linkage between domestic politics and foreign policy. Allen S. Whiting作序。 Hong Kong: Chinese University Press; New York: St. Martin's Press, 1984."
+    },
+    {
+      "id": "bib-906-05",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 5,
+      "source_layout_entry": "Liberation Army News. See Chieh-fang-chun pao.",
+      "manuscript_entry": "Liberation Army News. 参见 Chieh-fang-chün pao。"
+    },
+    {
+      "id": "bib-906-06",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 6,
+      "source_layout_entry": "Lieberthal, Kenneth. A research guide to central Party and government meetings in\n   China 1949-197}. Foreword by Michel Oksenberg. Michigan Papers in\n   Chinese Studies, Special Number. White Plains, N.Y.: International Arts and\n   Sciences Press, 1976.",
+      "manuscript_entry": "Lieberthal, Kenneth. A research guide to central Party and government meetings in China 1949–1975. Michel Oksenberg作序。 Michigan Papers in Chinese Studies 专号。 White Plains, N.Y.: International Arts and Sciences Press, 1976."
+    },
+    {
+      "id": "bib-906-07",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 7,
+      "source_layout_entry": "Lieberthal, Kenneth G. Sino-Soviet conflict in the 1970s: its evolution and implications\n  for the strategic triangle. Santa Monica, Calif.: The RAND Corporation, R-\n   2342-NA, July 1978.",
+      "manuscript_entry": "Lieberthal, Kenneth G. Sino-Soviet conflict in the 1970s: its evolution and implications for the strategic triangle. Santa Monica, Calif.: The RAND Corporation, R-2342-NA, July 1978."
+    },
+    {
+      "id": "bib-906-08",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 8,
+      "source_layout_entry": "Lieberthal, Kenneth G. Revolution and tradition in Tientsin, 1949-19J2. Stanford,\n   Calif.: Stanford University Press, 1980.",
+      "manuscript_entry": "Lieberthal, Kenneth G. Revolution and tradition in Tientsin, 1949–1952. Stanford, Calif.: Stanford University Press, 1980."
+    },
+    {
+      "id": "bib-906-09",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 9,
+      "source_layout_entry": "Lieberthal, Kenneth G. \"The foreign policy debate as seen through allegorical\n   articles, 1973-76.\" CQ, 71 (September 1977), 528-54.",
+      "manuscript_entry": "Lieberthal, Kenneth G. \"The foreign policy debate as seen through allegorical articles, 1973-76.\" CQ, 71 (September 1977), 528-54."
+    },
+    {
+      "id": "bib-906-10",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 10,
+      "source_layout_entry": "Lieberthal, Kenneth. \"The Great Leap Forward and the split in the Yenan lead-\n   ership. \" CHOC, 14. 293-395.",
+      "manuscript_entry": "Lieberthal, Kenneth. \"The Great Leap Forward and the split in the Yenan leadership.\" CHOC, 14.293-395."
+    },
+    {
+      "id": "bib-906-11",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 11,
+      "source_layout_entry": "Lieberthal, Kenneth, and Dickson, Bruce J. A research guide to central Party and\n  government meetings in China 1949-19S6. Armonk, N.Y.: M. E. Sharpe, rev. and\n   expanded ed., 1989.",
+      "manuscript_entry": "Lieberthal, Kenneth, and Dickson, Bruce J. A research guide to central Party and government meetings in China 1949–1986. Armonk, N.Y.: M. E. Sharpe, 修订增订版，1989。"
+    },
+    {
+      "id": "bib-906-12",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 12,
+      "source_layout_entry": "Lieberthal, Kenneth, and Oksenberg, Michel. Policy making in China: leaders,\n   structures, andprocesses. Princeton, N.J.: Princeton University Press, 1988.",
+      "manuscript_entry": "Lieberthal, Kenneth, and Oksenberg, Michel. Policy making in China: leaders, structures, and processes. Princeton, N.J.: Princeton University Press, 1988."
+    },
+    {
+      "id": "bib-906-13",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 13,
+      "source_layout_entry": "Lieberthal, Kenneth, with the assistance of James Tong and Sai-cheung Yeung.\n    Central documents and Politburo politics in China. Ann Arbor: Center for Chinese\n    Studies, University of Michigan, 1978.",
+      "manuscript_entry": "Lieberthal, Kenneth, James Tong与Sai-cheung Yeung协作。 Central documents and Politburo politics in China. Ann Arbor: Center for Chinese Studies, University of Michigan, 1978."
+    },
+    {
+      "id": "bib-906-14",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 14,
+      "source_layout_entry": "Lien-bo pao ® ^ a (United daily news). Taipei: 1951— .",
+      "manuscript_entry": "Lien-ho pao 聯合報（联合报）. Taipei: 1951– ."
+    },
+    {
+      "id": "bib-906-15",
+      "pdf_page": 906,
+      "printed_page": 984,
+      "page_entry_order": 15,
+      "source_layout_entry": "Lifton, Robert Jay. Revolutionary immortality: Mao Tse-tung and the Chinese Cultural\n    Revolution. New York: Random House, 1968.",
+      "manuscript_entry": "Lifton, Robert Jay. Revolutionary immortality: Mao Tse-tung and the Chinese Cultural Revolution. New York: Random House, 1968."
     }
   ],
   "markdown": "第十五卷/参考书目（中文）.md",
-  "markdown_sha256": "356d7f8ba210c807ecd37d2dc6a5521528379bdcb58957b9496868393c599870",
+  "markdown_sha256": "dd36b3deb554c7c215d143d919e0721449c5d845a09d705afb95e9a52882f3ca",
   "independent_professional_review": false,
   "manuscript_repairs": {
     "861": [
@@ -6508,7 +7751,7 @@
   "maintenance_source": "Chinese Markdown; inventory is evidence and QA, not a source for overwriting revised Markdown",
   "translated_full_pdf_pages": [
     861,
-    898
+    906
   ],
   "translated_partial_pdf_page": null,
   "native_transcription_batches": [
@@ -6604,6 +7847,31 @@
         "898：恢复敢有歌唫動地哀、高皐、嚴家其、高玉寶、高英茂等，核正1959、1955、1895–1945、1684和Kim Ilpyong；JAS卷期照原印。"
       ],
       "untranslated_next": "主卷899／原书977页首继续。"
+    },
+    {
+      "pages_actually_viewed": [
+        899,
+        900,
+        901,
+        902,
+        903,
+        904,
+        905,
+        906
+      ],
+      "new_complete_entries": 154,
+      "inventory_records_source_layout_and_verified_manuscript": true,
+      "source_image_repairs": [
+        "899：修复Urbanization、1965、Auseinandersetzungen及断词；俄文题名的英释译入。",
+        "900：恢复葛琴、戈壁舟和原题名；修复1960、CQ、俄语转写；广州文艺曾用名跨页译入。",
+        "901：恢复龔育之、逄先知、石仲泉、郭小川、郭沫若和原题名，核正1864；核完《红旗歌谣》跨页书目。",
+        "902：恢复廣東省統計年鑒、京都大學人文科學研究所、賴志衍、藍成東、張鍾汝、老舍等；核正日文转写与1985。",
+        "903：核正Lau期次35.1、Taipei jen和断词。",
+        "904：恢复李歐凡、李怡、雷雯、李季、李希凡及原题名；核正1960、1979、B1–24。",
+        "905：恢复李銳、李國鼎、李盛平、張明謝、李瑛、李永春、史遠芹、郭秀芝、梁恒、梁效、梁上泉、廖蓋隆及原题名；末条跨至906。",
+        "906：恢复廖蓋隆原题名、聯合報；核正1949–1975、1949–1952、1949–1986及断词。"
+      ],
+      "untranslated_next": "主卷907／原书985页首继续。"
     }
   ]
 }

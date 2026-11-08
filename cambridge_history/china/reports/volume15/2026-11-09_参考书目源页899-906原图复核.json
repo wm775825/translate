@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-09",
+  "section": "bibliography",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    899,
+    900,
+    901,
+    902,
+    903,
+    904,
+    905,
+    906
+  ],
+  "source_pdf_printed_pages": [
+    977,
+    984
+  ],
+  "source_images": {
+    "899": {
+      "path": "tmp/volume15/backmatter-native/p-899.png",
+      "sha256": "7e7d6ae2f2729eaacccde50cb6e84134970d6cd6c698df520102c7c9eb74a827"
+    },
+    "900": {
+      "path": "tmp/volume15/backmatter-native/p-900.png",
+      "sha256": "174a460bc01ca9493f1daa072b4e08c9e7357b976a7ed032baea054fd7d7bf6b"
+    },
+    "901": {
+      "path": "tmp/volume15/backmatter-native/p-901.png",
+      "sha256": "73529ca0ef810171ae34bf3d20b3dada0095d697a23becf72d4896ef347cf327"
+    },
+    "902": {
+      "path": "tmp/volume15/backmatter-native/p-902.png",
+      "sha256": "6adffc15c391252a649417272ee7088e3ec8e6f45876a7f181af39bb1267f1fa"
+    },
+    "903": {
+      "path": "tmp/volume15/backmatter-native/p-903.png",
+      "sha256": "bb61da553f234bdda3a198b98beab72914db6fec70d79ecd165102ba1932aee6"
+    },
+    "904": {
+      "path": "tmp/volume15/backmatter-native/p-904.png",
+      "sha256": "f8c9805cd6f95435c3dc202999f38858d55e02ab844c2d7e9b8c5b6b2931a5f7"
+    },
+    "905": {
+      "path": "tmp/volume15/backmatter-native/p-905.png",
+      "sha256": "4913ca680e3bec8065dd6a94f7b5e359d5a755880b55adceec94c726d5a5d49c"
+    },
+    "906": {
+      "path": "tmp/volume15/backmatter-native/p-906.png",
+      "sha256": "c99c320aa9b751910fbf2a9137ded9fcaaeb1f49d2a1eddaea2dfbc7bc692113"
+    }
+  },
+  "extra_images_actually_viewed": [
+    "p-901-bib-kung.png",
+    "p-902-bib-lai.png",
+    "p-904-bib-lei.png",
+    "p-905-bib-li.png"
+  ],
+  "source_pages_json_sha256": "f19d5f7b32f1d995186af2bca9f6d574c4e08f6fe082210c222162ab91c73997",
+  "source_raw_layer_changed": false,
+  "complete_entries_including_previous_page_continuation": 154,
+  "joined_entries": [
+    {
+      "id": "bib-900-19",
+      "pdf_page": 900,
+      "continues_on_pdf_page": 901
+    },
+    {
+      "id": "bib-901-18",
+      "pdf_page": 901,
+      "continues_on_pdf_page": 902
+    },
+    {
+      "id": "bib-905-19",
+      "pdf_page": 905,
+      "continues_on_pdf_page": 906
+    }
+  ],
+  "source_repairs": [
+    "899：修复Urbanization、1965、Auseinandersetzungen及断词；俄文题名的英释译入。",
+    "900：恢复葛琴、戈壁舟和原题名；修复1960、CQ、俄语转写；广州文艺曾用名跨页译入。",
+    "901：恢复龔育之、逄先知、石仲泉、郭小川、郭沫若和原题名，核正1864；核完《红旗歌谣》跨页书目。",
+    "902：恢复廣東省統計年鑒、京都大學人文科學研究所、賴志衍、藍成東、張鍾汝、老舍等；核正日文转写与1985。",
+    "903：核正Lau期次35.1、Taipei jen和断词。",
+    "904：恢复李歐凡、李怡、雷雯、李季、李希凡及原题名；核正1960、1979、B1–24。",
+    "905：恢复李銳、李國鼎、李盛平、張明謝、李瑛、李永春、史遠芹、郭秀芝、梁恒、梁效、梁上泉、廖蓋隆及原题名；末条跨至906。",
+    "906：恢复廖蓋隆原题名、聯合報；核正1949–1975、1949–1952、1949–1986及断词。"
+  ],
+  "manuscript_sha256": "dd36b3deb554c7c215d143d919e0721449c5d845a09d705afb95e9a52882f3ca",
+  "scope": "以逐条清单保留原始提取段及核图后的中文维护稿；核对字形、数字、书刊定位和跨页接续。原始提取层保持不变。译注由当前翻译代理对照原图和原段整理。",
+  "independent_professional_review": false
+}
