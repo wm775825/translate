@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-08",
+  "section": "bibliographical_essays",
+  "status": "第一篇可得全文及第二篇至818人物研究段已译；书目述评未完，独立中文整理待继续",
+  "markdown": "第十五卷/书目述评（中文）.md",
+  "markdown_sha256": "8ca24ec143ee588b1f777f53dd6202169ddd5a520de62b84299d900c769db94e",
+  "full_pdf_pages": [
+    811,
+    817
+  ],
+  "partial_pdf_page": 818,
+  "partial_page_end": "The revenge of heaven: journal of a young Chinese.",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "anchors": 8,
+  "source_ocr_corrections_this_block": 19,
+  "actually_viewed_full_source_pages": [
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    818
+  ],
+  "content_review": "全部八页英文及原图已读；逐段回看前八页，第一篇版本比较、三种文字整理计划、各学者解释与中国研究论述完整；第二篇官/非官方资料、文献集、回忆/伤痕文学、同时代记者与专著/个案/人物研究列举完整。文献作者、题名保留原文，英文题释与说明已译。无原注、图表；第13/14卷指称及Arthut原印拼写保留。独立全篇中文整理仍待后续。",
+  "original_notes": 0,
+  "independent_professional_review": false,
+  "pdf_verified": false,
+  "next": "主卷818／原书896，Three of the social groups most centrally involved，段落接819。"
+}

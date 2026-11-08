@@ -15,7 +15,7 @@
   "english_manuscripts": [
     {
       "path": "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md",
-      "sha256": "cc88a8af43ff302bf0d87ddc842206b816e7ed71a776e5ee4bfb4a5b6f52db42"
+      "sha256": "bb46b023eaebe75f2fbd6a0e8b0a80732e7e7f20b9e5d60cb7da59cfbdd089be"
     },
     {
       "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·英文）.md",
@@ -30,7 +30,7 @@
     {
       "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
       "scope": "Only explicitly recorded corrections are applied; all other text remains unreviewed. This is not a whole-page review status.",
-      "applied_count": 2209,
+      "applied_count": 2228,
       "applied_corrections": [
         {
           "id": "volume15-p35-ocr-70aa3a370b",
@@ -11466,10 +11466,105 @@
           "id": "volume15-p810-ocr-2d29ca22bd",
           "pdf_page": 810,
           "evidence": "tmp/volume15/backmatter-native/p-810.png"
+        },
+        {
+          "id": "volume15-p811-ocr-8b7286db0b",
+          "pdf_page": 811,
+          "evidence": "tmp/volume15/backmatter-native/p-811.png"
+        },
+        {
+          "id": "volume15-p812-ocr-f78aebc29e",
+          "pdf_page": 812,
+          "evidence": "tmp/volume15/backmatter-native/p-812.png"
+        },
+        {
+          "id": "volume15-p813-ocr-1cd23dbafc",
+          "pdf_page": 813,
+          "evidence": "tmp/volume15/backmatter-native/p-813.png"
+        },
+        {
+          "id": "volume15-p813-ocr-84cdfa4ae5",
+          "pdf_page": 813,
+          "evidence": "tmp/volume15/backmatter-native/p-813.png"
+        },
+        {
+          "id": "volume15-p814-ocr-118ce377dd",
+          "pdf_page": 814,
+          "evidence": "tmp/volume15/backmatter-native/p-814.png"
+        },
+        {
+          "id": "volume15-p814-ocr-78a0cd07fb",
+          "pdf_page": 814,
+          "evidence": "tmp/volume15/backmatter-native/p-814.png"
+        },
+        {
+          "id": "volume15-p814-ocr-bb1798b6a1",
+          "pdf_page": 814,
+          "evidence": "tmp/volume15/backmatter-native/p-814.png"
+        },
+        {
+          "id": "volume15-p814-ocr-9752349468",
+          "pdf_page": 814,
+          "evidence": "tmp/volume15/backmatter-native/p-814.png"
+        },
+        {
+          "id": "volume15-p815-ocr-2ed443cbd9",
+          "pdf_page": 815,
+          "evidence": "tmp/volume15/backmatter-native/p-815.png"
+        },
+        {
+          "id": "volume15-p815-ocr-61c143a2e1",
+          "pdf_page": 815,
+          "evidence": "tmp/volume15/backmatter-native/p-815.png"
+        },
+        {
+          "id": "volume15-p815-ocr-57c1324c45",
+          "pdf_page": 815,
+          "evidence": "tmp/volume15/backmatter-native/p-815.png"
+        },
+        {
+          "id": "volume15-p816-ocr-9f46f67109",
+          "pdf_page": 816,
+          "evidence": "tmp/volume15/backmatter-native/p-816.png"
+        },
+        {
+          "id": "volume15-p816-ocr-5f47138eaa",
+          "pdf_page": 816,
+          "evidence": "tmp/volume15/backmatter-native/p-816.png"
+        },
+        {
+          "id": "volume15-p817-ocr-d8887d34ab",
+          "pdf_page": 817,
+          "evidence": "tmp/volume15/backmatter-native/p-817.png"
+        },
+        {
+          "id": "volume15-p817-ocr-df2444ec8d",
+          "pdf_page": 817,
+          "evidence": "tmp/volume15/backmatter-native/p-817.png"
+        },
+        {
+          "id": "volume15-p817-ocr-0125f99baa",
+          "pdf_page": 817,
+          "evidence": "tmp/volume15/backmatter-native/p-817.png"
+        },
+        {
+          "id": "volume15-p818-ocr-3e23acd021",
+          "pdf_page": 818,
+          "evidence": "tmp/volume15/backmatter-native/p-818.png"
+        },
+        {
+          "id": "volume15-p818-ocr-d26f616a4b",
+          "pdf_page": 818,
+          "evidence": "tmp/volume15/backmatter-native/p-818.png"
+        },
+        {
+          "id": "volume15-p818-ocr-0598bf5b84",
+          "pdf_page": 818,
+          "evidence": "tmp/volume15/backmatter-native/p-818.png"
         }
       ],
       "data_file": "data/volume15/volume15-extraction-corrections.json",
-      "data_sha256": "a3e72f65f43160f165eddd2fe7986b7c20435afe351c0253337dd234a6df9d99",
+      "data_sha256": "cb5addc3569b784662115d61863c9ecfbea21abe61a763b6962f9a1b9575d411",
       "applies_to_this_source": true,
       "cross_page_notes_preserved": [
         {

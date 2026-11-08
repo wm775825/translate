@@ -128,17 +128,11 @@
   "chapter2_review_record": "reports/volume15/第2章阶段校核.json",
   "current_translation_record": {
     "kind": "back_matter",
-    "id": "appendices",
-    "markdown": {
-      "path": "第十五卷/附录 会议与领导人（中文）.md",
-      "sha256": "03830bbb1a920ac3a2ed0ef743b51177791887a13d5ea24acbaf8fcdebf06961"
-    },
-    "review_record": {
-      "path": "reports/volume15/附录阶段校核.json",
-      "sha256": "ea38d88ae00c4a4921300d0fe28fb7c87e614dc8c18695bf3e2380d682f4a99e"
-    },
-    "status": "805至810四表、33条字母表注译齐，中文整理与逐表结构复核完成；待PDF",
-    "next": "主卷811／原书889，书目述评。"
+    "id": "bibliographical_essays",
+    "markdown": "第十五卷/书目述评（中文）.md",
+    "sha256": "8ca24ec143ee588b1f777f53dd6202169ddd5a520de62b84299d900c769db94e",
+    "status": "第一篇可得全文及第二篇至818人物研究段已译；书目述评未完，独立中文整理待继续",
+    "next": "主卷818／原书896，Three of the social groups most centrally involved，段落接819。"
   },
   "pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
@@ -399,5 +393,9 @@
   "appendices_review_record": {
     "path": "reports/volume15/附录阶段校核.json",
     "sha256": "ea38d88ae00c4a4921300d0fe28fb7c87e614dc8c18695bf3e2380d682f4a99e"
+  },
+  "bibliographical_essays_review_record": {
+    "path": "reports/volume15/书目述评阶段校核.json",
+    "sha256": "b070ed03cd4c7b9c47dbb04ef72bb7e59f4e31ceb902d9deb9dc44d4223f3ec9"
   }
 }
