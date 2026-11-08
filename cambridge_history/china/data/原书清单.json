@@ -174,7 +174,7 @@
       "current_path": "14 中华人民共和国上册（英文原书）.pdf"
     },
     {
-      "file": "15 中华人民共和国下册（英文原书·版本A·缺第1章）.pdf",
+      "file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
       "original_download_path": "C:\\Users\\11749\\Downloads\\The Cambridge History of China_ Volume 15, The People's -- Ed_ by Roderick MacFarquhar a_ John K_ Fairbank -- Cambridge history of China, volume 15, -- isbn13 9780521214469 -- 66cf0ec6dcac38a2394001a0722b9bf6 -- An.pdf",
       "bytes": 57381766,
       "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
@@ -182,9 +182,10 @@
       "kind": "series_or_ancient_china",
       "physical_pages": 946,
       "original_filename": "The Cambridge History of China_ Volume 15, The People's -- Ed_ by Roderick MacFarquhar a_ John K_ Fairbank -- Cambridge history of China, volume 15, -- isbn13 9780521214469 -- 66cf0ec6dcac38a2394001a0722b9bf6 -- An.pdf",
-      "current_path": "15 中华人民共和国下册（英文原书·版本A·缺第1章）.pdf",
-      "local_variant_label": "A（仅为文件对照标签，不代表出版版次）",
-      "recommended_for_reading_and_translation": true
+      "current_path": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "recommended_for_reading_and_translation": true,
+      "previous_project_filename": "15 中华人民共和国下册（英文原书·版本A·缺第1章）.pdf",
+      "historical_variant_label": "A（仅为文件对照标签，不代表出版版次）"
     },
     {
       "file": "中国上古史（英文原书）.pdf",
@@ -209,7 +210,7 @@
       "current_path": "补充 施拉姆《毛泽东思想》（英文原书）.pdf"
     }
   ],
-  "naming_scheme": "卷号＋简洁中文标题＋英文原书标记；第5、9卷用卷号-分册；独立上古史不编造卷号；施拉姆标补充；第15卷PDF标本地版本A/B及缺第1章，DjVu标内容待核。",
+  "naming_scheme": "卷号＋简洁中文标题＋英文原书标记；第5、9卷用卷号-分册；独立上古史不编造卷号；施拉姆标补充；第15卷仅存一份PDF，保留缺第1章标记，去掉版本A标签。",
   "renamed_on": "2026-11-08",
   "sha256_verified_after_rename": true,
   "naming_record": "../reports/2026-11-08_文件名整理.json",
@@ -246,7 +247,7 @@
       "recoverable_from_commit": "117dee954b9cd0c66e5b33054e648357863a8a7e"
     }
   ],
-  "volume15_preferred_pdf": "A",
+  "volume15_preferred_pdf": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
   "volume15_comparison_report": "../reports/2026-11-08_第15卷版本比较与DjVu删除.json",
   "volume15_version_b_deletion_report": "../reports/2026-11-08_删除第15卷B版.json"
 }

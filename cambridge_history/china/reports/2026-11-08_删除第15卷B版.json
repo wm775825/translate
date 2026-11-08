@@ -11,5 +11,15 @@
   "current_pdf_count": 18,
   "current_total_bytes": 778012713,
   "manifest": "../data/原书清单.json",
-  "comparison_basis": "2026-11-08_第15卷版本比较与DjVu删除.json"
+  "comparison_basis": "2026-11-08_第15卷版本比较与DjVu删除.json",
+  "retained_file_after_cleanup": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "retained_file_rename": {
+    "date": "2026-11-08",
+    "old_name": "15 中华人民共和国下册（英文原书·版本A·缺第1章）.pdf",
+    "new_name": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "reason": "仅剩一个版本，按用户要求去掉版本A标记，保留缺章状态",
+    "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "bytes": 57381766,
+    "content_unchanged": true
+  }
 }
