@@ -3,7 +3,7 @@
   "volume": 15,
   "title": "中华人民共和国下册：1966—1982",
   "translation_order": "卷册15、14、13……；卷内按原书顺序",
-  "status": "第1章另版补译及第2—8章已完成章节整理并通过520页阶段PDF自动与实际视觉核验；当前翻译第9章，全卷未完成",
+  "status": "第1章另版补译及第2—8章通过520页阶段PDF；第9章可得全文/110原注、190项中文整理及结构复核完成，待合并PDF；继续第10章，全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -32,18 +32,18 @@
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
       541,
-      560
+      603
     ],
-    "translated_partial_pdf_page": 561,
-    "partial_page_end": "More city people came down to the villages than could be absorbed.",
+    "translated_partial_pdf_page": null,
+    "partial_page_end": null,
     "notes_translated": [
       1,
-      37
+      110
     ],
-    "next_source": "主卷PDF561／原书639，The sending down of urban cadres coincided…",
-    "last_source_sentence": "More city people came down to the villages than could be absorbed.",
-    "review": "555集体化标题至561城市干部涌入段逐段回看英文并通读中文。农业社承诺/风险、地租与劳动比例、役畜三种租售办法、国家弥散压力、初级至高级社、贫下中农划分和地方不同群体利益的论证及限定全部保留；原注29—37齐，跨555—556/556—557/557—558/558—559/559—560/560—561连续。Vivienne Shue姓名汉字未在此核，保留外文；所有引文依英文回译。",
-    "markdown_sha256": "ab8dccafd39238f05604c86a6752549c1ff6c4c90452140fb8564138ee78203c"
+    "next_source": "主卷PDF604第10章。第9章中文通读、190项整理及结构复核完成，待合并阶段PDF。",
+    "last_source_sentence": null,
+    "review": "63页正文和110原注全部译齐并逐块回看英文；另通读185个中文单元和全部原注，完成190项语言整理。页锚/注号连续且每条呼应页同原注清单一致；已实际查看541/552/565/577/583/586/603原页。未作独立专业精校，PDF待核。",
+    "markdown_sha256": "96b437925c0e66020c603be0a03423c251b5a60335495d939269754d47241147"
   },
   "completed_chapters": [
     2,
@@ -210,7 +210,7 @@
         541,
         603
       ],
-      "translation_status": "已译主源541—560页及561页部分；原注1—37；仍在推进",
+      "translation_status": "541—603可得全文、110原注译齐，190项中文整理、全章通读及结构复核完成，待合并阶段PDF",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -264,7 +264,8 @@
     5,
     6,
     7,
-    8
+    8,
+    9
   ],
   "completed_supplements": [
     {

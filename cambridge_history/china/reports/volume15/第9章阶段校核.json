@@ -1,38 +1,38 @@
 {
   "date": "2026-11-08",
-  "status": "第9章阶段译稿，原章未完成",
+  "status": "第9章可得全文及110原注译齐，中文通读、190项定向整理与结构复核完成；待合并阶段PDF",
   "markdown": "第十五卷/第09章 共产主义体制下的农村（中文）.md",
-  "markdown_sha256": "ab8dccafd39238f05604c86a6752549c1ff6c4c90452140fb8564138ee78203c",
+  "markdown_sha256": "96b437925c0e66020c603be0a03423c251b5a60335495d939269754d47241147",
   "full_pdf_pages": [
     541,
-    560
+    603
   ],
-  "partial_pdf_page": 561,
-  "partial_page_end": "More city people came down to the villages than could be absorbed.",
+  "partial_pdf_page": null,
+  "partial_page_end": null,
   "notes": {
-    "references": 37,
-    "definitions": 37,
+    "references": 110,
+    "definitions": 110,
     "display_range": [
       1,
-      37
+      110
     ],
     "missing": []
   },
   "anchors": {
-    "count": 21,
+    "count": 63,
     "range": [
       541,
-      561
+      603
     ],
     "ordered_unique": true
   },
-  "content_review": "555集体化标题至561城市干部涌入段逐段回看英文并通读中文。农业社承诺/风险、地租与劳动比例、役畜三种租售办法、国家弥散压力、初级至高级社、贫下中农划分和地方不同群体利益的论证及限定全部保留；原注29—37齐，跨555—556/556—557/557—558/558—559/559—560/560—561连续。Vivienne Shue姓名汉字未在此核，保留外文；所有引文依英文回译。",
-  "next": "主卷PDF561／原书639，The sending down of urban cadres coincided…",
+  "content_review": "63页正文和110原注全部译齐并逐块回看英文；另通读185个中文单元和全部原注，完成190项语言整理。页锚/注号连续且每条呼应页同原注清单一致；已实际查看541/552/565/577/583/586/603原页。未作独立专业精校，PDF待核。",
+  "next": "主卷PDF604第10章。第9章中文通读、190项整理及结构复核完成，待合并阶段PDF。",
   "independent_professional_review": false,
   "formal_pdf": false,
   "automatic_structure_check": {
     "tool": "scripts/record_volume15_block.py",
-    "checked_at": "2026-11-08T21:27:54.656504+08:00",
+    "checked_at": "2026-11-08T21:42:58.016862+08:00",
     "local_images": [],
     "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
   },
@@ -72,6 +72,117 @@
       "partial_page_end": "Whether ordinary peasants realized it or not, mutual aid was only a preparation for complete collectivization.",
       "content_review": "550互助至555重造社会标题前，逐段回看英文并通读中文。税负与收入限定、信贷枯竭及贫困多因、互助传统与两项创新、互惠/资源不均/任务估值的全部具体例证、两段农民引文、统购统销与工分争执完整。原注20—28齐，Li Chung-ying汉字未核保留原拼；552段首孤立痕迹未猜成新引文或内容，英文原层未改。跨550—551/551—552/552—553/554—555连续。",
       "next": "主卷PDF555／原书633，REMAKING SOCIETY, 1955–1963；Collectivization。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "ab8dccafd39238f05604c86a6752549c1ff6c4c90452140fb8564138ee78203c",
+      "full_pdf_pages": [
+        541,
+        560
+      ],
+      "partial_pdf_page": 561,
+      "partial_page_end": "More city people came down to the villages than could be absorbed.",
+      "content_review": "555集体化标题至561城市干部涌入段逐段回看英文并通读中文。农业社承诺/风险、地租与劳动比例、役畜三种租售办法、国家弥散压力、初级至高级社、贫下中农划分和地方不同群体利益的论证及限定全部保留；原注29—37齐，跨555—556/556—557/557—558/558—559/559—560/560—561连续。Vivienne Shue姓名汉字未在此核，保留外文；所有引文依英文回译。",
+      "next": "主卷PDF561／原书639，The sending down of urban cadres coincided…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c9364ad3a5a473a4c178b3e111fb1cac28f806ecf0ab8fde7720329af385a872",
+      "full_pdf_pages": [
+        541,
+        567
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "561至567逐段原文回看与中文通读，原注38至55完整；552和565原图实际查看，1989s依原印保留并说明；各页句段连续。",
+      "next": "主卷PDF568：Retrenchment。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "d45c8dc3b1757413804e973b4274bafad2bf828ea1ea5c633e0699588a2deb6b",
+      "full_pdf_pages": [
+        541,
+        573
+      ],
+      "partial_pdf_page": 574,
+      "partial_page_end": "the balance tended to shift toward time rates when the government wanted to increase the level of socialist organization in the countryside.",
+      "content_review": "568至574计时制度段逐段回看英文及通读中文；三级所有制、包工到组/到户、5至7%自留地、收入和工分差异、户籍流动及三种口粮分配长注完整。原注56至62齐，逐页接续连续。",
+      "next": "主卷PDF574：More socialist yet was a work-point system…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "2e4156d70675898c0a3186593dc19780a83ff6f506a87aa00081826e07da3e85",
+      "full_pdf_pages": [
+        541,
+        581
+      ],
+      "partial_pdf_page": 582,
+      "partial_page_end": "With the onset of the Cultural Revolution, however, that faith was severely tested.",
+      "content_review": "574大寨工分至582文革小节前逐段回看英文并通读中文。干部招募/整风/四清、阶级标签与社会经济现实区分、6%和党员数字及限定、韩丁长引文和原注63至76完整；577原图黑痕不猜，跨页句段连续。",
+      "next": "主卷PDF582：The Cultural Revolution。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "afb9b1ce82887059f2a80789bde2cb236bfe9a58e84bfa31666a32a5edf27939",
+      "full_pdf_pages": [
+        541,
+        586
+      ],
+      "partial_pdf_page": 587,
+      "partial_page_end": "peasants lived in a family-centered, essentially private moral world, ill suited to the kind of collective discipline demanded by socialism.",
+      "content_review": "582文革至587宗教仪式小节末逐段回看英文并通读中文，地方夺权/间接影响、神鬼祖先体系和政策、仪式用品与家庭公德论述完整；原注77至83齐。583和586原图实际看，wraithful及两运动1971/1973按原页保留；跨页连续。",
+      "next": "主卷PDF587：Beleaguered villages。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "7793bdb2062aa22dea07277c64a864c87ac535087ba23948e11d41115924976e",
+      "full_pdf_pages": [
+        541,
+        590
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "587困扰中的村庄至590节末，逐段回看英文并通读中文。城乡壁垒、两批下乡青年全部数字和差异、华南作物政策与征粮、小工业的好处及其疏离效果完整；原注84至91齐，跨588至589/589至590连续。",
+      "next": "主卷PDF591：UNDOING THE NEW, 1977 AND BEYOND。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "9d1b0c6e3287e3dda2109614e07a0e88695ef3dfcac9143dfbd3368107ac9052",
+      "full_pdf_pages": [
+        541,
+        595
+      ],
+      "partial_pdf_page": 596,
+      "partial_page_end": "who could guarantee that such programs for social welfare would in the long run be adequately funded?",
+      "content_review": "591去集体化至596五保资金疑问段逐段回看英文及通读中文。土地权利/25%自留地/新富农的区别、家庭法与实际婚姻/妇女地位、扩展家庭户和五保安排完整，原注92至102齐，婚姻法引文依英文回译，各页句段连续。",
+      "next": "主卷PDF596：It was quite reasonable in this context…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "204a47ad97abbe06ccf8684bdef4a895f215728f3744de8da1825220f79fe2c9",
+      "full_pdf_pages": [
+        541,
+        603
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "596计划生育至603结论逐段回看英文并通读中文。生育政策各阶段及资料争议、福利/经济政治/代际评价的全部限定、家庭和宗教结论完整，原注103至110齐，保留原书写作时态和未核原典状态；逐页句段连续。",
+      "next": "第9章全文已译齐；先完成全章中文通读和结构复核，再续主卷PDF604第10章。"
     }
-  ]
+  ],
+  "language_review": {
+    "record": {
+      "path": "data/volume15/chapter9-language-edits.json",
+      "sha256": "25d5e770471d5106d759495bbc49989737f0173b5ae015c5419c6abf2482866c",
+      "bytes": 38348
+    },
+    "items": 190,
+    "scope": "185个中文单元及全部110原注，当前翻译代理另行通读；非独立专业精校",
+    "after_sha256": "96b437925c0e66020c603be0a03423c251b5a60335495d939269754d47241147"
+  },
+  "root_structure_record": {
+    "path": "reports/volume15/2026-11-08_第9章根代理结构复核.json",
+    "sha256": "4706fe9da2c7c70a57d629260ceba510a26dddbd9ec6348fae83dad35ca80ec1",
+    "bytes": 1746
+  }
 }
