@@ -1,0 +1,144 @@
+{
+  "table_number": 26,
+  "pdf_page": 445,
+  "printed_page": 523,
+  "caption": "Small-scale cement plants",
+  "columns": [
+    "No. of small-scale cement plants[a]",
+    "Annual growth rate of small-scale cement plants",
+    "Share of small-scale cement plants in total production (%)"
+  ],
+  "rows": [
+    [
+      "1949",
+      "–",
+      "–",
+      "7.6"
+    ],
+    [
+      "1953–57",
+      "–",
+      "–",
+      "2.6"
+    ],
+    [
+      "1958–62",
+      "–",
+      "38.0",
+      "19.8"
+    ],
+    [
+      "1963–65",
+      "–",
+      "77.1",
+      "26.8"
+    ],
+    [
+      "1965",
+      "200",
+      "–",
+      "–"
+    ],
+    [
+      "1966–70",
+      "–",
+      "14.9",
+      "39.0"
+    ],
+    [
+      "1972",
+      "2,400",
+      "–",
+      "–"
+    ],
+    [
+      "1971–75",
+      "–",
+      "20.8",
+      "53.0"
+    ],
+    [
+      "1975",
+      "2,800",
+      "–",
+      "–"
+    ],
+    [
+      "1976–80",
+      "–",
+      "14.8",
+      "65.9"
+    ],
+    [
+      "1980",
+      "4,533",
+      "–",
+      "–"
+    ]
+  ],
+  "sources_as_printed": "Kao Wen-hsi, “China's cement industry,” Chung-kuo ching-chi nien-chien, 1982, 5.205; Jon Sigurdson, Rural industrialization in China, 153: and American Rural Small-Scale Industry Delegation, Rural small-scale industry in the People's Republic of China, 86.",
+  "notes": [
+    {
+      "marker": "a",
+      "text": "Small-scale includes county as well as commune-run cement enterprises."
+    }
+  ],
+  "actual_viewed": [
+    "tmp/volume15/chapter06-native/p-445-table.png"
+  ],
+  "source_image_resampled": false,
+  "source_order_caution": "The1972 point-year row precedes the1971–75 interval row, exactly as printed; do not sort years.",
+  "title_spelling_caution": "Table26 source cites Rural industrialization with z; original note45 on444 spells Rural industrialisation with s. Preserve both source variants.",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核并授权采用的英文原表技术资源；不含中文译文。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 445,
+    "nominal_printed_page": 523,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1766,
+      2754
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "aa563e24bfcf0f89ac01a3fa10fdc8f2106bf6459b53a8fbdd519be98e451aee",
+    "original_xobject_stream_bytes": 38771,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "native_pixels_equal_reviewed_candidate": true,
+    "pdf_rotate": 0,
+    "table_number": 26,
+    "full_original_page_asset": "第十五卷/assets/table-26-source-page-p445.tiff",
+    "full_asset_sha256": "6b27cc33d2b40890812dd6403653b99182eeacb40ba3ed1b8f325b50e8ae73cb",
+    "cropped_table_asset": "第十五卷/assets/table-26-source-p445.png",
+    "cropped_table_asset_sha256": "1c10949c92ede050c7e09768bc7f19a30951f80ad544747dbe5e8577e4a97e75",
+    "crop_box_native_pixels": [
+      160,
+      300,
+      1650,
+      1280
+    ],
+    "crop_dimensions": [
+      1490,
+      980
+    ],
+    "crop_pixels_sha256": "a2397b57253cebeef1cd98927a021751574de315167ecb7ef9873502437c1cb2",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table26-english.json",
+    "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables26-28-english-candidates.json",
+  "historical_candidate_sha256": "3c371bc66d6c0068232b7724821f5d74b8ee1612d13cdfea285f1a747beae631",
+  "audit_report": "reports/volume15/2026-11-08_第6章426-461技术审计及候选合并.json",
+  "independent_numeric_reading": {
+    "record": "tmp/volume15/chapter06-tables26-28-independent-matrix.json",
+    "sha256": "e2b227bb40aaec972f14113bd629f2d74b47ad7c16e75b965a2dceaa71fc8bcb",
+    "all75_cells_and25_year_labels_equal": true,
+    "scope": "Second technical reader did not read the primary matrix or correction JSON. Suspect cells had been identified beforehand; this is independent source-image re-reading, not a claim of completely cue-free blind review."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-08",
+  "chapter": 4,
+  "pdf_page": 260,
+  "printed_page": 338,
+  "original_note": 114,
+  "applied": false,
+  "status": "Independent source-glyph candidate; parent has a slightly different reading of apostrophe and must reconcile before common-layer use.",
+  "corrections": [
+    {
+      "pdf_page": 260,
+      "find": "chii'-ta-ti",
+      "replace": "chü-ta-ti",
+      "applied": false,
+      "raw_unique_match_count": 1,
+      "current_unique_match_count": 1,
+      "evidence": [
+        "tmp/volume15/main-visual/detail-note114-transliteration-p260-520.png",
+        "tmp/volume15/main-visual/detail-note114-word-p260-520.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/main-visual/detail-note114-transliteration-p260-520.png": "5d0ee0a703d957989e0f2334a16f66b659ac4fe4e2e46ceaea6e0988b8ec4ce7",
+        "tmp/volume15/main-visual/detail-note114-word-p260-520.png": "6237a69c0a994bddeed2692cb6f2d2d67c90f4548fb2005d539dfc6eed770878"
+      },
+      "visual_basis": "The auditor sees two isolated marks above the italic u-shaped body, interprets these as the umlaut, and does not see a separate third mark/apostrophe before the hyphen. This reading does not use the Chinese gloss or an external romanization rule."
+    }
+  ],
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "shared_layer_modified": false
+}

@@ -1,0 +1,31 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_pdf_page": 426,
+  "nominal_printed_page": 504,
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/CCITTFaxDecode",
+  "pixel_dimensions": [
+    1941,
+    2603
+  ],
+  "bits_per_component": 1,
+  "original_xobject_stream_sha256": "7050dfe719b84215fd2ad536c10e27685c52cc7f17d635e26c1c39958e480a6b",
+  "original_xobject_stream_bytes": 28048,
+  "tiff_strip_bytes_equal_original_stream": true,
+  "original_stream_preserved": true,
+  "native_pixels_equal_reviewed_candidate": true,
+  "pdf_rotate": 0,
+  "map_number": 10,
+  "asset_tiff": "第十五卷/assets/map-10-source-p426.tiff",
+  "asset_tiff_sha256": "765b17832aba228208013da3d093a3da0f0246e952fd691c25adbe26fc0896e1",
+  "asset_png": "第十五卷/assets/map-10-source-p426.png",
+  "asset_png_sha256": "c3a7a89b877a3614b5562398cce2d19a351244200832abaf9de6dd0639a561cd",
+  "decoded_pixels_sha256": "360730012c255b3b0b56c382d8d5f3d33156e90fd33053d1a44798678eb83413",
+  "png_lossless_roundtrip_verified": true,
+  "resampled": false,
+  "cropped": false,
+  "visible_printed_page_number": false,
+  "english_labels": "data/volume15/map-10-english-labels.json",
+  "body_continuity": "425末grew from跨426/427两图接428首8.8 million tons in1978...，不割裂同一句。"
+}

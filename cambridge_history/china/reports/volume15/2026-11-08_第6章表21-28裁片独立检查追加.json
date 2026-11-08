@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-08",
+  "reviewer": "independent_technical_reader",
+  "scope": "仅裁片界限与完整性，不新增逐格数字/语义复审声明。",
+  "actual_viewed": [
+    {
+      "path": "tmp/volume15/chapter06-native/tables-crop-contact-21-24.jpg",
+      "sha256": "21cf27cfcaa87888343673d860edb1cc274ca8a57bb000205541d66256e8130e"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/tables-crop-contact-25-28.jpg",
+      "sha256": "1a4b64a2f40154ef06ef67d3bd3ea4198c153c96e07a18379a26c73fd11b6216"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/table-21-crop-preview.png",
+      "sha256": "b597a675406e07f1b599f9316aa89e8c33034aba7b4d7ac601f27c3655827b79"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/table-24-crop-preview.png",
+      "sha256": "d73ae2b85dc7d1b4335a38892a76508cffab76174fc902ba0ad9119e352f744c"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/table-25-crop-preview.png",
+      "sha256": "1c4c20e9020f1afd7f73e19a08bb6bff0179bc4d7b322e525fb05e83542d7a4f"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/table-28-crop-preview.png",
+      "sha256": "00cf1dfa3eaed63ae8249ad1b6eb6ee3161964d798e2e8dea9afe382cce78a0f"
+    }
+  ],
+  "result": "8表表号、标题、表体、全部表注/来源均在；未见截字、卷入邻表或正文。表25原无另立Sources行，a–e完整保留。",
+  "issues": [],
+  "asset_identity_report": "reports/volume15/2026-11-08_第6章表21-28及图10-11原像素资源.json",
+  "source_file_modified": false,
+  "shared_or_chinese_files_modified": false,
+  "confirmation_basis": "独立技术读者在本会话完成上述看图并报告，主核将其实际范围保存为追加记录，不改前轮报告。"
+}

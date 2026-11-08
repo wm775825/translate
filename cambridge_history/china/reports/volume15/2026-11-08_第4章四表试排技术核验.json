@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-08",
+  "status": "技术试排核验通过",
+  "pdf": {
+    "path": "tmp/volume15/chapter4-tables-trial/第4章四表试排.pdf",
+    "sha256": "05316174133f6e63c2b1fe8e6230975030b9ed37751a358a7cf6954156a8d08f",
+    "bytes": 297200
+  },
+  "pages": 9,
+  "input_snapshot": {
+    "path": "tmp/volume15/chapter4-tables-trial/第4章四表技术试排快照.md",
+    "sha256": "995e6718496602c30bcba8d43c07d19d267a3c135d208e2f783360d8d2abaabe"
+  },
+  "automatic_qa": {
+    "path": "tmp/volume15/chapter4-tables-trial/第4章四表试排.qa.json",
+    "sha256": "815cf16417f5bced307611b7f0bad62a05ef3a6692b458d2f96b54ef6d29d104",
+    "bytes": 2508
+  },
+  "automatic_qa_passed": true,
+  "primary_actually_viewed_pages_110dpi": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "independent_actually_viewed_pages_110dpi": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "independent_source_content_and_trial_check": {
+    "path": "tmp/volume15/chapter4-tables-trial/independent-content-check.json",
+    "sha256": "3a399d7b2c5a67d602d666fbcde04038e469628c4c75ca8a9a70bd382416e13a",
+    "bytes": 111721
+  },
+  "checks": "597项结构、逐格与字体分类技术检查无差异，见绑定的独立记录；表6跨页重复4列表头，源空白/分隔行保留。",
+  "source_versions": {
+    "initial_c4": "930cb1d5f9af4dd5bba01e398f0792d164136f09582ffaaa0565b726a5d81af6",
+    "final_c4": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74",
+    "difference": "根代理据图仅增加八行诗第4行后的空quote标记，四表逐字未变，独立报告验证移除该一行精确回得原hash。"
+  },
+  "table_meanings": {
+    "table4": "主表25人：普通9、1966增补3、粗体新进13；实际排序8人全普通。",
+    "table5": "无三类字体编码；分类、括号问号、a/b/c表注及0190前导零保留；Chou Chien-p’ing汉字未核，不补猜。",
+    "table6": "两侧各25人；新进粗体9、晋升标7；35展示行含1整空分隔行，保留对应行关系。",
+    "table7": "三栏5/9/9人；常委粗7、正式委员标12、普通候补4；括号2人。"
+  },
+  "result": "pass",
+  "issues": [],
+  "limits": "非连续表格快照，不代表完整章节或全卷译本，不是翻译语义或专业精校。"
+}

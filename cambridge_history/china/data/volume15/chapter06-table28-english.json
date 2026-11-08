@@ -1,0 +1,113 @@
+{
+  "table_number": 28,
+  "pdf_page": 456,
+  "printed_page": 534,
+  "caption": "Urban and rural consumption per capita (yuan in current prices)",
+  "columns": [
+    "(1) Rural consumption",
+    "(2) Nonrural consumption",
+    "(3) Ratio: (2) ÷ (1)"
+  ],
+  "rows": [
+    [
+      "1952",
+      "62",
+      "148",
+      "2.39"
+    ],
+    [
+      "1957",
+      "79",
+      "205",
+      "2.59"
+    ],
+    [
+      "1965",
+      "100",
+      "237",
+      "2.37"
+    ],
+    [
+      "1978",
+      "132",
+      "383",
+      "2.90"
+    ],
+    [
+      "1980",
+      "173",
+      "468",
+      "2.71"
+    ],
+    [
+      "1982",
+      "212",
+      "500",
+      "2.36"
+    ],
+    [
+      "1986",
+      "352",
+      "865",
+      "2.46"
+    ]
+  ],
+  "sources_as_printed": "Chung-kuo ching-chi nien-chien, 1982, 7.28; and State Statistical Bureau, Chung-kuo t'ung-chi chai-yao, 1987, 98.",
+  "notes": [],
+  "actual_viewed": [
+    "tmp/volume15/chapter06-native/p-456-table.png"
+  ],
+  "source_image_resampled": false,
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核并授权采用的英文原表技术资源；不含中文译文。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 456,
+    "nominal_printed_page": 534,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1791,
+      2713
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "317c094fae761728553148383a680af1cf5dd9eecfc73ca5f44683e0567d51e8",
+    "original_xobject_stream_bytes": 36525,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "native_pixels_equal_reviewed_candidate": true,
+    "pdf_rotate": 0,
+    "table_number": 28,
+    "full_original_page_asset": "第十五卷/assets/table-28-source-page-p456.tiff",
+    "full_asset_sha256": "6c6d5be36f5c4541ad0bc7bc3905f1dc925a90ceada73e229c311efb4aa827ab",
+    "cropped_table_asset": "第十五卷/assets/table-28-source-p456.png",
+    "cropped_table_asset_sha256": "00cf1dfa3eaed63ae8249ad1b6eb6ee3161964d798e2e8dea9afe382cce78a0f",
+    "crop_box_native_pixels": [
+      160,
+      300,
+      1650,
+      1050
+    ],
+    "crop_dimensions": [
+      1490,
+      750
+    ],
+    "crop_pixels_sha256": "42a28d5021ddffd8689498c584a23e4e5186be76af8c94b0956a682052d4ff86",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table28-english.json",
+    "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables26-28-english-candidates.json",
+  "historical_candidate_sha256": "3c371bc66d6c0068232b7724821f5d74b8ee1612d13cdfea285f1a747beae631",
+  "audit_report": "reports/volume15/2026-11-08_第6章426-461技术审计及候选合并.json",
+  "independent_numeric_reading": {
+    "record": "tmp/volume15/chapter06-tables26-28-independent-matrix.json",
+    "sha256": "e2b227bb40aaec972f14113bd629f2d74b47ad7c16e75b965a2dceaa71fc8bcb",
+    "all75_cells_and25_year_labels_equal": true,
+    "scope": "Second technical reader did not read the primary matrix or correction JSON. Suspect cells had been identified beforehand; this is independent source-image re-reading, not a claim of completely cue-free blind review."
+  }
+}

@@ -15,7 +15,7 @@
   "english_manuscripts": [
     {
       "path": "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md",
-      "sha256": "767864e60cff4a9497d7aa082c6510d4a349658d9d08beda682a9356db7bffd3"
+      "sha256": "02be519ad7dc27c5b3e96b918a5e9dab206ed8d39f68d1b15157f7cccf12c1a3"
     },
     {
       "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·英文）.md",
@@ -30,7 +30,7 @@
     {
       "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
       "scope": "Only explicitly recorded corrections are applied; all other text remains unreviewed. This is not a whole-page review status.",
-      "applied_count": 1035,
+      "applied_count": 1412,
       "applied_corrections": [
         {
           "id": "volume15-p35-ocr-70aa3a370b",
@@ -5596,10 +5596,1895 @@
           "id": "volume15-p393-ocr-ac08a7ae88",
           "pdf_page": 393,
           "evidence": "tmp/volume15/main-visual/detail-notes-p-393.png; original note 125 number and initial word; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p400-ocr-9f82ad4ef3",
+          "pdf_page": 400,
+          "evidence": "tmp/volume15/main-visual/detail-p-400.png"
+        },
+        {
+          "id": "volume15-p400-ocr-7652c56f9f",
+          "pdf_page": 400,
+          "evidence": "tmp/volume15/main-visual/detail-p-400.png"
+        },
+        {
+          "id": "volume15-p400-ocr-96c33df3ed",
+          "pdf_page": 400,
+          "evidence": "tmp/volume15/main-visual/detail-p-400.png"
+        },
+        {
+          "id": "volume15-p401-ocr-036833db24",
+          "pdf_page": 401,
+          "evidence": "tmp/volume15/main-visual/p-401.png"
+        },
+        {
+          "id": "volume15-p402-ocr-55b29cc080",
+          "pdf_page": 402,
+          "evidence": "tmp/volume15/main-visual/main-contact-402-406.jpg"
+        },
+        {
+          "id": "volume15-p402-ocr-19634abb4a",
+          "pdf_page": 402,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-402.png"
+        },
+        {
+          "id": "volume15-p402-ocr-59136f6ab8",
+          "pdf_page": 402,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-402.png"
+        },
+        {
+          "id": "volume15-p403-ocr-f2cefd18da",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table08-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-dc9dcabdc3",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table08-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-72196d45c1",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table08-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-d9c828e017",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table08-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-219f1d0104",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table08-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-a2416ebea4",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table08-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-c661fd8238",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table08-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-1c660dcb00",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-bab1959510",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-9ba4c93a70",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-427460fe39",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-e1c137b529",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-f7a6f29bb1",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-5eaae522c5",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-b024b35488",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-d0c5f29821",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-bd91607510",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-1e7b4eb298",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-e26f0a444d",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-ba020d2bef",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p403-ocr-eb6a4478db",
+          "pdf_page": 403,
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-eab96ba85a",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-table10-p404-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-60e495fbb7",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-table10-p404-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-f0c2b97508",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-table10-p404-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-88091e47db",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-table10-p404-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-e41e930599",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-table10-p404-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-ecae7a11f8",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-table10-p404-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-d6fe959375",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-table10-p404-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-1683795270",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-table10-p404-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-17b25df5d1",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-table10-p404-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-711a893335",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-table10-p404-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-c5cb188d9e",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-table10-p404-520.png"
+        },
+        {
+          "id": "volume15-p404-ocr-b9ba962b01",
+          "pdf_page": 404,
+          "evidence": "tmp/volume15/main-visual/detail-p-404.png"
+        },
+        {
+          "id": "volume15-p405-ocr-88abc01729",
+          "pdf_page": 405,
+          "evidence": "tmp/volume15/main-visual/main-contact-402-406.jpg"
+        },
+        {
+          "id": "volume15-p405-ocr-7796c0fb58",
+          "pdf_page": 405,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-405.png"
+        },
+        {
+          "id": "volume15-p405-ocr-6765fd73c1",
+          "pdf_page": 405,
+          "evidence": "tmp/volume15/chapter06-native/p-405-notes.png"
+        },
+        {
+          "id": "volume15-p405-ocr-cd047ff921",
+          "pdf_page": 405,
+          "evidence": "tmp/volume15/chapter06-native/p-405-notes.png"
+        },
+        {
+          "id": "volume15-p405-ocr-c77b9d951a",
+          "pdf_page": 405,
+          "evidence": "tmp/volume15/chapter06-native/p-405-notes.png"
+        },
+        {
+          "id": "volume15-p405-ocr-c7bca21e0c",
+          "pdf_page": 405,
+          "evidence": "tmp/volume15/chapter06-native/p-405-notes.png"
+        },
+        {
+          "id": "volume15-p405-ocr-1c88fa7e1b",
+          "pdf_page": 405,
+          "evidence": "tmp/volume15/chapter06-native/p-405-notes.png"
+        },
+        {
+          "id": "volume15-p407-ocr-91ad713349",
+          "pdf_page": 407,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-407.png"
+        },
+        {
+          "id": "volume15-p408-ocr-a896d224f4",
+          "pdf_page": 408,
+          "evidence": "tmp/volume15/main-visual/detail-p-408.png"
+        },
+        {
+          "id": "volume15-p408-ocr-5fb3032ff0",
+          "pdf_page": 408,
+          "evidence": "tmp/volume15/main-visual/detail-p-408.png"
+        },
+        {
+          "id": "volume15-p409-ocr-1f049a6e28",
+          "pdf_page": 409,
+          "evidence": "tmp/volume15/chapter06-native/p-409.png"
+        },
+        {
+          "id": "volume15-p411-ocr-8c02d92034",
+          "pdf_page": 411,
+          "evidence": "tmp/volume15/chapter06-native/p-411-notes.png"
+        },
+        {
+          "id": "volume15-p411-ocr-87b0e7f605",
+          "pdf_page": 411,
+          "evidence": "tmp/volume15/chapter06-native/p-411-notes.png"
+        },
+        {
+          "id": "volume15-p411-ocr-b333adfbfc",
+          "pdf_page": 411,
+          "evidence": "tmp/volume15/chapter06-native/p-411-notes.png"
+        },
+        {
+          "id": "volume15-p411-ocr-9580c227e3",
+          "pdf_page": 411,
+          "evidence": "tmp/volume15/chapter06-native/p-411-notes.png"
+        },
+        {
+          "id": "volume15-p411-ocr-d9888ae1e3",
+          "pdf_page": 411,
+          "evidence": "tmp/volume15/chapter06-native/p-411-notes.png"
+        },
+        {
+          "id": "volume15-p412-ocr-7276e59e17",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/main-visual/detail-p-412.png"
+        },
+        {
+          "id": "volume15-p412-ocr-ee8978a47e",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/main-visual/detail-p-412.png"
+        },
+        {
+          "id": "volume15-p412-ocr-6d9276eeb6",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412-table.png"
+        },
+        {
+          "id": "volume15-p412-ocr-ade5a94e15",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412.png"
+        },
+        {
+          "id": "volume15-p412-ocr-15067a1cd9",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412.png"
+        },
+        {
+          "id": "volume15-p412-ocr-f4d4de5a4e",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412.png"
+        },
+        {
+          "id": "volume15-p412-ocr-1275327588",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412.png"
+        },
+        {
+          "id": "volume15-p412-ocr-3baadf7b77",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412.png"
+        },
+        {
+          "id": "volume15-p412-ocr-f22df86583",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412.png"
+        },
+        {
+          "id": "volume15-p412-ocr-60b4b85fa1",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412.png"
+        },
+        {
+          "id": "volume15-p412-ocr-703ec22b48",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412.png"
+        },
+        {
+          "id": "volume15-p412-ocr-e0cf254385",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412.png"
+        },
+        {
+          "id": "volume15-p412-ocr-f31d98cdb1",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412-table.png"
+        },
+        {
+          "id": "volume15-p412-ocr-364b67e91c",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412-table.png"
+        },
+        {
+          "id": "volume15-p412-ocr-1aeda12102",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412-note-full.png"
+        },
+        {
+          "id": "volume15-p412-ocr-7099893a76",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412-note-full.png"
+        },
+        {
+          "id": "volume15-p412-ocr-c3e28c61f5",
+          "pdf_page": 412,
+          "evidence": "tmp/volume15/chapter06-native/p-412-note-full.png"
+        },
+        {
+          "id": "volume15-p413-ocr-751ab4a354",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/main-visual/detail-p-413.png"
+        },
+        {
+          "id": "volume15-p413-ocr-3656966296",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413-table.png"
+        },
+        {
+          "id": "volume15-p413-ocr-f715be6d4a",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413.png"
+        },
+        {
+          "id": "volume15-p413-ocr-44a7f810ea",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413.png"
+        },
+        {
+          "id": "volume15-p413-ocr-4d18bf9010",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413.png"
+        },
+        {
+          "id": "volume15-p413-ocr-91b879a8f8",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413.png"
+        },
+        {
+          "id": "volume15-p413-ocr-b73cf6ff81",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413.png"
+        },
+        {
+          "id": "volume15-p413-ocr-2d1e3f771c",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413.png"
+        },
+        {
+          "id": "volume15-p413-ocr-1fc131767b",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413.png"
+        },
+        {
+          "id": "volume15-p413-ocr-95685dbb73",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413.png"
+        },
+        {
+          "id": "volume15-p413-ocr-a4182d20da",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413.png"
+        },
+        {
+          "id": "volume15-p413-ocr-3438d0feb7",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413.png"
+        },
+        {
+          "id": "volume15-p413-ocr-4e1a8e44b1",
+          "pdf_page": 413,
+          "evidence": "tmp/volume15/chapter06-native/p-413-table.png"
+        },
+        {
+          "id": "volume15-p414-ocr-82906a207e",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-upper.png"
+        },
+        {
+          "id": "volume15-p414-ocr-9494678c93",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-upper.png"
+        },
+        {
+          "id": "volume15-p414-ocr-411c8a41b8",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-upper.png"
+        },
+        {
+          "id": "volume15-p414-ocr-ab7db154ba",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-upper.png"
+        },
+        {
+          "id": "volume15-p414-ocr-c8ca39b6ef",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-upper.png"
+        },
+        {
+          "id": "volume15-p414-ocr-50e38adbb2",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-upper.png"
+        },
+        {
+          "id": "volume15-p414-ocr-ebc7179500",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-upper.png"
+        },
+        {
+          "id": "volume15-p414-ocr-19ef84e8a4",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-upper.png"
+        },
+        {
+          "id": "volume15-p414-ocr-85d8b28668",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-upper.png"
+        },
+        {
+          "id": "volume15-p414-ocr-25ef34b498",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-upper.png"
+        },
+        {
+          "id": "volume15-p414-ocr-ff699689ae",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-upper.png"
+        },
+        {
+          "id": "volume15-p414-ocr-66f1b5640b",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-lower.png"
+        },
+        {
+          "id": "volume15-p414-ocr-703e66c435",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-lower.png"
+        },
+        {
+          "id": "volume15-p414-ocr-c4d8c945b8",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-lower.png"
+        },
+        {
+          "id": "volume15-p414-ocr-8214c55198",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-lower.png"
+        },
+        {
+          "id": "volume15-p414-ocr-d79f35da06",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-lower.png"
+        },
+        {
+          "id": "volume15-p414-ocr-bffa1f70cd",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/main-visual/detail-p-414.png"
+        },
+        {
+          "id": "volume15-p414-ocr-e3c48a9009",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-lower.png"
+        },
+        {
+          "id": "volume15-p414-ocr-fdd04f5b4a",
+          "pdf_page": 414,
+          "evidence": "tmp/volume15/chapter06-native/p-414-lower.png"
+        },
+        {
+          "id": "volume15-p415-ocr-44130ba517",
+          "pdf_page": 415,
+          "evidence": "tmp/volume15/main-visual/detail-p-415.png"
+        },
+        {
+          "id": "volume15-p415-ocr-675a6c51fd",
+          "pdf_page": 415,
+          "evidence": "tmp/volume15/chapter06-native/p-415-table.png"
+        },
+        {
+          "id": "volume15-p415-ocr-4ce2f2f014",
+          "pdf_page": 415,
+          "evidence": "tmp/volume15/chapter06-native/p-415.png"
+        },
+        {
+          "id": "volume15-p415-ocr-ebdfade496",
+          "pdf_page": 415,
+          "evidence": "tmp/volume15/chapter06-native/p-415.png"
+        },
+        {
+          "id": "volume15-p415-ocr-b2f58b21a4",
+          "pdf_page": 415,
+          "evidence": "tmp/volume15/chapter06-native/p-415.png"
+        },
+        {
+          "id": "volume15-p415-ocr-1e2cbd6494",
+          "pdf_page": 415,
+          "evidence": "tmp/volume15/chapter06-native/p-415.png"
+        },
+        {
+          "id": "volume15-p415-ocr-c227c327c6",
+          "pdf_page": 415,
+          "evidence": "tmp/volume15/chapter06-native/p-415.png"
+        },
+        {
+          "id": "volume15-p415-ocr-8bc954310f",
+          "pdf_page": 415,
+          "evidence": "tmp/volume15/chapter06-native/p-415.png"
+        },
+        {
+          "id": "volume15-p415-ocr-4bd4dd720b",
+          "pdf_page": 415,
+          "evidence": "tmp/volume15/chapter06-native/p-415.png"
+        },
+        {
+          "id": "volume15-p415-ocr-48a116b060",
+          "pdf_page": 415,
+          "evidence": "tmp/volume15/chapter06-native/p-415-table.png"
+        },
+        {
+          "id": "volume15-p416-ocr-a4713f18dd",
+          "pdf_page": 416,
+          "evidence": "tmp/volume15/main-visual/detail-p-416.png"
+        },
+        {
+          "id": "volume15-p416-ocr-4a62ccbfe3",
+          "pdf_page": 416,
+          "evidence": "tmp/volume15/main-visual/detail-p-416.png"
+        },
+        {
+          "id": "volume15-p416-ocr-883792b40d",
+          "pdf_page": 416,
+          "evidence": "tmp/volume15/chapter06-native/p-416.png"
+        },
+        {
+          "id": "volume15-p416-ocr-882048e291",
+          "pdf_page": 416,
+          "evidence": "tmp/volume15/chapter06-native/p-416.png"
+        },
+        {
+          "id": "volume15-p416-ocr-f40b44f3ff",
+          "pdf_page": 416,
+          "evidence": "tmp/volume15/chapter06-native/p-416.png"
+        },
+        {
+          "id": "volume15-p416-ocr-8cb362af5c",
+          "pdf_page": 416,
+          "evidence": "tmp/volume15/chapter06-native/p-416.png"
+        },
+        {
+          "id": "volume15-p416-ocr-8481a9b88e",
+          "pdf_page": 416,
+          "evidence": "tmp/volume15/chapter06-native/p-416.png"
+        },
+        {
+          "id": "volume15-p416-ocr-12b21885c3",
+          "pdf_page": 416,
+          "evidence": "tmp/volume15/chapter06-native/p-416.png"
+        },
+        {
+          "id": "volume15-p416-ocr-360c20705c",
+          "pdf_page": 416,
+          "evidence": "tmp/volume15/chapter06-native/p-416-table.png"
+        },
+        {
+          "id": "volume15-p416-ocr-7c698984f5",
+          "pdf_page": 416,
+          "evidence": "tmp/volume15/chapter06-native/p-416-table.png"
+        },
+        {
+          "id": "volume15-p416-ocr-16c5a7227c",
+          "pdf_page": 416,
+          "evidence": "tmp/volume15/chapter06-native/p-416-table.png"
+        },
+        {
+          "id": "volume15-p417-ocr-bd1ee51194",
+          "pdf_page": 417,
+          "evidence": "tmp/volume15/main-visual/detail-p-417.png"
+        },
+        {
+          "id": "volume15-p417-ocr-23a770807b",
+          "pdf_page": 417,
+          "evidence": "tmp/volume15/main-visual/detail-p-417.png"
+        },
+        {
+          "id": "volume15-p418-ocr-8a6a18578e",
+          "pdf_page": 418,
+          "evidence": "tmp/volume15/main-visual/detail-p-418.png"
+        },
+        {
+          "id": "volume15-p418-ocr-9fa644bc3d",
+          "pdf_page": 418,
+          "evidence": "tmp/volume15/main-visual/detail-p-418.png"
+        },
+        {
+          "id": "volume15-p418-ocr-1e07e25520",
+          "pdf_page": 418,
+          "evidence": "tmp/volume15/main-visual/detail-p-418.png"
+        },
+        {
+          "id": "volume15-p419-ocr-dd8a0b3112",
+          "pdf_page": 419,
+          "evidence": "tmp/volume15/main-visual/detail-p-419.png"
+        },
+        {
+          "id": "volume15-p419-ocr-c0ab928e87",
+          "pdf_page": 419,
+          "evidence": "tmp/volume15/main-visual/detail-p-419.png"
+        },
+        {
+          "id": "volume15-p419-ocr-e6431fe49c",
+          "pdf_page": 419,
+          "evidence": "tmp/volume15/main-visual/detail-p-419.png"
+        },
+        {
+          "id": "volume15-p419-ocr-4d500ab08f",
+          "pdf_page": 419,
+          "evidence": "tmp/volume15/main-visual/detail-p-419.png"
+        },
+        {
+          "id": "volume15-p420-ocr-c10a7a9d30",
+          "pdf_page": 420,
+          "evidence": "tmp/volume15/main-visual/detail-p-420.png"
+        },
+        {
+          "id": "volume15-p420-ocr-05f34ecfb3",
+          "pdf_page": 420,
+          "evidence": "tmp/volume15/chapter06-native/p-420-notes.png"
+        },
+        {
+          "id": "volume15-p420-ocr-ffe2f9b49e",
+          "pdf_page": 420,
+          "evidence": "tmp/volume15/chapter06-native/p-420-notes.png"
+        },
+        {
+          "id": "volume15-p420-ocr-bb9c0eab81",
+          "pdf_page": 420,
+          "evidence": "tmp/volume15/chapter06-native/p-420-notes.png"
+        },
+        {
+          "id": "volume15-p420-ocr-3ce7212191",
+          "pdf_page": 420,
+          "evidence": "tmp/volume15/chapter06-native/p-420-notes.png"
+        },
+        {
+          "id": "volume15-p421-ocr-88e0342f8d",
+          "pdf_page": 421,
+          "evidence": "tmp/volume15/chapter06-native/p-421-table.png"
+        },
+        {
+          "id": "volume15-p421-ocr-3f05927037",
+          "pdf_page": 421,
+          "evidence": "tmp/volume15/chapter06-native/p-421.png"
+        },
+        {
+          "id": "volume15-p421-ocr-9a076e1aa1",
+          "pdf_page": 421,
+          "evidence": "tmp/volume15/chapter06-native/p-421.png"
+        },
+        {
+          "id": "volume15-p421-ocr-b0b69e58da",
+          "pdf_page": 421,
+          "evidence": "tmp/volume15/chapter06-native/p-421.png"
+        },
+        {
+          "id": "volume15-p421-ocr-2d8c411f96",
+          "pdf_page": 421,
+          "evidence": "tmp/volume15/chapter06-native/p-421-table.png"
+        },
+        {
+          "id": "volume15-p421-ocr-efeed0540c",
+          "pdf_page": 421,
+          "evidence": "tmp/volume15/chapter06-native/p-421-table.png"
+        },
+        {
+          "id": "volume15-p421-ocr-11bbf95fd0",
+          "pdf_page": 421,
+          "evidence": "tmp/volume15/chapter06-native/p-421-table.png"
+        },
+        {
+          "id": "volume15-p421-ocr-18b8e3db9a",
+          "pdf_page": 421,
+          "evidence": "tmp/volume15/chapter06-native/p-421-table.png"
+        },
+        {
+          "id": "volume15-p421-ocr-0347e5a1f8",
+          "pdf_page": 421,
+          "evidence": "tmp/volume15/chapter06-native/p-421-table.png"
+        },
+        {
+          "id": "volume15-p421-ocr-cc9e56002b",
+          "pdf_page": 421,
+          "evidence": "tmp/volume15/chapter06-native/p-421-table.png"
+        },
+        {
+          "id": "volume15-p421-ocr-ddd75e9f70",
+          "pdf_page": 421,
+          "evidence": "tmp/volume15/main-visual/detail-p-421.png"
+        },
+        {
+          "id": "volume15-p422-ocr-9f9aa6f1a0",
+          "pdf_page": 422,
+          "evidence": "tmp/volume15/chapter06-native/p-422-note.png"
+        },
+        {
+          "id": "volume15-p423-ocr-a48364d879",
+          "pdf_page": 423,
+          "evidence": "tmp/volume15/main-visual/detail-p-423.png"
+        },
+        {
+          "id": "volume15-p423-ocr-9c4aefd6c5",
+          "pdf_page": 423,
+          "evidence": "tmp/volume15/chapter06-native/p-423-table.png"
+        },
+        {
+          "id": "volume15-p423-ocr-837cd04673",
+          "pdf_page": 423,
+          "evidence": "tmp/volume15/chapter06-native/p-423.png"
+        },
+        {
+          "id": "volume15-p423-ocr-09974deeb5",
+          "pdf_page": 423,
+          "evidence": "tmp/volume15/chapter06-native/p-423.png"
+        },
+        {
+          "id": "volume15-p423-ocr-8bfa18638a",
+          "pdf_page": 423,
+          "evidence": "tmp/volume15/chapter06-native/p-423.png"
+        },
+        {
+          "id": "volume15-p423-ocr-3f8e949077",
+          "pdf_page": 423,
+          "evidence": "tmp/volume15/chapter06-native/p-423-table.png"
+        },
+        {
+          "id": "volume15-p423-ocr-d14fefbfc6",
+          "pdf_page": 423,
+          "evidence": "tmp/volume15/chapter06-native/p-423-table.png"
+        },
+        {
+          "id": "volume15-p423-ocr-dc1a7fa83c",
+          "pdf_page": 423,
+          "evidence": "tmp/volume15/main-visual/detail-p-423.png"
+        },
+        {
+          "id": "volume15-p423-ocr-b7c3160183",
+          "pdf_page": 423,
+          "evidence": "tmp/volume15/main-visual/detail-p-423.png"
+        },
+        {
+          "id": "volume15-p423-ocr-d10fc491e6",
+          "pdf_page": 423,
+          "evidence": "tmp/volume15/main-visual/detail-p-423.png"
+        },
+        {
+          "id": "volume15-p423-ocr-e53d57b162",
+          "pdf_page": 423,
+          "evidence": "tmp/volume15/chapter06-native/p-423-table.png"
+        },
+        {
+          "id": "volume15-p424-ocr-2522e773ff",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/main-visual/detail-p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-bd6e29a9c6",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/main-visual/detail-p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-bc9a22f313",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-c86b9c16c5",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-6918f2255d",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-d0ef6469e6",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-f084c5404b",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-8ef1512a7a",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-80f27ae2dc",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-8622b51d6d",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-4f0dc17d6b",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-943a653859",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424-upper.png"
+        },
+        {
+          "id": "volume15-p424-ocr-6d1e933a64",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/main-visual/detail-p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-6eebf9eef3",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/main-visual/detail-p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-6e7f9663a1",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424-lower.png"
+        },
+        {
+          "id": "volume15-p424-ocr-5b810762e9",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424-lower.png"
+        },
+        {
+          "id": "volume15-p424-ocr-d20cd5b00b",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424-lower.png"
+        },
+        {
+          "id": "volume15-p424-ocr-1e468d6768",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/main-visual/detail-p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-0fbc4e6292",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/main-visual/detail-p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-3dccfe7716",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424-lower.png"
+        },
+        {
+          "id": "volume15-p424-ocr-8ffd770762",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424-lower.png"
+        },
+        {
+          "id": "volume15-p424-ocr-a197295aa5",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424-lower.png"
+        },
+        {
+          "id": "volume15-p424-ocr-f09029860d",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424-lower.png"
+        },
+        {
+          "id": "volume15-p424-ocr-4368cec7eb",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/main-visual/detail-p-424.png"
+        },
+        {
+          "id": "volume15-p424-ocr-d78ae0fcc7",
+          "pdf_page": 424,
+          "evidence": "tmp/volume15/chapter06-native/p-424-lower.png"
+        },
+        {
+          "id": "volume15-p428-ocr-faa74317d3",
+          "pdf_page": 428,
+          "evidence": "tmp/volume15/chapter06-native/p-428.png"
+        },
+        {
+          "id": "volume15-p428-ocr-5786c23406",
+          "pdf_page": 428,
+          "evidence": "tmp/volume15/chapter06-native/p-428.png"
+        },
+        {
+          "id": "volume15-p428-ocr-20a0c8b2b3",
+          "pdf_page": 428,
+          "evidence": "tmp/volume15/chapter06-native/p-428.png"
+        },
+        {
+          "id": "volume15-p428-ocr-0671f9842b",
+          "pdf_page": 428,
+          "evidence": "tmp/volume15/chapter06-native/p-428.png"
+        },
+        {
+          "id": "volume15-p429-ocr-9ace742260",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p429-ocr-74aa72d9ea",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p429-ocr-aa671fcfd4",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p429-ocr-d5ef80399e",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p429-ocr-ac508db1b6",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p429-ocr-d3ec656d17",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p429-ocr-7a0bee1db6",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p429-ocr-6f0203b7db",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p429-ocr-ec84080dd5",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p429-ocr-135ce65b71",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p429-ocr-d0bcccd92a",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p429-ocr-c52c19fd72",
+          "pdf_page": 429,
+          "evidence": "tmp/volume15/chapter06-native/p-429.png"
+        },
+        {
+          "id": "volume15-p430-ocr-b6656d74ca",
+          "pdf_page": 430,
+          "evidence": "tmp/volume15/chapter06-native/p-430.png"
+        },
+        {
+          "id": "volume15-p431-ocr-1645f8e4b8",
+          "pdf_page": 431,
+          "evidence": "tmp/volume15/chapter06-native/p-431.png"
+        },
+        {
+          "id": "volume15-p433-ocr-6206ba5c81",
+          "pdf_page": 433,
+          "evidence": "tmp/volume15/chapter06-native/p-433.png"
+        },
+        {
+          "id": "volume15-p433-ocr-d35312dd5e",
+          "pdf_page": 433,
+          "evidence": "tmp/volume15/chapter06-native/p-433.png"
+        },
+        {
+          "id": "volume15-p433-ocr-d6247cde22",
+          "pdf_page": 433,
+          "evidence": "tmp/volume15/chapter06-native/p-433.png"
+        },
+        {
+          "id": "volume15-p433-ocr-16505eb481",
+          "pdf_page": 433,
+          "evidence": "tmp/volume15/chapter06-native/p-433.png"
+        },
+        {
+          "id": "volume15-p436-ocr-38c3e641f6",
+          "pdf_page": 436,
+          "evidence": "tmp/volume15/chapter06-native/p-436.png"
+        },
+        {
+          "id": "volume15-p436-ocr-9809a354a6",
+          "pdf_page": 436,
+          "evidence": "tmp/volume15/chapter06-native/p-436.png"
+        },
+        {
+          "id": "volume15-p436-ocr-cf6106b207",
+          "pdf_page": 436,
+          "evidence": "tmp/volume15/chapter06-native/p-436.png"
+        },
+        {
+          "id": "volume15-p437-ocr-0f77dca85d",
+          "pdf_page": 437,
+          "evidence": "tmp/volume15/chapter06-native/p-437.png"
+        },
+        {
+          "id": "volume15-p438-ocr-2b03c4c780",
+          "pdf_page": 438,
+          "evidence": "tmp/volume15/chapter06-native/p-438.png"
+        },
+        {
+          "id": "volume15-p439-ocr-542be079b2",
+          "pdf_page": 439,
+          "evidence": "tmp/volume15/chapter06-native/p-439.png"
+        },
+        {
+          "id": "volume15-p439-ocr-027077fbda",
+          "pdf_page": 439,
+          "evidence": "tmp/volume15/chapter06-native/p-439.png"
+        },
+        {
+          "id": "volume15-p439-ocr-a9a59b4dc7",
+          "pdf_page": 439,
+          "evidence": "tmp/volume15/chapter06-native/p-439.png"
+        },
+        {
+          "id": "volume15-p439-ocr-b2d96069e7",
+          "pdf_page": 439,
+          "evidence": "tmp/volume15/chapter06-native/p-439.png"
+        },
+        {
+          "id": "volume15-p439-ocr-8f09657121",
+          "pdf_page": 439,
+          "evidence": "tmp/volume15/chapter06-native/p-439.png"
+        },
+        {
+          "id": "volume15-p439-ocr-4bd3924a67",
+          "pdf_page": 439,
+          "evidence": "tmp/volume15/chapter06-native/p-439.png"
+        },
+        {
+          "id": "volume15-p439-ocr-d17ac7d93d",
+          "pdf_page": 439,
+          "evidence": "tmp/volume15/chapter06-native/p-439.png"
+        },
+        {
+          "id": "volume15-p439-ocr-c87ee72704",
+          "pdf_page": 439,
+          "evidence": "tmp/volume15/chapter06-native/p-439.png"
+        },
+        {
+          "id": "volume15-p440-ocr-eae7d16da0",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-f96b8fb1d4",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-5f92c43c16",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-9a303f1272",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-ffa4a0c94c",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-c5aa14831e",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-0cf517078d",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-bcb76da396",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-8e6c42b55b",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-46acda19c4",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-75370e4362",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-6eb0e0c774",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-a4ab5dfc10",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-b4b660099c",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-fd4ce1aaea",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-eb8c3fa9d5",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-8dacbea34d",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p440-ocr-b274c996d4",
+          "pdf_page": 440,
+          "evidence": "tmp/volume15/chapter06-native/p-440.png"
+        },
+        {
+          "id": "volume15-p441-ocr-c2644c56d3",
+          "pdf_page": 441,
+          "evidence": "tmp/volume15/chapter06-native/p-441.png"
+        },
+        {
+          "id": "volume15-p441-ocr-a9b25712a0",
+          "pdf_page": 441,
+          "evidence": "tmp/volume15/chapter06-native/p-441.png"
+        },
+        {
+          "id": "volume15-p441-ocr-2e79e85263",
+          "pdf_page": 441,
+          "evidence": "tmp/volume15/chapter06-native/p-441.png"
+        },
+        {
+          "id": "volume15-p441-ocr-56cdaa718c",
+          "pdf_page": 441,
+          "evidence": "tmp/volume15/chapter06-native/p-441.png"
+        },
+        {
+          "id": "volume15-p441-ocr-5c0b0be1a6",
+          "pdf_page": 441,
+          "evidence": "tmp/volume15/chapter06-native/p-441-notes-2x.png"
+        },
+        {
+          "id": "volume15-p441-ocr-9901c91cf6",
+          "pdf_page": 441,
+          "evidence": "tmp/volume15/chapter06-native/p-441.png"
+        },
+        {
+          "id": "volume15-p442-ocr-a1e7f8e821",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-4a14a96c3d",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-080cec581d",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-3f6b3c28e0",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-7818ea99fa",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-9755848944",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-483e08a71c",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-bf4d25bba4",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-8890ad3e74",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-95b4d391f8",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-d55ed5b473",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-967c8cc031",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-4579f107c5",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-7ecdc3144e",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-17fc7f4f57",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-383664f9f0",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-1cb11fd3e9",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-64ea13d390",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-29ca578cb0",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-a7bb57ed86",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-65a37bb28f",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p442-ocr-609ebe321b",
+          "pdf_page": 442,
+          "evidence": "tmp/volume15/chapter06-native/p-442.png"
+        },
+        {
+          "id": "volume15-p443-ocr-2255650b4d",
+          "pdf_page": 443,
+          "evidence": "tmp/volume15/chapter06-native/p-443.png"
+        },
+        {
+          "id": "volume15-p443-ocr-2c20284b5c",
+          "pdf_page": 443,
+          "evidence": "tmp/volume15/chapter06-native/p-443.png"
+        },
+        {
+          "id": "volume15-p444-ocr-30b629fcca",
+          "pdf_page": 444,
+          "evidence": "tmp/volume15/main-visual/detail-p-444.png"
+        },
+        {
+          "id": "volume15-p444-ocr-0da53c3aad",
+          "pdf_page": 444,
+          "evidence": "tmp/volume15/main-visual/detail-p-444.png"
+        },
+        {
+          "id": "volume15-p444-ocr-7732576987",
+          "pdf_page": 444,
+          "evidence": "tmp/volume15/main-visual/detail-p-444.png"
+        },
+        {
+          "id": "volume15-p444-ocr-11bce95311",
+          "pdf_page": 444,
+          "evidence": "tmp/volume15/main-visual/detail-p-444.png"
+        },
+        {
+          "id": "volume15-p444-ocr-3c658bd514",
+          "pdf_page": 444,
+          "evidence": "tmp/volume15/main-visual/detail-p-444.png"
+        },
+        {
+          "id": "volume15-p445-ocr-6230a25dcb",
+          "pdf_page": 445,
+          "evidence": "tmp/volume15/chapter06-native/p-445-table.png"
+        },
+        {
+          "id": "volume15-p445-ocr-b8bfc9d5e3",
+          "pdf_page": 445,
+          "evidence": "tmp/volume15/chapter06-native/p-445-table.png"
+        },
+        {
+          "id": "volume15-p445-ocr-bfc66fcd5e",
+          "pdf_page": 445,
+          "evidence": "tmp/volume15/chapter06-native/p-445-table.png"
+        },
+        {
+          "id": "volume15-p445-ocr-edf9a213fc",
+          "pdf_page": 445,
+          "evidence": "tmp/volume15/chapter06-native/p-445-table.png"
+        },
+        {
+          "id": "volume15-p445-ocr-dfef023e98",
+          "pdf_page": 445,
+          "evidence": "tmp/volume15/chapter06-native/p-445-table.png"
+        },
+        {
+          "id": "volume15-p445-ocr-940c70f418",
+          "pdf_page": 445,
+          "evidence": "tmp/volume15/chapter06-native/p-445-table.png"
+        },
+        {
+          "id": "volume15-p445-ocr-73bb264881",
+          "pdf_page": 445,
+          "evidence": "tmp/volume15/chapter06-native/p-445-table.png"
+        },
+        {
+          "id": "volume15-p445-ocr-7112f3b6eb",
+          "pdf_page": 445,
+          "evidence": "tmp/volume15/chapter06-native/p-445-notes.png"
+        },
+        {
+          "id": "volume15-p446-ocr-07e31fd67e",
+          "pdf_page": 446,
+          "evidence": "tmp/volume15/main-visual/detail-p-446.png"
+        },
+        {
+          "id": "volume15-p446-ocr-e8a4ea526c",
+          "pdf_page": 446,
+          "evidence": "tmp/volume15/main-visual/detail-p-446.png"
+        },
+        {
+          "id": "volume15-p446-ocr-d490e11aee",
+          "pdf_page": 446,
+          "evidence": "tmp/volume15/main-visual/detail-p-446.png"
+        },
+        {
+          "id": "volume15-p446-ocr-7dbc345711",
+          "pdf_page": 446,
+          "evidence": "tmp/volume15/main-visual/detail-p-446.png"
+        },
+        {
+          "id": "volume15-p446-ocr-74735b4de3",
+          "pdf_page": 446,
+          "evidence": "tmp/volume15/main-visual/detail-p-446.png"
+        },
+        {
+          "id": "volume15-p447-ocr-3a40a23586",
+          "pdf_page": 447,
+          "evidence": "tmp/volume15/main-visual/detail-p-447.png"
+        },
+        {
+          "id": "volume15-p447-ocr-ab6479529c",
+          "pdf_page": 447,
+          "evidence": "tmp/volume15/main-visual/detail-p-447.png"
+        },
+        {
+          "id": "volume15-p447-ocr-86a415b34c",
+          "pdf_page": 447,
+          "evidence": "tmp/volume15/main-visual/detail-p-447.png"
+        },
+        {
+          "id": "volume15-p447-ocr-9a2e101921",
+          "pdf_page": 447,
+          "evidence": "tmp/volume15/main-visual/detail-p-447.png"
+        },
+        {
+          "id": "volume15-p447-ocr-8466d759c8",
+          "pdf_page": 447,
+          "evidence": "tmp/volume15/main-visual/detail-p-447.png"
+        },
+        {
+          "id": "volume15-p447-ocr-b5d7353a70",
+          "pdf_page": 447,
+          "evidence": "tmp/volume15/main-visual/detail-p-447.png"
+        },
+        {
+          "id": "volume15-p447-ocr-94e0908091",
+          "pdf_page": 447,
+          "evidence": "tmp/volume15/main-visual/detail-p-447.png"
+        },
+        {
+          "id": "volume15-p448-ocr-5f9fc11431",
+          "pdf_page": 448,
+          "evidence": "tmp/volume15/main-visual/detail-p-448.png"
+        },
+        {
+          "id": "volume15-p448-ocr-4320ba4c16",
+          "pdf_page": 448,
+          "evidence": "tmp/volume15/main-visual/detail-p-448.png"
+        },
+        {
+          "id": "volume15-p448-ocr-5299608608",
+          "pdf_page": 448,
+          "evidence": "tmp/volume15/main-visual/detail-p-448.png"
+        },
+        {
+          "id": "volume15-p448-ocr-8b969723b3",
+          "pdf_page": 448,
+          "evidence": "tmp/volume15/main-visual/detail-p-448.png"
+        },
+        {
+          "id": "volume15-p448-ocr-e1ffe396fc",
+          "pdf_page": 448,
+          "evidence": "tmp/volume15/main-visual/detail-p-448.png"
+        },
+        {
+          "id": "volume15-p448-ocr-8ef37bee66",
+          "pdf_page": 448,
+          "evidence": "tmp/volume15/main-visual/detail-p-448.png"
+        },
+        {
+          "id": "volume15-p448-ocr-d90ca8f1e5",
+          "pdf_page": 448,
+          "evidence": "tmp/volume15/main-visual/detail-p-448.png"
+        },
+        {
+          "id": "volume15-p448-ocr-db01d430ce",
+          "pdf_page": 448,
+          "evidence": "tmp/volume15/main-visual/detail-p-448.png"
+        },
+        {
+          "id": "volume15-p449-ocr-8ea54f9fa6",
+          "pdf_page": 449,
+          "evidence": "tmp/volume15/main-visual/detail-p-449.png"
+        },
+        {
+          "id": "volume15-p450-ocr-28feb4f06d",
+          "pdf_page": 450,
+          "evidence": "tmp/volume15/main-visual/detail-p-450.png"
+        },
+        {
+          "id": "volume15-p451-ocr-d92243c82e",
+          "pdf_page": 451,
+          "evidence": "tmp/volume15/main-visual/detail-p-451.png"
+        },
+        {
+          "id": "volume15-p451-ocr-09941deac7",
+          "pdf_page": 451,
+          "evidence": "tmp/volume15/chapter06-native/p-451-table.png"
+        },
+        {
+          "id": "volume15-p451-ocr-ab141059e5",
+          "pdf_page": 451,
+          "evidence": "tmp/volume15/chapter06-native/p-451-table.png"
+        },
+        {
+          "id": "volume15-p451-ocr-523881336b",
+          "pdf_page": 451,
+          "evidence": "tmp/volume15/chapter06-native/p-451-table.png"
+        },
+        {
+          "id": "volume15-p451-ocr-6cc89544fb",
+          "pdf_page": 451,
+          "evidence": "tmp/volume15/chapter06-native/p-451-table.png"
+        },
+        {
+          "id": "volume15-p451-ocr-e52a0befcc",
+          "pdf_page": 451,
+          "evidence": "tmp/volume15/chapter06-native/p-451-table.png"
+        },
+        {
+          "id": "volume15-p451-ocr-fb7b838d22",
+          "pdf_page": 451,
+          "evidence": "tmp/volume15/main-visual/detail-p-451.png"
+        },
+        {
+          "id": "volume15-p451-ocr-a3c744a6f9",
+          "pdf_page": 451,
+          "evidence": "tmp/volume15/main-visual/detail-p-451.png"
+        },
+        {
+          "id": "volume15-p451-ocr-bd608fc839",
+          "pdf_page": 451,
+          "evidence": "tmp/volume15/main-visual/detail-p-451.png"
+        },
+        {
+          "id": "volume15-p452-ocr-cbb15d68b2",
+          "pdf_page": 452,
+          "evidence": "tmp/volume15/main-visual/detail-p-452.png"
+        },
+        {
+          "id": "volume15-p452-ocr-656e69b9a6",
+          "pdf_page": 452,
+          "evidence": "tmp/volume15/main-visual/detail-p-452.png"
+        },
+        {
+          "id": "volume15-p452-ocr-ee2360e878",
+          "pdf_page": 452,
+          "evidence": "tmp/volume15/main-visual/detail-p-452.png"
+        },
+        {
+          "id": "volume15-p452-ocr-aafd05c8c3",
+          "pdf_page": 452,
+          "evidence": "tmp/volume15/main-visual/detail-p-452.png"
+        },
+        {
+          "id": "volume15-p453-ocr-bb84a685ea",
+          "pdf_page": 453,
+          "evidence": "tmp/volume15/main-visual/detail-p-453.png"
+        },
+        {
+          "id": "volume15-p453-ocr-c446de6068",
+          "pdf_page": 453,
+          "evidence": "tmp/volume15/main-visual/detail-p-453.png"
+        },
+        {
+          "id": "volume15-p454-ocr-bd8a882cdf",
+          "pdf_page": 454,
+          "evidence": "tmp/volume15/main-visual/detail-p-454.png"
+        },
+        {
+          "id": "volume15-p454-ocr-8ab5952bfc",
+          "pdf_page": 454,
+          "evidence": "tmp/volume15/main-visual/detail-p-454.png"
+        },
+        {
+          "id": "volume15-p455-ocr-4edd9e69a8",
+          "pdf_page": 455,
+          "evidence": "tmp/volume15/main-visual/detail-p-455.png"
+        },
+        {
+          "id": "volume15-p456-ocr-7de5235743",
+          "pdf_page": 456,
+          "evidence": "tmp/volume15/chapter06-native/p-456-table.png"
+        },
+        {
+          "id": "volume15-p456-ocr-ff7902651b",
+          "pdf_page": 456,
+          "evidence": "tmp/volume15/chapter06-native/p-456-table.png"
+        },
+        {
+          "id": "volume15-p456-ocr-0fa410f315",
+          "pdf_page": 456,
+          "evidence": "tmp/volume15/main-visual/detail-p-456.png"
+        },
+        {
+          "id": "volume15-p462-ocr-135f6187a6",
+          "pdf_page": 462,
+          "evidence": "tmp/volume15/main-visual/detail-p-462.png"
+        },
+        {
+          "id": "volume15-p463-ocr-052a157a64",
+          "pdf_page": 463,
+          "evidence": "tmp/volume15/main-visual/detail-p-463.png"
+        },
+        {
+          "id": "volume15-p463-ocr-2e433bb6b7",
+          "pdf_page": 463,
+          "evidence": "tmp/volume15/main-visual/detail-p-463.png"
+        },
+        {
+          "id": "volume15-p464-ocr-99317187dc",
+          "pdf_page": 464,
+          "evidence": "tmp/volume15/main-visual/detail-p-464.png"
+        },
+        {
+          "id": "volume15-p464-ocr-1b242d0dfe",
+          "pdf_page": 464,
+          "evidence": "tmp/volume15/main-visual/detail-p-464.png"
+        },
+        {
+          "id": "volume15-p465-ocr-de5616d0dd",
+          "pdf_page": 465,
+          "evidence": "tmp/volume15/main-visual/detail-p-465.png"
+        },
+        {
+          "id": "volume15-p466-ocr-67b91a7480",
+          "pdf_page": 466,
+          "evidence": "tmp/volume15/main-visual/detail-p-466.png"
+        },
+        {
+          "id": "volume15-p467-ocr-c79110b9b8",
+          "pdf_page": 467,
+          "evidence": "tmp/volume15/main-visual/detail-p-467.png"
+        },
+        {
+          "id": "volume15-p467-ocr-367de8c472",
+          "pdf_page": 467,
+          "evidence": "tmp/volume15/main-visual/detail-p-467.png"
+        },
+        {
+          "id": "volume15-p467-ocr-613b85e8ec",
+          "pdf_page": 467,
+          "evidence": "tmp/volume15/main-visual/detail-p-467.png"
+        },
+        {
+          "id": "volume15-p468-ocr-91d9dbf714",
+          "pdf_page": 468,
+          "evidence": "tmp/volume15/main-visual/detail-p-468.png"
+        },
+        {
+          "id": "volume15-p471-ocr-6676c0856e",
+          "pdf_page": 471,
+          "evidence": "tmp/volume15/main-visual/detail-p-471.png"
+        },
+        {
+          "id": "volume15-p471-ocr-873962756e",
+          "pdf_page": 471,
+          "evidence": "tmp/volume15/main-visual/detail-p-471.png"
+        },
+        {
+          "id": "volume15-p472-ocr-c2971c7986",
+          "pdf_page": 472,
+          "evidence": "tmp/volume15/main-visual/detail-p-472.png"
+        },
+        {
+          "id": "volume15-p473-ocr-51da0c39e9",
+          "pdf_page": 473,
+          "evidence": "tmp/volume15/main-visual/detail-p-473.png"
+        },
+        {
+          "id": "volume15-p473-ocr-def0e3f328",
+          "pdf_page": 473,
+          "evidence": "tmp/volume15/main-visual/detail-p-473.png"
+        },
+        {
+          "id": "volume15-p474-ocr-c4fe6ddb3a",
+          "pdf_page": 474,
+          "evidence": "tmp/volume15/main-visual/detail-p-474.png"
+        },
+        {
+          "id": "volume15-p476-ocr-7a20e68e2e",
+          "pdf_page": 476,
+          "evidence": "tmp/volume15/main-visual/detail-p-476.png"
+        },
+        {
+          "id": "volume15-p476-ocr-65209537e2",
+          "pdf_page": 476,
+          "evidence": "tmp/volume15/main-visual/detail-p-476.png"
+        },
+        {
+          "id": "volume15-p476-ocr-34e17ab6ed",
+          "pdf_page": 476,
+          "evidence": "tmp/volume15/main-visual/detail-p-476.png"
+        },
+        {
+          "id": "volume15-p477-ocr-7f41570efd",
+          "pdf_page": 477,
+          "evidence": "tmp/volume15/main-visual/detail-p-477.png"
+        },
+        {
+          "id": "volume15-p477-ocr-4d7a6d9f5b",
+          "pdf_page": 477,
+          "evidence": "tmp/volume15/main-visual/detail-p-477.png"
+        },
+        {
+          "id": "volume15-p477-ocr-1dbd9b55a0",
+          "pdf_page": 477,
+          "evidence": "tmp/volume15/main-visual/detail-p-477.png"
+        },
+        {
+          "id": "volume15-p478-ocr-c516eb2de3",
+          "pdf_page": 478,
+          "evidence": "tmp/volume15/main-visual/detail-p-478.png"
+        },
+        {
+          "id": "volume15-p478-ocr-f9435ed2f2",
+          "pdf_page": 478,
+          "evidence": "tmp/volume15/main-visual/detail-p-478.png"
+        },
+        {
+          "id": "volume15-p478-ocr-87f2b07825",
+          "pdf_page": 478,
+          "evidence": "tmp/volume15/main-visual/detail-p-478.png"
+        },
+        {
+          "id": "volume15-p478-ocr-7597719ab5",
+          "pdf_page": 478,
+          "evidence": "tmp/volume15/main-visual/detail-p-478.png"
+        },
+        {
+          "id": "volume15-p480-ocr-6959d0c933",
+          "pdf_page": 480,
+          "evidence": "tmp/volume15/main-visual/detail-p-480.png"
+        },
+        {
+          "id": "volume15-p480-ocr-1249ed6602",
+          "pdf_page": 480,
+          "evidence": "tmp/volume15/main-visual/detail-p-480.png"
+        },
+        {
+          "id": "volume15-p480-ocr-105bcc94e3",
+          "pdf_page": 480,
+          "evidence": "tmp/volume15/main-visual/detail-p-480.png"
+        },
+        {
+          "id": "volume15-p480-ocr-85ea86ae76",
+          "pdf_page": 480,
+          "evidence": "tmp/volume15/main-visual/detail-p-480.png"
+        },
+        {
+          "id": "volume15-p480-ocr-90255a048b",
+          "pdf_page": 480,
+          "evidence": "tmp/volume15/main-visual/detail-p-480.png"
+        },
+        {
+          "id": "volume15-p480-ocr-d5729ff7f9",
+          "pdf_page": 480,
+          "evidence": "tmp/volume15/main-visual/detail-p-480.png"
+        },
+        {
+          "id": "volume15-p480-ocr-9aeaf8fc0f",
+          "pdf_page": 480,
+          "evidence": "tmp/volume15/main-visual/detail-p-480.png"
+        },
+        {
+          "id": "volume15-p480-ocr-2467700f33",
+          "pdf_page": 480,
+          "evidence": "tmp/volume15/main-visual/detail-p-480.png"
+        },
+        {
+          "id": "volume15-p482-ocr-1882c8d2a1",
+          "pdf_page": 482,
+          "evidence": "tmp/volume15/main-visual/detail-p-482.png"
+        },
+        {
+          "id": "volume15-p482-ocr-dd703f99da",
+          "pdf_page": 482,
+          "evidence": "tmp/volume15/main-visual/detail-p-482.png"
+        },
+        {
+          "id": "volume15-p484-ocr-34fbc5464a",
+          "pdf_page": 484,
+          "evidence": "tmp/volume15/main-visual/detail-p-484.png"
+        },
+        {
+          "id": "volume15-p484-ocr-0ac04660f7",
+          "pdf_page": 484,
+          "evidence": "tmp/volume15/main-visual/detail-p-484.png"
+        },
+        {
+          "id": "volume15-p484-ocr-c7ae38b365",
+          "pdf_page": 484,
+          "evidence": "tmp/volume15/main-visual/detail-p-484.png"
+        },
+        {
+          "id": "volume15-p484-ocr-bd3994093e",
+          "pdf_page": 484,
+          "evidence": "tmp/volume15/main-visual/detail-p-484.png"
+        },
+        {
+          "id": "volume15-p485-ocr-a955b8d452",
+          "pdf_page": 485,
+          "evidence": "tmp/volume15/main-visual/detail-p-485.png"
+        },
+        {
+          "id": "volume15-p485-ocr-738d2cf4ef",
+          "pdf_page": 485,
+          "evidence": "tmp/volume15/main-visual/detail-p-485.png"
+        },
+        {
+          "id": "volume15-p485-ocr-cc77596258",
+          "pdf_page": 485,
+          "evidence": "tmp/volume15/main-visual/detail-p-485.png"
+        },
+        {
+          "id": "volume15-p485-ocr-8e304d894a",
+          "pdf_page": 485,
+          "evidence": "tmp/volume15/main-visual/detail-p-485.png"
+        },
+        {
+          "id": "volume15-p485-ocr-dfe9d9104f",
+          "pdf_page": 485,
+          "evidence": "tmp/volume15/main-visual/detail-p-485.png"
+        },
+        {
+          "id": "volume15-p485-ocr-2bac63a78e",
+          "pdf_page": 485,
+          "evidence": "tmp/volume15/main-visual/detail-p-485.png"
+        },
+        {
+          "id": "volume15-p486-ocr-622996730f",
+          "pdf_page": 486,
+          "evidence": "tmp/volume15/main-visual/detail-p-486.png"
+        },
+        {
+          "id": "volume15-p487-ocr-5a90310455",
+          "pdf_page": 487,
+          "evidence": "tmp/volume15/main-visual/detail-p-487.png"
+        },
+        {
+          "id": "volume15-p487-ocr-1096099106",
+          "pdf_page": 487,
+          "evidence": "tmp/volume15/main-visual/detail-p-487.png"
         }
       ],
       "data_file": "data/volume15/volume15-extraction-corrections.json",
-      "data_sha256": "6f789ded101495a0c4476e299c68ee35627171df2b762b57fcd9fb04fdf74cee",
+      "data_sha256": "ef73d02c965283f395219155133e244e5d776824a2cf946688c89ca168dc620f",
       "applies_to_this_source": true,
       "cross_page_notes_preserved": [
         {
@@ -5984,6 +7869,179 @@
             "result": "同样确认原图首段整行与下方正文重复，(2)未显示；不是OCR损坏，不在提取层补文。",
             "cited_source_to_check_separately": "原注107指16 January 1980, The present situation and our tasks, in Teng Hsiao-p’ing wen-hsuan, 169–95；本次未核外部引文版本。"
           }
+        },
+        {
+          "pdf_page": 397,
+          "visible": "afftermath",
+          "evidence": "tmp/volume15/main-visual/detail-p-397.png",
+          "handling": "源图可见同样拼写，候选层未改。"
+        },
+        {
+          "pdf_page": 400,
+          "visible": "K’o Ch’ing-Shih; other peoples’",
+          "handling": "保留原书大写Shih及peoples后撇号。"
+        },
+        {
+          "pdf_page": 403,
+          "table_number": 9,
+          "cell": "Chemical Fertilizer/supplied to farmers/1970",
+          "visible": "115.35",
+          "handling": "源图明确，原样保留。"
+        },
+        {
+          "pdf_page": 410,
+          "note": 6,
+          "visible": "Hywell G. Jones",
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-410.png",
+          "handling": "原书Hywell双l，未依外部书目改为Hywel。"
+        },
+        {
+          "pdf_page": 413,
+          "item": "Table13",
+          "detail": "1976–80 subtotals64.7 and35.4; Total100.0 retained as printed."
+        },
+        {
+          "pdf_page": 414,
+          "item": "Table14",
+          "detail": "Coal has only Investment and Increase in output (million tons) rows; no Ratio row printed. Do not invent a missing output/ratio line."
+        },
+        {
+          "pdf_page": 420,
+          "item": "original note19",
+          "detail": "Source title mao-nien-chien and no parentheses around English title retained."
+        },
+        {
+          "pdf_page": 423,
+          "item": "Table18 bibliography",
+          "detail": "Source prints mai-i rather than Table19 mao-yi; retained."
+        },
+        {
+          "pdf_page": 424,
+          "item": "Table19 vs18",
+          "detail": "Distinct export figures retained table by table; no reconciliation from arithmetic or external statistics."
+        },
+        {
+          "pdf_page": 429,
+          "item": "Table21",
+          "text": "Header All industry and note Total industry differ literally. Both retained."
+        },
+        {
+          "pdf_page": 435,
+          "item": "body",
+          "text": "Scan itself has a small dot between disturbed and by; no silent OCR repair is proposed for disturbed.by."
+        },
+        {
+          "pdf_page": 437,
+          "item": "body",
+          "text": "Scan itself has a dot at the left immediately before agriculture in item2; not a new list marker. Raw retained and source mark recorded."
+        },
+        {
+          "pdf_page": 441,
+          "item": "note41",
+          "text": "Derivative-looking equation is printed with ordinary slashes F/t, F/C, F/L and F/Ld. No mathematical modernization or correction is proposed."
+        },
+        {
+          "pdf_page": 442,
+          "item": "table25 note b",
+          "text": "KMJP 7, December 1978 is the literal source sequence and punctuation."
+        },
+        {
+          "pdf_page": 442,
+          "item": "table25 note d",
+          "text": "The source prints Data ... indicates. Grammar retained."
+        },
+        {
+          "pdf_page": 427,
+          "item": "map11",
+          "text": "Caption 1984 coexists with legend five Special Economic Zones and Hainan Island. No correction based on external chronology."
+        },
+        {
+          "pdf_page": 445,
+          "item": "Table26 source bibliography",
+          "visible": "Rural industrialization in China, 153:",
+          "handling": "The table source uses z and a colon. Note45 on444 instead uses industrialisation with s; preserve each as printed."
+        },
+        {
+          "pdf_page": 451,
+          "visible": "in the early1980.",
+          "handling": "原图确缺1980后的s；原样保留，不作为OCR静默补写。"
+        },
+        {
+          "pdf_page": 454,
+          "visible_body": ".227",
+          "visible_note63": ".277",
+          "handling": "正文与同页注63原数值不同，均据原图保留，不用另一处覆盖。"
+        },
+        {
+          "pdf_page": 433,
+          "item": "note33 final syllable of hsuan-...",
+          "raw": "bsuan-t^ii",
+          "evidence": "tmp/volume15/chapter06-native/p-433-notes-2x.png",
+          "status": "h of hsuan clear and repaired by limited prefix candidate; final vowel/diacritic of tz... not confidently distinguished in native scan, not guessed from an external title. Raw suffix retained."
+        },
+        {
+          "pdf_page": 466,
+          "find": "report's of",
+          "evidence": "tmp/volume15/main-visual/detail-p-466.png",
+          "decision": "Source visibly prints the apostrophe in report’s of meetings. Retained; not silently repaired to reports from grammar."
+        },
+        {
+          "pdf_page": 467,
+          "item": "note4",
+          "find": "Hundred day war; the Cultural Revolution",
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-467.png",
+          "decision": "The source bibliographic subtitle delimiter looks like the printed semicolon also extracted in raw. Retained; no external-book-title substitution."
+        },
+        {
+          "pdf_page": 472,
+          "item": "body",
+          "find": "powerholders",
+          "evidence": "tmp/volume15/main-visual/detail-p-472.png",
+          "decision": "The source prints powerholders together here, while power holders is separate elsewhere. Source spelling retained."
+        },
+        {
+          "pdf_page": 477,
+          "visible": "sbout",
+          "handling": "原图如此，独立复核相合；不静默改about。"
+        },
+        {
+          "pdf_page": 478,
+          "note": 14,
+          "visible": "Dai Hsaio-ai",
+          "handling": "原图H-s-a-i-o，独立复核相合；不据外部书目重排。"
+        },
+        {
+          "pdf_page": 478,
+          "note": 14,
+          "visible": "In the eye of the typhoon an American",
+          "handling": "原图typhoon与an之间未见冒号，照原书保留。"
+        },
+        {
+          "pdf_page": 480,
+          "note": 18,
+          "visible": "Commitee",
+          "handling": "原图单t，独立复核相合；期号852为另项可核OCR修复。"
+        },
+        {
+          "pdf_page": 482,
+          "visible": "Lin's strategy",
+          "handling": "原图n单拱，与同段Liu的u可对比；保留源书姓名差异。"
+        },
+        {
+          "pdf_page": 484,
+          "note": 20,
+          "visible": "tran. in",
+          "handling": "原图缩写少s，保留，不擅加s。"
+        },
+        {
+          "pdf_page": 485,
+          "visible": "initally",
+          "handling": "原图缺第二个i，与同页initially可对比，独立复核相合。"
+        },
+        {
+          "pdf_page": 489,
+          "visible": "namely, The nationwide",
+          "handling": "原图The首字母大写，保留。"
         }
       ],
       "status": "Applied all listed, uniquely matched, source-hash-bound corrections. Remaining text is not certified reviewed."

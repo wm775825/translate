@@ -1,0 +1,270 @@
+{
+  "date": "2026-11-08",
+  "status": "第7章首批原书技术审计，候选未应用",
+  "source": {
+    "path": "E:\\codes\\translations\\cambridge_history\\china\\15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "sha_verified_this_run": true,
+    "unchanged": true
+  },
+  "pdf_page_range": [
+    462,
+    475
+  ],
+  "printed_page_range": [
+    540,
+    553
+  ],
+  "scope": "All14pages were actually viewed at260dpi for source layout/footnotes/obvious OCR, and raw text read in full. Not a sentence-by-sentence semantic audit or Chinese translation review.",
+  "chapter_identity": {
+    "chapter": 7,
+    "title": "Education",
+    "author": "Suzanne Pepper",
+    "historical_affiliation": "Associate, Universities Field Staff International, Hong Kong",
+    "opening_pdf_page": 462,
+    "opening_printed_page": 540,
+    "title_evidence": "tmp/volume15/main-visual/detail-p-462.png",
+    "author_evidence": "tmp/volume15/main-visual/detail-p-9.png",
+    "author_evidence_printed_page": "ix",
+    "byline_on_opening_page": false,
+    "conclusion": "TOC chapter number/title/start540 agree with actual chapter opening. Author and historical affiliation are explicitly from TOC, not from the chapter opening."
+  },
+  "headings": [
+    {
+      "pdf_page": 462,
+      "printed_page": 540,
+      "text": "THE ROLE OF THE SCHOOLS IN THE GPCR"
+    },
+    {
+      "pdf_page": 464,
+      "printed_page": 542,
+      "text": "MASS MOBILIZATION"
+    },
+    {
+      "pdf_page": 465,
+      "printed_page": 543,
+      "text": "Targets and participants"
+    },
+    {
+      "pdf_page": 471,
+      "printed_page": 549,
+      "text": "Power seizure"
+    }
+  ],
+  "footnotes": {
+    "displayed_range": [
+      1,
+      10
+    ],
+    "count": 10,
+    "by_pdf_page": {
+      "462": [
+        1
+      ],
+      "463": [
+        2
+      ],
+      "464": [
+        3
+      ],
+      "465": [],
+      "466": [],
+      "467": [
+        4
+      ],
+      "468": [
+        5
+      ],
+      "469": [],
+      "470": [
+        6
+      ],
+      "471": [
+        7
+      ],
+      "472": [
+        8
+      ],
+      "473": [
+        9
+      ],
+      "474": [
+        10
+      ],
+      "475": []
+    },
+    "cross_page_definitions": [],
+    "source_references": {
+      "note1": "see note14 is a forward reference in the original, not a missing definition on462.",
+      "note4": "Tsinghua University,55",
+      "note7": "Chinese education in transition: prelude to the Cultural Revolution,157",
+      "notes9_10": "CB852(6May1968),96 and87,100 respectively."
+    }
+  },
+  "tables": [],
+  "maps": [],
+  "body_continuations": [
+    {
+      "from_pdf_page": 462,
+      "to_pdf_page": 463,
+      "from": "The Socialist Education Cam-",
+      "to": "paign (as indicated in CHOC 14, Chapter 9)"
+    },
+    {
+      "from_pdf_page": 463,
+      "to_pdf_page": 464,
+      "from": "the natural leaders that",
+      "to": "emerged among the masses"
+    },
+    {
+      "from_pdf_page": 464,
+      "to_pdf_page": 465,
+      "from": "marked an intensification of",
+      "to": "political activity in schools"
+    },
+    {
+      "from_pdf_page": 466,
+      "to_pdf_page": 467,
+      "from": "more than eight hundred students were",
+      "to": "labeled “counterrevolutionary”"
+    },
+    {
+      "from_pdf_page": 467,
+      "to_pdf_page": 468,
+      "from": "The school preparatory committees",
+      "to": "served as the leadership"
+    },
+    {
+      "from_pdf_page": 468,
+      "to_pdf_page": 469,
+      "from": "the most extreme cases being reported from",
+      "to": "middle schools in the provinces."
+    },
+    {
+      "from_pdf_page": 469,
+      "to_pdf_page": 470,
+      "from": "began traveling around the",
+      "to": "country free of charge"
+    },
+    {
+      "from_pdf_page": 470,
+      "to_pdf_page": 471,
+      "from": "who were taking the capital-",
+      "to": "ist road."
+    },
+    {
+      "from_pdf_page": 471,
+      "to_pdf_page": 472,
+      "from": "humiliation of Liu Shao-",
+      "to": "ch’i’s wife, Wang Kuang-mei"
+    },
+    {
+      "from_pdf_page": 472,
+      "to_pdf_page": 473,
+      "from": "Paris Commune style of govern-",
+      "to": "ment, as the appropriate form"
+    },
+    {
+      "from_pdf_page": 475,
+      "to_pdf_page": 476,
+      "from": "as it had in late 1966, and",
+      "scope_note": "476 belongs to parent audit; this report records only the unfinished ending on475."
+    }
+  ],
+  "source_preserved": [
+    {
+      "pdf_page": 466,
+      "find": "report's of",
+      "evidence": "tmp/volume15/main-visual/detail-p-466.png",
+      "decision": "Source visibly prints the apostrophe in report’s of meetings. Retained; not silently repaired to reports from grammar."
+    },
+    {
+      "pdf_page": 467,
+      "item": "note4",
+      "find": "Hundred day war; the Cultural Revolution",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-467.png",
+      "decision": "The source bibliographic subtitle delimiter looks like the printed semicolon also extracted in raw. Retained; no external-book-title substitution."
+    },
+    {
+      "pdf_page": 472,
+      "item": "body",
+      "find": "powerholders",
+      "evidence": "tmp/volume15/main-visual/detail-p-472.png",
+      "decision": "The source prints powerholders together here, while power holders is separate elsewhere. Source spelling retained."
+    }
+  ],
+  "unresolved": [],
+  "visual": {
+    "generated_130dpi_pages": [
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475
+    ],
+    "generated_260dpi_pages": [
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475
+    ],
+    "actually_viewed_full_260dpi_pages": [
+      9,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475
+    ],
+    "actually_viewed_260dpi_notes_pages": [
+      462,
+      463,
+      464,
+      467,
+      468
+    ],
+    "actually_viewed_body_contacts": [
+      "tmp/volume15/main-visual/main-contact-462-466.jpg",
+      "tmp/volume15/main-visual/main-contact-467-471.jpg",
+      "tmp/volume15/main-visual/main-contact-472-475.jpg"
+    ],
+    "generated_lower_contacts_not_claimed_viewed": true
+  },
+  "candidate_file": "data\\volume15\\chapter07-corrections-candidates-p462-475.json",
+  "candidate_count": 17,
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "sequential_in_memory_unique_match_every_row": true,
+    "same_page_find_ranges_nonoverlapping": true,
+    "shared_source_files_modified": false
+  },
+  "candidate_sha256": "50a1355d41dc46fb7f626830380ada16786e5367bb084f50e8f34f05f0e90f51"
+}

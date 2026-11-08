@@ -1,0 +1,210 @@
+{
+  "table": 14,
+  "pdf_page": 414,
+  "printed_page": 492,
+  "title": "Investment-output ratios in selected industries",
+  "columns": [
+    "1953–57",
+    "1958–65",
+    "1966–70",
+    "1971–75",
+    "1976–80"
+  ],
+  "rows": [
+    [
+      "Electric power / Investment",
+      "2.978",
+      "11.095",
+      "6.860",
+      "12.939",
+      "21.874"
+    ],
+    [
+      "Electric power / Increase in output (billion kwh)",
+      "32.24",
+      "34.1",
+      "75.3",
+      "75.2",
+      "77.25"
+    ],
+    [
+      "Electric power / Ratio",
+      ".092",
+      ".325",
+      ".091",
+      ".172",
+      ".283"
+    ],
+    [
+      "Metallurgical industry / Investment",
+      "4.661",
+      "20.317",
+      "9.879",
+      "17.308",
+      "18.969"
+    ],
+    [
+      "Metallurgical industry / Increase in rolled steel output (million tons)",
+      "6.88",
+      "−7.66",
+      "7.55",
+      "2.24",
+      "9.24"
+    ],
+    [
+      "Metallurgical industry / Ratio",
+      ".677",
+      "–",
+      "1.308",
+      "7.716",
+      "2.05"
+    ],
+    [
+      "Machine building / Investment",
+      "3.847",
+      "14.129",
+      "7.409",
+      "21.676",
+      "17.846"
+    ],
+    [
+      "Machine building / Increase in machine tool output (thousands)",
+      "99.6",
+      "−69.0",
+      "116.4",
+      "15.9",
+      "−61.5"
+    ],
+    [
+      "Machine building / Ratio",
+      ".039",
+      "–",
+      ".064",
+      "1.36",
+      "–"
+    ],
+    [
+      "Coal / Investment",
+      "2.968",
+      "11.213",
+      "4.665",
+      "9.074",
+      "13.625"
+    ],
+    [
+      "Coal / Increase in output (million tons)",
+      ".011",
+      "0.0",
+      ".026",
+      ".063",
+      ".192"
+    ],
+    [
+      "Transport / Investment",
+      "9.015",
+      "21.708",
+      "15.001",
+      "31.759",
+      "30.245"
+    ],
+    [
+      "Transport / Increase in freight volume (billion tons/km)",
+      "196.0",
+      "22.0",
+      "236.0",
+      "252.0",
+      "333.0"
+    ],
+    [
+      "Transport / Ratio",
+      ".046",
+      ".987",
+      ".064",
+      ".126",
+      ".091"
+    ],
+    [
+      "Petroleum / Investment",
+      "1.198",
+      "4.154",
+      "3.884",
+      "8.900",
+      "13.142"
+    ],
+    [
+      "Petroleum / Increase in petroleum output (million tons)",
+      "2.94",
+      "11.08",
+      "31.42",
+      "46.72",
+      "10.64"
+    ],
+    [
+      "Petroleum / Ratio",
+      ".407",
+      ".375",
+      ".124",
+      ".190",
+      "1.24"
+    ]
+  ],
+  "source_as_printed": "State Statistical Bureau, Statistical yearbook of China, 1981, 227–31, 283, 300–302.",
+  "notes": [
+    "(1) All investment figures are in billions of yuan.",
+    "(2) Output figures assume a lag of two years between investment and outputs. To eliminate some of the atypical year-to-year fluctuations, three-year averages have been used. Thus, the output increase for 1953–57 is actually the increase in the annual average of 1958–60 over 1953–5, etc. The 1976–80 increase is 1980–81 over 1976–78.",
+    "(3) The ratio was obtained by dividing the investment row by the increase in output."
+  ],
+  "evidence": "tmp/volume15/chapter06-native/p-414.png",
+  "review": "Two technical readers independently read all85 numeric/dash cells from original pixels; differences from raw were resolved visually, not by calculation.",
+  "source_cautions": [
+    "The Coal subgroup has only two printed data rows, Investment and Increase in output (million tons). Its small decimals are retained under the printed label; no missing output or Ratio row has been invented.",
+    "Transport label is printed billion tons/km; retain slash as printed rather than silently changing it to a multiplicative unit.",
+    "Note2 prints 1953–5 as the earlier three-year average, not an expanded1953–55 supplied by the auditor."
+  ],
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核定并授权采用的英文原表技术资源；不含中文翻译。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 414,
+    "nominal_printed_page": 492,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1784,
+      2711
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "c2d617fd0f84400931642d25ffc003728026dd69edf524b2c40b63208afc692b",
+    "original_xobject_stream_bytes": 26792,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "pdf_rotate": 0,
+    "table_number": 14,
+    "full_original_page_asset": "第十五卷/assets/table-14-source-page-p414.tiff",
+    "full_asset_sha256": "bdcfdddab620fa61c85051880a19a30a38346b79e19c069bfe44ff7f330f0405",
+    "cropped_table_asset": "第十五卷/assets/table-14-source-p414.png",
+    "cropped_table_asset_sha256": "d653c4fa6ad9214e0dca161d603597fb66c0cf58c19d08782a5d9c50a6004b94",
+    "crop_box_native_pixels": [
+      160,
+      300,
+      1650,
+      2220
+    ],
+    "crop_dimensions": [
+      1490,
+      1920
+    ],
+    "crop_pixels_sha256": "482aa970900a88277dbbf75578d43311e2f3c7249b1f925333aa1caba5967249",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table14-english.json",
+    "note": "完整页TIFF只包裹原CCITT流；PNG按明确原像素坐标裁取表号、图题、表体及全部表注/来源，不重采样、不改字形和原数值。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables12-20-english-candidate.json",
+  "historical_candidate_sha256": "80e1c6d420d36ba1152800baf7033d786d23fd2cf7dd4b115ef98cc7372e3d01",
+  "audit_report": "reports/volume15/2026-11-08_第6章397-425技术审计及候选合并.json",
+  "independent_dense_digit_check": "85数格已由第二技术读者盲看原像素并与主核矩阵逐格相合；不按算术修改源表。"
+}

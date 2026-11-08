@@ -1,0 +1,118 @@
+{
+  "table_number": 27,
+  "pdf_page": 451,
+  "printed_page": 529,
+  "caption": "Grain imports and exports (annual averages in million metric tons)",
+  "columns": [
+    "Imports",
+    "Exports",
+    "Net imports"
+  ],
+  "rows": [
+    [
+      "1950–60",
+      ".082",
+      "2.273",
+      "−2.191[a]"
+    ],
+    [
+      "1961–65",
+      "5.932",
+      "1.623",
+      "4.309"
+    ],
+    [
+      "1966–76",
+      "5.015",
+      "2.772",
+      "2.243"
+    ],
+    [
+      "1977–78",
+      "8.089",
+      "1.767",
+      "6.322"
+    ],
+    [
+      "1979–81",
+      "13.203",
+      "1.419",
+      "11.784"
+    ],
+    [
+      "1982–84",
+      "13.321",
+      "2.135",
+      "11.186"
+    ],
+    [
+      "1985–86",
+      "6.867",
+      "9.372",
+      "−2.505"
+    ]
+  ],
+  "sources_as_printed": "State Statistical Bureau, Statistical yearbook of China, 1981, 372, 388, 394, 398; ibid., 1984, 397; State Statistical Bureau, Chung-kuo t'ung-chi chai-yao, 1987, 90–91.",
+  "notes": [
+    {
+      "marker": "a",
+      "text": "A minus sign indicates net exports."
+    }
+  ],
+  "actual_viewed": [
+    "tmp/volume15/chapter06-native/p-451-table.png"
+  ],
+  "source_image_resampled": false,
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核并授权采用的英文原表技术资源；不含中文译文。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 451,
+    "nominal_printed_page": 529,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1772,
+      2708
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "aeee69d46df7c942bb53afa85876f71abdec2ad9369279cd44e9a4f56e8d7732",
+    "original_xobject_stream_bytes": 42377,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "native_pixels_equal_reviewed_candidate": true,
+    "pdf_rotate": 0,
+    "table_number": 27,
+    "full_original_page_asset": "第十五卷/assets/table-27-source-page-p451.tiff",
+    "full_asset_sha256": "b9b7aa644703c7b4740fb3a351ea98b5c5bb0004ead81cdd3f0a4997937a888e",
+    "cropped_table_asset": "第十五卷/assets/table-27-source-p451.png",
+    "cropped_table_asset_sha256": "9bc2fdd14a1aa6f1ae99ea7ff8cd63c705d6086bf3049a1b54f4db1744ba8ab5",
+    "crop_box_native_pixels": [
+      160,
+      300,
+      1650,
+      1010
+    ],
+    "crop_dimensions": [
+      1490,
+      710
+    ],
+    "crop_pixels_sha256": "04c0dff9787afc112e1695ba2c2ac2111a057d3c622ed182a0b28a6e1a65710f",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table27-english.json",
+    "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables26-28-english-candidates.json",
+  "historical_candidate_sha256": "3c371bc66d6c0068232b7724821f5d74b8ee1612d13cdfea285f1a747beae631",
+  "audit_report": "reports/volume15/2026-11-08_第6章426-461技术审计及候选合并.json",
+  "independent_numeric_reading": {
+    "record": "tmp/volume15/chapter06-tables26-28-independent-matrix.json",
+    "sha256": "e2b227bb40aaec972f14113bd629f2d74b47ad7c16e75b965a2dceaa71fc8bcb",
+    "all75_cells_and25_year_labels_equal": true,
+    "scope": "Second technical reader did not read the primary matrix or correction JSON. Suspect cells had been identified beforehand; this is independent source-image re-reading, not a claim of completely cue-free blind review."
+  }
+}

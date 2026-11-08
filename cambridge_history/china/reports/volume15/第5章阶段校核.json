@@ -2,37 +2,37 @@
   "date": "2026-11-08",
   "status": "第5章阶段译稿，原章未完成",
   "markdown": "第十五卷/第05章 向美国开放（中文）.md",
-  "markdown_sha256": "526b6f82c397441beaaca3818eb88ff227b6e27f3df6b90a3b0c1882c1634e9e",
+  "markdown_sha256": "626b6db32e00be3a70d54e2221af45a64d7de244ae9e642d35c61a923e600f98",
   "full_pdf_pages": [
     324,
-    345
+    364
   ],
-  "partial_pdf_page": 346,
-  "partial_page_end": "Although such a contingency was far more remote than Kissinger implied, it furnished additional evidence to Peking that Washington deemed China’s territorial integrity and inviolability a vital underpinning of U.S. foreign policy.",
+  "partial_pdf_page": 365,
+  "partial_page_end": "The Carter administration’s overtures and concessions were crucial to accelerating the normalization process, but Teng’s consolidation of power at home gave him the authority without which the agreements could not have been reached and his highly successful tour of the United States in January 1979 could not have taken place.",
   "notes": {
-    "references": 47,
-    "definitions": 47,
+    "references": 88,
+    "definitions": 88,
     "display_range": [
       1,
-      47
+      88
     ],
     "missing": []
   },
   "anchors": {
-    "count": 23,
+    "count": 42,
     "range": [
       324,
-      346
+      365
     ],
     "ordered_unique": true
   },
-  "content_review": "342至346公报安全后果段，逐段回看英文并通读中文。中越白皮书长引两段及阮基石指控保留来源归属，台湾与越南优先排序不混同；激进派反周而非反接近本身的限定完整。《上海公报》四项及台湾全文回译，acknowledges/ren-shih tao与不异议/主权未混写成承认中国主张。33—47原注齐；原书November/第一晚照录未静改。",
-  "next": "主卷PDF346／原书424，The consequences of the rapprochement for regional security…跨347。",
+  "content_review": "360余段至365正常化小节，逐段回看英文并通读中文。现代化投资6000/600—700/200亿美元按原billion逐项换算，中日条约/钓鱼岛/对台军售权与实际售出区分及建交公报全文论证完整。85两次acknowledges的作者转写差别另注保留，不冒充已核中文原典；79—88原注齐，邓权力与外交胜利因果方向保持原文。",
+  "next": "主卷PDF365／原书443，China’s Vietnam War小节。",
   "independent_professional_review": false,
   "formal_pdf": false,
   "automatic_structure_check": {
     "tool": "scripts/record_volume15_block.py",
-    "checked_at": "2026-11-08T19:27:18.145042+08:00",
+    "checked_at": "2026-11-08T19:33:29.889359+08:00",
     "local_images": [],
     "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
   },
@@ -84,6 +84,66 @@
       "partial_page_end": null,
       "content_review": "337余段至341页末，逐段回看英文并通读中文。林对资源与接班权力的利益、毛林关系与外交的互动、林批判长引及阿方文件均完整翻译，斯诺两段记录和毛选举时机判断未摘要化。21—32原注齐；30引文删节版本说明完整。原书341柬埔寨3月与前文5月冲突另注保留。",
       "next": "主卷PDF342／原书420，This self-confidence was amply reflected…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "526b6f82c397441beaaca3818eb88ff227b6e27f3df6b90a3b0c1882c1634e9e",
+      "full_pdf_pages": [
+        324,
+        345
+      ],
+      "partial_pdf_page": 346,
+      "partial_page_end": "Although such a contingency was far more remote than Kissinger implied, it furnished additional evidence to Peking that Washington deemed China’s territorial integrity and inviolability a vital underpinning of U.S. foreign policy.",
+      "content_review": "342至346公报安全后果段，逐段回看英文并通读中文。中越白皮书长引两段及阮基石指控保留来源归属，台湾与越南优先排序不混同；激进派反周而非反接近本身的限定完整。《上海公报》四项及台湾全文回译，acknowledges/ren-shih tao与不异议/主权未混写成承认中国主张。33—47原注齐；原书November/第一晚照录未静改。",
+      "next": "主卷PDF346／原书424，The consequences of the rapprochement for regional security…跨347。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "a66a2bbd5664b77525270d4be398bb94247e924fbb48610748aa9000ee5a78e1",
+      "full_pdf_pages": [
+        324,
+        350
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "346余段至350末逐段回看英文并通读中文。日本防务与核化谈话保留真实性未定限定；地区关系得失、1973乐观与水门/周病变故、三项任务及毛的双重态度完整，48—60原注齐。所有引述依英文回译，1月23日/2月知癌等原书时间不凭记忆改动；全卷语言整理时统一检查术语。",
+      "next": "主卷PDF351／原书429，Quite apart from China’s political turmoil, the larger strategic design…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "cc84d786a200ceb588c025d546d6876ad8b0aca8f745d9a743f29c0149da6252",
+      "full_pdf_pages": [
+        324,
+        353
+      ],
+      "partial_pdf_page": 354,
+      "partial_page_end": "By abstaining (at least in declaratory terms) from the power rivalries that marked the superpower competition, Chou sought to deflect criticism from the left that a more activist foreign policy would besmirch China’s ideological principles.",
+      "content_review": "351至354周战略陈述小节，逐段回看英文并通读中文。美苏缓和与中国利益、邓基辛格个人冲突、茅台与伏特加比喻、欧洲年及周的三推论完整；百万苏军作者数字质疑和中国自外于大国竞争的宣示/实际区分保留。61—66原注齐。",
+      "next": "主卷PDF354／原书432，The antipathies and suspicions of the Gang of Four toward Chou and Teng…跨355。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "559b0d9a34d9e8ce787ad5c38afb8ac308aca0bba23262165b8bb9e0e46d0ce1",
+      "full_pdf_pages": [
+        324,
+        356
+      ],
+      "partial_pdf_page": 357,
+      "partial_page_end": "As the architects of rapprochement in both systems passed from the scene, the Sino-American relationship had entered a period of uncertainty and reassessment.",
+      "content_review": "354余段至357停滞动荡小节末，逐段回看英文并通读中文。四人帮的间接攻击、邓以安全推动现代化、中美贸易和对日石油贸易、毛的双重态度及两国接班约束全译；1976张春桥及华接班段不以概述替代。原注67完整；原作者推断年份及未证观点按归属保留。",
+      "next": "主卷PDF357／原书435，THE ROAD TO NORMALIZATION, 1977–1979小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "13f7d215b235c4670a9bde4b165feb869e459b2e1906e870cd8313835ce5ac51",
+      "full_pdf_pages": [
+        324,
+        359
+      ],
+      "partial_pdf_page": 360,
+      "partial_page_end": "As Soviet advances in the Third World continued, Brzezinski argued to President Carter that “the China relationship is useful in showing the Soviets that their assertiveness is counterproductive and not cost-free.”",
+      "content_review": "357正常化小节起至360布热津斯基对苏战略段，逐段回看英文并通读中文。华引列宁全部省略标记、万斯建交三条件与日本方式、邓不容灵活标签的政治背景、359—360绥靖长引及万斯/布布政策差异均完整。68—78原注齐，1979备忘录作为本段后出引据日期原样保留。",
+      "next": "主卷PDF360／原书438，The coalescence of the Chinese leadership around an exceedingly ambitious modernization agenda…跨361。"
     }
   ]
 }

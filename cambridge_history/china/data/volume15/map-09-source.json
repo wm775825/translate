@@ -1,0 +1,30 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_pdf_page": 407,
+  "nominal_printed_page": 485,
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/CCITTFaxDecode",
+  "pixel_dimensions": [
+    1906,
+    2533
+  ],
+  "bits_per_component": 1,
+  "original_xobject_stream_sha256": "7bf9826d021c94204829feac7948656116d548c79a6fa1bcc3086ab673d28d17",
+  "original_xobject_stream_bytes": 33383,
+  "tiff_strip_bytes_equal_original_stream": true,
+  "original_stream_preserved": true,
+  "pdf_rotate": 0,
+  "map_number": 9,
+  "asset_tiff": "第十五卷/assets/map-09-source-p407.tiff",
+  "asset_tiff_sha256": "05a49203a5e273b226fff009b2c4a1fe260d50df83218c9897029adc7b29c681",
+  "asset_png": "第十五卷/assets/map-09-source-p407.png",
+  "asset_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+  "decoded_pixels_sha256": "ae72e7aed2f0051a9ced8703e8f2d98d072413846aa262a429e14f4f726a9faa",
+  "png_lossless_roundtrip_verified": true,
+  "native_pixels_equal_reviewed_candidate": true,
+  "resampled": false,
+  "cropped": false,
+  "visible_printed_page_number": false,
+  "english_labels": "data/volume15/map-09-english-labels.json"
+}

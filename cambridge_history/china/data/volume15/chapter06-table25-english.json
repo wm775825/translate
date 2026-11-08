@@ -1,0 +1,154 @@
+{
+  "table_number": 25,
+  "pdf_page": 442,
+  "printed_page": 520,
+  "caption": "Accounting for China's agricultural growth (in billion 1970 yuan)",
+  "caption_style": "italic",
+  "years": [
+    "1965–75",
+    "1957–79"
+  ],
+  "left_column_header": "Contributing Inputs",
+  "units": "billion 1970 yuan",
+  "rows": [
+    {
+      "label": "Biological package (chemical fertilizer, improved plant varieties)",
+      "values": [
+        "8.35",
+        "22.7"
+      ],
+      "label_note_markers": [
+        "a"
+      ]
+    },
+    {
+      "label": "Labor and labor augmenting machinery used in raising crops",
+      "values": [
+        "3.9",
+        "6.6"
+      ],
+      "label_note_markers": [
+        "b"
+      ]
+    },
+    {
+      "label": "Expansion of irrigated acreage",
+      "values": [
+        "4.4",
+        "7.7"
+      ],
+      "label_note_markers": [
+        "c"
+      ]
+    },
+    {
+      "label": "Change in gross value of crop output (1970) prices",
+      "values": [
+        "22.0",
+        "35.2"
+      ],
+      "label_note_markers": [
+        "d"
+      ]
+    },
+    {
+      "label": "Residual-contribution of all other factors and increases in productivity [4 − (1 + 2 + 3)]",
+      "values": [
+        "5.35",
+        "−1.8"
+      ],
+      "label_note_markers": [
+        "e"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "marker": "a",
+      "text": "Although there are variations depending on local conditions, a ton of chemical fertilizer measured in terms of nutrient (NPK) usually produces about 10 tons of increases in grain output. The increases in fertilizer output were obtained from data in Table 24, were multiplied by 10 to obtain the increases in grain output, and further multiplied by 216.4 yuan, the average purchase price of grain in 1970 (Chung-kuo nung-yeh nien-chien, 1980, 381). If we had assumed that some of the fertilizer was used on cash crops, a slightly higher total would have been reached."
+    },
+    {
+      "marker": "b",
+      "text": "This labor estimate involves the most assumptions based on the least reliable data. The rural labor force figures are from Table 24. We have assumed that each laborer devoted 130 days a year to raising crops. This figure is for 1957 and is from T'ung-chi yen-chiu, 8 (23 August 1958), 8. The most difficult problem is to estimate the marginal product of that labor without first estimating an agricultural production function. One Chinese survey indicated that the average value (income) of collective labor per day was 0.56 yuan in 1976, down from 0.70 yuan in 1956 and 0.68 yuan in 1957 (KMJP 7, December 1978). These are average product figures, and since they are falling, the marginal product was presumably below the average. Used here is an estimate of 0.5 yuan for the marginal product of a day spent laboring to raise crops."
+    },
+    {
+      "marker": "c",
+      "text": "Data on the expansion of irrigated acreage are derived from Table 24. Irrigated land is assumed to produce two tons more grain per year than unirrigated land, and grain in 1970 prices is worth 216.4 yuan."
+    },
+    {
+      "marker": "d",
+      "text": "The gross value of agricultural output (GVAO) figures for 1957 and 1965 in 1957 prices and 1970, 1975, and 1979 in 1970 prices are from Chung-kuo nung-yeh nien-chien, 1980, 41. Data on 1980 crop output in 1970 and 1957 prices indicates a deflator for crop output of 1.35, which is roughly the same as the farm purchase price index for 1970 over 1957 of 1.33. I converted the 1957 data into 1970 prices using 1.35. The 1975 crop output figure was obtained by assuming that 70 percent of GVAO was accounted for by crops."
+    },
+    {
+      "marker": "e",
+      "text": "This figure is obtained by subtracting identified input contributions (1, 2, 3) from the change in gross value of crop output (4)."
+    }
+  ],
+  "sources": null,
+  "source_preserved": [
+    "No separate Sources line is printed; citations occur inside a, b and d.",
+    "KMJP 7, December 1978 is retained in the printed order, including its comma.",
+    "The printed grammar prices indicates and the parenthesized (1970) in the row label are retained.",
+    "Residuals are transcribed, not recomputed."
+  ],
+  "evidence": "tmp/volume15/chapter06-native/p-442.png",
+  "source_identity": {
+    "pdf_page": 442,
+    "printed_page": 520,
+    "size": [
+      1777,
+      2764
+    ],
+    "stream_sha256": "2f2bf70e3f8a11e2da89aef90dc57e29c1ad39b9d6b243b95655bdddc5bd3da9",
+    "tiff_sha256": "a0693c957d4d9e908c3adcb5cdb6da304740aca11b2d7ca65248eb21fa9b9658",
+    "png_sha256": "2361eb7689e2516acc707110bb1a1b003e0413613c863ecfc95c08774ae16c54",
+    "raw_strip_equal": true,
+    "resampled": false
+  },
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核并授权采用的英文原表技术资源；不含中文译文。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 442,
+    "nominal_printed_page": 520,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1777,
+      2764
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "2f2bf70e3f8a11e2da89aef90dc57e29c1ad39b9d6b243b95655bdddc5bd3da9",
+    "original_xobject_stream_bytes": 51113,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "native_pixels_equal_reviewed_candidate": true,
+    "pdf_rotate": 0,
+    "table_number": 25,
+    "full_original_page_asset": "第十五卷/assets/table-25-source-page-p442.tiff",
+    "full_asset_sha256": "a0693c957d4d9e908c3adcb5cdb6da304740aca11b2d7ca65248eb21fa9b9658",
+    "cropped_table_asset": "第十五卷/assets/table-25-source-p442.png",
+    "cropped_table_asset_sha256": "1c4c20e9020f1afd7f73e19a08bb6bff0179bc4d7b322e525fb05e83542d7a4f",
+    "crop_box_native_pixels": [
+      160,
+      300,
+      1650,
+      1850
+    ],
+    "crop_dimensions": [
+      1490,
+      1550
+    ],
+    "crop_pixels_sha256": "cf5ea2ab069600427d7bbf5d981b36f67f20382011ae3f43599c1ebe399b126c",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table25-english.json",
+    "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables21-25-english-candidates.json",
+  "historical_candidate_sha256": "8c55463235c6e9de675e8f778991a0715b1248acbb11faa52e16c4d31cfd81b2",
+  "audit_report": "reports/volume15/2026-11-08_第6章426-461技术审计及候选合并.json"
+}

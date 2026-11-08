@@ -1,0 +1,179 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "独立技术候选，未永久提取assets；没有中文翻译。",
+  "scope": "Map10 caption/legend/scale; map11 caption/legend/scale and clear category labels. Map10 place names are not exhaustively transcribed.",
+  "source_caution": "Map11 caption prints 1984 and legend prints five Special Economic Zones including Hainan Island. These literal source labels are preserved without chronological correction.",
+  "maps": [
+    {
+      "map_number": 10,
+      "pdf_page": 426,
+      "nominal_printed_page": 504,
+      "caption": "MAP 10. Treaty ports under the unequal treaties to 1911",
+      "legend": [
+        {
+          "symbol": "legend heading",
+          "text": "The treaty ports"
+        },
+        {
+          "symbol": "filled circle",
+          "text": "Original five ports opened 1842–4"
+        },
+        {
+          "symbol": "filled square",
+          "text": "Nine additional ports opened 1858–60"
+        },
+        {
+          "symbol": "open square",
+          "text": "Other ports opened by 1911"
+        },
+        {
+          "symbol": "diagonal hatching",
+          "text": "Foreign leased territories (1898)",
+          "items": [
+            {
+              "number": 1,
+              "text": "Port Arthur and Liaotung Peninsula (Kwantung) (Russian to 1905, Japanese 1905–1911)"
+            },
+            {
+              "number": 2,
+              "text": "Weihaiwei (British)"
+            },
+            {
+              "number": 3,
+              "text": "Kiaochow (German)"
+            },
+            {
+              "number": 4,
+              "text": "Kowloon New Territories (British)"
+            },
+            {
+              "number": 5,
+              "text": "Kwangchowwan (French)"
+            }
+          ]
+        },
+        {
+          "symbol": "short dashed line",
+          "text": "Neutral zones"
+        }
+      ],
+      "scale_km": {
+        "zero": "0",
+        "max_label": "1000 km"
+      },
+      "scale_miles": {
+        "zero": "0",
+        "max_label": "500 miles"
+      },
+      "embedded_printed_page_number": null,
+      "source_identity": {
+        "pdf_page": 426,
+        "printed_page": 504,
+        "size": [
+          1941,
+          2603
+        ],
+        "stream_sha256": "7050dfe719b84215fd2ad536c10e27685c52cc7f17d635e26c1c39958e480a6b",
+        "tiff_sha256": "765b17832aba228208013da3d093a3da0f0246e952fd691c25adbe26fc0896e1",
+        "png_sha256": "c3a7a89b877a3614b5562398cce2d19a351244200832abaf9de6dd0639a561cd",
+        "raw_strip_equal": true,
+        "resampled": false
+      },
+      "native_png": "tmp/volume15/chapter06-native/p-426.png",
+      "native_tiff": "tmp/volume15/chapter06-native/p-426.tiff",
+      "applied": false
+    },
+    {
+      "map_number": 11,
+      "pdf_page": 427,
+      "nominal_printed_page": 505,
+      "caption": "MAP 11. Coastal areas open to foreign investment, 1984",
+      "legend": [
+        {
+          "symbol": "filled circle",
+          "text": "The five Special Economic Zones"
+        },
+        {
+          "symbol": "filled square",
+          "text": "The fourteen Coastal Cities"
+        }
+      ],
+      "scale_km": {
+        "zero": "0",
+        "max_label": "1000 km"
+      },
+      "scale_miles": {
+        "zero": "0",
+        "max_label": "500 miles"
+      },
+      "embedded_printed_page_number": null,
+      "source_identity": {
+        "pdf_page": 427,
+        "printed_page": 505,
+        "size": [
+          1925,
+          2610
+        ],
+        "stream_sha256": "03e9c773194ce356bf1ad599003b4d019e5a418f650578422bd39b5ff53f3576",
+        "tiff_sha256": "58245b430ca8cae1950c121c1c6bf3e79f618349905a7fed1e5bcd6f7a3540a6",
+        "png_sha256": "b71e0582e7369b81cc0f8a2b483f84dfe4c1088610fcf87f06e7412fe64c9b9a",
+        "raw_strip_equal": true,
+        "resampled": false
+      },
+      "native_png": "tmp/volume15/chapter06-native/p-427.png",
+      "native_tiff": "tmp/volume15/chapter06-native/p-427.tiff",
+      "applied": false,
+      "special_economic_zone_labels": [
+        "Hsiamen (Amoy)",
+        "Swatow",
+        "Shenchen",
+        "Chuhai",
+        "Hainan Island"
+      ],
+      "coastal_city_labels": [
+        "Chinwangtao",
+        "Tientsin",
+        "Luta",
+        "Yentai",
+        "Chingtao",
+        "Lienyunkang",
+        "Nantung",
+        "Shanghai",
+        "Ningpo",
+        "Wenchow",
+        "Foochow",
+        "Canton",
+        "Peihai (Pakhoi)",
+        "Chankiang"
+      ],
+      "other_clear_labels": [
+        "Peking",
+        "LIAONING",
+        "HOPEH",
+        "SHANTUNG",
+        "KIANGSU",
+        "CHEKIANG",
+        "FUKIEN",
+        "KWANGSI CHUANG AR",
+        "KWANGTUNG",
+        "TAIWAN",
+        "CHINA",
+        "U S S R",
+        "MONGOLIA",
+        "NORTH KOREA",
+        "SOUTH KOREA",
+        "JAPAN",
+        "BURMA",
+        "VIETNAM",
+        "LAOS",
+        "THAILAND",
+        "Hwang-ho",
+        "Yangtze",
+        "East China Sea",
+        "South China Sea"
+      ]
+    }
+  ],
+  "historical_temporary_candidate_sha256": "1b9f91e80f97cdc4eeb8c361ffce1f334f61105dff6bd5b7b30ee818ecb2839b"
+}

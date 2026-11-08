@@ -1,0 +1,116 @@
+{
+  "table": 20,
+  "pdf_page": 424,
+  "printed_page": 502,
+  "title": "Financing China's trade deficit (all figures in million U.S. dollars)",
+  "columns": [
+    "1978",
+    "1979–82",
+    "1983",
+    "1984",
+    "1985",
+    "1986"
+  ],
+  "rows": [
+    [
+      "Balance of trade / Deficit (−) or Surplus (+)",
+      "−1,140",
+      "−55",
+      "+840",
+      "−1,270",
+      "−14,890",
+      "−11,980"
+    ],
+    [
+      "Foreign exchange from tourism",
+      "263",
+      "662",
+      "941",
+      "1,131",
+      "1,250",
+      "1,530"
+    ],
+    [
+      "Foreign loans utilized",
+      "n.a.",
+      "2,718",
+      "1,065",
+      "1,286",
+      "2,688",
+      "5,015"
+    ],
+    [
+      "Foreign direct investment utilized",
+      "n.a.",
+      "442",
+      "916",
+      "1,419",
+      "1,959",
+      "2,244"
+    ],
+    [
+      "Foreign exchange / Reserves – end of year (excluding gold)",
+      "2,154[a]",
+      "5,079",
+      "14,342",
+      "14,420",
+      "11,913",
+      "10,514"
+    ]
+  ],
+  "source_as_printed": "State Statistical Bureau, Statistical yearbook of China, 1986, 499, 530; State Statistical Bureau, Chung-kuo t'ung-chi chai-yao, 1987, 80, 93.",
+  "notes": [
+    {
+      "marker": "a",
+      "text": "This figure is for 1979."
+    }
+  ],
+  "evidence": "tmp/volume15/chapter06-native/p-424.png",
+  "panel_annotation_as_printed": "(average per year)",
+  "panel_annotation_alignment": "The text appears centered above the data block below the year header. There is no explicit printed column-span bracket; retain its placement rather than inventing another year column.",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核定并授权采用的英文原表技术资源；不含中文翻译。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 424,
+    "nominal_printed_page": 502,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1785,
+      2960
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "dbe320e3d3e6ed49135dda7198839be5f1d7c52c58a8e4263be5326433a17f26",
+    "original_xobject_stream_bytes": 25775,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "pdf_rotate": 0,
+    "table_number": 20,
+    "full_original_page_asset": "第十五卷/assets/tables-19-20-source-page-p424.tiff",
+    "full_asset_sha256": "a5810ad861cc5f4a519c6736966c8b36dec3addf9b77af9588a2544147e92d2d",
+    "cropped_table_asset": "第十五卷/assets/table-20-source-p424.png",
+    "cropped_table_asset_sha256": "72d84f9c175922bc95bfa79b9668f9e33e7f3487cb86793e032b9464980881ee",
+    "crop_box_native_pixels": [
+      160,
+      1210,
+      1660,
+      2260
+    ],
+    "crop_dimensions": [
+      1500,
+      1050
+    ],
+    "crop_pixels_sha256": "374be8d25fe7193aca8e494890cdaff59a5b1d7bc36add102c746ee8d5b490fc",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table20-english.json",
+    "note": "完整页TIFF只包裹原CCITT流；PNG按明确原像素坐标裁取表号、图题、表体及全部表注/来源，不重采样、不改字形和原数值。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables12-20-english-candidate.json",
+  "historical_candidate_sha256": "80e1c6d420d36ba1152800baf7033d786d23fd2cf7dd4b115ef98cc7372e3d01",
+  "audit_report": "reports/volume15/2026-11-08_第6章397-425技术审计及候选合并.json"
+}

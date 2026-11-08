@@ -1,0 +1,103 @@
+{
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 6,
+  "pdf_page_range": [
+    397,
+    425
+  ],
+  "displayed_note_range": [
+    1,
+    23
+  ],
+  "count": 23,
+  "by_pdf_page": {
+    "397": [],
+    "398": [],
+    "399": [],
+    "400": [
+      1
+    ],
+    "401": [],
+    "402": [
+      2
+    ],
+    "403": [],
+    "404": [],
+    "405": [
+      3,
+      4,
+      5
+    ],
+    "406": [],
+    "407": [],
+    "408": [],
+    "409": [],
+    "410": [
+      6
+    ],
+    "411": [
+      7,
+      8,
+      9
+    ],
+    "412": [
+      10
+    ],
+    "413": [],
+    "414": [],
+    "415": [
+      11
+    ],
+    "416": [],
+    "417": [
+      12,
+      13
+    ],
+    "418": [
+      14,
+      15
+    ],
+    "419": [
+      16
+    ],
+    "420": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "421": [
+      21
+    ],
+    "422": [
+      22
+    ],
+    "423": [],
+    "424": [],
+    "425": [
+      23
+    ]
+  },
+  "cross_page_definitions": [],
+  "table_superscripts_separate": {
+    "9": [
+      "a"
+    ],
+    "16": [
+      "a"
+    ],
+    "17": [
+      "a"
+    ],
+    "20": [
+      "a"
+    ]
+  },
+  "note22_raw_loss": {
+    "pdf_page": 422,
+    "source_two_lines_on_same_page": true,
+    "visible_complete_text": "Sixth Five-Year Plan of the People's Republic of China for Economic and Social Development (1981–1985), 23.",
+    "evidence": "tmp/volume15/chapter06-native/p-422-note.png",
+    "not_a_cross_page_definition": true
+  }
+}

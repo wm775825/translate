@@ -1,0 +1,438 @@
+{
+  "date": "2026-11-08",
+  "status": "原书技术审计阶段；所有修复候选未应用",
+  "source": {
+    "path": "E:\\codes\\translations\\cambridge_history\\china\\15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "sha_verified_this_run": true,
+    "unchanged": true
+  },
+  "pdf_page_range": [
+    397,
+    411
+  ],
+  "nominal_printed_page_range": [
+    475,
+    489
+  ],
+  "review_scope": "原图技术核对：章题与目录署名、原注顺序及界限、跨页正文、四表英文逐格转录、明确OCR候选和源书疑误；不是正文逐句语义复审，也不是中文译稿复审。",
+  "instructions_read": [
+    "AGENTS.md（当前会话用户指示）",
+    "cambridge_history/china/README.md",
+    "PDF技能；现有渲染脚本输入/输出及不覆盖行为已读"
+  ],
+  "chapter_identity": {
+    "chapter": 6,
+    "title": "China’s economic policy and performance",
+    "title_evidence": "tmp/volume15/main-visual/detail-p-397.png",
+    "opening_pdf_page": 397,
+    "opening_printed_page": 475,
+    "author": "Dwight H. Perkins",
+    "historical_affiliation": "Harold Hitchings Burbank Professor of Political Economy, Harvard University",
+    "author_evidence": "tmp/volume15/main-visual/detail-p-9.png",
+    "author_evidence_printed_page": "ix",
+    "byline_on_opening_page": false,
+    "conclusion": "目录题名、章号、475起页与实际章首一致；作者及历史职衔明确来自目录，不冒称章首页重复署名。"
+  },
+  "headings": [
+    {
+      "pdf_page": 397,
+      "printed_page": 475,
+      "text": "INTRODUCTION"
+    },
+    {
+      "pdf_page": 402,
+      "printed_page": 480,
+      "text": "DISRUPTION IN THE ECONOMY, 1966-1969"
+    },
+    {
+      "pdf_page": 408,
+      "printed_page": 486,
+      "text": "INDUSTRIAL DEVELOPMENT STRATEGY, 1966-1976"
+    }
+  ],
+  "footnotes": {
+    "displayed_range": [
+      1,
+      9
+    ],
+    "count": 9,
+    "by_pdf_page": {
+      "397": [],
+      "398": [],
+      "399": [],
+      "400": [
+        1
+      ],
+      "401": [],
+      "402": [
+        2
+      ],
+      "403": [],
+      "404": [],
+      "405": [
+        3,
+        4,
+        5
+      ],
+      "406": [],
+      "407": [],
+      "408": [],
+      "409": [],
+      "410": [
+        6
+      ],
+      "411": [
+        7,
+        8,
+        9
+      ]
+    },
+    "cross_page_definitions": [],
+    "table_notes_are_separate": [
+      {
+        "table": 9,
+        "marker": "a",
+        "anchor": "Chemical Fertilizer / supplied to farmers"
+      }
+    ]
+  },
+  "tables": {
+    "english_candidates": "data\\volume15\\chapter06-tables08-11-english-candidates.json",
+    "sha256": "0cce6482fbbe89a0a8a9bcf3fc4df467fa0f6840990e7a10e473f5de04c8cedd",
+    "table_numbers": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "pdf_pages": [
+      403,
+      403,
+      404,
+      409
+    ],
+    "rows_by_table": [
+      9,
+      10,
+      8,
+      11
+    ],
+    "data_cells": 309,
+    "scope": "标题、年份、行名、单位、分组、数值/展示短横线、全部原表注及Sources均已转录；不按外部统计真伪或算术重算。",
+    "table11_independent_seven_cell_check": {
+      "pdf_page": 409,
+      "scope": "Only seven specifically requested3/5 glyph checks; not a complete independent transcription of Table11.",
+      "cells": {
+        "Gross value of industrial output/1972": "65.3",
+        "Gross value of industrial output/1979": "106.3",
+        "Heavy industry/1979": "101.3",
+        "Steel/1977": "103.2",
+        "Coal/1967": "76.3",
+        "Coal/1980": "93.9",
+        "Cotton yarn/1972": "103.9"
+      },
+      "evidence": "tmp/volume15/main-visual/detail-p-409.png"
+    }
+  },
+  "body_cross_page_boundaries": [
+    {
+      "from": 397,
+      "to": 400,
+      "end": "private markets and by",
+      "start": "decentralizing some decisions",
+      "intervening": [
+        398,
+        399
+      ]
+    },
+    {
+      "from": 400,
+      "to": 401,
+      "end": "followed this mass",
+      "start": "campaign are discussed elsewhere"
+    },
+    {
+      "from": 401,
+      "to": 402,
+      "end": "pieces of the Great",
+      "start": "Leap formulas"
+    },
+    {
+      "from": 402,
+      "to": 404,
+      "end": "this performance re-",
+      "start": "flected policies",
+      "intervening": [
+        403
+      ]
+    },
+    {
+      "from": 404,
+      "to": 405,
+      "end": "the ability of",
+      "start": "China’s planners"
+    },
+    {
+      "from": 405,
+      "to": 408,
+      "end": "twice the level of",
+      "start": "investment to produce",
+      "intervening": [
+        406,
+        407
+      ]
+    },
+    {
+      "from": 408,
+      "to": 409,
+      "end": "much of the",
+      "start": "top economic leadership"
+    },
+    {
+      "from": 410,
+      "to": 411,
+      "end": "economic growth",
+      "start": "will be more rapid"
+    },
+    {
+      "from": 411,
+      "to": 412,
+      "end": "from one period",
+      "start": "412由主核接续；不计本轮查看范围。"
+    }
+  ],
+  "maps_and_blank_pages": [
+    {
+      "map_number": 7,
+      "title": "Population",
+      "directory_printed_page": 476,
+      "directory_evidence": "tmp/volume15/main-visual/detail-p-12.png",
+      "pdf_page": 398,
+      "status": "现存源PDF该位置为出版方移图说明，地图内容缺失",
+      "visible_notice": "The map which appears here in the printed edition has been removed for ease of use and now appears as an additional resource on the chapter overview page.",
+      "evidence": "tmp/volume15/main-visual/p-398.png",
+      "handling": "未臆造地图，也未进行外部替代源检索。"
+    },
+    {
+      "pdf_page": 399,
+      "nominal_printed_page": 477,
+      "status": "实际原图除版权脚外为空白",
+      "evidence": "tmp/volume15/main-visual/p-399.png"
+    },
+    {
+      "map_number": 8,
+      "title": "Railways",
+      "pdf_page": 406,
+      "nominal_printed_page": 484,
+      "status": "实体地图存在；本轮仅图位/标题/跨图正文接续核对，未逐标签转录",
+      "evidence": "tmp/volume15/main-visual/main-contact-402-406.jpg"
+    },
+    {
+      "map_number": 9,
+      "title": "PRC: economic",
+      "pdf_page": 407,
+      "nominal_printed_page": 485,
+      "status": "实体地图存在；本轮核图位/标题及下部图例可见范围，未作全地图标签核对",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-407.png"
+    }
+  ],
+  "corrections": {
+    "path": "data\\volume15\\chapter06-corrections-candidates-p397-411.json",
+    "sha256": "f95bc324c9e456e84b63c31b3aa225b904f18397caed31fa6798213dc030bb08",
+    "count": 56,
+    "applied": false,
+    "validation": {
+      "raw_unique_match_every_row": true,
+      "sequential_in_memory_unique_match_every_row": true,
+      "same_page_find_ranges_nonoverlapping": true,
+      "shared_source_files_modified": false
+    },
+    "table11_handling": "整表候选涵盖Light/Heavy等raw漏提展示短横线，数据矩阵独立英文JSON保留。"
+  },
+  "source_preserved": [
+    {
+      "pdf_page": 397,
+      "visible": "afftermath",
+      "evidence": "tmp/volume15/main-visual/detail-p-397.png",
+      "handling": "源图可见同样拼写，候选层未改。"
+    },
+    {
+      "pdf_page": 400,
+      "visible": "K’o Ch’ing-Shih; other peoples’",
+      "handling": "保留原书大写Shih及peoples后撇号。"
+    },
+    {
+      "pdf_page": 403,
+      "table_number": 9,
+      "cell": "Chemical Fertilizer/supplied to farmers/1970",
+      "visible": "115.35",
+      "handling": "源图明确，原样保留。"
+    },
+    {
+      "pdf_page": 410,
+      "note": 6,
+      "visible": "Hywell G. Jones",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-410.png",
+      "handling": "原书Hywell双l，未依外部书目改为Hywel。"
+    }
+  ],
+  "rendering_prepared_or_reused": {
+    "130dpi_pages": [
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411
+    ],
+    "body_contacts": [
+      "main-contact-397-401.jpg",
+      "main-contact-402-406.jpg",
+      "main-contact-407-411.jpg"
+    ],
+    "260dpi_pages": [
+      9,
+      12,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411
+    ],
+    "note": "脚本均只生成不存在的PNG；准备/复用不等于实际查看。398/399渲染有Symbol/ArialUnicode display-font警告，但已看130dpi原图，说明与空白可核。"
+  },
+  "actual_viewed_primary": [
+    {
+      "path": "tmp/volume15/main-visual/detail-p-9.png",
+      "sha256": "93e9f2daa94a072527bc6207f2cb385b45a716ce3a7ed3e44845c6ac26f8c539"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-12.png",
+      "sha256": "dad4406d6fd9321743a867d23cd79c678503434352a96ac0f47cdaf8e65b60fa"
+    },
+    {
+      "path": "tmp/volume15/main-visual/p-397.png",
+      "sha256": "c3ac45a91d7d576f034860d2061a7c17e61092f46ebab9701a84a54b544fff17"
+    },
+    {
+      "path": "tmp/volume15/main-visual/p-398.png",
+      "sha256": "a58f0dea66f54875991f63163dfff9943a9f84b8217676fb06d509c061fcca73"
+    },
+    {
+      "path": "tmp/volume15/main-visual/p-399.png",
+      "sha256": "f9142c0b6264683fbe293d4935a005afa78114aa3ce0e40c509642da0a5d3dc0"
+    },
+    {
+      "path": "tmp/volume15/main-visual/p-401.png",
+      "sha256": "18fb9b1990a188d2464765ee5d84efc959d2da0f48a3c62361def76db37b9412"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-397.png",
+      "sha256": "1150fd8f1d684c0d4f826d12df6712c91e278a2655c8492fea474ddfff3cd892"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-400.png",
+      "sha256": "54d039d0c46095774a1b2867014971a3e717b24842fb8c5882130256627e58bc"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-403.png",
+      "sha256": "3efef5fd7e3c9461aa0df6ce854154a24c4fba8665144d3fd958c80d3e56ba75"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-404.png",
+      "sha256": "5e20e23fdd36789e92be1e844cf03cc19e73a2f9aacbd28a4db05701c933744e"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-408.png",
+      "sha256": "3dc95a87948239e5713ce511dd6f892b4cfb3c2e679a048bc565d50c8421e471"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-409.png",
+      "sha256": "631b333b27e8d92fa9a1c4f44bf9505f6a6b85858e0a6a655756c7eae208d2ca"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-notes-p-402.png",
+      "sha256": "bb662c759a080a8a3b56cda52946f17df8c75423357db4fce451bf0d27131f14"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-notes-p-405.png",
+      "sha256": "6e0f1f50957fd5336a63741377490fb736428341adc6c0eb74576468b9c15c48"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-notes-p-407.png",
+      "sha256": "b71d6d243c24531f09a7e18794dbc703b830288ff17a9a47343cdea61a8c4385"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-notes-p-410.png",
+      "sha256": "62c791a42827a69e6efade4c3455666ae0ca97bf5c1135392c6ff4026d231b41"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-notes-p-411.png",
+      "sha256": "32ef85a52cf7f451c802b6120f9f14473e5a39d05bb0e0da942b444682281fb3"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-409.png",
+      "sha256": "b4f70f8666e8dad1f233f3184443e1818a381d8a6673b22d9a0492f84df14c7e"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-405-notes.png",
+      "sha256": "3c4c72751718108ae1b09056f80b9871807bdca2ffb7992234c9b4efd48cb85c"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-411-notes.png",
+      "sha256": "e318a32c59f7329a2417ef87fbd92f082bb0df32a6470484264d206cb52d41c7"
+    },
+    {
+      "path": "tmp/volume15/main-visual/main-contact-397-401.jpg",
+      "sha256": "b92b90b224b147e32b02149fbb8c2d1b55f4c1c430260dec915ea2f927547b0e"
+    },
+    {
+      "path": "tmp/volume15/main-visual/main-contact-402-406.jpg",
+      "sha256": "0ee66c4465f1cc0236b349974c76ea975fd3c169aa421ce2fe149d9cc3c4ffb1"
+    },
+    {
+      "path": "tmp/volume15/main-visual/main-contact-407-411.jpg",
+      "sha256": "6968e49b8e561cca48b1efed3da7409789e03a644de6844a78b422d979821c79"
+    }
+  ],
+  "delegated_table_reader_actual_viewed": [
+    "tmp/volume15/main-visual/detail-p-403.png",
+    "tmp/volume15/main-visual/detail-p-404.png",
+    "tmp/volume15/main-visual/detail-table08-p403-520.png",
+    "tmp/volume15/main-visual/detail-table09-p403-520.png",
+    "tmp/volume15/main-visual/detail-table10-p404-520.png",
+    "tmp/volume15/main-visual/detail-p-409.png"
+  ],
+  "delegated_table_reader_source": "tmp/volume15/chapter06-tables08-10-independent.json",
+  "shared_source_files_modified": false,
+  "english_manuscript_modified": false,
+  "chinese_progress_readme_modified": false,
+  "permanent_assets_written": false,
+  "limits": [
+    "正文仅技术、边界及定向OCR核对，不作逐句语义审计声明。",
+    "图7原内容缺失，未以说明页当作实际地图。",
+    "图8/9未逐标签转录和永久资产提取。",
+    "候选未应用，英文底稿未重建。",
+    "本轮未审计412及后页。"
+  ]
+}

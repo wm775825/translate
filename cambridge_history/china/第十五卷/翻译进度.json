@@ -3,7 +3,7 @@
   "volume": 15,
   "title": "中华人民共和国下册：1966—1982",
   "translation_order": "卷册15、14、13……；卷内按原书顺序",
-  "status": "第1章另版补译及第2—3章同版全文译齐并通过阶段PDF核验；第4章内容和章节整理完成、PDF待核验；第5章翻译进行中，全卷未完成",
+  "status": "第1章另版补译及第2—4章同版全文译齐并通过329页阶段PDF核验；第5章翻译进行中，全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -32,25 +32,25 @@
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
       324,
-      345
+      364
     ],
-    "translated_partial_pdf_page": 346,
-    "partial_page_end": "Although such a contingency was far more remote than Kissinger implied, it furnished additional evidence to Peking that Washington deemed China’s territorial integrity and inviolability a vital underpinning of U.S. foreign policy.",
-    "last_source_sentence": "Although such a contingency was far more remote than Kissinger implied, it furnished additional evidence to Peking that Washington deemed China’s territorial integrity and inviolability a vital underpinning of U.S. foreign policy.",
+    "translated_partial_pdf_page": 365,
+    "partial_page_end": "The Carter administration’s overtures and concessions were crucial to accelerating the normalization process, but Teng’s consolidation of power at home gave him the authority without which the agreements could not have been reached and his highly successful tour of the United States in January 1979 could not have taken place.",
+    "last_source_sentence": "The Carter administration’s overtures and concessions were crucial to accelerating the normalization process, but Teng’s consolidation of power at home gave him the authority without which the agreements could not have been reached and his highly successful tour of the United States in January 1979 could not have taken place.",
     "notes_translated": [
       1,
-      47
+      88
     ],
-    "next_source": "主卷PDF346／原书424，The consequences of the rapprochement for regional security…跨347。",
-    "review": "342至346公报安全后果段，逐段回看英文并通读中文。中越白皮书长引两段及阮基石指控保留来源归属，台湾与越南优先排序不混同；激进派反周而非反接近本身的限定完整。《上海公报》四项及台湾全文回译，acknowledges/ren-shih tao与不异议/主权未混写成承认中国主张。33—47原注齐；原书November/第一晚照录未静改。",
-    "markdown_sha256": "526b6f82c397441beaaca3818eb88ff227b6e27f3df6b90a3b0c1882c1634e9e"
+    "next_source": "主卷PDF365／原书443，China’s Vietnam War小节。",
+    "review": "360余段至365正常化小节，逐段回看英文并通读中文。现代化投资6000/600—700/200亿美元按原billion逐项换算，中日条约/钓鱼岛/对台军售权与实际售出区分及建交公报全文论证完整。85两次acknowledges的作者转写差别另注保留，不冒充已核中文原典；79—88原注齐，邓权力与外交胜利因果方向保持原文。",
+    "markdown_sha256": "626b6db32e00be3a70d54e2221af45a64d7de244ae9e642d35c61a923e600f98"
   },
   "completed_chapters": [
     2,
-    3
+    3,
+    4
   ],
   "pending_chapters": [
-    4,
     5,
     6,
     7,
@@ -72,20 +72,20 @@
     "图1少数细字尚未完全辨明；103项地名或可辨主词已附中文对照，其余仍保留原图"
   ],
   "stage_pdf": {
-    "pdf": "tmp/volume15/pdfs/chapter1-3/15-阶段译稿.pdf",
-    "sha256": "b0b49693d6d23d80e39d06c2b8db21f6bcc67dbae798d58d30cb0a8fedf0212e",
-    "bytes": 3191272,
-    "pages": 246,
-    "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）、第2章同版全文（主源物理29—139页／原书107—217页）及第3章同版全文（主源物理140—224页／原书218—302页），共687条原注。全卷其余内容仍在翻译。",
-    "path_from_progress": "../tmp/volume15/pdfs/chapter1-3/15-阶段译稿.pdf",
-    "automatic_check": "通过：2873独立Markdown文字单元、2892构建单元、687原注、295物理来源页锚及12图表锚、1503内部/9外部链接；问题0",
-    "visual_check": "技术排版代理实际查看246页全部21张联系表及35放大页；根代理实际查看1、175、225—228放大页；五图原始RGB像素一致，详见第1—3章阶段PDF校核。",
+    "pdf": "tmp/volume15/pdfs/chapter1-4/15-阶段译稿.pdf",
+    "sha256": "c21fac223416472a7d3c7697ec6536234feb6d9fca1b7d2f2bba1dc973603429",
+    "bytes": 3778963,
+    "pages": 329,
+    "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）、第2章同版全文（主源物理29—139页／原书107—217页）、第3章同版全文（物理140—224页／原书218—302页）及第4章同版全文（物理227—323页／原书305—401页），共1024条原注、392个来源物理页锚。全卷其余内容仍在翻译。",
+    "path_from_progress": "../tmp/volume15/pdfs/chapter1-4/15-阶段译稿.pdf",
+    "automatic_check": "通过：3767独立Markdown文字单元、3865构建单元、1024原注、392物理来源页锚及16图表锚、2253内部/21外部链接；问题0",
+    "visual_check": "主技术读者全部28联系表与40放大页，第二技术读者241—329联系表及28放大页（合计54个不同放大页）；根代理另实际查看248、250、263、274、283、298、309、329页。五图原始RGB像素一致。",
     "formal_full_volume": false,
     "translation_current": true,
-    "note": "第1章另版补译及第2—3章同版全文；第4章内容已译齐但尚未收入，当前续译第5章。"
+    "note": "第1章另版补译及第2—4章同版全文；当前在译第5章未收入。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF含第1章另版补译及第2—3章同版全文；当前维护稿已另行推进至第5章主卷PDF346页部分。",
+  "stage_scope": "阶段PDF含第1章另版补译及第2—4章同版全文；当前维护稿已另行推进至第5章主卷PDF365页部分。",
   "chapters": [
     {
       "number": 1,
@@ -137,7 +137,7 @@
         227,
         323
       ],
-      "translation_status": "主卷227—323全文、337注、四表译齐；53项定向语言整理与核名完成，PDF待核验，非独立专业精校",
+      "translation_status": "主卷227—323全文、337注、四表译齐；53项定向语言整理与核名、诗节分节核对及329页阶段PDF自动和实际视觉检查完成，非独立专业精校",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -151,7 +151,7 @@
         324,
         394
       ],
-      "translation_status": "已译主源324—345页及346页部分；原注1—47；仍在推进",
+      "translation_status": "已译主源324—364页及365页部分；原注1—88；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {

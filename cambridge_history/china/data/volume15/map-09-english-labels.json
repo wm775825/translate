@@ -1,0 +1,177 @@
+{
+  "map_number": 9,
+  "pdf_page": 407,
+  "nominal_printed_page": 485,
+  "caption": "MAP 9. PRC: economic",
+  "legend": [
+    {
+      "symbol": "open square",
+      "text": "Industrial centre"
+    },
+    {
+      "symbol": "solid outline region",
+      "text": "Industrial region with power, fuel, and raw materials industries as its chief components",
+      "regions": [
+        {
+          "number": 1,
+          "text": "Eastern Heilungkiang"
+        },
+        {
+          "number": 2,
+          "text": "Western Heilungkiang and Eastern Inner Mongolia"
+        },
+        {
+          "number": 3,
+          "text": "Along the Tatung-T'ungkuan railway"
+        },
+        {
+          "number": 4,
+          "text": "Szechwan-Kweichow-Yunnan"
+        },
+        {
+          "number": 5,
+          "text": "Central Anhwei"
+        }
+      ]
+    },
+    {
+      "symbol": "dashed outline region",
+      "text": "Industrial region with manufacturing as its chief component",
+      "regions": [
+        {
+          "number": 6,
+          "text": "Yangtze delta"
+        },
+        {
+          "number": 7,
+          "text": "Chu delta"
+        },
+        {
+          "number": 8,
+          "text": "Central Heilungkiang and Kirin"
+        },
+        {
+          "number": 9,
+          "text": "Chengtu-Chungking"
+        },
+        {
+          "number": 10,
+          "text": "Western Hupei"
+        },
+        {
+          "number": 11,
+          "text": "Kwanchung"
+        }
+      ]
+    },
+    {
+      "symbol": "dotted outline region",
+      "text": "Industrial region well developed in raw materials and processing industries",
+      "regions": [
+        {
+          "number": 12,
+          "text": "Central and Southern Liaoning"
+        },
+        {
+          "number": 13,
+          "text": "Peking-Tientsin-T'angshan"
+        },
+        {
+          "number": 14,
+          "text": "Along the Chinan-Tsingtao railway"
+        },
+        {
+          "number": 15,
+          "text": "Lanchow, Tienshui, Yinchuan, Hsining"
+        },
+        {
+          "number": 16,
+          "text": "Wuhan-Tayeh"
+        },
+        {
+          "number": 17,
+          "text": "Central Hunan"
+        },
+        {
+          "number": 18,
+          "text": "Southern Hopei and Northern Honan"
+        },
+        {
+          "number": 19,
+          "text": "Western Honan"
+        },
+        {
+          "number": 20,
+          "text": "Huhehot-Paot'ou"
+        }
+      ]
+    }
+  ],
+  "source_identity": {
+    "pdf_page": 407,
+    "printed_page": 485,
+    "size": [
+      1906,
+      2533
+    ],
+    "stream_sha256": "7bf9826d021c94204829feac7948656116d548c79a6fa1bcc3086ab673d28d17",
+    "tiff_sha256": "05a49203a5e273b226fff009b2c4a1fe260d50df83218c9897029adc7b29c681",
+    "png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+    "raw_strip_equal": true,
+    "resampled": false
+  },
+  "native_png": "tmp/volume15/chapter06-native/p-407.png",
+  "native_tiff": "tmp/volume15/chapter06-native/p-407.tiff",
+  "scale_km": {
+    "zero": "0",
+    "max_label": "500 km"
+  },
+  "scale_miles": {
+    "zero": "0",
+    "max_label": "300 miles"
+  },
+  "embedded_printed_page_number": null,
+  "status": "已核定并授权采用的英文图题/图例及图9编号地区；不含中文，也不声称全部细地名已转录。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 407,
+    "nominal_printed_page": 485,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1906,
+      2533
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "7bf9826d021c94204829feac7948656116d548c79a6fa1bcc3086ab673d28d17",
+    "original_xobject_stream_bytes": 33383,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "pdf_rotate": 0,
+    "map_number": 9,
+    "asset_tiff": "第十五卷/assets/map-09-source-p407.tiff",
+    "asset_tiff_sha256": "05a49203a5e273b226fff009b2c4a1fe260d50df83218c9897029adc7b29c681",
+    "asset_png": "第十五卷/assets/map-09-source-p407.png",
+    "asset_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+    "decoded_pixels_sha256": "ae72e7aed2f0051a9ced8703e8f2d98d072413846aa262a429e14f4f726a9faa",
+    "png_lossless_roundtrip_verified": true,
+    "native_pixels_equal_reviewed_candidate": true,
+    "resampled": false,
+    "cropped": false,
+    "visible_printed_page_number": false,
+    "english_labels": "data/volume15/map-09-english-labels.json"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-map08-09-english-legends-candidate.json",
+  "historical_candidate_sha256": "052de3f78cb13ccf333bbe150ec8c2169bb2b6cdb3dff68c95b251fd3672b48f",
+  "primary_additional_confirmation": {
+    "source_candidate_sha256": "30009b1485ab0942c5bf81eb6a802545621acf4d0ea57457fdadd578637de6fc",
+    "actual_viewed": [
+      "tmp/volume15/chapter06-native/p-406.png",
+      "tmp/volume15/chapter06-native/p-407.png",
+      "tmp/volume15/chapter06-native/p-407-legend.png"
+    ],
+    "scope": "Captions, two railway legend strings, three economic-region legend descriptions,20 numbered region names, scales; not all small geographic labels. Native whole-page previews were displayed downsized; left legend of Map9 additionally read as an unresampled crop.",
+    "no_permanent_assets_written": true
+  }
+}

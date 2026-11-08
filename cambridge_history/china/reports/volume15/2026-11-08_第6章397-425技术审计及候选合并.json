@@ -1,0 +1,518 @@
+{
+  "date": "2026-11-08",
+  "status": "397–425独立只读技术审计完成，188候选均未应用",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    397,
+    425
+  ],
+  "printed_page_range": [
+    475,
+    503
+  ],
+  "scope": "英文提取、原注界限、标题及图表逐格技术核对；不是逐句语义审计，不是中文复核。",
+  "source_identity": {
+    "chapter": 6,
+    "title": "China’s economic policy and performance",
+    "title_evidence": "tmp/volume15/main-visual/detail-p-397.png",
+    "opening_pdf_page": 397,
+    "opening_printed_page": 475,
+    "author": "Dwight H. Perkins",
+    "historical_affiliation": "Harold Hitchings Burbank Professor of Political Economy, Harvard University",
+    "author_evidence": "tmp/volume15/main-visual/detail-p-9.png",
+    "author_evidence_printed_page": "ix",
+    "byline_on_opening_page": false,
+    "conclusion": "目录题名、章号、475起页与实际章首一致；作者及历史职衔明确来自目录，不冒称章首页重复署名。",
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "primary_additional_confirmation": {
+      "actual_viewed": [
+        "tmp/volume15/main-visual/detail-p-9.png",
+        "tmp/volume15/main-visual/p-397.png"
+      ],
+      "same_result": true
+    }
+  },
+  "headings": [
+    {
+      "pdf_page": 397,
+      "printed_page": 475,
+      "text": "INTRODUCTION"
+    },
+    {
+      "pdf_page": 402,
+      "printed_page": 480,
+      "text": "DISRUPTION IN THE ECONOMY, 1966-1969"
+    },
+    {
+      "pdf_page": 408,
+      "printed_page": 486,
+      "text": "INDUSTRIAL DEVELOPMENT STRATEGY, 1966-1976"
+    },
+    {
+      "pdf_page": 417,
+      "printed_page": 495,
+      "text": "CHANGING INDUSTRIAL STRATEGIES, 1977–1980"
+    },
+    {
+      "pdf_page": 422,
+      "printed_page": 500,
+      "text": "ACCELERATING INDUSTRIAL GROWTH, 1982–1987"
+    }
+  ],
+  "footnotes": {
+    "inventory": "data/volume15/chapter06-note-inventory-p397-425.json",
+    "range": [
+      1,
+      23
+    ],
+    "continuous": true,
+    "cross_page_definitions": [],
+    "note22": "原图422两行完整，同页原注；raw漏末行，已单列恢复候选。"
+  },
+  "candidates": {
+    "path": "data/volume15/chapter06-corrections-candidates-p397-425-merged.json",
+    "sha256": "07efe39616bc9cdb9aae76ba35dd980e59d9fa9934041229e073d472b97a4673",
+    "count": 188,
+    "components": [
+      56,
+      132
+    ],
+    "raw_unique_and_sequential_current_unique_every_row": true,
+    "no_duplicates_or_overlapping_raw_ranges": true,
+    "applied": false
+  },
+  "tables": {
+    "files": [
+      {
+        "path": "data/volume15/chapter06-tables08-11-english-candidates.json",
+        "sha256": "0cce6482fbbe89a0a8a9bcf3fc4df467fa0f6840990e7a10e473f5de04c8cedd"
+      },
+      {
+        "path": "data/volume15/chapter06-tables12-20-english-candidate.json",
+        "sha256": "80e1c6d420d36ba1152800baf7033d786d23fd2cf7dd4b115ef98cc7372e3d01"
+      }
+    ],
+    "inventory": [
+      {
+        "table": 8,
+        "pdf_page": 403,
+        "rows": 9,
+        "data_cells": 81
+      },
+      {
+        "table": 9,
+        "pdf_page": 403,
+        "rows": 10,
+        "data_cells": 90
+      },
+      {
+        "table": 10,
+        "pdf_page": 404,
+        "rows": 8,
+        "data_cells": 72
+      },
+      {
+        "table": 11,
+        "pdf_page": 409,
+        "rows": 11,
+        "data_cells": 66
+      },
+      {
+        "table": 12,
+        "pdf_page": 412,
+        "rows": 10,
+        "data_cells": 50
+      },
+      {
+        "table": 13,
+        "pdf_page": 413,
+        "rows": 13,
+        "data_cells": 78
+      },
+      {
+        "table": 14,
+        "pdf_page": 414,
+        "rows": 17,
+        "data_cells": 85
+      },
+      {
+        "table": 15,
+        "pdf_page": 415,
+        "rows": 7,
+        "data_cells": 21
+      },
+      {
+        "table": 16,
+        "pdf_page": 416,
+        "rows": 7,
+        "data_cells": 28
+      },
+      {
+        "table": 17,
+        "pdf_page": 421,
+        "rows": 9,
+        "data_cells": 27
+      },
+      {
+        "table": 18,
+        "pdf_page": 423,
+        "rows": 7,
+        "data_cells": 30
+      },
+      {
+        "table": 19,
+        "pdf_page": 424,
+        "rows": 9,
+        "data_cells": 45
+      },
+      {
+        "table": 20,
+        "pdf_page": 424,
+        "rows": 5,
+        "data_cells": 30
+      }
+    ],
+    "count": 13,
+    "rows": 122,
+    "data_cells_including_original_dashes_and_na": 703,
+    "independent_additional_reading": {
+      "table14": "17 rows85 cells matched independently read matrix, with3/5 glyphs resolved visually; source283 and1953–5 confirmed twice.",
+      "table15": "7 rows21 cells independently read, all matched; first-year label independently rechecked as1953–57 after initial blind-reader3/5 ambiguity.",
+      "tables8_to11": "Full technical transcriptions and actual-view detail in397–411 report; Table11 second reader specifically checked seven3/5 cells, not all99 cells."
+    }
+  },
+  "maps": {
+    "map7": "398实际为出版社移图说明；目录定位476。399实际空白。图7原内容不在当前PDF，未寻替代源。",
+    "maps8_and9": "原像素TIFF/PNG仅临时保存；图题/图例及图9的20个编号地区英文另存独立data候选，不计为全部地名已核。",
+    "candidate": "data/volume15/chapter06-map08-09-english-legends-candidate.json",
+    "permanent_assets_written": false
+  },
+  "cross_insert_boundaries": [
+    {
+      "from": 397,
+      "to": 400,
+      "end": "private markets and by",
+      "start": "decentralizing some decisions",
+      "intervening": [
+        398,
+        399
+      ]
+    },
+    {
+      "from": 402,
+      "to": 404,
+      "end": "this performance re-",
+      "start": "flected policies",
+      "intervening": [
+        403
+      ]
+    },
+    {
+      "from": 405,
+      "to": 408,
+      "end": "twice the level of",
+      "start": "investment to produce",
+      "intervening": [
+        406,
+        407
+      ]
+    },
+    {
+      "from": 411,
+      "to": 412,
+      "end": "from one period",
+      "start": "to the next, but there was no discernible trend."
+    },
+    {
+      "from": 425,
+      "to": 428,
+      "end": "Chinese grain imports, for example, grew from",
+      "start": "8.8 million tons in1978 to16.1 million tons in1982",
+      "intervening": [
+        426,
+        427
+      ],
+      "context_only": "426–428仅为本批末句接续额外看图；尚不算426–461完整审计。"
+    }
+  ],
+  "source_cautions_preserved": [
+    {
+      "pdf_page": 397,
+      "visible": "afftermath",
+      "evidence": "tmp/volume15/main-visual/detail-p-397.png",
+      "handling": "源图可见同样拼写，候选层未改。"
+    },
+    {
+      "pdf_page": 400,
+      "visible": "K’o Ch’ing-Shih; other peoples’",
+      "handling": "保留原书大写Shih及peoples后撇号。"
+    },
+    {
+      "pdf_page": 403,
+      "table_number": 9,
+      "cell": "Chemical Fertilizer/supplied to farmers/1970",
+      "visible": "115.35",
+      "handling": "源图明确，原样保留。"
+    },
+    {
+      "pdf_page": 410,
+      "note": 6,
+      "visible": "Hywell G. Jones",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-410.png",
+      "handling": "原书Hywell双l，未依外部书目改为Hywel。"
+    }
+  ],
+  "additional_source_cautions": [
+    {
+      "pdf_page": 413,
+      "item": "Table13",
+      "detail": "1976–80 subtotals64.7 and35.4; Total100.0 retained as printed."
+    },
+    {
+      "pdf_page": 414,
+      "item": "Table14",
+      "detail": "Coal has only Investment and Increase in output (million tons) rows; no Ratio row printed. Do not invent a missing output/ratio line."
+    },
+    {
+      "pdf_page": 420,
+      "item": "original note19",
+      "detail": "Source title mao-nien-chien and no parentheses around English title retained."
+    },
+    {
+      "pdf_page": 423,
+      "item": "Table18 bibliography",
+      "detail": "Source prints mai-i rather than Table19 mao-yi; retained."
+    },
+    {
+      "pdf_page": 424,
+      "item": "Table19 vs18",
+      "detail": "Distinct export figures retained table by table; no reconciliation from arithmetic or external statistics."
+    }
+  ],
+  "primary_actual_viewed": [
+    {
+      "path": "tmp/volume15/chapter06-native/p-412-table.png",
+      "sha256": "787d3135a927e461d0060f26a8be6eef53061855bc6482d3f470e20814026835"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-412-note.png",
+      "sha256": "ddcaf8e22053e7858305d83c9652bfba881b29207713130d74653836a0e22233"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-412-note-full.png",
+      "sha256": "750e172ee3a44e8491c7550dbad1e88915e3be41b1750b2b4f57640d48bc4a87"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-413-table.png",
+      "sha256": "003de1ac81a22767fe8d96b8b7c21a4a9189682883cdcad6aa9a25309d13569d"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-414-upper.png",
+      "sha256": "01a99bd05e81fe735e27f73baa06c64e42d8afa9fe21159df2c47c13e13ffe29"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-414-lower.png",
+      "sha256": "53d85f6caa53b0094fd1b8de144a06cbca56254e4ce254e5b49f85ab61960c42"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-415-table.png",
+      "sha256": "9069ef558e6d8fb8a71fc2a552bafbc4a6cb38a36154c692605468cf42778e4f"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-415-body.png",
+      "sha256": "2a1997f00f155863f6c8baef9e978af8d07a9f0680c8534a5ea98cd762e1c5c9"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-416-table.png",
+      "sha256": "33d55a0d4d9b6cff68e0f95c6104c7b7fdaba7e44085168a3c428c613d124807"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-416-body.png",
+      "sha256": "d7d490dc8d842a8849112c4c1b442141165a4947f07e242b30c8b4f0b68c7790"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-420-notes.png",
+      "sha256": "99f885ff0a4c4883568ddc88ef529ede1bf0465a345fdeeac3df40f534f143d5"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-421-table.png",
+      "sha256": "2cc2d4f723537d72d342c93184a863392b8607a87f407f35bda5d980b491ddc1"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-422-note.png",
+      "sha256": "303cb0013154be50030b2765556f8de51d71ac40c5ef4d6373292725509def08"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-423-table.png",
+      "sha256": "65d56c85f4e350ce3c7ba98e968028d46a4a739067ec6181355382538ccdec93"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-424-upper.png",
+      "sha256": "65ebf9ce4f57a1aeb5ce9053f4cb57337014d50e48abf696dcca9496cd28b388"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-424-lower.png",
+      "sha256": "7c13c299b90fcef95f5ca54c426234d44e6f3a21927d2cd06a8faf043168e125"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-406.png",
+      "sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-407.png",
+      "sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-406-legend.png",
+      "sha256": "689c3a0b82031b1e748a7216cbb648de42f79dc09c204ac5c3ef37fd5a1040dd"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-407-legend.png",
+      "sha256": "a52e87e25169c6e74d230691b96d850fa53f0ddd747b7341558ccec8699c4bb0"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-9.png",
+      "sha256": "93e9f2daa94a072527bc6207f2cb385b45a716ce3a7ed3e44845c6ac26f8c539"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-412.png",
+      "sha256": "dd3c854396f2eb8132fa11fd09c3ee92c850e74bf8e38f36a668695b333641d2"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-413.png",
+      "sha256": "f9254451ee9d4d240b20e002389f68f0b1c04deeb6e4669ba5448130a2c5c979"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-414.png",
+      "sha256": "7f84710592e0fd2157e183454bf2221f5923856d4bbe5c67696818da51b7fc16"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-417.png",
+      "sha256": "44763d0ab922cc7e30da4ab77337b795e118b0ab0308e81bd02a2d5a66124196"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-418.png",
+      "sha256": "1aace7957f76be64c8a71a9e5dfb85a910f0f72c8df066ea3e07043276083e0c"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-419.png",
+      "sha256": "8224f0f8a94993859b0076659f3b22f1494f9565a9fbb3a3f9f32c72bcb615f6"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-420.png",
+      "sha256": "67d2cd911a1fe4e92a326dd2078d85910646ecc0c384c291a71f4b832e29c988"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-421.png",
+      "sha256": "3ac5ceef5ac6eddcb40800998ad493e3119d8abcd1c8f1429491a004ca6a4807"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-422.png",
+      "sha256": "e2be58942efc457e74733d2cc188a35bcd5b54d7f9cbf97b4fba211eefa0e838"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-423.png",
+      "sha256": "345255c86a6ba93ea373c0d3d90c217c222b8256abb19ac019c1eb02337f1d6d"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-424.png",
+      "sha256": "f46116be42afae050e755dd0944584939b9a8034d1f847e52e72a7d657f4f436"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-425.png",
+      "sha256": "d119b5aa28aec7a34c0653c719850c8ca6427b77866312b8d441cd4b7e0bc317"
+    },
+    {
+      "path": "tmp/volume15/main-visual/p-397.png",
+      "sha256": "c3ac45a91d7d576f034860d2061a7c17e61092f46ebab9701a84a54b544fff17"
+    },
+    {
+      "path": "tmp/volume15/main-visual/p-398.png",
+      "sha256": "a58f0dea66f54875991f63163dfff9943a9f84b8217676fb06d509c061fcca73"
+    },
+    {
+      "path": "tmp/volume15/main-visual/p-399.png",
+      "sha256": "f9142c0b6264683fbe293d4935a005afa78114aa3ce0e40c509642da0a5d3dc0"
+    },
+    {
+      "path": "tmp/volume15/main-visual/p-426.png",
+      "sha256": "d2c56e90ce6b218b26d7f10d220e485a965e60193605c5d8f745cd1a4df57792"
+    },
+    {
+      "path": "tmp/volume15/main-visual/p-427.png",
+      "sha256": "d5e63b01077232c9111c881949e53786c385aeac8322c54d8e8f344661596504"
+    },
+    {
+      "path": "tmp/volume15/main-visual/p-428.png",
+      "sha256": "7c8499b19391c6916dc3e674633cec5f9f797c5ecd6b13b60a64f2c0548222c5"
+    }
+  ],
+  "secondary_actual_viewed_report": {
+    "path": "reports/volume15/2026-11-08_第6章源页397-411技术审计.json",
+    "sha256": "df313bac495f45491805a4cf42595a258d4071d9a1c799ae4cf196c79612b284",
+    "note": "其actual_viewed_primary在该历史报告中指负责397–411的技术读者；本汇总不将其冒称为本代理亲看。"
+  },
+  "independent_dense_table14_matrix": {
+    "path": "tmp/volume15/chapter06-table14-independent-matrix.json",
+    "sha256": "b9420e35c4581b05efabb8b87472b015ffbb5aadb46ede62afaa165d6b033d98"
+  },
+  "prepared_not_equivalent_to_viewed": {
+    "130dpi_pages": [
+      397,
+      428
+    ],
+    "260dpi_pages": [
+      397,
+      425
+    ],
+    "contacts": "main-contact-397-401至main-contact-422-425及对应lower联系表已生成；本代理不声称全部联系表已看。"
+  },
+  "shared_layer_identity_unchanged": {
+    "correction_count": 1035,
+    "hashes": {
+      "data/volume15/volume15-pages.json": "090c883eb81b1e670c7c72f5f9528b518d5ca89437b9550657cb0e327157ba73",
+      "data/volume15/volume15-extraction-corrections.json": "6f789ded101495a0c4476e299c68ee35627171df2b762b57fcd9fb04fdf74cee",
+      "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md": "767864e60cff4a9497d7aa082c6510d4a349658d9d08beda682a9356db7bffd3",
+      "data/volume15/extraction-manifest.json": "580f4e1fde6e4c490e5f914167cac00f46af92032a8d27ee62407f5965ee281b"
+    }
+  },
+  "originals_chinese_progress_readme_written": false,
+  "english_shared_manuscript_written": false,
+  "historical_reports_rewritten": false,
+  "limits": [
+    "没有查证源统计值的外部真实性，不按算术改源表。",
+    "没有逐句语义校核英文正文，也没有翻译或审阅中文。",
+    "398缺失图7原图，现只保留出版方说明和缺图身份。",
+    "全部188候选仍待根代理通知后串行应用；当前英文底稿未重建。",
+    "260原注114字形仅存独立分歧候选，未并入本批，也未应用。"
+  ],
+  "source_cautions_397_411": [
+    {
+      "pdf_page": 397,
+      "visible": "afftermath",
+      "evidence": "tmp/volume15/main-visual/detail-p-397.png",
+      "handling": "源图可见同样拼写，候选层未改。"
+    },
+    {
+      "pdf_page": 400,
+      "visible": "K’o Ch’ing-Shih; other peoples’",
+      "handling": "保留原书大写Shih及peoples后撇号。"
+    },
+    {
+      "pdf_page": 403,
+      "table_number": 9,
+      "cell": "Chemical Fertilizer/supplied to farmers/1970",
+      "visible": "115.35",
+      "handling": "源图明确，原样保留。"
+    },
+    {
+      "pdf_page": 410,
+      "note": 6,
+      "visible": "Hywell G. Jones",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-410.png",
+      "handling": "原书Hywell双l，未依外部书目改为Hywel。"
+    }
+  ]
+}

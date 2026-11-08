@@ -1,0 +1,15 @@
+{
+  "map_number": 7,
+  "title_in_directory": "Population",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_pdf_page": 398,
+  "nominal_printed_page": 476,
+  "status": "原图被出版方移除；现存PDF只有说明。没有补造或替代地图。",
+  "visible_notice": "The map which appears here in the printed edition has been removed for ease of use and now appears as an additional resource on the chapter overview page.",
+  "original_image_asset": null,
+  "actual_viewed_notice": "tmp/volume15/main-visual/p-398.png",
+  "notice_sha256": "a58f0dea66f54875991f63163dfff9943a9f84b8217676fb06d509c061fcca73",
+  "following_page399": "实际空白（版权页脚除外）",
+  "body_continuity": "397末private markets and by跨398/399接400首decentralizing some decisions。"
+}

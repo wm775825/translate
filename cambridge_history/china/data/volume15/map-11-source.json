@@ -1,0 +1,31 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_pdf_page": 427,
+  "nominal_printed_page": 505,
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/CCITTFaxDecode",
+  "pixel_dimensions": [
+    1925,
+    2610
+  ],
+  "bits_per_component": 1,
+  "original_xobject_stream_sha256": "03e9c773194ce356bf1ad599003b4d019e5a418f650578422bd39b5ff53f3576",
+  "original_xobject_stream_bytes": 22799,
+  "tiff_strip_bytes_equal_original_stream": true,
+  "original_stream_preserved": true,
+  "native_pixels_equal_reviewed_candidate": true,
+  "pdf_rotate": 0,
+  "map_number": 11,
+  "asset_tiff": "第十五卷/assets/map-11-source-p427.tiff",
+  "asset_tiff_sha256": "58245b430ca8cae1950c121c1c6bf3e79f618349905a7fed1e5bcd6f7a3540a6",
+  "asset_png": "第十五卷/assets/map-11-source-p427.png",
+  "asset_png_sha256": "b71e0582e7369b81cc0f8a2b483f84dfe4c1088610fcf87f06e7412fe64c9b9a",
+  "decoded_pixels_sha256": "52b03588d68902248e74a08bc65f55b921fd59c5e30ae7b44f2f3ffa8fae7305",
+  "png_lossless_roundtrip_verified": true,
+  "resampled": false,
+  "cropped": false,
+  "visible_printed_page_number": false,
+  "english_labels": "data/volume15/map-11-english-labels.json",
+  "body_continuity": "425末grew from跨426/427两图接428首8.8 million tons in1978...，不割裂同一句。"
+}

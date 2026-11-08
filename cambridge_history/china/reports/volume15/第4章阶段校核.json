@@ -386,5 +386,29 @@
     "after_sha256": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74",
     "root_actually_viewed": "tmp/volume15/ch4-source-audit-301-323/detail-images/poem-and-ellipsis-p306.png",
     "change": "八行诗第4行后补回节间空行，按原图保留4+4分节；文字与注290不变，PDF须按新hash重建。"
+  },
+  "stage_pdf_review": {
+    "record": "reports/volume15/第1—4章阶段PDF校核.json",
+    "pdf": "tmp/volume15/pdfs/chapter1-4/15-阶段译稿.pdf",
+    "sha256": "c21fac223416472a7d3c7697ec6536234feb6d9fca1b7d2f2bba1dc973603429",
+    "bytes": 3778963,
+    "pages": 329,
+    "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）、第2章同版全文（主源物理29—139页／原书107—217页）、第3章同版全文（物理140—224页／原书218—302页）及第4章同版全文（物理227—323页／原书305—401页），共1024条原注、392个来源物理页锚。全卷其余内容仍在翻译。",
+    "path_from_progress": "../tmp/volume15/pdfs/chapter1-4/15-阶段译稿.pdf",
+    "automatic_check": "通过：3767独立Markdown文字单元、3865构建单元、1024原注、392物理来源页锚及16图表锚、2253内部/21外部链接；问题0",
+    "visual_check": "主技术读者全部28联系表与40放大页，第二技术读者241—329联系表及28放大页（合计54个不同放大页）；根代理另实际查看248、250、263、274、283、298、309、329页。五图原始RGB像素一致。",
+    "formal_full_volume": false,
+    "translation_current": true,
+    "note": "第1章另版补译及第2—4章同版全文；当前在译第5章未收入。",
+    "root_actually_viewed_pages": [
+      248,
+      250,
+      263,
+      274,
+      283,
+      298,
+      309,
+      329
+    ]
   }
 }

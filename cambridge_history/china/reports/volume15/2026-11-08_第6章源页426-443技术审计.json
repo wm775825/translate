@@ -1,0 +1,393 @@
+{
+  "date": "2026-11-08",
+  "status": "原书技术审计候选，全部未应用；不是翻译或逐句语义复审",
+  "source": {
+    "path": "E:\\codes\\translations\\cambridge_history\\china\\15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "sha_verified_this_run": true,
+    "unchanged": true
+  },
+  "pdf_page_range": [
+    426,
+    443
+  ],
+  "nominal_printed_page_range": [
+    504,
+    521
+  ],
+  "review_scope": "原图节界、表格逐格英文转录、原注展示编号/顺序/跨页、明确OCR数字和转写；未对正文作逐句语义或外部事实审查。",
+  "headings": [
+    {
+      "pdf_page": 431,
+      "printed_page": 509,
+      "text": "Reforming the industrial system"
+    },
+    {
+      "pdf_page": 436,
+      "printed_page": 514,
+      "text": "RURAL DEVELOPMENT STRATEGY"
+    },
+    {
+      "pdf_page": 437,
+      "printed_page": 515,
+      "text": "Labor mobilization for infrastructure"
+    },
+    {
+      "pdf_page": 443,
+      "printed_page": 521,
+      "text": "Rural small-scale industry"
+    }
+  ],
+  "footnotes": {
+    "displayed_range": [
+      24,
+      43
+    ],
+    "count": 20,
+    "by_pdf_page": {
+      "426": [],
+      "427": [],
+      "428": [
+        24,
+        25,
+        26
+      ],
+      "429": [],
+      "430": [
+        27,
+        28
+      ],
+      "431": [
+        29
+      ],
+      "432": [
+        30,
+        31,
+        32
+      ],
+      "433": [
+        33,
+        34,
+        35
+      ],
+      "434": [],
+      "435": [],
+      "436": [
+        36,
+        37
+      ],
+      "437": [],
+      "438": [
+        38
+      ],
+      "439": [],
+      "440": [
+        39
+      ],
+      "441": [
+        40,
+        41,
+        42
+      ],
+      "442": [],
+      "443": [
+        43
+      ]
+    },
+    "cross_page_footnote_definitions": [],
+    "conclusion": "本段20条原注展示号连续；38/39/43的raw编号分别误成58/59/4}。表24 a–d及表25 a–e为表内独立注，未混为章注。原注41含公式。"
+  },
+  "body_continuations": [
+    {
+      "from_pdf_page": 425,
+      "to_pdf_page": 428,
+      "intervening_maps": [
+        426,
+        427
+      ],
+      "visible_to": "8.8 million tons in 1978 to 16.1 million tons in 1982",
+      "scope_note": "425末句由父代理核；本代理只记录428开头和两张插图位置，不假称本轮独立看425。"
+    },
+    {
+      "from_pdf_page": 428,
+      "to_pdf_page": 429,
+      "from": "Emphasis on small-scale",
+      "to": "output did not mean a continuation"
+    },
+    {
+      "from_pdf_page": 429,
+      "to_pdf_page": 430,
+      "from": "between 1981 and",
+      "to": "1986, but it was a development pace"
+    },
+    {
+      "from_pdf_page": 430,
+      "to_pdf_page": 431,
+      "from": "in the late 1970s",
+      "to": "and 1980s. China's 7th FYP"
+    },
+    {
+      "from_pdf_page": 431,
+      "to_pdf_page": 432,
+      "from": "made by government agencies in",
+      "to": "accordance with the plan."
+    },
+    {
+      "from_pdf_page": 434,
+      "to_pdf_page": 435,
+      "from": "For those enterprises there was little",
+      "to": "competitive pressure to improve performance."
+    },
+    {
+      "from_pdf_page": 435,
+      "to_pdf_page": 436,
+      "from": "did not depend only",
+      "to": "on politics and the makeup of the Politburo."
+    },
+    {
+      "from_pdf_page": 436,
+      "to_pdf_page": 437,
+      "from": "What",
+      "to": "were the characteristic features of this strategy?"
+    },
+    {
+      "from_pdf_page": 437,
+      "to_pdf_page": 438,
+      "from": "infrastructure of irrigation",
+      "to": "systems and roads that China lacked."
+    },
+    {
+      "from_pdf_page": 438,
+      "to_pdf_page": 439,
+      "from": "mobilized tens of millions of",
+      "to": "farmers in 1956–57"
+    },
+    {
+      "from_pdf_page": 439,
+      "to_pdf_page": 440,
+      "from": "rural construction is to",
+      "to": "increase the amount or raise the quality of land"
+    },
+    {
+      "from_pdf_page": 441,
+      "to_pdf_page": 442,
+      "from": "For that period the",
+      "to": "residual is at least positive"
+    },
+    {
+      "from_pdf_page": 442,
+      "to_pdf_page": 443,
+      "from": "ten kilograms of",
+      "to": "grain for one kilogram of nutrient."
+    },
+    {
+      "from_pdf_page": 443,
+      "to_pdf_page": 444,
+      "from": "Backyard iron and steel",
+      "scope_note": "444由root审计；本轮仅记录443页末未完句。"
+    }
+  ],
+  "tables": {
+    "numbers": [
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "pdf_pages": [
+      429,
+      429,
+      439,
+      440,
+      442
+    ],
+    "row_count": 37,
+    "data_cell_count": 162,
+    "file": "data\\volume15\\chapter06-tables21-25-english-candidates.json",
+    "applied": false
+  },
+  "maps": {
+    "numbers": [
+      10,
+      11
+    ],
+    "pdf_pages": [
+      426,
+      427
+    ],
+    "nominal_printed_pages": [
+      504,
+      505
+    ],
+    "embedded_printed_page_numbers": [
+      null,
+      null
+    ],
+    "file": "tmp\\volume15\\chapter06-map10-11-english-legends-candidate.json",
+    "scope": "两图原尺寸CCITT流提取并保存TIFF/PNG在tmp；图题、图例、比例尺；图11类别地名另转录。图10细地名未穷尽。无永久assets写入。"
+  },
+  "source_cautions": [
+    {
+      "pdf_page": 429,
+      "item": "Table21",
+      "text": "Header All industry and note Total industry differ literally. Both retained."
+    },
+    {
+      "pdf_page": 435,
+      "item": "body",
+      "text": "Scan itself has a small dot between disturbed and by; no silent OCR repair is proposed for disturbed.by."
+    },
+    {
+      "pdf_page": 437,
+      "item": "body",
+      "text": "Scan itself has a dot at the left immediately before agriculture in item2; not a new list marker. Raw retained and source mark recorded."
+    },
+    {
+      "pdf_page": 441,
+      "item": "note41",
+      "text": "Derivative-looking equation is printed with ordinary slashes F/t, F/C, F/L and F/Ld. No mathematical modernization or correction is proposed."
+    },
+    {
+      "pdf_page": 442,
+      "item": "table25 note b",
+      "text": "KMJP 7, December 1978 is the literal source sequence and punctuation."
+    },
+    {
+      "pdf_page": 442,
+      "item": "table25 note d",
+      "text": "The source prints Data ... indicates. Grammar retained."
+    },
+    {
+      "pdf_page": 427,
+      "item": "map11",
+      "text": "Caption 1984 coexists with legend five Special Economic Zones and Hainan Island. No correction based on external chronology."
+    }
+  ],
+  "unresolved": [
+    {
+      "pdf_page": 433,
+      "item": "note33 final syllable of hsuan-...",
+      "raw": "bsuan-t^ii",
+      "evidence": "tmp/volume15/chapter06-native/p-433-notes-2x.png",
+      "status": "h of hsuan clear and repaired by limited prefix candidate; final vowel/diacritic of tz... not confidently distinguished in native scan, not guessed from an external title. Raw suffix retained."
+    }
+  ],
+  "visual": {
+    "generated_130dpi_pages": [
+      426,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443
+    ],
+    "generated_260dpi_pages": [
+      428,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443
+    ],
+    "generated_native_pages": [
+      426,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443
+    ],
+    "actually_viewed_body_contacts": [
+      "tmp/volume15/main-visual/main-contact-426-430.jpg",
+      "tmp/volume15/main-visual/main-contact-431-435.jpg",
+      "tmp/volume15/main-visual/main-contact-436-440.jpg",
+      "tmp/volume15/main-visual/main-contact-441-443.jpg"
+    ],
+    "actually_viewed_full_native_pages": [
+      426,
+      427,
+      428,
+      429,
+      434,
+      435,
+      437,
+      439,
+      440,
+      442
+    ],
+    "actually_viewed_260dpi_notes_pages": [
+      428,
+      430,
+      431,
+      432,
+      433,
+      436,
+      438,
+      441,
+      443
+    ],
+    "actually_viewed_2x_native_notes": [
+      "tmp/volume15/chapter06-native/p-433-notes-2x.png",
+      "tmp/volume15/chapter06-native/p-441-notes-2x.png"
+    ],
+    "generated_lower_contacts_not_claimed_viewed": true,
+    "conclusion_scope": "本报告只对所列实际查看的联系表、全页原像素图、脚注裁片及五表逐格范围作技术结论；已生成而未实际看的其他细图不作为已看证据。"
+  },
+  "candidate_file": "data\\volume15\\chapter06-corrections-candidates-p426-443.json",
+  "candidate_count": 83,
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "sequential_in_memory_unique_match_every_row": true,
+    "same_page_find_ranges_nonoverlapping": true,
+    "shared_source_files_modified": false
+  },
+  "artifact_sha256": {
+    "data\\volume15\\chapter06-tables21-25-english-candidates.json": "8c55463235c6e9de675e8f778991a0715b1248acbb11faa52e16c4d31cfd81b2",
+    "tmp\\volume15\\chapter06-map10-11-english-legends-candidate.json": "1b9f91e80f97cdc4eeb8c361ffce1f334f61105dff6bd5b7b30ee818ecb2839b",
+    "data\\volume15\\chapter06-corrections-candidates-p426-443.json": "e725a59fb34e6e7cf729245bf672b91b31c7b4f5951f6e1194eb6b7088616a95"
+  },
+  "independent_second_readings": [
+    {
+      "pdf_page": 441,
+      "item": "note41 formula and note42 title spelling",
+      "independent_second_reader": "/root/audit_volume15",
+      "evidence": "tmp/volume15/chapter06-native/p-441-notes-2x.png",
+      "conclusion": "Parent independently viewed and confirmed ordinary slash notation without visible ∂, and mechanization with z. No mathematical modernization."
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "schema": 1,
+  "date": "2026-11-08",
+  "status": "前四章阶段PDF技术核验通过",
+  "stage_only": true,
+  "pdf": {
+    "path": "tmp/volume15/pdfs/chapter1-4/15-阶段译稿.pdf",
+    "sha256": "c21fac223416472a7d3c7697ec6536234feb6d9fca1b7d2f2bba1dc973603429",
+    "bytes": 3778963
+  },
+  "pages": 329,
+  "build_manifest": {
+    "path": "tmp/volume15/pdfs/chapter1-4/15-阶段译稿.build.json",
+    "sha256": "30d1b7722e071d0df2b29b5a09e7c8c21fc74cc90c694f0499453c468f5d8725",
+    "bytes": 1004968
+  },
+  "qa_report": {
+    "path": "tmp/volume15/pdfs/chapter1-4/15-阶段译稿.qa.json",
+    "sha256": "9eada789836889596399a4509c0d111eaba8dab4b3b16bdbcf4faaec0fa739a2",
+    "bytes": 3993
+  },
+  "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）、第2章同版全文（主源物理29—139页／原书107—217页）、第3章同版全文（物理140—224页／原书218—302页）及第4章同版全文（物理227—323页／原书305—401页），共1024条原注、392个来源物理页锚。全卷其余内容仍在翻译。",
+  "missing_notice": "原卷同版第1章（原书1—104页）及1025页起词汇索引仍缺失。第1章来自施拉姆1989年专著第二部分，有编辑差异，不视作恢复同版原章。",
+  "frozen_inputs": [
+    {
+      "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·中文）.md",
+      "sha256": "78598df78a150f04a0e329586c3c50d02ab66d3aa3a06cf91df6555827e98268"
+    },
+    {
+      "path": "第十五卷/第02章 危机中的中国政权（中文）.md",
+      "sha256": "f3a292f28bbbd4bef6e0cfc584ea885256600fded5a3c23f15c76682c0554267"
+    },
+    {
+      "path": "第十五卷/第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md",
+      "sha256": "34115770d029ca2cd6f37ab7d3ccf929f324f66675d582eca6fa0a9ff01809f5"
+    },
+    {
+      "path": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
+      "sha256": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74"
+    }
+  ],
+  "source_pdf_identity_checks": [
+    {
+      "path": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "bytes": 57381766,
+      "matches_audited_source_identity": true
+    },
+    {
+      "path": "补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+      "sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+      "bytes": 8221004,
+      "matches_audited_source_identity": true
+    }
+  ],
+  "preserved_legacy_246_page_output_and_reports": {
+    "tmp/volume15/pdfs/chapter1-3/15-阶段译稿.pdf": "b0b49693d6d23d80e39d06c2b8db21f6bcc67dbae798d58d30cb0a8fedf0212e",
+    "tmp/volume15/pdfs/chapter1-3/15-阶段译稿.build.json": "88afde7f471d114e1b7437b982e9ed327ebaf3c8c06c5baa39dcad071e2c4077",
+    "tmp/volume15/pdfs/chapter1-3/15-阶段译稿.qa.json": "8575127eb42928920c1b2d9a153381933adf05bf1d23ea26f8e76323daf007e3"
+  },
+  "legacy_all_byte_identical": true,
+  "build_plan": {
+    "path": "tmp/volume15/chapter4-tables-trial/build-plan.json",
+    "sha256": "35a0dbe4ed2b580cd59839f122b6cfb7b53f5729d7ae25cd23ccb591fa515661",
+    "bytes": 2569
+  },
+  "unchanged_builder": {
+    "path": "scripts/build_volume15_stage.py",
+    "sha256": "af492b651ac82907a1de61af8468d1ecec555e5a6a92dd2842a0f45d7b2e85de",
+    "bytes": 31775
+  },
+  "automatic_checks": {
+    "passed": true,
+    "issues": [],
+    "notes": 1024,
+    "notes_by_chapter": {
+      "c01s": 264,
+      "c02": 170,
+      "c03": 253,
+      "c04": 337
+    },
+    "note_references": 1024,
+    "source_physical_page_anchors": 392,
+    "all_named_source_anchors": 408,
+    "named_destinations": 2559,
+    "links": {
+      "total": 2274,
+      "internal": 2253,
+      "external": 21
+    },
+    "manifest_text_units": 3865,
+    "missing_manifest_text_units": 0,
+    "independent_markdown_probes": 3767,
+    "missing_markdown_probes": 0,
+    "embedded_map_pixel_checks": [
+      {
+        "pdf_page": 92,
+        "asset": "第十五卷/assets/map-01-source-p031.jpg",
+        "pixels": [
+          1710,
+          1429
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 121,
+        "asset": "第十五卷/assets/map-02-source-p077.tiff",
+        "pixels": [
+          3379,
+          2711
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 122,
+        "asset": "第十五卷/assets/map-03-source-p079.tiff",
+        "pixels": [
+          3335,
+          2697
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 201,
+        "asset": "第十五卷/assets/map-04-source-p180.tiff",
+        "pixels": [
+          2571,
+          1855
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 202,
+        "asset": "第十五卷/assets/map-05-source-p181.tiff",
+        "pixels": [
+          2570,
+          1879
+        ],
+        "rgb_pixels_identical": true
+      }
+    ]
+  },
+  "render_preparation": {
+    "path": "tmp/volume15/pdfs/chapter1-4/review/render-manifest.json",
+    "sha256": "2bda08b1cc17ea4030f3f9254d4b1f17a5c75a6d425fc35b382e99e59d8f0641",
+    "bytes": 26968
+  },
+  "primary_visual_record": {
+    "path": "tmp/volume15/pdfs/chapter1-4/review/primary-visual.json",
+    "sha256": "a3fa44690c2e6bb12ea7bab234080ef827c9eb00eb6012320cac310bbeb0d30c",
+    "bytes": 19386
+  },
+  "independent_c4_visual_record": {
+    "path": "tmp/volume15/pdfs/chapter1-4/review/independent-c4-visual.json",
+    "sha256": "f5f1e75d652798ae6c3b4efe626371661b1b8ad874369d9c743ad26f08c36b6c",
+    "bytes": 14719
+  },
+  "independent_c4_content_check": {
+    "path": "tmp/volume15/chapter4-tables-trial/independent-content-check.json",
+    "sha256": "3a399d7b2c5a67d602d666fbcde04038e469628c4c75ca8a9a70bd382416e13a",
+    "bytes": 111721
+  },
+  "table_trial_report": {
+    "path": "reports/volume15/2026-11-08_第4章四表试排技术核验.json",
+    "sha256": "e8807c4e96e2932a9310f7a554e80ba5906b2b4ae41d38b04db8cdbb36871fd4",
+    "bytes": 2311
+  },
+  "actually_viewed": {
+    "primary_contacts": "全部28张，PDF1—329页",
+    "primary_zoom_count": 40,
+    "primary_zoom_pages": [
+      1,
+      4,
+      6,
+      12,
+      37,
+      78,
+      84,
+      91,
+      92,
+      121,
+      122,
+      166,
+      170,
+      172,
+      175,
+      176,
+      201,
+      202,
+      224,
+      226,
+      227,
+      228,
+      232,
+      238,
+      244,
+      247,
+      250,
+      251,
+      263,
+      274,
+      275,
+      283,
+      286,
+      298,
+      309,
+      312,
+      313,
+      324,
+      325,
+      329
+    ],
+    "second_reader_contacts": "8张，PDF241—329页，含第4章全部248—329页",
+    "second_reader_zoom_count": 28,
+    "second_reader_zoom_pages": [
+      248,
+      249,
+      250,
+      251,
+      252,
+      262,
+      263,
+      264,
+      265,
+      274,
+      275,
+      276,
+      277,
+      283,
+      284,
+      285,
+      286,
+      287,
+      298,
+      299,
+      309,
+      310,
+      312,
+      313,
+      324,
+      325,
+      326,
+      329
+    ],
+    "combined_unique_zoom_count": 54,
+    "combined_unique_zoom_pages": [
+      1,
+      4,
+      6,
+      12,
+      37,
+      78,
+      84,
+      91,
+      92,
+      121,
+      122,
+      166,
+      170,
+      172,
+      175,
+      176,
+      201,
+      202,
+      224,
+      226,
+      227,
+      228,
+      232,
+      238,
+      244,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      262,
+      263,
+      264,
+      265,
+      274,
+      275,
+      276,
+      277,
+      283,
+      284,
+      285,
+      286,
+      287,
+      298,
+      299,
+      309,
+      310,
+      312,
+      313,
+      324,
+      325,
+      326,
+      329
+    ],
+    "prepared_zoom_count": 74,
+    "prepared_zoom_is_not_claimed_viewed": true
+  },
+  "special_verified": [
+    {
+      "item": "作者致谢",
+      "pdf_pages": [
+        309
+      ],
+      "result": "不编号独立段，5位姓名均进入PDF。"
+    },
+    {
+      "item": "原注4",
+      "pdf_pages": [
+        309
+      ],
+      "paragraphs": 3
+    },
+    {
+      "item": "原注66",
+      "pdf_pages": [
+        312,
+        313
+      ],
+      "paragraphs": 2,
+      "result": "第二段跨页连续，没有新注号。"
+    },
+    {
+      "item": "原注250",
+      "pdf_pages": [
+        324
+      ],
+      "paragraphs": 1
+    },
+    {
+      "item": "原注254",
+      "pdf_pages": [
+        325
+      ],
+      "paragraphs": 1
+    },
+    {
+      "item": "诗",
+      "pdf_pages": [
+        286,
+        298
+      ],
+      "result": "11行单节、8行4+4分节；末尾注211/290均保留。"
+    },
+    {
+      "item": "表4/5/6/7",
+      "pdf_pages": [
+        249,
+        250,
+        251,
+        262,
+        263,
+        264,
+        274,
+        275,
+        283
+      ],
+      "result": "三表各自字体分类不混用，表5原拼及未核汉字状态保留；表6续页重复4列表头。"
+    }
+  ],
+  "superseded_unreviewed_build_attempt": {
+    "sha256": "344621924d81496f25a69b85c602bf4ea2c36e9f7dc7aaccf77fe5ddb9f53f18",
+    "pages": 329,
+    "reason": "Build completed while parent corrected the frozen source poem stanza. Post-build freeze check failed; not visually reviewed or delivered.",
+    "old_chapter4_sha256": "930cb1d5f9af4dd5bba01e398f0792d164136f09582ffaaa0565b726a5d81af6",
+    "authorized_change": "Parent added a single empty quote marker after line four of the eight-line poem; all tables unchanged."
+  },
+  "modification_scope": "只新增本轮tmp阶段PDF、试排快照、执行辅助、图片及reports技术记录。未改中文、原书、共有英文提取层、README或进度，未提交。根代理单行诗节修订由根代理自行完成。",
+  "unresolved_visual_issues": [],
+  "limits": [
+    "本轮验证技术结构、文字进入PDF、链接、字形/边界和实际列明版面，不证明逐句语义完整或独立专业精校。",
+    "第1章是另版补译，同版第1章及索引仍缺；第5章及以后不在本阶段PDF。",
+    "既有246页版本及其报告未覆写，新329页版及新报告独立绑定实际产物。"
+  ],
+  "root_visual_review": {
+    "pdf_sha256": "c21fac223416472a7d3c7697ec6536234feb6d9fca1b7d2f2bba1dc973603429",
+    "technical_report": "reports/volume15/2026-11-08_前四章阶段PDF技术核验.json",
+    "technical_actually_viewed": "主技术读者全部28联系表及40放大页，第二技术读者241—329联系表及28放大页；合计54个不同放大页，原始范围各自记录。",
+    "root_actually_viewed_pages": [
+      248,
+      250,
+      263,
+      274,
+      283,
+      298,
+      309,
+      329
+    ],
+    "root_image_paths": [
+      "tmp/volume15/pdfs/chapter1-4/review/zoom/p-248.png",
+      "tmp/volume15/pdfs/chapter1-4/review/zoom/p-250.png",
+      "tmp/volume15/pdfs/chapter1-4/review/zoom/p-263.png",
+      "tmp/volume15/pdfs/chapter1-4/review/zoom/p-274.png",
+      "tmp/volume15/pdfs/chapter1-4/review/zoom/p-283.png",
+      "tmp/volume15/pdfs/chapter1-4/review/zoom/p-298.png",
+      "tmp/volume15/pdfs/chapter1-4/review/zoom/p-309.png",
+      "tmp/volume15/pdfs/chapter1-4/review/zoom/p-329.png"
+    ],
+    "root_result": "章首、四表代表页、八行4+4诗节、未编号致谢和章末原注可读；无重叠、裁切或异常空白。根代理未另称已看全部联系表。",
+    "independent_professional_semantic_review": false
+  }
+}
