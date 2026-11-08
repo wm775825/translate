@@ -32,18 +32,18 @@
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
       397,
-      409
+      441
     ],
-    "translated_partial_pdf_page": 410,
-    "partial_page_end": "Thus, even the turmoil of a year such as 1976, which saw the deaths of Chou En-lai and Mao Tse-tung plus the T’ang-shan earthquake, did not have a lasting impact on economic performance comparable to that of 1967–68 and even less to that of the Great Leap Forward.",
-    "last_source_sentence": "Thus, even the turmoil of a year such as 1976, which saw the deaths of Chou En-lai and Mao Tse-tung plus the T’ang-shan earthquake, did not have a lasting impact on economic performance comparable to that of 1967–68 and even less to that of the Great Leap Forward.",
+    "translated_partial_pdf_page": 442,
+    "partial_page_end": "For that period the residual is at least positive, meaning that there is some part of the rise in crop output left over to be explained by factors other than the increase in modern inputs or the direct application of more labor and machinery to crops.",
+    "last_source_sentence": "For that period the residual is at least positive, meaning that there is some part of the rise in crop output left over to be explained by factors other than the increase in modern inputs or the direct application of more labor and machinery to crops.",
     "notes_translated": [
       1,
-      5
+      42
     ],
-    "next_source": "主卷PDF410／原书488，What was the industrial strategy that Chinese planners pursued so consistently? 继续正文放在“## 地图地名对照”前。",
-    "review": "408工业战略起至410林死/1976经济表现段，逐段回看英文并通读中文。战略延续与瘫痪原因、316官员两种比例非同一清洗统计、计划仍有作用的限定完整；表11根代理实际看原像素PNG，11行66格（含原短横）逐格同英文资源，原斜体及增长百分比/预算内/来源说明保留。新正文在地图对照前，未打乱主文本顺序，原注仍1—5。",
-    "markdown_sha256": "c1aa885e8586ed42153f1dd73a7273756b09aa6a3cb2df234acbe7dcb73119bd"
+    "next_source": "主卷PDF442／原书520，Slightly different assumptions would lead to somewhat different results…；表25及五长表注已译齐。正文插在地图地名对照前。",
+    "review": "436农村战略至442增长核算首段，逐段回看英文并通读中文。自力更生两特征、产权/工分激励、动员成效与现代投入归因的替代解释和局限完整；根实看表23—25原像素PNG，19行96格同英文资源，表24全部单元/行标a—d与表25五长注完整译出。根实看441原注41公式裁图，依原印F/t等记法而非猜偏导；原注37—42齐，跨页句/段连续。",
+    "markdown_sha256": "cae24be5acd4c2050ca7b41913a409e0b37e54767cd31994f3a2a13397bcdcb8"
   },
   "completed_chapters": [
     2,
@@ -86,7 +86,7 @@
     "note": "第1章另版补译及第2—5章可得同版全文；第5章380页原印缺文照录，当前第6章未收入。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF含第1章另版补译及第2—5章可得同版全文；当前维护稿已另行推进至第6章主卷PDF410页部分。",
+  "stage_scope": "阶段PDF含第1章另版补译及第2—5章可得同版全文；当前维护稿已另行推进至第6章主卷PDF442页部分。",
   "chapters": [
     {
       "number": 1,
@@ -166,7 +166,7 @@
         397,
         461
       ],
-      "translation_status": "已译主源397—409页及410页部分；原注1—5；仍在推进",
+      "translation_status": "已译主源397—441页及442页部分；原注1—42；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {

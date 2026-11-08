@@ -1,0 +1,500 @@
+{
+  "date": "2026-11-08",
+  "translator": "当前根代理",
+  "root_actually_viewed": [
+    "第十五卷/assets/map-10-source-p426.png",
+    "第十五卷/assets/map-11-source-p427.png"
+  ],
+  "map10": [
+    {
+      "english": "RUSSIAN EMPIRE",
+      "chinese": "俄罗斯帝国"
+    },
+    {
+      "english": "MANCHURIA",
+      "chinese": "满洲"
+    },
+    {
+      "english": "MONGOLIA",
+      "chinese": "蒙古"
+    },
+    {
+      "english": "CHINA",
+      "chinese": "中国"
+    },
+    {
+      "english": "KOREA",
+      "chinese": "朝鲜"
+    },
+    {
+      "english": "JAPAN",
+      "chinese": "日本"
+    },
+    {
+      "english": "BURMA",
+      "chinese": "缅甸"
+    },
+    {
+      "english": "SIAM",
+      "chinese": "暹罗"
+    },
+    {
+      "english": "FRENCH INDO-CHINA",
+      "chinese": "法属印度支那"
+    },
+    {
+      "english": "Yellow Sea",
+      "chinese": "黄海"
+    },
+    {
+      "english": "East China Sea",
+      "chinese": "东海"
+    },
+    {
+      "english": "South China Sea",
+      "chinese": "南海"
+    },
+    {
+      "english": "Amur",
+      "chinese": "黑龙江"
+    },
+    {
+      "english": "Hwang-ho",
+      "chinese": "黄河"
+    },
+    {
+      "english": "Yangtze",
+      "chinese": "长江"
+    },
+    {
+      "english": "Si",
+      "chinese": "西江"
+    },
+    {
+      "english": "Aigun",
+      "chinese": "瑷珲"
+    },
+    {
+      "english": "Harbin",
+      "chinese": "哈尔滨"
+    },
+    {
+      "english": "Changchun",
+      "chinese": "长春"
+    },
+    {
+      "english": "Suifen",
+      "chinese": "绥芬河"
+    },
+    {
+      "english": "Hunchun",
+      "chinese": "珲春"
+    },
+    {
+      "english": "Mukden",
+      "chinese": "奉天"
+    },
+    {
+      "english": "Newchwang",
+      "chinese": "牛庄"
+    },
+    {
+      "english": "Chinwangtao",
+      "chinese": "秦皇岛"
+    },
+    {
+      "english": "Antung",
+      "chinese": "安东"
+    },
+    {
+      "english": "Dairen",
+      "chinese": "大连"
+    },
+    {
+      "english": "Port Arthur (1)",
+      "chinese": "旅顺（1）"
+    },
+    {
+      "english": "Tientsin",
+      "chinese": "天津"
+    },
+    {
+      "english": "Chefoo",
+      "chinese": "芝罘"
+    },
+    {
+      "english": "Weihaiwei (2)",
+      "chinese": "威海卫（2）"
+    },
+    {
+      "english": "Kiaochow (3)",
+      "chinese": "胶州（3）"
+    },
+    {
+      "english": "Tsingtao",
+      "chinese": "青岛"
+    },
+    {
+      "english": "Chinkiang",
+      "chinese": "镇江"
+    },
+    {
+      "english": "Nanking",
+      "chinese": "南京"
+    },
+    {
+      "english": "Soochow",
+      "chinese": "苏州"
+    },
+    {
+      "english": "Wuhu",
+      "chinese": "芜湖"
+    },
+    {
+      "english": "Shanghai",
+      "chinese": "上海"
+    },
+    {
+      "english": "Hangchow",
+      "chinese": "杭州"
+    },
+    {
+      "english": "Ningpo",
+      "chinese": "宁波"
+    },
+    {
+      "english": "Wenchow",
+      "chinese": "温州"
+    },
+    {
+      "english": "Santuao",
+      "chinese": "三都澳"
+    },
+    {
+      "english": "Foochow",
+      "chinese": "福州"
+    },
+    {
+      "english": "Amoy",
+      "chinese": "厦门"
+    },
+    {
+      "english": "Swatow",
+      "chinese": "汕头"
+    },
+    {
+      "english": "Canton",
+      "chinese": "广州"
+    },
+    {
+      "english": "Samshui",
+      "chinese": "三水"
+    },
+    {
+      "english": "Kongmoon",
+      "chinese": "江门"
+    },
+    {
+      "english": "Macao / Port.",
+      "chinese": "澳门／葡萄牙"
+    },
+    {
+      "english": "Kowloon (4)",
+      "chinese": "九龙（4）"
+    },
+    {
+      "english": "Hongkong",
+      "chinese": "香港"
+    },
+    {
+      "english": "Kiungchow",
+      "chinese": "琼州"
+    },
+    {
+      "english": "Kwangchowwan (5)",
+      "chinese": "广州湾（5）"
+    },
+    {
+      "english": "Pakhoi",
+      "chinese": "北海"
+    },
+    {
+      "english": "Nanning",
+      "chinese": "南宁"
+    },
+    {
+      "english": "Lungchow",
+      "chinese": "龙州"
+    },
+    {
+      "english": "Wuchow",
+      "chinese": "梧州"
+    },
+    {
+      "english": "Mengtsz",
+      "chinese": "蒙自"
+    },
+    {
+      "english": "Szemao",
+      "chinese": "思茅"
+    },
+    {
+      "english": "Tengyueh",
+      "chinese": "腾越"
+    },
+    {
+      "english": "Chungking",
+      "chinese": "重庆"
+    },
+    {
+      "english": "Wanhsien",
+      "chinese": "万县"
+    },
+    {
+      "english": "Ichang",
+      "chinese": "宜昌"
+    },
+    {
+      "english": "Shasi",
+      "chinese": "沙市"
+    },
+    {
+      "english": "Yochow",
+      "chinese": "岳州"
+    },
+    {
+      "english": "Changsha",
+      "chinese": "长沙"
+    },
+    {
+      "english": "Hankow",
+      "chinese": "汉口"
+    },
+    {
+      "english": "Kiukiang",
+      "chinese": "九江"
+    }
+  ],
+  "map11": [
+    {
+      "english": "Hsiamen (Amoy)",
+      "chinese": "厦门",
+      "source_category_chinese": "经济特区"
+    },
+    {
+      "english": "Swatow",
+      "chinese": "汕头",
+      "source_category_chinese": "经济特区"
+    },
+    {
+      "english": "Shenchen",
+      "chinese": "深圳",
+      "source_category_chinese": "经济特区"
+    },
+    {
+      "english": "Chuhai",
+      "chinese": "珠海",
+      "source_category_chinese": "经济特区"
+    },
+    {
+      "english": "Hainan Island",
+      "chinese": "海南岛",
+      "source_category_chinese": "经济特区"
+    },
+    {
+      "english": "Chinwangtao",
+      "chinese": "秦皇岛",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Tientsin",
+      "chinese": "天津",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Luta",
+      "chinese": "旅大",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Yentai",
+      "chinese": "烟台",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Chingtao",
+      "chinese": "青岛",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Lienyunkang",
+      "chinese": "连云港",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Nantung",
+      "chinese": "南通",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Shanghai",
+      "chinese": "上海",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Ningpo",
+      "chinese": "宁波",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Wenchow",
+      "chinese": "温州",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Foochow",
+      "chinese": "福州",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Canton",
+      "chinese": "广州",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Peihai (Pakhoi)",
+      "chinese": "北海",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Chankiang",
+      "chinese": "湛江",
+      "source_category_chinese": "沿海城市"
+    },
+    {
+      "english": "Peking",
+      "chinese": "北京",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "LIAONING",
+      "chinese": "辽宁",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "HOPEH",
+      "chinese": "河北",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "SHANTUNG",
+      "chinese": "山东",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "KIANGSU",
+      "chinese": "江苏",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "CHEKIANG",
+      "chinese": "浙江",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "FUKIEN",
+      "chinese": "福建",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "KWANGSI CHUANG AR",
+      "chinese": "广西壮族自治区",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "KWANGTUNG",
+      "chinese": "广东",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "TAIWAN",
+      "chinese": "台湾",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "CHINA",
+      "chinese": "中国",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "U S S R",
+      "chinese": "苏联",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "MONGOLIA",
+      "chinese": "蒙古",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "NORTH KOREA",
+      "chinese": "朝鲜",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "SOUTH KOREA",
+      "chinese": "韩国",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "JAPAN",
+      "chinese": "日本",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "BURMA",
+      "chinese": "缅甸",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "VIETNAM",
+      "chinese": "越南",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "LAOS",
+      "chinese": "老挝",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "THAILAND",
+      "chinese": "泰国",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "Hwang-ho",
+      "chinese": "黄河",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "Yangtze",
+      "chinese": "长江",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "East China Sea",
+      "chinese": "东海",
+      "source_category_chinese": "其他标记"
+    },
+    {
+      "english": "South China Sea",
+      "chinese": "南海",
+      "source_category_chinese": "其他标记"
+    }
+  ],
+  "notes": [
+    "图题/图例/比例尺完整译在正文；原图原像素TIFF保留。",
+    "图11原图1984与五个经济特区/海南标记照录，未按后出年代修改。",
+    "英文全部标签技术清单正在独立复核，本记录后续与其逐项比对。"
+  ]
+}
