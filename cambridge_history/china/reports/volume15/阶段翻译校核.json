@@ -1,6 +1,6 @@
 {
   "date": "2026-11-08",
-  "status": "第1章另版补译及第2—5章可得同版全文已译齐并通过384页阶段PDF核验；第6章在译，全卷未完成",
+  "status": "第1章另版补译及第2—6章通过461页阶段PDF核验；第7章可得正文、54原注与三表译齐并完成239项语言整理，待阶段排版；全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -47,16 +47,22 @@
       "path": "第十五卷/第05章 向美国开放（中文）.md",
       "sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7",
       "bytes": 171785
+    },
+    {
+      "path": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
+      "sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c",
+      "bytes": 160642
     }
   ],
-  "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）与第2—5章同版全文（第2章物理29—139页／原书107—217页；第3章物理140—224页／原书218—302页；第4章物理227—323页／原书305—401页；第5章物理324—394页／原书402—472页），共1149条原注、463个来源物理页锚。全卷其余内容仍在翻译。",
+  "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）与第2—6章同版全文（第2章物理29—139页／原书107—217页；第3章物理140—224页／原书218—302页；第4章物理227—323页／原书305—401页；第5章物理324—394页／原书402—472页；第6章物理397—461页／原书475—539页），共1215条原注、528个来源物理页锚。第6章图7另附出版社低清网页预览，非高清恢复。全卷其余内容仍在翻译。",
   "same_edition_original_chapter_restored": false,
-  "completed_same_edition_chapters": 4,
+  "completed_same_edition_chapters": 5,
   "completed_same_edition_chapter_numbers": [
     2,
     3,
     4,
-    5
+    5,
+    6
   ],
   "completed_supplements": 1,
   "chapter1_review": {
@@ -108,53 +114,56 @@
     }
   },
   "chapter2_review_record": "reports/volume15/第2章阶段校核.json",
-  "current_translation_record": "reports/volume15/第6章阶段校核.json",
+  "current_translation_record": "reports/volume15/第7章阶段校核.json",
   "pdf": {
-    "pdf": "tmp/volume15/pdfs/chapter1-5/15-阶段译稿.pdf",
-    "sha256": "a3b6044dfd6bcd462bf5cfa152bafd48d7aeedd14ae67e04aafa2b61072eb51b",
-    "bytes": 4223296,
-    "pages": 384,
-    "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）与第2—5章同版全文（第2章物理29—139页／原书107—217页；第3章物理140—224页／原书218—302页；第4章物理227—323页／原书305—401页；第5章物理324—394页／原书402—472页），共1149条原注、463个来源物理页锚。全卷其余内容仍在翻译。",
-    "path_from_progress": "../tmp/volume15/pdfs/chapter1-5/15-阶段译稿.pdf",
-    "automatic_check": "通过：4157独立Markdown文字单元、4255构建单元、1149原注、463物理来源页锚及17图表锚、2527内部/24外部链接；问题0",
-    "visual_check": "主技术读者全部32联系表与42放大页，独立读者第5章全部联系表及14放大页（合计49个不同放大页）；根代理另实际查看331、360、361、368、378、383、384页。六图原始RGB像素一致。",
+    "pdf": "tmp/volume15/pdfs/chapter1-6/15-阶段译稿.pdf",
+    "sha256": "941efdd5135faf7a9c6ce55d49ed2d6c57351f7c51f3398e38d60e3ff31e2388",
+    "bytes": 5331276,
+    "pages": 461,
+    "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）与第2—6章同版全文（第2章物理29—139页／原书107—217页；第3章物理140—224页／原书218—302页；第4章物理227—323页／原书305—401页；第5章物理324—394页／原书402—472页；第6章物理397—461页／原书475—539页），共1215条原注、528个来源物理页锚。第6章图7另附出版社低清网页预览，非高清恢复。全卷其余内容仍在翻译。",
+    "path_from_progress": "../tmp/volume15/pdfs/chapter1-6/15-阶段译稿.pdf",
+    "automatic_check": "通过：6451独立Markdown文字单元、6547构建单元、1215原注、528物理来源页锚及574全部源锚、2753内部/26外部链接、11图像像素；问题0",
+    "visual_check": "独立技术读者实际查看全部39张联系表及54重点页，另一技术读者7张第6章联系表及55重点页，合计90个不同放大页；当前翻译代理另实际查看387、404、405、416、418、429、431、460、461页及418图题局部。",
     "formal_full_volume": false,
     "translation_current": true,
-    "note": "第1章另版补译及第2—5章可得同版全文；第5章380页原印缺文照录，当前第6章未收入。"
+    "note": "第1章另版补译及第2—6章可得同版全文；图7仅出版方低清预览，原书缺章及已标示局部缺文保留；第7章尚未收入。"
   },
   "automatic_pdf_check": {
-    "pdf_sha256": "a3b6044dfd6bcd462bf5cfa152bafd48d7aeedd14ae67e04aafa2b61072eb51b",
+    "pdf_sha256": "941efdd5135faf7a9c6ce55d49ed2d6c57351f7c51f3398e38d60e3ff31e2388",
     "report": {
-      "path": "tmp/volume15/pdfs/chapter1-5/15-阶段译稿.qa.json",
-      "sha256": "be85d34fde1a92324035f00f181dcf4ecb12624011003305f92c285fb051d409",
-      "bytes": 4011
+      "path": "tmp/volume15/pdfs/chapter1-6/15-阶段译稿.qa.json",
+      "sha256": "621eb00f09c8b6319296015ef29bd5cfd72df86f3ab73a3822cfbf5a735215b7",
+      "bytes": 7141
     },
     "passed": true,
     "issues": [],
-    "notes": 1149,
+    "text_units_checked": 6547,
+    "text_units_not_found": 0,
+    "source_markdown_units_checked": 6451,
+    "source_markdown_units_not_found": 0,
+    "notes": 1215,
+    "note_references": 1215,
     "notes_by_chapter": {
       "c01s": 264,
       "c02": 170,
       "c03": 253,
       "c04": 337,
-      "c05": 125
+      "c05": 125,
+      "c06": 66
     },
-    "note_references": 1149,
-    "source_physical_page_anchors": 463,
-    "all_named_source_anchors": 480,
-    "named_destinations": 2893,
+    "source_physical_page_anchors": 528,
+    "all_source_anchors_including_figures_tables": 574,
+    "named_destinations": 3163,
     "links": {
-      "total": 2551,
-      "internal": 2527,
-      "external": 24
+      "total": 2779,
+      "internal": 2753,
+      "external": 26
     },
-    "manifest_text_units": 4255,
-    "missing_manifest_text_units": 0,
-    "independent_markdown_probes": 4157,
-    "missing_markdown_probes": 0,
-    "embedded_map_pixel_checks": [
+    "missing_glyphs": {},
+    "all_internal_destinations_link_rectangles_and_text_boundaries_passed": true,
+    "embedded_images_verified": [
       {
-        "pdf_page": 93,
+        "pdf_page": 94,
         "asset": "第十五卷/assets/map-01-source-p031.jpg",
         "pixels": [
           1710,
@@ -163,7 +172,7 @@
         "rgb_pixels_identical": true
       },
       {
-        "pdf_page": 122,
+        "pdf_page": 123,
         "asset": "第十五卷/assets/map-02-source-p077.tiff",
         "pixels": [
           3379,
@@ -172,7 +181,7 @@
         "rgb_pixels_identical": true
       },
       {
-        "pdf_page": 123,
+        "pdf_page": 124,
         "asset": "第十五卷/assets/map-03-source-p079.tiff",
         "pixels": [
           3335,
@@ -181,7 +190,7 @@
         "rgb_pixels_identical": true
       },
       {
-        "pdf_page": 202,
+        "pdf_page": 203,
         "asset": "第十五卷/assets/map-04-source-p180.tiff",
         "pixels": [
           2571,
@@ -190,7 +199,7 @@
         "rgb_pixels_identical": true
       },
       {
-        "pdf_page": 203,
+        "pdf_page": 204,
         "asset": "第十五卷/assets/map-05-source-p181.tiff",
         "pixels": [
           2570,
@@ -199,53 +208,107 @@
         "rgb_pixels_identical": true
       },
       {
-        "pdf_page": 360,
+        "pdf_page": 361,
         "asset": "第十五卷/assets/map-06-source-p368.tiff",
         "pixels": [
           2870,
           1959
         ],
         "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 387,
+        "asset": "第十五卷/assets/map-07-publisher-preview.jpg",
+        "pixels": [
+          800,
+          626
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 395,
+        "asset": "第十五卷/assets/map-08-source-p406.tiff",
+        "pixels": [
+          1965,
+          2533
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 396,
+        "asset": "第十五卷/assets/map-09-source-p407.tiff",
+        "pixels": [
+          1906,
+          2533
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 416,
+        "asset": "第十五卷/assets/map-10-source-p426.tiff",
+        "pixels": [
+          1941,
+          2603
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 418,
+        "asset": "第十五卷/assets/map-11-source-p427.tiff",
+        "pixels": [
+          1925,
+          2610
+        ],
+        "rgb_pixels_identical": true
       }
-    ]
+    ],
+    "independent_c6_note_text_coverage": {
+      "path": "tmp/volume15/pdfs/chapter1-6/review-final/independent-note-text-coverage.json",
+      "sha256": "4290ef47a21c28746614b1212f505e856b4d14ccd95577eb69401a18713ce349",
+      "bytes": 9547
+    },
+    "independent_c6_table_and_map_row_coverage": {
+      "path": "tmp/volume15/pdfs/chapter1-6/review-final/independent-table-and-map-row-text-coverage.json",
+      "sha256": "506652af217ab714ca4efba6e42c2ba5f3348fbdf4134d237311574b4bc5fcdc",
+      "bytes": 85290
+    },
+    "c6_complete_note_matches": 66,
+    "c6_whole_table_rows_matched_in_order": 184,
+    "c6_table_data_cells": 940,
+    "c6_map_label_whole_rows_matched_in_order": 270,
+    "coverage_limits": "整条原注、表格整行和地名整行进入PDF的核对，不证明翻译语义或源书数值正确；940格此前英文资源对应另见冻结门禁。"
   },
   "visual_pdf_check": {
-    "pdf_sha256": "a3b6044dfd6bcd462bf5cfa152bafd48d7aeedd14ae67e04aafa2b61072eb51b",
-    "technical_report": "reports/volume15/2026-11-08_前五章阶段PDF技术核验.json",
-    "technical_actually_viewed": "主技术读者全部32联系表及42放大页；独立读者第5章全部联系表及14放大页；合计49个不同放大页。",
+    "pdf_sha256": "941efdd5135faf7a9c6ce55d49ed2d6c57351f7c51f3398e38d60e3ff31e2388",
+    "technical_report": "reports/volume15/2026-11-08_前六章阶段PDF技术核验.json",
+    "technical_actually_viewed": "全部39张联系表；两技术读者合计90个不同放大页；详见绑定报告",
     "root_actually_viewed_pages": [
-      331,
-      360,
-      361,
-      368,
-      378,
-      383,
-      384
+      387,
+      404,
+      405,
+      416,
+      418,
+      429,
+      431,
+      460,
+      461
     ],
-    "root_image_paths": [
-      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-331.png",
-      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-360.png",
-      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-361.png",
-      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-368.png",
-      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-378.png",
-      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-383.png",
-      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-384.png"
-    ],
-    "root_result": "第5章起始、图6及地名对照、380错行正文提示、作者声明、三段原注107和末页原注均可读，无重叠或裁切。",
+    "root_result": "九页及418灰色图题局部已实际查看。表14分组续页、图10/11标题与图同页、表24/25长说明、原注41公式接续与章末原注均可读；图7低清限制保留。",
     "independent_professional_semantic_review": false
   },
-  "technical_report": "reports/volume15/2026-11-08_前五章阶段PDF技术核验.json",
+  "technical_report": "reports/volume15/2026-11-08_前六章阶段PDF技术核验.json",
   "limitations": [
     "原卷同版第1章及1025页起词汇索引仍缺失；另版补译不等于恢复同版原章",
-    "第3—12章、卷首卷末仍需继续翻译",
-    "未核全部中文史料原典",
-    "未进行独立专业逐句复审",
-    "自动QA不作视觉判断，实际看页范围单列；技术排版代理不翻译或审查语义"
+    "第7章尚未收入阶段PDF；第8—12章、卷首卷末仍需继续翻译",
+    "图7仅低清预览，最高密度档一处细符号未辨；各章未核地名和原书局部缺文/疑误均保留说明",
+    "未核全部中文史料原典；未进行独立专业逐句复审",
+    "自动QA不作视觉判断，实际看页范围单列；技术核对人员不翻译或审查语义"
   ],
   "publication": "仅tmp内阶段PDF；尚无output/pdf内正式全卷中文成品",
-  "history": "此前各阶段身份及具体核验范围保留于Git和各阶段专门报告。当前汇总绑定384页a3b6044dfd6bcd462bf5cfa152bafd48d7aeedd14ae67e04aafa2b61072eb51b版本；旧329及246页PDF与构建/QA文件字节未变。",
+  "history": "此前各阶段身份及具体核验范围保留于Git和各阶段专门报告。当前汇总绑定461页941efdd5135faf7a9c6ce55d49ed2d6c57351f7c51f3398e38d60e3ff31e2388版本；旧384、329及246页PDF与构建/QA文件字节未变。",
   "chapter3_review_record": "reports/volume15/第3章阶段校核.json",
-  "previous_stage_report": "reports/volume15/第1—4章阶段PDF校核.json",
+  "previous_stage_report": "reports/volume15/第1—5章阶段PDF校核.json",
   "chapter4_review_record": "reports/volume15/第4章阶段校核.json",
-  "chapter5_review_record": "reports/volume15/第5章阶段校核.json"
+  "chapter5_review_record": "reports/volume15/第5章阶段校核.json",
+  "chapter6_review_record": "reports/volume15/第6章阶段校核.json"
 }

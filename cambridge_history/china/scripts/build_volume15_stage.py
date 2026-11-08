@@ -435,7 +435,16 @@ class Renderer:
                 continue
             image = re.fullmatch(r"!\[([^\]]*)\]\((?:<([^>]+)>|([^\)]+))\)", visible)
             if image:
-                story.extend(self.anchor_block(block))
+                inline_image_anchors = self.anchor_block(block)
+                preceding_title = []
+                if story and isinstance(story[-1], Heading):
+                    # An outer keep-with-next chain containing an inner
+                    # KeepTogether can leave the heading on the prior page.
+                    # Put an immediately preceding figure title in the same
+                    # group as its image, including any zero-height anchors.
+                    preceding_title.insert(0, story.pop())
+                    while story and isinstance(story[-1], Anchor):
+                        preceding_title.insert(0, story.pop())
                 caption, angled, simple = image.groups()
                 path = (input_path.parent / (angled or simple)).resolve()
                 if not path.is_relative_to(ROOT):
@@ -445,7 +454,7 @@ class Renderer:
                 scale = min(BODY_WIDTH / width, 154 * mm / height)
                 picture = Image(str(path), width=width * scale, height=height * scale)
                 picture.hAlign = "LEFT"
-                group = image_anchor_prefixes.pop(block_index, []) + [picture, Spacer(1, 3 * mm)]
+                group = preceding_title + inline_image_anchors + image_anchor_prefixes.pop(block_index, []) + [picture, Spacer(1, 3 * mm)]
                 explicit_caption = False
                 if block_index + 1 < len(blocks):
                     following = blocks[block_index + 1]

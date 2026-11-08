@@ -1,6 +1,6 @@
 {
   "date": "2026-11-08",
-  "status": "第6章可得正文与原注/图表译齐，中文整理完成，阶段PDF核验前",
+  "status": "第6章可得正文、66原注与21表译齐；201项语言整理、结构及阶段PDF自动与实际视觉核验完成",
   "markdown": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
   "markdown_sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c",
   "full_pdf_pages": [
@@ -27,7 +27,7 @@
     "ordered_unique": true
   },
   "content_review": "全章主体171段及66条原注独立中文通读，201项语序/指代/机械标点整理记录chapter6-language-edits.json；本轮未改原表数字、原注ID或来源页锚。正文分块均回看原文，21表184行940格根逐表看原像素/核字串。图7出版方800×626原预览另附，根实看整图及图例/17城/直方图局部，所有可辨说明与地名译齐，最高密度档细符号未辨明示；未称高清恢复。433注33据像素修复hsuan-tzu，地图110项English独立核对无漏。仍非独立专业精校，PDF未纳入本章。",
-  "next": "第6章可得正文与21表/66注已译齐，中文主体171段及全注通读、201项定向整理完成；图7另列低清预览，一符未定。等待只读整章结构/表格核对后冻结并合并阶段PDF；整卷继续至第7章。",
+  "next": "继续第7章及其后章节；全卷未完成",
   "independent_professional_review": false,
   "formal_pdf": false,
   "automatic_structure_check": {
@@ -497,5 +497,19 @@
     "errors": 0,
     "warnings": 0,
     "info": "当前章尚未入旧阶段PDF"
+  },
+  "stage_pdf_check": {
+    "pdf": {
+      "path": "tmp/volume15/pdfs/chapter1-6/15-阶段译稿.pdf",
+      "sha256": "941efdd5135faf7a9c6ce55d49ed2d6c57351f7c51f3398e38d60e3ff31e2388",
+      "bytes": 5331276
+    },
+    "pages": 461,
+    "report": {
+      "path": "reports/volume15/第1—6章阶段PDF校核.json",
+      "sha256": "c6666e869daa5e870be0da49db80d15539216e21639155bac8d687788fd5ead1",
+      "bytes": 19875
+    },
+    "included": true
   }
 }

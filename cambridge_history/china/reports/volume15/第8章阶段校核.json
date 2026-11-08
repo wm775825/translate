@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-08",
+  "status": "第8章可得正文与全部原注译齐，中文通读和定向语言整理完成；尚未阶段PDF核验",
+  "markdown": "第十五卷/第08章 创作与政治（中文）.md",
+  "markdown_sha256": "0d2f1c1b098cd82f6b6036a3ac34377d03d91abb836f885e84d5ccb794e87010",
+  "full_pdf_pages": [
+    516,
+    538
+  ],
+  "partial_pdf_page": null,
+  "partial_page_end": null,
+  "notes": {
+    "references": 29,
+    "definitions": 29,
+    "display_range": [
+      1,
+      29
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 23,
+    "range": [
+      516,
+      538
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "全章另行通读中文段落与全部29原注，46项定向语序/标点整理落盘；Grand Guignol保留原词，所有论证和限制语气保留。原注/来源页锚全齐，538实际看原图为空白页脚；根看七个原图页，三行郭诗、原印人物/日期差异按源保留并把外部核查与正文分开。非独立专业逐句精校。",
+  "next": "第8章可得正文、29原注和空白页定位已译齐；46项语言整理完成，待阶段排版。继续主卷PDF541／原书619，第9章。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T21:05:48.500288+08:00",
+    "local_images": [],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "cf8c55c3bbc070495d2ee5007189ea55cf2167a42da6b46167ec6f9a221bca42",
+      "full_pdf_pages": [
+        516,
+        518
+      ],
+      "partial_pdf_page": 519,
+      "partial_page_end": "This theory had been criticized on earlier occasions, not only in the campaign to censure Feng Ting in 1964, but as early as in Mao’s Yenan “Talks.”",
+      "content_review": "516开篇至519人性论段逐段译完后回看英文并通读中文。两种叙述方法与时间区分、吴晗与三家村政治解释和作家身份、周扬1936争论及1961题材/1962全民论述的作者观点和批评者归属保留；引文依英文回译，原注1—2全，跨517—518/518—519句段连续。",
+      "next": "主卷PDF519／原书597，It was not only his particular concept of the subject matter…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "6d68b7d89d83de506fe48759355b2fa9b6b65df1ec3c5f26ac9bdae128cc60c7",
+      "full_pdf_pages": [
+        516,
+        522
+      ],
+      "partial_pdf_page": 523,
+      "partial_page_end": "In the struggle for power, literature and art were not the first priority.",
+      "content_review": "519题材段至523文化小组权力段，逐段回看英文并通读中文。形象思维与意识形态控制、上海座谈会纪要对苏俄理论/典型化的关系、题材限制及作家迫害段作者判断均保留；齐白石/贺绿汀归属等原说单标待核，不静改史实，原注3—5全，跨页接续完整。",
+      "next": "主卷PDF523／原书601，It is not surprising that during the first years…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "d769e151b917d976c7406e6998700eb3d3456d9145425bcc1e49ac5567992008",
+      "full_pdf_pages": [
+        516,
+        528
+      ],
+      "partial_pdf_page": 529,
+      "partial_page_end": "It also favored theatrical performances: Peking Opera, song-and-dance performances, and modern spoken drama (hua-chü), which relied on oral presentation that easily could be adjusted to unexpected changes in the political atmosphere.",
+      "content_review": "523最初几年段至529样板戏标题前，逐段回看英文并通读中文。报告文学/叙述者区别、1971复苏与社论限制、诗人小说家各实例和欧阳海版本变动、党性/典型化两难及冲突三分法/角色特征变化论证完整；郭诗三行依英文回译，原注6—15全，13原印1976日期差异明示；跨页句法接续完整。",
+      "next": "主卷PDF529／原书607，THE MODEL PEKING OPERAS ON CONTEMPORARY REVOLUTIONARY THEMES。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "8a3d9fe2470ae483647f23a194af209b5b34c1c7328bc12f9863df0fa0e7bfa2",
+      "full_pdf_pages": [
+        516,
+        532
+      ],
+      "partial_pdf_page": 533,
+      "partial_page_end": "The audience for the model Peking Opera had too much knowledge of the discord, blackmailing, unlawful detention, suicides, and killing behind the scenes to believe in the operatic stylization of communist behavior.",
+      "content_review": "529样板戏标题至533伤痕文学标题前，逐段回看英文并通读中文。江青/陆定一引文及传统戏争论、五剧时序和剧本版本、张思德/杨子荣/李玉和及毛主义与儒侠伦理比较完整；日期与“女儿”/死在火中等依作者原说，未静改情节或史实。原注16—24全，跨530—531/531—532/532—533接续完整，未将图像/正文误分。",
+      "next": "主卷PDF533／原书611，1976 AND THE EMERGENCE OF “SCAR LITERATURE”。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "ee02fa64abfea327a3a9c43a2379df33dca7c2bc21c1324bd24009915cad2aa6",
+      "full_pdf_pages": [
+        516,
+        538
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "533伤痕文学标题至537章末，逐段回看英文并通读中文；538原图实际查看，除版权页脚外空白，仅留锚。三批平反名单所有姓名/身份/日期完整，伤痕文学政治作用与自由争论、白桦个案及结论限定完整；原注25—29全。根实际查看522、523、525、531、534、537、538图，1967/约1977/early1986等原印疑误非OCR，另列外部核查不篡正文。",
+      "next": "第8章可得正文与29原注已译齐；下一步章节中文通读及结构复核。随后主卷PDF541／原书619，第9章。"
+    }
+  ],
+  "language_review": {
+    "record": {
+      "path": "data/volume15/chapter8-language-edits.json",
+      "sha256": "79dc80a1ba5bb5b7ba9d5469d9f4248a865eb18368b02a34299324d48603f38a",
+      "bytes": 17446
+    },
+    "items": 46,
+    "scope": "当前翻译代理全章中文另行通读及29原注复看；非独立专业精校",
+    "after_sha256": "0d2f1c1b098cd82f6b6036a3ac34377d03d91abb836f885e84d5ccb794e87010"
+  },
+  "root_actually_viewed_source_pages": [
+    522,
+    523,
+    525,
+    531,
+    534,
+    537,
+    538
+  ],
+  "root_source_observations": [
+    "525三行引诗保持三行，注明英文回译",
+    "534原印柳青约1977狱死、吴晗1967自杀，非提取误认，正文保留、外部核查分列",
+    "537原印1986年初，未静改",
+    "538除版权页脚外空白，稳定锚保留"
+  ]
+}
