@@ -32,18 +32,18 @@
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
       227,
-      263
+      298
     ],
-    "translated_partial_pdf_page": 264,
+    "translated_partial_pdf_page": 299,
     "notes_translated": [
       1,
-      129
+      264
     ],
-    "next_source": "主卷PDF264／原书342，The Tenth Party Congress小节。",
-    "partial_page_end": "The radicals resumed their offensive.",
-    "last_source_sentence": "The radicals resumed their offensive.",
-    "review": "258四人帮小节至264反左攻势结束逐段回看英文并通读中文。三群体定义/两线接班制度/邓复出/王晋升及工农业反左时序完整，钢粮统计以百万吨等值换万吨，所有年份数值核对；脚注127长篇伍豪事件未概述替代。114转写疑点仍单列，原注112—129齐。",
-    "markdown_sha256": "3b76e00b5a699e82c407cd382cef7b1e6d3ee73e50995d0a750d85b88e930182"
+    "next_source": "主卷PDF299／原书377，The Third Plenum小节，跨300。",
+    "partial_page_end": "This, too, would be used against him.",
+    "last_source_sentence": "This, too, would be used against him.",
+    "review": "295余段至299华大跃进小节结束，逐段回看英文并通读中文。叶李对邓的复杂态度、邓函支持华的未公开/推测、十一大邓妥协及领导层比例范围完整；钢油产量/投资/1974—76损失等值单位逐项核对。原注257—264齐，262未刊讲稿转交细节全译。",
+    "markdown_sha256": "fe558eba582850e938dc9b6a6b6b91b3d880b7eeb9edabb6ff5e0e3573a9f42e"
   },
   "completed_chapters": [
     2,
@@ -85,7 +85,7 @@
     "note": "第1章另版补译及第2—3章同版全文；当前第4章未收录。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF含第1章另版补译及第2—3章同版全文；当前维护稿为第4章，不在阶段PDF内。",
+  "stage_scope": "阶段PDF含第1章另版补译及第2—3章同版全文；当前维护稿已另行推进至第4章主卷PDF299页部分。",
   "chapters": [
     {
       "number": 1,
@@ -137,7 +137,7 @@
         227,
         323
       ],
-      "translation_status": "已译主源227—263页及264页部分；原注1—129；仍在推进",
+      "translation_status": "已译主源227—298页及299页部分；原注1—264；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
