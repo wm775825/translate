@@ -66,7 +66,7 @@
     12
   ],
   "front_matter_status": "尚未翻译",
-  "back_matter_status": "尾声可得全文与整理/结构复核完成，原注4缺释文保留；附录四表、33条字母表注译齐，待应用语言整理并登记核验。随后书目述评与参考书目；主源索引缺失，出版社候选未取得可核副本。",
+  "back_matter_status": "尾声可得全文及附录四表/33字母表注已译，中文与结构复核完成，待PDF；尾声原注4缺释文保留。继续书目述评，参考书目未译；原索引缺失、出版社候选未取得可核副本。",
   "professional_independent_review": false,
   "unresolved": [
     "补译与第15卷同版原章的逐句差异未知",
@@ -366,15 +366,15 @@
         "34": "a–n",
         "35": "a–j"
       },
-      "status": "四表可得全文及33条字母表注已译；已逐列核对姓名/上标并通读注释，待应用语言整理和登记全表核验",
-      "markdown_sha256": "8762b748ca6c62d4c52955996b13ab58479564e54eafe8c9d2b477910bd3aeda",
-      "next": "整理附录后，主卷811／原书889，书目述评。"
+      "status": "805至810四表、33条字母表注译齐，中文整理与逐表结构复核完成；待PDF",
+      "markdown_sha256": "03830bbb1a920ac3a2ed0ef743b51177791887a13d5ea24acbaf8fcdebf06961",
+      "next": "主卷811／原书889，书目述评。",
+      "review_record": "reports/volume15/附录阶段校核.json"
     }
   },
   "active_work": {
     "kind": "back_matter",
-    "id": "appendices",
-    "file": "附录 会议与领导人（中文）.md",
-    "next": "整理附录后，主卷811／原书889，书目述评。"
+    "id": "bibliographical_essays",
+    "next": "主卷811／原书889，书目述评。"
   }
 }

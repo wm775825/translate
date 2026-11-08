@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-08",
+  "section": "appendices",
+  "status": "805至810四表、33条字母表注译齐，中文整理与逐表结构复核完成；待PDF",
+  "markdown": {
+    "path": "第十五卷/附录 会议与领导人（中文）.md",
+    "sha256": "03830bbb1a920ac3a2ed0ef743b51177791887a13d5ea24acbaf8fcdebf06961"
+  },
+  "source_pdf_pages": [
+    805,
+    810
+  ],
+  "source_printed_pages": [
+    883,
+    888
+  ],
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "anchors": 6,
+  "tables": 4,
+  "grid_rows": 127,
+  "grid_cells": 414,
+  "person_name_occurrences": 227,
+  "original_note_definitions": 33,
+  "original_note_reference_occurrences": 95,
+  "note_ids_preserved": true,
+  "table_inventory": {
+    "path": "data/volume15/appendices-table-inventory.json",
+    "sha256": "cdbc2d41fb50a715096dda709b1bd82a616aead62d756a68737afb82d54297ee"
+  },
+  "language_record": {
+    "path": "data/volume15/appendices-language-edits.json",
+    "sha256": "2e1cdcf28d775e848c5a8c3d7bdd8d624310d7e4d34f30655d2f9907c21debb7"
+  },
+  "language_edits": 8,
+  "actually_viewed_full_source_pages": [
+    805,
+    806,
+    807,
+    808,
+    809,
+    810
+  ],
+  "actually_viewed_crops": [
+    "tmp/volume15/backmatter-native/p-807-table-crop.png",
+    "tmp/volume15/backmatter-native/p-809-table-crop.png",
+    "tmp/volume15/backmatter-native/p-807-lower-markers.png"
+  ],
+  "source_ocr_corrections": 33,
+  "source_observations": [
+    "部分普通OCR上标无法代表原表，已按原图在人工表清单及中文稿逐项恢复；原始逐页字段保持。",
+    "表34注h/i日期、Chou Eu-lai原印拼写、Ulanfu/Ulanhu转写变化保留明确说明。",
+    "apparently回译为似乎，保留推测程度。"
+  ],
+  "independent_professional_review": false,
+  "pdf_verified": false,
+  "next": "主卷811／原书889，书目述评。"
+}
