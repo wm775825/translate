@@ -29,6 +29,29 @@
       "web_fetch": "TimeoutError",
       "ordinary_https_download_with_download_true_query": "HTTP503 Back-end server is at capacity",
       "valid_pdf_saved": false
+    },
+    {
+      "date": "2026-11-09",
+      "publisher_catalogue_url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/index/A1B9F870D3E996A4D393A54B85266F8C",
+      "publisher_catalogue_printed_pages": [
+        1025,
+        1108
+      ],
+      "publisher_catalogue_print_publication_year": 1991,
+      "publisher_catalogue_scope": "公开页确认原书页范围，提示预览和获取权限；未获得索引全文。",
+      "public_assets_retries": [
+        {
+          "url": "https://assets.cambridge.org/97805212/43377/index/9780521243377_index.pdf",
+          "web": "fetch timeout",
+          "direct_https": "HTTP 503"
+        },
+        {
+          "url": "https://assets.cambridge.org/isbn13/97805212/43377/index/9780521243377_index.pdf",
+          "web": "not accessible",
+          "direct_https": "HTTP 503"
+        }
+      ],
+      "valid_pdf_saved": false
     }
   ]
 }

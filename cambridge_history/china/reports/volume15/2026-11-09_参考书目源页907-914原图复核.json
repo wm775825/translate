@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-09",
+  "section": "bibliography",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    907,
+    908,
+    909,
+    910,
+    911,
+    912,
+    913,
+    914
+  ],
+  "source_pdf_printed_pages": [
+    985,
+    992
+  ],
+  "source_images": {
+    "907": {
+      "path": "tmp/volume15/backmatter-native/p-907.png",
+      "sha256": "b75ee12af2d6640248d3a4bd1befb07d7a48a0489bca3d49a1c5d15ae7824134"
+    },
+    "908": {
+      "path": "tmp/volume15/backmatter-native/p-908.png",
+      "sha256": "0fa115c31b668e65786b84196cf4b1fb323722a2a23787dfb977e0cc4ec8f199"
+    },
+    "909": {
+      "path": "tmp/volume15/backmatter-native/p-909.png",
+      "sha256": "32370fc109b82d9ece8b5393c883e9b2b6f429fc675531fac47863782b7d0ca5"
+    },
+    "910": {
+      "path": "tmp/volume15/backmatter-native/p-910.png",
+      "sha256": "697c3f6ba35e6cd32dfba22baa9d852ceb5ea404763f53daea4ce830f9dcbfa8"
+    },
+    "911": {
+      "path": "tmp/volume15/backmatter-native/p-911.png",
+      "sha256": "844794066cec207a4faed948562694fa8aa6cdb38294941faf7d1561ae5b4616"
+    },
+    "912": {
+      "path": "tmp/volume15/backmatter-native/p-912.png",
+      "sha256": "6f96daa007d1162429a35b542ad83642143d00ce3b40c4bae4ff9d2716dfba20"
+    },
+    "913": {
+      "path": "tmp/volume15/backmatter-native/p-913.png",
+      "sha256": "a287786e20c2f8a8df5ac5bc2e7f0aa2511c0b87423d9378d8a778d7cc2961cf"
+    },
+    "914": {
+      "path": "tmp/volume15/backmatter-native/p-914.png",
+      "sha256": "d08813dc295e01c6a254df28fd9d8e9c525f4e784296c1870ebf886648ea185b"
+    }
+  },
+  "extra_images_actually_viewed": [
+    "p-907-bib-lin.png",
+    "p-907-bib-toutou.png",
+    "p-908-bib-liu.png",
+    "p-909-bib-lu.png",
+    "p-912-bib-mthc.png"
+  ],
+  "source_pages_json_sha256": "f19d5f7b32f1d995186af2bca9f6d574c4e08f6fe082210c222162ab91c73997",
+  "source_raw_layer_changed": false,
+  "complete_entries_including_previous_page_continuation": 152,
+  "joined_entries": [
+    {
+      "id": "bib-908-18",
+      "pdf_page": 908,
+      "continues_on_pdf_page": 909
+    },
+    {
+      "id": "bib-911-19",
+      "pdf_page": 911,
+      "continues_on_pdf_page": 912
+    },
+    {
+      "id": "bib-912-16",
+      "pdf_page": 912,
+      "continues_on_pdf_page": 913
+    }
+  ],
+  "source_repairs": [
+    "907：恢复林青山、林曼叔、林彪、林荳荳、柳青、劉心武及题名；核正1979–80和字词。",
+    "908：恢复刘氏、罗瑞卿原印署名及书名，核正1945–1957、1958–1967、8.20，Löfstedt跨至909。",
+    "909：补全Löfstedt；Look开刊原印1937，修复1950–1953、1850–1950、1956–1957、1958及标题字形。",
+    "910：核正1985、1960、JMJP、Five等，恢复毛泽东各集题名及机构，译出版本说明。",
+    "911：恢复各毛著汉字题名，核正1968、1950、1960和出版号，末条续至912。",
+    "912：核正MTHC 5.368、1.23–59，恢复杭州、成都条被漏的汉字，末条续至913。",
+    "913：恢复各毛著、茅盾条目汉字，核正455–65、Wan-sui、1960、断词。",
+    "914：核正1943、détente、俄文刊名及断词；McDougall题名后引号照印。"
+  ],
+  "manuscript_sha256": "f7565f4551e2d6d8a7cae66a5355fbf09d96d584c9b4ed5cf70d14b149bc6288",
+  "scope": "以逐条清单保留原始提取段及核图后的中文维护稿；核对字形、数字、书刊定位和跨页接续。原始提取层保持不变。译注由当前翻译代理对照原图和原段整理。",
+  "independent_professional_review": false
+}

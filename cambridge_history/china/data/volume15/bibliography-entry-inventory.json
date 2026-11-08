@@ -2,11 +2,11 @@
   "date": "2026-11-09",
   "source_pdf_pages": [
     861,
-    906
+    914
   ],
   "original_printed_pages": [
     939,
-    984
+    992
   ],
   "single_column_original_pages_actually_viewed": [
     861,
@@ -54,11 +54,19 @@
     903,
     904,
     905,
-    906
+    906,
+    907,
+    908,
+    909,
+    910,
+    911,
+    912,
+    913,
+    914
   ],
   "layout_strategy": "据实际原图校核单栏悬挂缩进，按原页及条目次序维护；跨页条目挂在起始源页，续页单列定位。所看样本不代表其余页已核验。",
   "translated_intro_paragraphs": 5,
-  "entry_count": 919,
+  "entry_count": 1071,
   "entries": [
     {
       "id": "bib-861-01",
@@ -7421,10 +7429,1229 @@
       "page_entry_order": 15,
       "source_layout_entry": "Lifton, Robert Jay. Revolutionary immortality: Mao Tse-tung and the Chinese Cultural\n    Revolution. New York: Random House, 1968.",
       "manuscript_entry": "Lifton, Robert Jay. Revolutionary immortality: Mao Tse-tung and the Chinese Cultural Revolution. New York: Random House, 1968."
+    },
+    {
+      "id": "bib-907-01",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 1,
+      "source_layout_entry": "Lim T'ianbeng. \"The Black March of 1947.\" The Formosan Taiwandang (Spring\n   1969).",
+      "manuscript_entry": "Lim T'ianbeng. \"The Black March of 1947.\" The Formosan Taiwandang (Spring 1969)."
+    },
+    {
+      "id": "bib-907-02",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 2,
+      "source_layout_entry": "Lin Ch'ing-shan #WOi. K'angSheng wai-cbuan 3i£*M!J (An unofficial biography of\n  K'ang Sheng). Peking: Chung-kuo ch'ing-nien, 1988.",
+      "manuscript_entry": "Lin Ch'ing-shan 林青山. K'ang Sheng wai-chuan 康生外傳（康生外传）. Peking: Chung-kuo ch'ing-nien, 1988."
+    },
+    {
+      "id": "bib-907-03",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 3,
+      "source_layout_entry": "Lin, Julia. Modern Chinese poetry: an introduction. Seattle: University of Washington\n  Press, 1972.",
+      "manuscript_entry": "Lin, Julia. Modern Chinese poetry: an introduction. Seattle: University of Washington Press, 1972."
+    },
+    {
+      "id": "bib-907-04",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 4,
+      "source_layout_entry": "Lin Man-shu #5<f£ et al. Chung-kuo tang-tai wen-hsueh shih-kao cfHSftX^SS\n  (Draft history of contemporary Chinese literature). Paris: Pa-li ti-ch'i ta-hsueh\n  tung-ya ch'u-pan chung-hsin ESS-fc^PKffittlfiS^i' (University of Paris VII,\n  East Asian Publication Center), 1978.",
+      "manuscript_entry": "Lin Man-shu 林曼叔 et al. Chung-kuo tang-tai wen-hsueh shih-kao 中國當代文學史稿（中国当代文学史稿）. Paris: Pa-li ti-ch'i ta-hsueh tung-ya ch'u-pan chung-hsin 巴黎第七大學東亞出版中心（巴黎第七大学东亚出版中心）, 1978."
+    },
+    {
+      "id": "bib-907-05",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 5,
+      "source_layout_entry": "Lin Piao # « . \"Long live the victory of People's War!\" PR, 8.36 (3 September\n   1965), 9-30. Also Peking: FLP, 1965.",
+      "manuscript_entry": "Lin Piao 林彪 . \"Long live the victory of People's War!\" PR, 8.36 (3 September 1965), 9-30. 另有 Peking: FLP, 1965。"
+    },
+    {
+      "id": "bib-907-06",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 6,
+      "source_layout_entry": "Lin Piao. \"Report to the Ninth National Congress of the Communist Party of\n  China.\" PR, 12.18 (30 April 1969), 16-35.",
+      "manuscript_entry": "Lin Piao. \"Report to the Ninth National Congress of the Communist Party of China.\" PR, 12.18 (30 April 1969), 16-35."
+    },
+    {
+      "id": "bib-907-07",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 7,
+      "source_layout_entry": "Lin Piao. \"Address to Politburo\" (18 May 1966). CLG, 2.4 (Winter 1969-70),\n  42-62.",
+      "manuscript_entry": "Lin Piao. \"Address to Politburo\" （1966年5月18日）. CLG, 2.4 (Winter 1969-70), 42-62."
+    },
+    {
+      "id": "bib-907-08",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 8,
+      "source_layout_entry": "\"Lin Piao's speech at the Military Academy.\" Issues <& Studies (Taipei), 8.6\n  (March 1972), 75-79.",
+      "manuscript_entry": "\"Lin Piao's speech at the Military Academy.\" Issues & Studies (Taipei), 8.6 (March 1972), 75-79."
+    },
+    {
+      "id": "bib-907-09",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 9,
+      "source_layout_entry": "Lin Tou-tou # 1 3 . \"Vice-chairman Lin Piao on writing.\" Huo-ch'u t'ung-hsun\n   (Torch bulletin [Canton]), 1 (July 1968). Quoted from SCMM, 630 (1968),\n  i-7-",
+      "manuscript_entry": "Lin Tou-tou 林荳荳. \"Vice-chairman Lin Piao on writing.\" Huo-chü t'ung-hsun（《火炬通讯》〔广州〕）, 1 (July 1968). 转引自SCMM, 630 (1968), 1–7."
+    },
+    {
+      "id": "bib-907-10",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 10,
+      "source_layout_entry": "Lin, Yih-tang, comp. What they say: a collection of current Chinese underground\n  publications. Taipei: Institute of Current China Studies, n. d. [1980?].",
+      "manuscript_entry": "Lin, Yih-tang, comp. What they say: a collection of current Chinese underground publications. Taipei: Institute of Current China Studies, 未署出版年〔1980？〕."
+    },
+    {
+      "id": "bib-907-11",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 11,
+      "source_layout_entry": "Lin Yueh-hwa [Yao-hua]. The golden wing: a sociological study of Chinese familism.\n  London: Kegan Paul, Trench, Trubner, 1948. Issued under the auspices of the\n  International Secretariat, Institute of Pacific Relations.",
+      "manuscript_entry": "Lin Yueh-hwa [Yao-hua]. The golden wing: a sociological study of Chinese familism. London: Kegan Paul, Trench, Trubner, 1948. 由太平洋关系学会国际秘书处赞助出版。"
+    },
+    {
+      "id": "bib-907-12",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 12,
+      "source_layout_entry": "Lindbeck, John M. H. Understanding China: a report to the Ford Foundation. New\n  York: Praeger, 1971.",
+      "manuscript_entry": "Lindbeck, John M. H. Understanding China: a report to the Ford Foundation. New York: Praeger, 1971."
+    },
+    {
+      "id": "bib-907-13",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 13,
+      "source_layout_entry": "Lindbeck, John M. H., ed. China: management of a revolutionary society. Seattle:\n  University of Washington Press, 1971.",
+      "manuscript_entry": "Lindbeck, John M. H., ed. China: management of a revolutionary society. Seattle: University of Washington Press, 1971."
+    },
+    {
+      "id": "bib-907-14",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 14,
+      "source_layout_entry": "Lindqvist, Sven. China in crisis. Trans. Sylvia Clayton. New York: Crowell, 1963.",
+      "manuscript_entry": "Lindqvist, Sven. China in crisis. Sylvia Clayton译。 New York: Crowell, 1963."
+    },
+    {
+      "id": "bib-907-15",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 15,
+      "source_layout_entry": "Ling, Ken. The revenge of heaven: journal of a young Chinese. Trans. Miriam London,\n  and Lee Ta-ling. New York: Putnam, 1972.",
+      "manuscript_entry": "Ling, Ken. The revenge of heaven: journal of a young Chinese. Miriam London和Lee Ta-ling译。 New York: Putnam, 1972."
+    },
+    {
+      "id": "bib-907-16",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 16,
+      "source_layout_entry": "Ling, Ken. Red Guard: from schoolboy to \"Little             General\" in Mao's China. New\n  York: Putnam, 1972.",
+      "manuscript_entry": "Ling, Ken. Red Guard: from schoolboy to \"Little General\" in Mao's China. New York: Putnam, 1972."
+    },
+    {
+      "id": "bib-907-17",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 17,
+      "source_layout_entry": "Link, Perry, ed., Stubborn weeds: popular and controversial Chinese literature after the\n  Cultural Revolution. Bloomington: Indiana University Press, 1983.",
+      "manuscript_entry": "Link, Perry, ed., Stubborn weeds: popular and controversial Chinese literature after the Cultural Revolution. Bloomington: Indiana University Press, 1983."
+    },
+    {
+      "id": "bib-907-18",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 18,
+      "source_layout_entry": "Link, Perry, ed. Roses and thorns: the second blooming of the Hundred Flowers in Chinese\n  fiction, /979-&0. Berkeley: University of California Press, 1984.",
+      "manuscript_entry": "Link, Perry, ed. Roses and thorns: the second blooming of the Hundred Flowers in Chinese fiction, 1979–80. Berkeley: University of California Press, 1984."
+    },
+    {
+      "id": "bib-907-19",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 19,
+      "source_layout_entry": "Literature East and West. Quarterly. New York: Modern Language Association\n   of America, 1953- .",
+      "manuscript_entry": "Literature East and West. 季刊。 New York: Modern Language Association of America, 1953- ."
+    },
+    {
+      "id": "bib-907-20",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 20,
+      "source_layout_entry": "Literaturnaya Ga^eta. Weekly. Moscow: Soyuz Pisatelei SSSR, 1929- .",
+      "manuscript_entry": "Literaturnaya Gazeta. 周刊。 Moscow: Soyuz Pisatelei SSSR, 1929- ."
+    },
+    {
+      "id": "bib-907-21",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 21,
+      "source_layout_entry": "Liu Ch'ing gptf. The builders. Peking: FLP, 1964.",
+      "manuscript_entry": "Liu Ch'ing 柳青. The builders. Peking: FLP, 1964."
+    },
+    {
+      "id": "bib-907-22",
+      "pdf_page": 907,
+      "printed_page": 985,
+      "page_entry_order": 22,
+      "source_layout_entry": "Liu Hsin-wu gg-C-a. \"Pan-chu-jen\" H£itt (The class teacher). Jen-min wen-hsueh, 11\n   (November 1977), 16-29. Trans, in Chinese Literature, 1 (January 1979), 15-36.",
+      "manuscript_entry": "Liu Hsin-wu 劉心武. \"Pan-chu-jen\" 班主任. Jen-min wen-hsueh, 11 (November 1977), 16–29. 译载Chinese Literature, 1 (January 1979), 15–36."
+    },
+    {
+      "id": "bib-908-01",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 1,
+      "source_layout_entry": "Liu Hsin-wu. \"Hsiang mu-ch'in shuo-shuo hsin-li hua\" i°]SSattaiS'Ci'StS (Telling\n  mother what's on my mind). Sbang-hai wen-hsueb, 12 (1979), 80-85.",
+      "manuscript_entry": "Liu Hsin-wu. \"Hsiang mu-ch'in shuo-shuo hsin-li hua\" 向母親說說心裏話（向母亲说说心里话）. Shang-hai wen-hsueh, 12 (1979), 80–85."
+    },
+    {
+      "id": "bib-908-02",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 2,
+      "source_layout_entry": "Liu Hsin-wu. \"Telling mother what's on my mind.\" Trans. Helena Kolenda, in\n  Howard Goldblatt, ed. Chinese literaturefor the 1980s ..., 137-38.",
+      "manuscript_entry": "Liu Hsin-wu. \"Telling mother what's on my mind.\" Helena Kolenda译，载 Howard Goldblatt, ed. Chinese literature for the 1980s ..., 137-38."
+    },
+    {
+      "id": "bib-908-03",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 3,
+      "source_layout_entry": "Liu, James J. Y. The Chinese knight-errant. Chicago: University of Chicago Press;\n  London: Routledge & Kegan Paul, 1967.",
+      "manuscript_entry": "Liu, James J. Y. The Chinese knight-errant. Chicago: University of Chicago Press; London: Routledge & Kegan Paul, 1967."
+    },
+    {
+      "id": "bib-908-04",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 4,
+      "source_layout_entry": "Liu, Kwang-ching, and Smith, Richard J. \"The military challenge: The\n  north-west and the coast.\" CHOC, 11.202-73.",
+      "manuscript_entry": "Liu, Kwang-ching, and Smith, Richard J. \"The military challenge: The north-west and the coast.\" CHOC, 11.202-73."
+    },
+    {
+      "id": "bib-908-05",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 5,
+      "source_layout_entry": "Liu Pin-yen g!l£)f. \"Pen-pao nei-pu hsiao-hsi\" ^IBftgpffi.t. (Exclusive - confi-\n  dential). Jen-min wen-hsueh, 6 (1956), 6-21 and 10 (1956), 48-59.",
+      "manuscript_entry": "Liu Pin-yen 劉賓雁. \"Pen-pao nei-pu hsiao-hsi\" 本報內部消息（本报内部消息）. Jen-min wen-hsueh, 6 (1956), 6–21及10 (1956), 48–59."
+    },
+    {
+      "id": "bib-908-06",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 6,
+      "source_layout_entry": "[Liu Shao-ch'i] Si'Js'Sf. Collected works of Liu Shao-cb'i, /p4;-r(/;/. Hong Kong:\n  Union Research Institute, 1969. Collected works of Liu Shao-ch'i, 19^8—1967.\n  Hong Kong: Union Research Institute, 1968.",
+      "manuscript_entry": "[Liu Shao-ch'i] 劉少奇. Collected works of Liu Shao-ch'i, 1945–1957. Hong Kong: Union Research Institute, 1969. Collected works of Liu Shao-ch'i, 1958–1967. Hong Kong: Union Research Institute, 1968."
+    },
+    {
+      "id": "bib-908-07",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 7,
+      "source_layout_entry": "Liu Shao-ch'i. \"Report on the question of agrarian reform\" delivered at the\n  Committee of the Chinese People's Political Consultative Conference, 14 June\n   1950, in Collected works of Liu Shao-ch'i, 2.215-233.",
+      "manuscript_entry": "Liu Shao-ch'i. \"Report on the question of agrarian reform\" （1950年6月14日在中国人民政治协商会议委员会所作报告），载 Collected works of Liu Shao-ch'i, 2.215-233."
+    },
+    {
+      "id": "bib-908-08",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 8,
+      "source_layout_entry": "Liu Shao-ch'i et al. Hsin-min-chu chu-yi ch'eng-shih cheng-ts'e ffS^iftWcTtJi&iS (New\n  democratic urban policies). Hong Kong: Hsin-min-chu, 1949.",
+      "manuscript_entry": "Liu Shao-ch'i et al. Hsin-min-chu chu-yi ch'eng-shih cheng-ts'e 新民主主義城市政策（新民主主义城市政策）. Hong Kong: Hsin-min-chu, 1949."
+    },
+    {
+      "id": "bib-908-09",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 9,
+      "source_layout_entry": "[Liu Shao-ch'i]. Liu chu-hsi yu-lu (Sayings by Chairman Liu) Hong Kong:\n  Tzu-lien, 1967.",
+      "manuscript_entry": "[Liu Shao-ch'i]. Liu chu-hsi yü-lu（刘主席语录）. Hong Kong: Tzu-lien, 1967."
+    },
+    {
+      "id": "bib-908-10",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 10,
+      "source_layout_entry": "[Liu Shao-ch'i]. Liu Shao-ch'i hsuan-chi §J4>^Sft (Selected works of Liu Shao-\n  ch'i). Peking: Jen-min, vol. 1, 1981; vol. 2, 1985.",
+      "manuscript_entry": "[Liu Shao-ch'i]. Liu Shao-ch'i hsuan-chi 劉少奇選集（刘少奇选集）. Peking: Jen-min, 第1卷，1981；第2卷，1985。"
+    },
+    {
+      "id": "bib-908-11",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 11,
+      "source_layout_entry": "Liu Shao-t'ang SMS. \"Wo tui tang-ch'ien wen-i wen-t'i ti i-hsieh ch'ien-chien\"\n  SSSfliJJCiEraifflW — « ^ H (Some thoughts on literary problems today). Wen-i\n  hsueh-hsi, 5 (1957), 7-10.",
+      "manuscript_entry": "Liu Shao-t'ang 劉紹棠. \"Wo tui tang-ch'ien wen-i wen-t'i ti i-hsieh ch'ien-chien\" 我對當前文藝問題的一些淺見（我对当前文艺问题的一些浅见）. Wen-i hsueh-hsi, 5 (1957), 7–10."
+    },
+    {
+      "id": "bib-908-12",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 12,
+      "source_layout_entry": "Liu Shaw-tong. Out of Red China. Trans. Jack Chia and Henry Walter; intro-\n  duction by Dr. Hu Shih. New York: Duell, Sloan & Pearce; Boston: Little,\n  Brown, 1953.",
+      "manuscript_entry": "Liu Shaw-tong. Out of Red China. Jack Chia和Henry Walter译，胡适博士作导论。 New York: Duell, Sloan & Pearce; Boston: Little, Brown, 1953."
+    },
+    {
+      "id": "bib-908-13",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 13,
+      "source_layout_entry": "Liu-shih-nien wen-i ta-shih-chi, 1919-79 A + ^ J S ^ i S 1919—79 (Major cultural\n  events of sixty years, 1919—79). Peking: Institute of Literary and Artistic\n  Research, Ministry of Culture, October 1979.",
+      "manuscript_entry": "Liu-shih-nien wen-i ta-shih-chi, 1919–79 六十年文藝大事記 1919–79（六十年文艺大事记，1919—1979）. Peking: Institute of Literary and Artistic Research, Ministry of Culture, October 1979."
+    },
+    {
+      "id": "bib-908-14",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 14,
+      "source_layout_entry": "Liu Shu-mao gy&tiK. \"An introduction to the several types of production respon-\n  sibility systems currently in use in our rural areas.\" Ching-chi kuan-li, 9 (15\n   September 1981), 12-14.",
+      "manuscript_entry": "Liu Shu-mao 劉緒茂. \"An introduction to the several types of production responsibility systems currently in use in our rural areas.\" Ching-chi kuan-li, 9 (15 September 1981), 12-14."
+    },
+    {
+      "id": "bib-908-15",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 15,
+      "source_layout_entry": "Lo Jui-ch'ing JSffiKP. \"Commemorate the victory over German fascism! Carry the\n   struggle against U.S. imperialism through to the end!\" HC, 5 (1965), in PR, 8.\n   20 (14 May 1965), 7-15.",
+      "manuscript_entry": "Lo Jui-ch'ing 羅瑞卿. \"Commemorate the victory over German fascism! Carry the struggle against U.S. imperialism through to the end!\" HC, 5 (1965), in PR, 8.20 (14 May 1965), 7-15."
+    },
+    {
+      "id": "bib-908-16",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 16,
+      "source_layout_entry": "Lo Jui-ch'ing. \"The people defeated Japanese fascism and they can certainly\n   defeat U.S. imperialism too.\" NCNA, 4 September 1965, in CB, 770 (14\n   September 1965), 1—12.",
+      "manuscript_entry": "Lo Jui-ch'ing. \"The people defeated Japanese fascism and they can certainly defeat U.S. imperialism too.\" NCNA, 4 September 1965, in CB, 770 (14 September 1965), 1—12."
+    },
+    {
+      "id": "bib-908-17",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 17,
+      "source_layout_entry": "Lo, Ruth Earnshaw, and Kinderman, Katherine S. In the eye of the typhoon: an\n  American woman in China during the Cultural Revolution. Introduction by John K.\n  Fairbank. New York: Harcourt Brace Jovanovich, 1980.",
+      "manuscript_entry": "Lo, Ruth Earnshaw, and Kinderman, Katherine S. In the eye of the typhoon: an American woman in China during the Cultural Revolution. 费正清作导论。 New York: Harcourt Brace Jovanovich, 1980."
+    },
+    {
+      "id": "bib-908-18",
+      "pdf_page": 908,
+      "printed_page": 986,
+      "page_entry_order": 18,
+      "source_layout_entry": "Lofstedt, Jan-Ingvar. Chinese educational policy: changes and contradictions, 1949-79.\n  Stockholm: Almqvist & Wiksell International; Atlantic Highlands, N.J.:\n  Humanities Press, 1980.",
+      "manuscript_entry": "Löfstedt, Jan-Ingvar. Chinese educational policy: changes and contradictions, 1949–79. Stockholm: Almqvist & Wiksell International; Atlantic Highlands, N.J.: Humanities Press, 1980.",
+      "continues_on_pdf_page": 909
+    },
+    {
+      "id": "bib-909-01",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 1,
+      "source_layout_entry": "Loh, Robert, as told to Humphrey Evans. Escape from Red China. New York:\n  Coward-McCann, 1962.",
+      "manuscript_entry": "Loh, Robert, 口述，Humphrey Evans记录。 Escape from Red China. New York: Coward-McCann, 1962."
+    },
+    {
+      "id": "bib-909-02",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 2,
+      "source_layout_entry": "Look. Biweekly. Des Moines, Iowa: Cowles Pub, 1957-71.",
+      "manuscript_entry": "Look. 双周刊。Des Moines, Iowa: Cowles Pub, 1937–71."
+    },
+    {
+      "id": "bib-909-03",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 3,
+      "source_layout_entry": "Lord, Bette [Bao], [Sansan, as told to]. Eighth moon: the true story of a young girl's\n  life in Communist China. New York: Harper & Row, 1964.",
+      "manuscript_entry": "Lord, Bette [Bao], 〔据Sansan口述〕. Eighth moon: the true story of a young girl's life in Communist China. New York: Harper & Row, 1964."
+    },
+    {
+      "id": "bib-909-04",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 4,
+      "source_layout_entry": "Los Angeles Times. Daily. Los Angeles Times Mirror Co.: 4 December 1881- .",
+      "manuscript_entry": "Los Angeles Times. 日报。 Los Angeles Times Mirror Co.: 4 December 1881- ."
+    },
+    {
+      "id": "bib-909-05",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 5,
+      "source_layout_entry": "Lotta, Raymond, ed. And Mao makes y. Mao Tse-tung's last great battle. Chicago:\n  Banner Press, 1978.",
+      "manuscript_entry": "Lotta, Raymond, ed. And Mao makes 5: Mao Tse-tung's last great battle. Chicago: Banner Press, 1978."
+    },
+    {
+      "id": "bib-909-06",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 6,
+      "source_layout_entry": "Lovelace, Daniel D. China and \"People's War\" in Thailand, 1964-1969. Berkeley:\n  Center for Chinese Studies; University of California, 1971.",
+      "manuscript_entry": "Lovelace, Daniel D. China and \"People's War\" in Thailand, 1964-1969. Berkeley: Center for Chinese Studies; University of California, 1971."
+    },
+    {
+      "id": "bib-909-07",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 7,
+      "source_layout_entry": "Low, Alfred D. The Sino-Soviet dispute: an analysis of the polemics. Rutherford,\n  N.J.: Fairleigh Dickinson University Press, 1976.",
+      "manuscript_entry": "Low, Alfred D. The Sino-Soviet dispute: an analysis of the polemics. Rutherford, N.J.: Fairleigh Dickinson University Press, 1976."
+    },
+    {
+      "id": "bib-909-08",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 8,
+      "source_layout_entry": "Lowe, H. Y. The adventures of Wu: the life cycle of a Peking man. Introduction by\n  Derk Bodde. Princeton, N.J.: Princeton University Press, 1983.",
+      "manuscript_entry": "Lowe, H. Y. The adventures of Wu: the life cycle of a Peking man. Derk Bodde作导论。 Princeton, N.J.: Princeton University Press, 1983."
+    },
+    {
+      "id": "bib-909-09",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 9,
+      "source_layout_entry": "Lowenthal, Richard. World communism: the disintegration of a secular faith. New\n  York: Oxford University Press, 1964.",
+      "manuscript_entry": "Lowenthal, Richard. World communism: the disintegration of a secular faith. New York: Oxford University Press, 1964."
+    },
+    {
+      "id": "bib-909-10",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 10,
+      "source_layout_entry": "Lu Hsin-hua atifH. \"Shang-hen\" (IJK (The scar), in I-chiu-ch'i-pa nien ch'uan-kuo\n yu-hsiu tuan-p'ienhsiao-shuop'ing-hsuan tso-p'in-chi, 244-5 8.",
+      "manuscript_entry": "Lu Hsin-hua 盧新華. \"Shang-hen\" 傷痕（伤痕）, in I-chiu-ch'i-pa nien ch'üan-kuo yu-hsiu tuan-p'ien hsiao-shuo p'ing-hsuan tso-p'in-chi, 244–58."
+    },
+    {
+      "id": "bib-909-11",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 11,
+      "source_layout_entry": "Lu Hung MBS. Lun ch'eng-hsiang ho-tso l^i^U^if (On urban-rural cooperation).\n  Peking: San-lien shu-tien, 1949.",
+      "manuscript_entry": "Lu Hung 盧洪. Lun ch'eng-hsiang ho-tso 論城鄉合作（论城乡合作）. Peking: San-lien shu-tien, 1949."
+    },
+    {
+      "id": "bib-909-12",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 12,
+      "source_layout_entry": "Lu Ting-i W&—. \"Speech at the opening ceremony of the Festival of Peking\n  Opera on Contemporary Themes,\" in A great revolution on the culturalfront, 78-\n   86.",
+      "manuscript_entry": "Lu Ting-i 陸定一. \"Speech at the opening ceremony of the Festival of Peking Opera on Contemporary Themes,\" in A great revolution on the cultural front, 78–86."
+    },
+    {
+      "id": "bib-909-13",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 13,
+      "source_layout_entry": "Lum, Peter. Peking: 1910-19J}. London: Robert Hale, 1958.",
+      "manuscript_entry": "Lum, Peter. Peking: 1950–1953. London: Robert Hale, 1958."
+    },
+    {
+      "id": "bib-909-14",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 14,
+      "source_layout_entry": "Lun Mao Tse-tung che-hsueh ssu-hsiang tt4i?B9¥SS. (On Mao Tse-tung's philo-\n  sophical thought). Peking: Jen-min, 1983.",
+      "manuscript_entry": "Lun Mao Tse-tung che-hsueh ssu-hsiang 論毛澤東哲學思想（论毛泽东哲学思想）. Peking: Jen-min, 1983."
+    },
+    {
+      "id": "bib-909-15",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 15,
+      "source_layout_entry": "Lutz, Jessie Gregory. China and the Christian colleges, ifro-ip/o. Ithaca, N.Y.:\n  Cornell University Press, 1971.",
+      "manuscript_entry": "Lutz, Jessie Gregory. China and the Christian colleges, 1850–1950. Ithaca, N.Y.: Cornell University Press, 1971."
+    },
+    {
+      "id": "bib-909-16",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 16,
+      "source_layout_entry": "Ma, Laurence J. C. Cities and city planning in the People's Republic of China: an\n  annotated bibliography. Washington, D.C.: Office of Policy Development and\n  Research, U.S. Department of Housing and Urban Development, 1980.",
+      "manuscript_entry": "Ma, Laurence J. C. Cities and city planning in the People's Republic of China: an annotated bibliography. Washington, D.C.: Office of Policy Development and Research, U.S. Department of Housing and Urban Development, 1980."
+    },
+    {
+      "id": "bib-909-17",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 17,
+      "source_layout_entry": "Ma, Laurence J. C , and Hanten, Edward W., eds. Urban development in modern\n  China. Boulder, Colo.: Westview Press, 1981.",
+      "manuscript_entry": "Ma, Laurence J. C., and Hanten, Edward W., eds. Urban development in modern China. Boulder, Colo.: Westview Press, 1981."
+    },
+    {
+      "id": "bib-909-18",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 18,
+      "source_layout_entry": "MacFarquhar, Roderick. The origins of the Cultural Revolution, 1: contradictions\n  among the people ipj6-ipj/.      London: Oxford University Press; New York:\n  Columbia University Press, 1974.",
+      "manuscript_entry": "MacFarquhar, Roderick. The origins of the Cultural Revolution, 1: contradictions among the people 1956–1957. London: Oxford University Press; New York: Columbia University Press, 1974."
+    },
+    {
+      "id": "bib-909-19",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 19,
+      "source_layout_entry": "MacFarquhar, Roderick. The origins of the Cultural Revolution, 2: the Great Leap\n  Forward 19;8-1960. London: Oxford University Press; New York: Columbia\n  University Press, 1983.",
+      "manuscript_entry": "MacFarquhar, Roderick. The origins of the Cultural Revolution, 2: the Great Leap Forward 1958–1960. London: Oxford University Press; New York: Columbia University Press, 1983."
+    },
+    {
+      "id": "bib-909-20",
+      "pdf_page": 909,
+      "printed_page": 987,
+      "page_entry_order": 20,
+      "source_layout_entry": "MacFarquhar, Roderick; Cheek, Timothy; and Wu, Eugene, eds. The secret\n  speeches of Chairman Mao: from the Hundred Flowers to the Great Leap Forward.\n  Cambridge, Mass.: Council on East Asian Studies, Harvard University, 1989.",
+      "manuscript_entry": "MacFarquhar, Roderick; Cheek, Timothy; and Wu, Eugene, eds. The secret speeches of Chairman Mao: from the Hundred Flowers to the Great Leap Forward. Cambridge, Mass.: Council on East Asian Studies, Harvard University, 1989."
+    },
+    {
+      "id": "bib-910-01",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 1,
+      "source_layout_entry": "MacFarquhar, Roderick. \"Passing the baton in Beijing.\" The New York Review of\n Books, 35.2 (18 February 1988), 21-22.",
+      "manuscript_entry": "MacFarquhar, Roderick. \"Passing the baton in Beijing.\" The New York Review of Books, 35.2 (18 February 1988), 21-22."
+    },
+    {
+      "id": "bib-910-02",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 2,
+      "source_layout_entry": "Maclnnis, Donald E., comp. Religious policy and practice in communist China: a docu-\n  mentary history. New York: Macmillan, 1972.",
+      "manuscript_entry": "MacInnis, Donald E., comp. Religious policy and practice in communist China: a documentary history. New York: Macmillan, 1972."
+    },
+    {
+      "id": "bib-910-03",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 3,
+      "source_layout_entry": "Mackerras, Colin. The Chinese theatre in modern times, from 1840 to the present day.\n Amherst: University of Massachusetts Press, 1975.",
+      "manuscript_entry": "Mackerras, Colin. The Chinese theatre in modern times, from 1840 to the present day. Amherst: University of Massachusetts Press, 1975."
+    },
+    {
+      "id": "bib-910-04",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 4,
+      "source_layout_entry": "Mackerras, Colin. \"Chinese opera after the Cultural Revolution (1970-72).\" CQ,\n  55 (July-September 1973), 478-510.",
+      "manuscript_entry": "Mackerras, Colin. \"Chinese opera after the Cultural Revolution (1970-72).\" CQ, 55 (July-September 1973), 478-510."
+    },
+    {
+      "id": "bib-910-05",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 5,
+      "source_layout_entry": "Madsen, Richard. Morality and power in a Chinese village. Berkeley: University of\n California Press, 1984.",
+      "manuscript_entry": "Madsen, Richard. Morality and power in a Chinese village. Berkeley: University of California Press, 1984."
+    },
+    {
+      "id": "bib-910-06",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 6,
+      "source_layout_entry": "Madsen, Richard. \"Religion and feudal superstition.\" Chingfeng (Hong Kong),\n  1980, 190-218.",
+      "manuscript_entry": "Madsen, Richard. \"Religion and feudal superstition.\" Chingfeng (Hong Kong), 1980, 190-218."
+    },
+    {
+      "id": "bib-910-07",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 7,
+      "source_layout_entry": "Major, John S., ed. China briefing, rpg;. Boulder, Colo.: Westview Press, 1987\n [1986].",
+      "manuscript_entry": "Major, John S., ed. China briefing, 1985. Boulder, Colo.: Westview Press, 1987 [1986]."
+    },
+    {
+      "id": "bib-910-08",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 8,
+      "source_layout_entry": "Makarov, M. I., et al. Vneshniaia politika KNR (Foreign policy of the PRC).\n Moscow: Izdatel'stvo Mezdunarodnye Otnosheniia, 1971.",
+      "manuscript_entry": "Makarov, M. I., et al. Vneshniaia politika KNR （中华人民共和国的对外政策）. Moscow: Izdatel'stvo Mezdunarodnye Otnosheniia, 1971."
+    },
+    {
+      "id": "bib-910-09",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 9,
+      "source_layout_entry": "Mancall, Mark, ed. Formosa today. Derived from a special issue oiCQ, 15 (July-\n September 1963). New York: Praeger, 1963.",
+      "manuscript_entry": "Mancall, Mark, ed. Formosa today. 由CQ第15期专号（1963年7—9月）编成。 New York: Praeger, 1963."
+    },
+    {
+      "id": "bib-910-10",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 10,
+      "source_layout_entry": "Manchester Guardian. Daily. Manchester: 1 May 1821-22 August 1959. Continued\n by Guardian, 24 August 1959- .",
+      "manuscript_entry": "Manchester Guardian. 日报。Manchester: 1821年5月1日至1959年8月22日。1959年8月24日起由 Guardian 接续。"
+    },
+    {
+      "id": "bib-910-11",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 11,
+      "source_layout_entry": "Mantri, Om Prakash. Vive years in Mao's China. New Delhi: Perspective Publi-\n cations, 1964.",
+      "manuscript_entry": "Mantri, Om Prakash. Five years in Mao's China. New Delhi: Perspective Publications, 1964."
+    },
+    {
+      "id": "bib-910-12",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 12,
+      "source_layout_entry": "Mao Chu-hsi chiao-yu y'u-lu ^iWSWffiSS (Quotations from Chairman Mao on\n education). Peking: Peking tien-chi hsueh-hsiao Tung-fang-hung kung-she it.\n  S l I f S I S H & t t (East is Red Commune of the Peking Electrical School),\n July 1967.",
+      "manuscript_entry": "Mao Chu-hsi chiao-yü yü-lu 毛主席教育語錄（毛主席教育语录）. Peking: Peking tien-chi hsueh-hsiao Tung-fang-hung kung-she 北京電機學校東方紅公社（北京电机学校东方红公社）, July 1967."
+    },
+    {
+      "id": "bib-910-13",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 13,
+      "source_layout_entry": "Mao Chu-hsi kuan-yukuo-neimin-tsuwen-tV         tilun-shuhsuan-pien     ^iSgBSJ^fflftSKf^S\n  W t t a ? i l (Selections from Chairman Mao's expositions regarding problems of\n  nationalities within the country). Peking: Kuo-chia mih-tsu shih-wu wei-yuan-\n  hui ti-san ssu Bi?H8iWKfiS#l5H«] (Third Department of the State Commis-\n  sion on Minority Affairs), October 1978.",
+      "manuscript_entry": "Mao Chu-hsi kuan-yü kuo-nei min-tsu wen-t'i ti lun-shu hsuan-pien 毛主席關於國內民族問題的論述選篇（毛主席关于国内民族问题的论述选篇）. Peking: Kuo-chia min-tsu shih-wu wei-yuan-hui ti-san ssu 國家民族事務委員會第三司（国家民族事务委员会第三司）, October 1978."
+    },
+    {
+      "id": "bib-910-14",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 14,
+      "source_layout_entry": "Mao Chu-hsi tui P'eng, Huang, Chang, Chou fan-tang chi-t'uan ti p'i-p'an %±!%?li&. Sr -\n sS./SKKftHWittM (Chairman Mao's criticism and repudiation of the P'eng,\n Huang, Chang, Chou anti-Party clique). Peking: n.p., 1967.",
+      "manuscript_entry": "Mao Chu-hsi tui P'eng, Huang, Chang, Chou fan-tang chi-t'uan ti p'i-p'an 毛主席對彭、黃、張、周反黨集團的批判（毛主席对彭、黄、张、周反党集团的批判）. Peking: n.p., 1967."
+    },
+    {
+      "id": "bib-910-15",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 15,
+      "source_layout_entry": "Mao Chu-hsi wen-hsuan ^giffiXS (Selected writings by Chairman Mao), n.p., n.d.",
+      "manuscript_entry": "Mao Chu-hsi wen-hsuan 毛主席文選（毛主席文选）. n.p., n.d."
+    },
+    {
+      "id": "bib-910-16",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 16,
+      "source_layout_entry": "Mao Mao € * . \"In the days spent in Kiangsi.\" JMfP, 22 August 1984, in FBIS\n Daily Report: China, 23 August 1984, K1-K6.",
+      "manuscript_entry": "Mao Mao 毛毛 . \"In the days spent in Kiangsi.\" JMJP, 22 August 1984, in FBIS Daily Report: China, 23 August 1984, K1-K6."
+    },
+    {
+      "id": "bib-910-17",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 17,
+      "source_layout_entry": "Mao, MTHC. See Mao Tse-tung. Hsuan-chi.",
+      "manuscript_entry": "Mao, MTHC. 参见 Mao Tse-tung. Hsuan-chi。"
+    },
+    {
+      "id": "bib-910-18",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 18,
+      "source_layout_entry": "Mao Tse-tung. See also Mao Chu-hsi",
+      "manuscript_entry": "Mao Tse-tung. 另见 Mao Chu-hsi …"
+    },
+    {
+      "id": "bib-910-19",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 19,
+      "source_layout_entry": "Mao Tse-tung. Hsuan-chi S i (Selected works). Peking: Jen-min, vols. 1-4, i960;\n vol. 5, 1977. Cited as MTHC.",
+      "manuscript_entry": "Mao Tse-tung. Hsuan-chi 選集（选集）. Peking: Jen-min, 第1—4卷，1960；第5卷，1977。引文中简称MTHC。"
+    },
+    {
+      "id": "bib-910-20",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 20,
+      "source_layout_entry": "Mao, SW. See Mao Tse-tung, Selected works of Mao Tse-tung.",
+      "manuscript_entry": "Mao, SW. 参见 Mao Tse-tung, Selected works of Mao Tse-tung。"
+    },
+    {
+      "id": "bib-910-21",
+      "pdf_page": 910,
+      "printed_page": 988,
+      "page_entry_order": 21,
+      "source_layout_entry": "Mao Tse-tung. Selected works of Mao Tse-tung [English trans.]. Peking: FLP, vols.\n  1-3, 1965; vol. 4, 1961; vol. 5, 1977. Cited as Mao, SW.",
+      "manuscript_entry": "Mao Tse-tung. Selected works of Mao Tse-tung〔英译本〕. Peking: FLP, 第1—3卷，1965；第4卷，1961；第5卷，1977。引文中简称Mao, SW。"
+    },
+    {
+      "id": "bib-911-01",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 1,
+      "source_layout_entry": "Mao Tse-tung. Selected readings. Peking: FLP, 1967. Trans, of an earlier, and\n  substantially different, version of Mao Tse-tung chu-tso hsuan-tu.",
+      "manuscript_entry": "Mao Tse-tung. Selected readings. Peking: FLP, 1967. 译自 Mao Tse-tung chu-tso hsuan-tu 的一个较早版本，内容有相当大的差异。"
+    },
+    {
+      "id": "bib-911-02",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 2,
+      "source_layout_entry": "Mao Tse-tung. Miscellany of Mao Tse-tung Thought (1949—196$). 2 vols. Arlington,\n  Va.: Joint Publications Research Service, Nos. 61269-1 and -2, 20 February\n  1974. [Trans, of materials from Mao Tse-tung ssu-hsiang wan-sui.]",
+      "manuscript_entry": "Mao Tse-tung. Miscellany of Mao Tse-tung Thought (1949–1968). 2卷。Arlington, Va.: Joint Publications Research Service, 第61269-1、61269-2号，1974年2月20日。〔所收资料译自 Mao Tse-tung ssu-hsiang wan-sui。〕"
+    },
+    {
+      "id": "bib-911-03",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 3,
+      "source_layout_entry": "Mao Tse-tung. Pien-cheng wei-wu-lun: chiang-shou t'i-kang ?UH!i>t$Ji£:ilgSiiS\n  (Dialectical materialism: lecture notes). Dairen: Ta-chung shu-tien, n.d.\n  [c. 1946].",
+      "manuscript_entry": "Mao Tse-tung. Pien-cheng wei-wu-lun: chiang-shou t'i-kang 辯證唯物論：講授提綱（辩证唯物论：讲授提纲）. Dairen: Ta-chung shu-tien, 未署出版年〔约1946〕。"
+    },
+    {
+      "id": "bib-911-04",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 4,
+      "source_layout_entry": "Mao Tse-tung ssu-hsiang wan-sui! 3sSO.ffiiSiS! (Long live Mao Tse-tung\n  Thought!). Peking: n.p., 1967. Cited as Wan-sui (1967).",
+      "manuscript_entry": "Mao Tse-tung ssu-hsiang wan-sui! 毛澤東思想萬歲！（毛泽东思想万岁！） Peking: n.p., 1967. 引文中简称Wan-sui (1967)。"
+    },
+    {
+      "id": "bib-911-05",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 5,
+      "source_layout_entry": "Mao Tse-tung ssu-hsiang wan-sui. Peking: n.p., 1967. Supplement. Cited as Wan-sui\n  (Supplement).",
+      "manuscript_entry": "Mao Tse-tung ssu-hsiang wan-sui. Peking: n.p., 1967. 补编。引文中简称Wan-sui（补编）。"
+    },
+    {
+      "id": "bib-911-06",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 6,
+      "source_layout_entry": "Mao Tse-tung ssu-hsiang wan-sui! Peking: n.p., 1969. Cited as Wan-sui (1969).",
+      "manuscript_entry": "Mao Tse-tung ssu-hsiang wan-sui! Peking: n.p., 1969. 引文中简称Wan-sui (1969)。"
+    },
+    {
+      "id": "bib-911-07",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 7,
+      "source_layout_entry": "Mao Tse-tung che-hsueh ssu-hsiang (chai-lu) €^Se*Sffl(ffi!SS) (Mao Tse-tung's\n  philosophical thought [extracts]). Compiled by the Department of Philosophy\n  of Peking University. Peking: i960.",
+      "manuscript_entry": "Mao Tse-tung che-hsueh ssu-hsiang (chai-lu) 毛澤東哲學思想（摘錄）（毛泽东哲学思想〔摘录〕）. 北京大学哲学系编。Peking: 1960."
+    },
+    {
+      "id": "bib-911-08",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 8,
+      "source_layout_entry": "Mao Tse-tung t'ung-chih lun Ma-k'o-ssu-chu-i che-hsueh (chai-lu) ^rfWislsSiftS^SSIS\n  tf¥ (iSS) (Comrade Mao Tse-tung on Marxist philosophy [extracts]).\n  Urumchi: Sinkiang: ch'ing-nien, i960. Compiled by the Office for Teaching\n  and Research in Philosophy of the Party School under the Chinese Communist\n  Party Committee, Sinkiang Uighur Autonomous Region.",
+      "manuscript_entry": "Mao Tse-tung t'ung-chih lun Ma-k'o-ssu-chu-i che-hsueh (chai-lu) 毛澤東同志論馬克思主義哲學（摘錄）（毛泽东同志论马克思主义哲学〔摘录〕）. Urumchi: Sinkiang: ch'ing-nien, 1960. 中共新疆维吾尔自治区委员会党校哲学教研室编。"
+    },
+    {
+      "id": "bib-911-09",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 9,
+      "source_layout_entry": "Mao Tse-tung chu-tso, yen-lun, wen-tien mu-lu %'MW-^S^. f a . AflLSSS (A bibli-\n  ography of Mao Tse-tung's writings, speeches, and telegrams). Peking:\n  Chung-kuo jen-min chieh-fang-chuh cheng-chih hsueh-yuan hsun-lien pu\n  t'u-shu tzu-liao kuan, February 1961.",
+      "manuscript_entry": "Mao Tse-tung chu-tso, yen-lun, wen-tien mu-lu 毛澤東著作、言論、文電目錄（毛泽东著作、言论、文电目录）. Peking: Chung-kuo jen-min chieh-fang-chün cheng-chih hsueh-yuan hsun-lien pu t'u-shu tzu-liao kuan, February 1961."
+    },
+    {
+      "id": "bib-911-10",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 10,
+      "source_layout_entry": "Mao Tse-tung. Selected letters. See Mao tse-tung shu-hsin hsuan-chi.",
+      "manuscript_entry": "Mao Tse-tung. Selected letters. 参见 Mao Tse-tung shu-hsin hsuan-chi。"
+    },
+    {
+      "id": "bib-911-11",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 11,
+      "source_layout_entry": "Mao Tse-tung. Quotations from Chairman Mao Tse-tung. Peking: Jen-min, 1966.",
+      "manuscript_entry": "Mao Tse-tung. Quotations from Chairman Mao Tse-tung. Peking: Jen-min, 1966."
+    },
+    {
+      "id": "bib-911-12",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 12,
+      "source_layout_entry": "Mao Tse-tung. A critique of Soviet economics. Trans by Moss Roberts. New York:\n  Monthly Review Press, 1977. [A translation of Mao Tse-tung, \"Tu\n  'cheng-chih ching-chi-hsueh . . . ' \" ] .",
+      "manuscript_entry": "Mao Tse-tung. A critique of Soviet economics. Moss Roberts译。New York: Monthly Review Press, 1977. 〔译自毛泽东“Tu ‘cheng-chih ching-chi-hsueh …’”。〕"
+    },
+    {
+      "id": "bib-911-13",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 13,
+      "source_layout_entry": "Mao Tse-tung shu-hsin hsuan-chi €i$$tf©gSS5 (Selected letters of Mao Tse-tung).\n  Peking: Jen-min, 1983.",
+      "manuscript_entry": "Mao Tse-tung shu-hsin hsuan-chi 毛澤東書信選集（毛泽东书信选集）. Peking: Jen-min, 1983."
+    },
+    {
+      "id": "bib-911-14",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 14,
+      "source_layout_entry": "[Mao Tse-tung]. Chien-kuo i-lai Mao Tse-tung wen-kao iiBWSS^SKXfiS (Draft\n  writings by Mao Tse-tung since the establishment of the regime). Vol. 1:\n  September 1949-December i9;o. Vol. 2: 1951. vol. 3: 1952. vol. 4: 1953-54.\n  Peking: Chung-yang wen-hsien, 1987-90.",
+      "manuscript_entry": "[Mao Tse-tung]. Chien-kuo i-lai Mao Tse-tung wen-kao 建國以來毛澤東文稿（建国以来毛泽东文稿）. 第1卷：1949年9月—1950年12月；第2卷：1951年；第3卷：1952年；第4卷：1953—54年。Peking: Chung-yang wen-hsien, 1987–90."
+    },
+    {
+      "id": "bib-911-15",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 15,
+      "source_layout_entry": "Mao Tse-tung. Mao Chu-hsi shih-t^'u san-shih-ch'i shou %±J£g#i«)3.+-b'&\n  (Thirty-seven poems by Chairman Mao). Peking: Wen-wu, 1963.",
+      "manuscript_entry": "Mao Tse-tung. Mao Chu-hsi shih-tz'u san-shih-ch'i shou 毛主席詩詞三十七首（毛主席诗词三十七首）. Peking: Wen-wu, 1963."
+    },
+    {
+      "id": "bib-911-16",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 16,
+      "source_layout_entry": "Mao Tse-tung chu-tso hsuan-tu ^WSSfPSS* (Selected readings from Mao\n  Tse-tung's writings). 2 vols. Peking: Jen-min, 1986.",
+      "manuscript_entry": "Mao Tse-tung chu-tso hsuan-tu 毛澤東著作選讀（毛泽东著作选读）. 2卷。Peking: Jen-min, 1986."
+    },
+    {
+      "id": "bib-911-17",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 17,
+      "source_layout_entry": "Mao Tse-tung che-hsuehp'i-chu-chi ^iSSStJSStttSI (Mao Tse-tung's collected annot-\n  ations on philosophy). Peking: Chung-yang wen-hsien, 1988.",
+      "manuscript_entry": "Mao Tse-tung che-hsueh p'i-chu-chi 毛澤東哲學批註集（毛泽东哲学批注集）. Peking: Chung-yang wen-hsien, 1988."
+    },
+    {
+      "id": "bib-911-18",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 18,
+      "source_layout_entry": "Mao Tse-tung. \"Mao-tun lun\" %•!§& (On contradiction). MTHC, 1.278-326.",
+      "manuscript_entry": "Mao Tse-tung. \"Mao-tun lun\" 矛盾論（矛盾论）. MTHC, 1.278–326."
+    },
+    {
+      "id": "bib-911-19",
+      "pdf_page": 911,
+      "printed_page": 989,
+      "page_entry_order": 19,
+      "source_layout_entry": "Mao Tse-tung. \"Ch'ing-nien yun-tung ti fang-hsiang\" ff*f iHSW;fr|£] (The orien-\n tation of the youth movement). [Speech on the 20th anniversary of the May\n 4th Movement]. MTHC, 2.549—57.",
+      "manuscript_entry": "Mao Tse-tung. \"Ch'ing-nien yun-tung ti fang-hsiang\" 青年運動的方向（青年运动的方向）. 〔五四运动二十周年纪念讲话。〕 MTHC, 2.549–57.",
+      "continues_on_pdf_page": 912
+    },
+    {
+      "id": "bib-912-01",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 1,
+      "source_layout_entry": "Mao Tse-tung. \"Chung-kuo ko-ming yu\" Chung-kuo kung-ch'an-tang\" 4>H¥$\n #3cf3IS*<iK; (The Chinese revolution and the Chinese Communist Party).\n MTHC, 2.615-50.",
+      "manuscript_entry": "Mao Tse-tung. \"Chung-kuo ko-ming yü Chung-kuo kung-ch'an-tang\" 中國革命與中國共產黨（中国革命与中国共产党）. MTHC, 2.615–50."
+    },
+    {
+      "id": "bib-912-02",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 2,
+      "source_layout_entry": "Mao Tse-tung. \"Hsin min-chu chu-i lun\" SfSi±8sft (On new democracy).\n MTHC, 2.655-704.",
+      "manuscript_entry": "Mao Tse-tung. \"Hsin min-chu chu-i lun\" 新民主主義論（新民主主义论）. MTHC, 2.655–704."
+    },
+    {
+      "id": "bib-912-03",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 3,
+      "source_layout_entry": "Mao Tse-tung. \"Lun jen-min min-chu chuan-cheng: chi-nien Chung-kuo\n kung-ch'an-tang erh-shih-pa chou-nien\" HAggiWi&ilS&^a&giKr + Ail^\n (On the People's Democratic Dictatorship: in commemoration of the 28th\n anniversary of the Chinese Communist Party). MTHC, 4.1473-86.",
+      "manuscript_entry": "Mao Tse-tung. \"Lun jen-min min-chu chuan-cheng: chi-nien Chung-kuo kung-ch'an-tang erh-shih-pa chou-nien\" 論人民民主專政：紀念中國共產黨二十八週年（论人民民主专政：纪念中国共产党二十八周年）. MTHC, 4.1473–86."
+    },
+    {
+      "id": "bib-912-04",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 4,
+      "source_layout_entry": "Mao Tse-tung. \"Tsai sheng, shih, tzu-chih-ch'ii tang-wei shu-chi hui-i shang ti\n chiang-hua\" ft*, ffi. S^EJRS»l3*6S±6*)aiS (Talk at the meeting of provin-\n cial, municipal, and autonomous area Party secretaries) [27 January 1957].\n MTHC, 5.568.",
+      "manuscript_entry": "Mao Tse-tung. \"Tsai sheng, shih, tzu-chih-ch'ü tang-wei shu-chi hui-i shang ti chiang-hua\" 在省、市、自治區黨委書記會議上的講話（在省、市、自治区党委书记会议上的讲话）〔1957年1月27日〕. MTHC, 5.368."
+    },
+    {
+      "id": "bib-912-05",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 5,
+      "source_layout_entry": "Mao Tse-tung. \"Kuan-yu'cheng-ch'ueh ch'u-li jen-min nei-pu mao-tun ti wen-t'i\"\n BSKIESigsgAgftSB^/iWFRJg (On the correct handling of contradictions\n among the people). [Talk of 27 February 1957]. MTHC, 5.392.",
+      "manuscript_entry": "Mao Tse-tung. \"Kuan-yü cheng-ch'ueh ch'u-li jen-min nei-pu mao-tun ti wen-t'i\" 關於正確處理人民內部矛盾的問題（关于正确处理人民内部矛盾的问题）. 〔1957年2月27日讲话。〕 MTHC, 5.392."
+    },
+    {
+      "id": "bib-912-06",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 6,
+      "source_layout_entry": "Mao Tse-tung. \"Tso ko-ming ti ts'u-chin-p'ai\" f^firJWfflitiE (Be promoters of\n progress) [Speech at the Third Plenum 9 October 1957]. MTHC, 5.497.",
+      "manuscript_entry": "Mao Tse-tung. \"Tso ko-ming ti ts'u-chin-p'ai\" 作革命的促進派（作革命的促进派）〔1957年10月9日在三中全会上的讲话〕. MTHC, 5.497."
+    },
+    {
+      "id": "bib-912-07",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 7,
+      "source_layout_entry": "Mao Tse-tung. \"I-ch'ieh fan-tung-p'ai to shih chih lao-hu\" — SJKKiiEiiSgSEig^-\n (All reactionaries are paper tigers). [Speech of 18 November 1957 in Moscow].\n MTHC, 5.531.",
+      "manuscript_entry": "Mao Tse-tung. \"I-ch'ieh fan-tung-p'ai to shih chih lao-hu\" 一切反動派都是紙老虎（一切反动派都是纸老虎）. 〔1957年11月18日在莫斯科的讲话。〕 MTHC, 5.531."
+    },
+    {
+      "id": "bib-912-08",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 8,
+      "source_layout_entry": "Mao Tse-tung. \"Lun shih ta kuan-hsi\" fS+^MfS (On the ten great relationships).\n MTHC, 5.267-88. Trans, in Stuart R. Schram, ed., Mao Tse-tung unrehearsed.",
+      "manuscript_entry": "Mao Tse-tung. \"Lun shih ta kuan-hsi\" 論十大關係（论十大关系）. MTHC, 5.267–88. 译载Stuart R. Schram, ed., Mao Tse-tung unrehearsed。"
+    },
+    {
+      "id": "bib-912-09",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 9,
+      "source_layout_entry": "Mao Tse-tung. \"Report on an investigation of the peasant movement in Hunan.\"\n [March 1927]. Mao, SW, 1.23—5 9. (Pages vary in different editions.)",
+      "manuscript_entry": "Mao Tse-tung. \"Report on an investigation of the peasant movement in Hunan.\" 〔1927年3月。〕 Mao, SW, 1.23–59. （各版页码有别。）"
+    },
+    {
+      "id": "bib-912-10",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 10,
+      "source_layout_entry": "Mao Tse-tung. \"Talks at the Yenan forum on literature and art.\" Mao, SW, 3.\n 69-98.",
+      "manuscript_entry": "Mao Tse-tung. \"Talks at the Yenan forum on literature and art.\" Mao, SW, 3.69–98."
+    },
+    {
+      "id": "bib-912-11",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 11,
+      "source_layout_entry": "Mao Tse-tung. \"Tu 'cheng-chih ching-chi-hsueh chiao-k'o shu'\" si {Rtesffiaf*\n tSt£HJ> (Reading notes on the [Soviet] textbook of political economy). Wan-sui\n (1967), 167—247. The best English version is Mao Tse-tung, A. critique of Soviet\n  economics, q.v.",
+      "manuscript_entry": "Mao Tse-tung. \"Tu 'cheng-chih ching-chi-hsueh chiao-k'o shu'\" 讀《政治經濟學教科書》（读〔苏联〕《政治经济学教科书》）. Wan-sui (1967), 167–247. 最佳英译为 Mao Tse-tung, A critique of Soviet economics，见该条。"
+    },
+    {
+      "id": "bib-912-12",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 12,
+      "source_layout_entry": "Mao Tse-tung. \"Tsai Hangchow hui-i shang ti chiang-hua\"\n (Talk at the Hangchow meeting) [December 1965]. Wan-sui (1969).",
+      "manuscript_entry": "Mao Tse-tung. \"Tsai Hangchow hui-i shang ti chiang-hua\" 在杭州會議上的講話（在杭州会议上的讲话）〔1965年12月〕. Wan-sui (1969)."
+    },
+    {
+      "id": "bib-912-13",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 13,
+      "source_layout_entry": "Mao Tse-tung. \"Tsai Ch'eng-tu hui-i shang ti chiang-hua\"\n (Talks at the Chengtu conference) [March 1958]. Wan-sui(1969), 159-80.",
+      "manuscript_entry": "Mao Tse-tung. \"Tsai Ch'eng-tu hui-i shang ti chiang-hua\" 在成都會議上的講話（在成都会议上的讲话）〔1958年3月〕. Wan-sui (1969), 159–80."
+    },
+    {
+      "id": "bib-912-14",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 14,
+      "source_layout_entry": "Mao Tse-tung. \"Tsai Hankow hui-i shang ti chiang-hua\" 4SP#ia±WMffi (Talk\n at the Hankow meeting) [April 1957]. Wan-sui(1969), 180.",
+      "manuscript_entry": "Mao Tse-tung. \"Tsai Hankow hui-i shang ti chiang-hua\" 在漢口會議上的講話（在汉口会议上的讲话）〔1957年4月〕. Wan-sui (1969), 180."
+    },
+    {
+      "id": "bib-912-15",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 15,
+      "source_layout_entry": "Mao Tse-tung. \"Tsai k'uo-ta ti chung-yang kung-tso hui-i shang ti chiang-hua\"\n ««*M4\"*Xff £B8±Wf*e (Speech at the enlarged Central Work Conference)\n [30 January 1962]. Wan-sui(1969), 399—423.",
+      "manuscript_entry": "Mao Tse-tung. \"Tsai k'uo-ta ti chung-yang kung-tso hui-i shang ti chiang-hua\" 在擴大的中央工作會議上的講話（在扩大的中央工作会议上的讲话）〔1962年1月30日〕. Wan-sui (1969), 399–423."
+    },
+    {
+      "id": "bib-912-16",
+      "pdf_page": 912,
+      "printed_page": 990,
+      "page_entry_order": 16,
+      "source_layout_entry": "Mao Tse-tung. \"San-ko fu tsung-li hui-pao shih ti ch'a-hua\" H.(\n  BS (Interjections at a report meeting with three vice-premiers) [May 1964].\n  Wan-sui (1969), 494.",
+      "manuscript_entry": "Mao Tse-tung. \"San-ko fu tsung-li hui-pao shih ti ch'a-hua\" 三個副總理匯報時的插話（三个副总理汇报时的插话）〔1964年5月〕. Wan-sui (1969), 494.",
+      "continues_on_pdf_page": 913
+    },
+    {
+      "id": "bib-913-01",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 1,
+      "source_layout_entry": "Mao Tse-tung. \"Ch'un-chieh t'an-hua chi-yao\" UfiiKggfflg (Summary of talk at\n  the Spring Festival) [13 February 1964]. Wan-sui(1969), 45 5-65.",
+      "manuscript_entry": "Mao Tse-tung. \"Ch'un-chieh t'an-hua chi-yao\" 春節談話紀要（春节谈话纪要）〔1964年2月13日〕. Wan-sui (1969), 455–65."
+    },
+    {
+      "id": "bib-913-02",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 2,
+      "source_layout_entry": "Mao Tse-tung. \"Chao-chien shou-tu hung-tai-hui fu-tse jen ti t'an-hua\" BUSSSC\n  ft#*JtAftKtg (Talk with responsible Red Guard leaders from the capital).\n  Wan-sin (1969), 687-716.",
+      "manuscript_entry": "Mao Tse-tung. \"Chao-chien shou-tu hung-tai-hui fu-tse jen ti t'an-hua\" 召見首都紅代會負責人的談話（召见首都红代会负责人的谈话）. Wan-sui (1969), 687–716."
+    },
+    {
+      "id": "bib-913-03",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 3,
+      "source_layout_entry": "Mao Tse-tung. \"Kei Lin Piao, Ho Lung, Nieh Jung-chen, Hsiao Hua chu\n  t'ung-chih ti hsin\" *&#i£. « « . « & $ . mmmm^mm (Letter to Comrades Lin\n  Piao, Ho Lung, Nieh Jung-chen, and Hsiao Hua) [December 1963]. [Mao],\n  T^u-liao Hsuan-pien. Reproduced by Center for Chinese Research Materials,\n  287.",
+      "manuscript_entry": "Mao Tse-tung. \"Kei Lin Piao, Ho Lung, Nieh Jung-chen, Hsiao Hua chu t'ung-chih ti hsin\" 給林彪、賀龍、聶榮臻、蕭華諸同志的信（给林彪、贺龙、聂荣臻、萧华诸同志的信）〔1963年12月〕. [Mao], Tzu-liao Hsuan-pien. Center for Chinese Research Materials复制，287。"
+    },
+    {
+      "id": "bib-913-04",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 4,
+      "source_layout_entry": "Mao Tse-tung. \"Kei yin-yueh kung-tso-che t'an-hua\" J S f i i f t * l 5 g (Talk to\n  music workers). Trans, in Stuart R. Schram, ed. Mao Tse-tung unrehearsed, 84-\n  90.",
+      "manuscript_entry": "Mao Tse-tung. \"Kei yin-yueh kung-tso-che t'an-hua\" 給音樂工作者談話（给音乐工作者谈话）. 译载Stuart R. Schram, ed., Mao Tse-tung unrehearsed, 84–90."
+    },
+    {
+      "id": "bib-913-05",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 5,
+      "source_layout_entry": "Mao Tse-tung. \"Tsai Chung-kuo kung-ch'an-tang ti-chiu-chieh chung-yang\n  wei-yuan-hui ti-i-tz'u ch'iian-t'i hui-i shang ti chiang-hua\" IS.'PWl&S.M^ii&'P\n  * S f l t S - * i « & a ± W a a (Talk at the First Plenum of the Ninth Central\n  Committee of the Chinese Communist Party) [28 April 1969]. CKYC, 4.3\n  (March 1970), 120-26.",
+      "manuscript_entry": "Mao Tse-tung. \"Tsai Chung-kuo kung-ch'an-tang ti-chiu-chieh chung-yang wei-yuan-hui ti-i-tz'u ch'üan-t'i hui-i shang ti chiang-hua\" 在中國共產黨第九屆中央委員會第一次全體會議上的講話（在中国共产党第九届中央委员会第一次全体会议上的讲话）〔1969年4月28日〕. CKYC, 4.3 (March 1970), 120–26."
+    },
+    {
+      "id": "bib-913-06",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 6,
+      "source_layout_entry": "Mao Tse-tung. \"Reply to Comrade Kuo Mo-jo\" (17 November 1961). Chinese\n  Literature, 4 (1976), 43.",
+      "manuscript_entry": "Mao Tse-tung. \"Reply to Comrade Kuo Mo-jo\" (17 November 1961). Chinese Literature, 4 (1976), 43."
+    },
+    {
+      "id": "bib-913-07",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 7,
+      "source_layout_entry": "Mao Tse-tung. \"Reply to Comrade Kuo Mo-jo\" (9 January 1963). Chinese Litera-\n  ture, 4 (1976), 48-49.",
+      "manuscript_entry": "Mao Tse-tung. \"Reply to Comrade Kuo Mo-jo\" (9 January 1963). Chinese Literature, 4 (1976), 48-49."
+    },
+    {
+      "id": "bib-913-08",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 8,
+      "source_layout_entry": "\"Mao Tse-tung's private letter to Chiang Ch'ing (July 8, 1966).\" CLG, 6.2\n  (Summer 1973), 96-100.",
+      "manuscript_entry": "\"Mao Tse-tung's private letter to Chiang Ch'ing (July 8, 1966).\" CLG, 6.2 (Summer 1973), 96-100."
+    },
+    {
+      "id": "bib-913-09",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 9,
+      "source_layout_entry": "Mao Tse-tung. \"Tsai Pei-tai-ho hui-i shang ti chiang-hua\" ttJtJEfBJ#ai±WWg\n  (Talk at the Pei-tai-ho conference) [August 1958]. Hsueh-hsi t^u-liao.",
+      "manuscript_entry": "Mao Tse-tung. \"Tsai Pei-tai-ho hui-i shang ti chiang-hua\" 在北戴河會議上的講話（在北戴河会议上的讲话）〔1958年8月〕. Hsueh-hsi tzu-liao."
+    },
+    {
+      "id": "bib-913-10",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 10,
+      "source_layout_entry": "Mao Tse-tung. \"Speech at the Lushan Conference,\" 23 July 1959, in Stuart R.\n  Schram, ed., Chairman Mao talks to the people, 131-46.",
+      "manuscript_entry": "Mao Tse-tung. \"Speech at the Lushan Conference,\" 23 July 1959, in Stuart R. Schram, ed., Chairman Mao talks to the people, 131-46."
+    },
+    {
+      "id": "bib-913-11",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 11,
+      "source_layout_entry": "Mao Tse-tung. \"Fan-tui pen-pen chu-i\" fifit$;££g (Oppose bookism). In Mao,\n  Selected readings, 48-5 8.",
+      "manuscript_entry": "Mao Tse-tung. \"Fan-tui pen-pen chu-i\" 反對本本主義（反对本本主义）. In Mao, Selected readings, 48–58."
+    },
+    {
+      "id": "bib-913-12",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 12,
+      "source_layout_entry": "Mao Tse-tung. \"Tsai pa-chieh shih-chung ch'iian-hui shang ti chiang-hua\" 2EAH\n + + i « ± » 9 l g (Address at the Tenth Plenum of the Eighth Central\n Committee) [24 September 1962]. Wan-sui(1969), 430—36.",
+      "manuscript_entry": "Mao Tse-tung. \"Tsai pa-chieh shih-chung ch'üan-hui shang ti chiang-hua\" 在八屆十中全會上的講話（在八届十中全会上的讲话）〔1962年9月24日〕. Wan-sui (1969), 430–36."
+    },
+    {
+      "id": "bib-913-13",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 13,
+      "source_layout_entry": "Mao Tse-tung ssu-hsiang yen-chiu %i$MB.g>M9c (Research on Mao                   Tse-tung\n Thought). Quarterly. Ch'eng-tu: 1983— .",
+      "manuscript_entry": "Mao Tse-tung ssu-hsiang yen-chiu 毛澤東思想研究（毛泽东思想研究）. 季刊。Ch'eng-tu: 1983– ."
+    },
+    {
+      "id": "bib-913-14",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 14,
+      "source_layout_entry": "Mao Tun 3P/i. \"T'an tsui-chin ti tuan-p'ien hsiao-shuo\" SS&ifiMJSIt^jJi (On\n recent short stories). Jen-min wen-hsueh, 6(1958), 4-8.",
+      "manuscript_entry": "Mao Tun 茅盾. \"T'an tsui-chin ti tuan-p'ien hsiao-shuo\" 談最近的短篇小說（谈最近的短篇小说）. Jen-min wen-hsueh, 6 (1958), 4–8."
+    },
+    {
+      "id": "bib-913-15",
+      "pdf_page": 913,
+      "printed_page": 991,
+      "page_entry_order": 15,
+      "source_layout_entry": "Mao Tun. \"Fan-ying she-hui chu-i yueh-chin ti shih-tai, t'ui-tung she-hui chu-i\n ti yueh-chin\" R8fe&*±«H!I«i8tt,««>tt#£«W»it (Reflect the age of the\n socialist leap forward, promote the socialist leap forward). Jen-min wen-hsueh, 8\n (i960), 8-36.",
+      "manuscript_entry": "Mao Tun. \"Fan-ying she-hui chu-i yueh-chin ti shih-tai, t'ui-tung she-hui chu-i ti yueh-chin\" 反映社會主義躍進的時代，推動社會主義的躍進（反映社会主义跃进的时代，推动社会主义的跃进）. Jen-min wen-hsueh, 8 (1960), 8–36."
+    },
+    {
+      "id": "bib-914-01",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 1,
+      "source_layout_entry": "Mao Zedong's \"On contradiction?' See Knight, Nick.",
+      "manuscript_entry": "Mao Zedong's \"On contradiction.\" 参见 Knight, Nick。"
+    },
+    {
+      "id": "bib-914-02",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 2,
+      "source_layout_entry": "Martin, Helmut, ed. Mao Zedong. Texte. 6 vols. in 7. Munich: Carl Hanser Verlag,\n   1979-82.",
+      "manuscript_entry": "Martin, Helmut, ed. Mao Zedong. Texte. 6卷，分7册。 Munich: Carl Hanser Verlag, 1979-82."
+    },
+    {
+      "id": "bib-914-03",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 3,
+      "source_layout_entry": "Marx, Karl. \"Critique of the Gotha Programme,\" in Karl Marx and Friedrich\n   Engels, Selected works. London: Laurence & Wishart, 1970,311-31.",
+      "manuscript_entry": "Marx, Karl. \"Critique of the Gotha Programme,\" in Karl Marx and Friedrich Engels, Selected works. London: Laurence & Wishart, 1970, 311-31."
+    },
+    {
+      "id": "bib-914-04",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 4,
+      "source_layout_entry": "Materials Group of the Party History Teaching and Research Office of the CCP\n , Central Party School. See Chung-kuo kung-chan tang li-t\\u chung-yao hui-i-chi.",
+      "manuscript_entry": "Materials Group of the Party History Teaching and Research Office of the CCP Central Party School. 参见 Chung-kuo kung-chan tang li-t'zu chung-yao hui-i-chi。"
+    },
+    {
+      "id": "bib-914-05",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 5,
+      "source_layout_entry": "Mathews, Jay, and Mathews, Linda. One billion: a China chronicle. New York:\n   Ballantine Books, 1983.",
+      "manuscript_entry": "Mathews, Jay, and Mathews, Linda. One billion: a China chronicle. New York: Ballantine Books, 1983."
+    },
+    {
+      "id": "bib-914-06",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 6,
+      "source_layout_entry": "Matthews, Mervyn. Education in the Soviet Union: policies and institutions since Stalin.\n   London: George Allen & Unwin, 1982.",
+      "manuscript_entry": "Matthews, Mervyn. Education in the Soviet Union: policies and institutions since Stalin. London: George Allen & Unwin, 1982."
+    },
+    {
+      "id": "bib-914-07",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 7,
+      "source_layout_entry": "Maxwell, Neville. \"The Chinese account of the 1969 fighting at Chenpao.\" CQ,\n   56 (October-December, 1973), 730-39.",
+      "manuscript_entry": "Maxwell, Neville. \"The Chinese account of the 1969 fighting at Chenpao.\" CQ, 56 (October-December, 1973), 730-39."
+    },
+    {
+      "id": "bib-914-08",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 8,
+      "source_layout_entry": "Maxwell, Neville. \"A note on the Amur/Ussuri sector of the Sino-Soviet bound-\n   aries.\" Modern China, 1.1 (January 1975), 116-26.",
+      "manuscript_entry": "Maxwell, Neville. \"A note on the Amur/Ussuri sector of the Sino-Soviet boundaries.\" Modern China, 1.1 (January 1975), 116-26."
+    },
+    {
+      "id": "bib-914-09",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 9,
+      "source_layout_entry": "McDougall, Bonnie S. Mao Zedong's Talks at the Yan'an conference on literature and\n   art\": a translation of the 194} text with commentary. Ann Arbor: Center for\n   Chinese Studies, University of Michigan, 1980.",
+      "manuscript_entry": "McDougall, Bonnie S. Mao Zedong's Talks at the Yan'an conference on literature and art\": a translation of the 1943 text with commentary. Ann Arbor: Center for Chinese Studies, University of Michigan, 1980."
+    },
+    {
+      "id": "bib-914-10",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 10,
+      "source_layout_entry": "McDougall, Bonnie S., ed. Popular Chinese literature and performing arts in the\n   People's Republic of China, 1949—1979. Berkeley: University of California Press,\n   1984.",
+      "manuscript_entry": "McDougall, Bonnie S., ed. Popular Chinese literature and performing arts in the People's Republic of China, 1949—1979. Berkeley: University of California Press, 1984."
+    },
+    {
+      "id": "bib-914-11",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 11,
+      "source_layout_entry": "McDougall, Bonnie S., ed. and trans. Notes from the city of the sun: poems by Bei\n   Dao. Ithaca, N.Y.: China-Japan Program, Cornell University, rev. ed. 1984\n   [1983].",
+      "manuscript_entry": "McDougall, Bonnie S., 编译。 Notes from the city of the sun: poems by Bei Dao. Ithaca, N.Y.: China-Japan Program, Cornell University, 1984年修订版〔1983〕。"
+    },
+    {
+      "id": "bib-914-12",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 12,
+      "source_layout_entry": "McDougall, Bonnie S. \"Poems, poets and Poetry 1976: an exercise in the typology\n   of modern Chinese literature.\" Contemporary China, 2.4 (Winter 1978), 76-124.",
+      "manuscript_entry": "McDougall, Bonnie S. \"Poems, poets and Poetry 1976: an exercise in the typology of modern Chinese literature.\" Contemporary China, 2.4 (Winter 1978), 76-124."
+    },
+    {
+      "id": "bib-914-13",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 13,
+      "source_layout_entry": "Mehnert, Klaus. Peking and Moscow. Trans. Leila Vennewitz. New York: Putnam,\n   1963.",
+      "manuscript_entry": "Mehnert, Klaus. Peking and Moscow. Leila Vennewitz译。 New York: Putnam, 1963."
+    },
+    {
+      "id": "bib-914-14",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 14,
+      "source_layout_entry": "Mehnert, Klaus. Peking and the New Left: at home and abroad. Berkeley: Center for\n   Chinese Studies, University of California, 1969.",
+      "manuscript_entry": "Mehnert, Klaus. Peking and the New Left: at home and abroad. Berkeley: Center for Chinese Studies, University of California, 1969."
+    },
+    {
+      "id": "bib-914-15",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 15,
+      "source_layout_entry": "Meisner, Maurice. Mao's China: a history of the People's Republic. New York: Free\n   Press, 1977.",
+      "manuscript_entry": "Meisner, Maurice. Mao's China: a history of the People's Republic. New York: Free Press, 1977."
+    },
+    {
+      "id": "bib-914-16",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 16,
+      "source_layout_entry": "Meisner, Maurice. Marxism, Maoism, and utopianism: eight essays. Madison: Univer-\n   sity of Wisconsin Press, 1982.",
+      "manuscript_entry": "Meisner, Maurice. Marxism, Maoism, and utopianism: eight essays. Madison: University of Wisconsin Press, 1982."
+    },
+    {
+      "id": "bib-914-17",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 17,
+      "source_layout_entry": "Meisner, Maurice. \"Leninism and Maoism: some populist perspectives on\n   Marxism-Leninism in China.\" CQ, 45 (January-March 1971), 2-36.",
+      "manuscript_entry": "Meisner, Maurice. \"Leninism and Maoism: some populist perspectives on Marxism-Leninism in China.\" CQ, 45 (January-March 1971), 2-36."
+    },
+    {
+      "id": "bib-914-18",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 18,
+      "source_layout_entry": "Melanson, Richard A., ed. Neither cold war nor detente?: Soviet-American relations in\n   the 1980s. Charlottesville: University Press of Virginia, 1982.",
+      "manuscript_entry": "Melanson, Richard A., ed. Neither cold war nor détente?: Soviet-American relations in the 1980s. Charlottesville: University Press of Virginia, 1982."
+    },
+    {
+      "id": "bib-914-19",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 19,
+      "source_layout_entry": "Mendel, Douglas H. The politics of Formosan nationalism. Berkeley: University of\n   California Press, 1970.",
+      "manuscript_entry": "Mendel, Douglas H. The politics of Formosan nationalism. Berkeley: University of California Press, 1970."
+    },
+    {
+      "id": "bib-914-20",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 20,
+      "source_layout_entry": "Me^hdunarodnaia ^bi^n' (International affairs). Monthly. Moscow: \"Znanie,\"\n   1955- •",
+      "manuscript_entry": "Mezhdunarodnaia zhizn'（国际事务）. 月刊。Moscow: \"Znanie,\" 1955– ."
+    },
+    {
+      "id": "bib-914-21",
+      "pdf_page": 914,
+      "printed_page": 992,
+      "page_entry_order": 21,
+      "source_layout_entry": "Miksche, F. O. \"USSR: Rot-China - An der Ostgrenze Russlands Wacht die\n   Dritte Weltmacht.\" Wehr und Wirtschaft (October 1974), 424-428.",
+      "manuscript_entry": "Miksche, F. O. \"USSR: Rot-China - An der Ostgrenze Russlands Wacht die Dritte Weltmacht.\" Wehr und Wirtschaft (October 1974), 424-428."
     }
   ],
   "markdown": "第十五卷/参考书目（中文）.md",
-  "markdown_sha256": "dd36b3deb554c7c215d143d919e0721449c5d845a09d705afb95e9a52882f3ca",
+  "markdown_sha256": "f7565f4551e2d6d8a7cae66a5355fbf09d96d584c9b4ed5cf70d14b149bc6288",
   "independent_professional_review": false,
   "manuscript_repairs": {
     "861": [
@@ -7751,7 +8978,7 @@
   "maintenance_source": "Chinese Markdown; inventory is evidence and QA, not a source for overwriting revised Markdown",
   "translated_full_pdf_pages": [
     861,
-    906
+    914
   ],
   "translated_partial_pdf_page": null,
   "native_transcription_batches": [
@@ -7872,6 +9099,31 @@
         "906：恢复廖蓋隆原题名、聯合報；核正1949–1975、1949–1952、1949–1986及断词。"
       ],
       "untranslated_next": "主卷907／原书985页首继续。"
+    },
+    {
+      "pages_actually_viewed": [
+        907,
+        908,
+        909,
+        910,
+        911,
+        912,
+        913,
+        914
+      ],
+      "new_complete_entries": 152,
+      "inventory_records_source_layout_and_verified_manuscript": true,
+      "source_image_repairs": [
+        "907：恢复林青山、林曼叔、林彪、林荳荳、柳青、劉心武及题名；核正1979–80和字词。",
+        "908：恢复刘氏、罗瑞卿原印署名及书名，核正1945–1957、1958–1967、8.20，Löfstedt跨至909。",
+        "909：补全Löfstedt；Look开刊原印1937，修复1950–1953、1850–1950、1956–1957、1958及标题字形。",
+        "910：核正1985、1960、JMJP、Five等，恢复毛泽东各集题名及机构，译出版本说明。",
+        "911：恢复各毛著汉字题名，核正1968、1950、1960和出版号，末条续至912。",
+        "912：核正MTHC 5.368、1.23–59，恢复杭州、成都条被漏的汉字，末条续至913。",
+        "913：恢复各毛著、茅盾条目汉字，核正455–65、Wan-sui、1960、断词。",
+        "914：核正1943、détente、俄文刊名及断词；McDougall题名后引号照印。"
+      ],
+      "untranslated_next": "主卷915／原书993页首继续。"
     }
   ]
 }
