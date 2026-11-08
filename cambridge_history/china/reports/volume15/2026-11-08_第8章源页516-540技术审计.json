@@ -1,0 +1,538 @@
+{
+  "date": "2026-11-08",
+  "status": "第8章全章及章间页原书技术审计，候选未应用",
+  "source": {
+    "path": "E:\\codes\\translations\\cambridge_history\\china\\15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "sha_verified_this_run": true,
+    "unchanged": true
+  },
+  "scope": "Actually viewed all25pages516–540 in full at260dpi and TOC9; read all raw page text; additional native2x letter checks and all5body contact sheets. English source OCR/layout/notes only, not a sentence-by-sentence semantic audit or Chinese translation review.",
+  "chapter_identity": {
+    "chapter": 8,
+    "title": "Creativity and politics",
+    "author": "Douwe Fokkema",
+    "historical_affiliation": "Professor of Comparative Literature, University of Utrecht",
+    "title_evidence": "tmp/volume15/main-visual/detail-p-516.png",
+    "author_evidence": "tmp/volume15/main-visual/detail-p-9.png",
+    "author_evidence_printed_page": "ix",
+    "byline_on_opening_page": false,
+    "actual_body_pdf_page_range": [
+      516,
+      537
+    ],
+    "actual_body_printed_page_range": [
+      594,
+      615
+    ],
+    "basis": "Actual chapter title, actual complete final paragraph on537, and independently viewed blank/part-title pages538–540; not inferred solely from chapter9 start."
+  },
+  "chapter_boundary_pages": [
+    {
+      "pdf_page": 538,
+      "nominal_printed_slot": 616,
+      "visible_printed_page_number": null,
+      "kind": "blank after chapter8",
+      "visible_content": "Cambridge Histories Online copyright footer only",
+      "evidence": "tmp/volume15/main-visual/detail-p-538.png"
+    },
+    {
+      "pdf_page": 539,
+      "nominal_printed_slot": 617,
+      "visible_printed_page_number": null,
+      "kind": "part title",
+      "visible_content": "PART IV / LIFE AND LETTERS / UNDER COMMUNISM, plus copyright footer",
+      "evidence": "tmp/volume15/main-visual/detail-p-539.png"
+    },
+    {
+      "pdf_page": 540,
+      "nominal_printed_slot": 618,
+      "visible_printed_page_number": null,
+      "kind": "blank verso of part title",
+      "visible_content": "Cambridge Histories Online copyright footer only",
+      "evidence": "tmp/volume15/main-visual/detail-p-540.png"
+    }
+  ],
+  "headings": [
+    {
+      "pdf_page": 517,
+      "printed_page": 595,
+      "text": "LAUNCHING THE CULTURAL REVOLUTION: IDEOLOGICAL ATTACKS ON WRITERS, DISORGANIZATION OF THE CULTURAL BUREAUCRACY"
+    },
+    {
+      "pdf_page": 522,
+      "printed_page": 600,
+      "text": "CHANGES IN THE LITERARY SYSTEM"
+    },
+    {
+      "pdf_page": 529,
+      "printed_page": 607,
+      "text": "THE MODEL PEKING OPERAS ON CONTEMPORARY REVOLUTIONARY THEMES"
+    },
+    {
+      "pdf_page": 533,
+      "printed_page": 611,
+      "text": "1976 AND THE EMERGENCE OF “SCAR LITERATURE”"
+    }
+  ],
+  "footnotes": {
+    "displayed_range": [
+      1,
+      29
+    ],
+    "count": 29,
+    "by_pdf_page": {
+      "516": [],
+      "517": [
+        1
+      ],
+      "518": [],
+      "519": [
+        2
+      ],
+      "520": [
+        3,
+        4,
+        5
+      ],
+      "521": [],
+      "522": [],
+      "523": [],
+      "524": [
+        6,
+        7
+      ],
+      "525": [
+        8,
+        9
+      ],
+      "526": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "527": [
+        14
+      ],
+      "528": [
+        15
+      ],
+      "529": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "530": [
+        20,
+        21,
+        22
+      ],
+      "531": [
+        23
+      ],
+      "532": [],
+      "533": [
+        24
+      ],
+      "534": [
+        25
+      ],
+      "535": [
+        26,
+        27
+      ],
+      "536": [
+        28,
+        29
+      ],
+      "537": [],
+      "538": [],
+      "539": [],
+      "540": []
+    },
+    "cross_page_definitions": [],
+    "definition_sequence_complete": true,
+    "all_definitions_same_page_as_calls": true,
+    "call9_on525_raw_question_mark_restored": true,
+    "last_note": {
+      "number": 29,
+      "pdf_page": 536,
+      "printed_page": 614,
+      "visible": "W. J. F. Jenner, “1979: a new start for literature in China?” CQ, 86 (June1981),294."
+    }
+  },
+  "poems": [
+    {
+      "pdf_page": 525,
+      "printed_page": 603,
+      "type": "indented verse",
+      "line_count": 3,
+      "stanza_count": 1,
+      "lines": [
+        "Sheets of cloud serve as paper for poems,",
+        "The deep water in the lake our ink,",
+        "The pointed trees just so many brushes."
+      ],
+      "note_call": 8,
+      "lead_in_on_previous_pdf_page": 524,
+      "evidence": "tmp/volume15/main-visual/detail-p-525.png"
+    }
+  ],
+  "block_quotations": [
+    {
+      "pdf_page": 529,
+      "printed_page": 607,
+      "type": "smaller-type block prose quotation",
+      "paragraph_count": 1,
+      "printed_line_count": 5,
+      "not_a_poem": true,
+      "text": "We should take up historical operas only on the condition that the carrying out of the main task (that of portraying contemporary life and creating images of workers, peasants and soldiers) is not impeded. Except for those about ghosts and those extolling capitulation and betrayal, good traditional operas can all be staged.",
+      "note_call": 18,
+      "evidence": "tmp/volume15/main-visual/detail-p-529.png"
+    }
+  ],
+  "cross_page_inline_quotations": [
+    {
+      "from_pdf_page": 535,
+      "to_pdf_page": 536,
+      "from": "if one wants to guide literature",
+      "to": "and the arts, one needs to respect the laws of literature and the arts.",
+      "note_call_pdf_page": 536,
+      "note_call": 28,
+      "type": "inline prose quotation continues across page, not a new paragraph"
+    }
+  ],
+  "tables": [],
+  "maps": [],
+  "other_illustrations": [],
+  "body_continuations": [
+    {
+      "from_pdf_page": 517,
+      "to_pdf_page": 518,
+      "from": "Between",
+      "to": "1961 and1964"
+    },
+    {
+      "from_pdf_page": 518,
+      "to_pdf_page": 519,
+      "from": "Literature for national",
+      "to": "defense"
+    },
+    {
+      "from_pdf_page": 519,
+      "to_pdf_page": 520,
+      "from": "subject matter suitable for",
+      "to": "literature"
+    },
+    {
+      "from_pdf_page": 520,
+      "to_pdf_page": 521,
+      "from": "endorsed the tenets of",
+      "to": "the Yenan “Talks”"
+    },
+    {
+      "from_pdf_page": 521,
+      "to_pdf_page": 522,
+      "from": "should be clearly",
+      "to": "exposed."
+    },
+    {
+      "from_pdf_page": 522,
+      "to_pdf_page": 523,
+      "from": "musicians, such as",
+      "to": "Ho Lu-ting"
+    },
+    {
+      "from_pdf_page": 523,
+      "to_pdf_page": 524,
+      "from": "Cultural Revo-",
+      "to": "lution cultural life"
+    },
+    {
+      "from_pdf_page": 524,
+      "to_pdf_page": 525,
+      "from": "again:",
+      "to": "Sheets of cloud serve as paper for poems,"
+    },
+    {
+      "from_pdf_page": 525,
+      "to_pdf_page": 526,
+      "from": "original version of",
+      "to": "The white-haired girl)"
+    },
+    {
+      "from_pdf_page": 527,
+      "to_pdf_page": 528,
+      "from": "class differences. In",
+      "to": "addition, the struggle"
+    },
+    {
+      "from_pdf_page": 528,
+      "to_pdf_page": 529,
+      "from": "favored theatrical",
+      "to": "performances:"
+    },
+    {
+      "from_pdf_page": 530,
+      "to_pdf_page": 531,
+      "from": "ignored in the",
+      "to": "rapturous discussions"
+    },
+    {
+      "from_pdf_page": 531,
+      "to_pdf_page": 532,
+      "from": "plot for a",
+      "to": "play, entitled Chang Ssu-te"
+    },
+    {
+      "from_pdf_page": 532,
+      "to_pdf_page": 533,
+      "from": "traditions other than",
+      "to": "Confucianism,"
+    },
+    {
+      "from_pdf_page": 533,
+      "to_pdf_page": 534,
+      "from": "Chou Yang, theoretician and official,",
+      "to": "in prison1966–76;"
+    },
+    {
+      "from_pdf_page": 534,
+      "to_pdf_page": 535,
+      "from": "young people who",
+      "to": "had been victims"
+    },
+    {
+      "from_pdf_page": 535,
+      "to_pdf_page": 536,
+      "from": "guide literature",
+      "to": "and the arts,"
+    },
+    {
+      "from_pdf_page": 536,
+      "to_pdf_page": 537,
+      "from": "threaten-",
+      "to": "ing campaign against “spiritual pollution”"
+    }
+  ],
+  "source_preserved": [
+    {
+      "pdf_page": 522,
+      "item": "body list of persecuted painters",
+      "visible": "Ch'i Pai-shih and Lin Feng-mien",
+      "evidence": "tmp/volume15/main-visual/detail-p-522.png",
+      "decision": "Names are visibly in the source. Retain attribution; any historical verification belongs in a separate translation/editorial review, not OCR correction."
+    },
+    {
+      "pdf_page": 523,
+      "item": "opening attribution",
+      "visible": "Ho Lu-ting, composer of \"The East Is Red,\"",
+      "evidence": "tmp/volume15/main-visual/detail-p-523.png",
+      "decision": "Exact source attribution retained; no substitution from external knowledge."
+    },
+    {
+      "pdf_page": 524,
+      "find": "During the years.",
+      "evidence": "tmp/volume15/main-visual/detail-p-524.png",
+      "decision": "Raised/small point after years visibly present in original before the next-line1967–71; keep source punctuation rather than silently copyedit."
+    },
+    {
+      "pdf_page": 526,
+      "item": "note13",
+      "visible": "Ching-kang-shan, 33 (7 April 1976)",
+      "evidence": "tmp/volume15/chapter08-native/p-526-lower-2x.png",
+      "decision": "1976 is visibly printed, although nearby body says1967 and the second newspaper date is27May1967. Preserve internal date discrepancy; do not infer1967."
+    },
+    {
+      "pdf_page": 529,
+      "item": "note16 terminal punctuation",
+      "find": "341-61,",
+      "evidence": "tmp/volume15/chapter08-native/p-529-lower-2x.png",
+      "decision": "Original terminal mark reads as a comma; leave raw comma, no silent bibliographic punctuation change."
+    },
+    {
+      "pdf_page": 534,
+      "item": "body biographical statement",
+      "visible": "Wu Han ... committed suicide1967",
+      "evidence": "tmp/volume15/main-visual/detail-p-534.png",
+      "decision": "Original statement and date retained. Historical discrepancy, if checked, must be separate from source OCR."
+    },
+    {
+      "pdf_page": 537,
+      "find": "late 1983 to early 1986",
+      "evidence": "tmp/volume15/main-visual/detail-p-537.png",
+      "decision": "Original visibly says early1986. Retain printed chronological claim; no historical re-dating."
+    }
+  ],
+  "unresolved": [],
+  "visual": {
+    "generated_or_existing_130dpi_pages": [
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540
+    ],
+    "generated_260dpi_pages": [
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540
+    ],
+    "actually_viewed_full_260dpi_pages": [
+      9,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540
+    ],
+    "actually_viewed_body_contacts": [
+      "tmp/volume15/main-visual/main-contact-516-520.jpg",
+      "tmp/volume15/main-visual/main-contact-521-525.jpg",
+      "tmp/volume15/main-visual/main-contact-526-530.jpg",
+      "tmp/volume15/main-visual/main-contact-531-535.jpg",
+      "tmp/volume15/main-visual/main-contact-536-540.jpg"
+    ],
+    "native_pages_generated": [
+      519,
+      524,
+      525,
+      526,
+      529,
+      530,
+      534,
+      535,
+      537
+    ],
+    "actually_viewed_native_2x_crops": [
+      "tmp/volume15/chapter08-native/p-519-lower-2x.png",
+      "tmp/volume15/chapter08-native/p-524-lower-2x.png",
+      "tmp/volume15/chapter08-native/p-525-lower-2x.png",
+      "tmp/volume15/chapter08-native/p-526-lower-2x.png",
+      "tmp/volume15/chapter08-native/p-529-lower-2x.png",
+      "tmp/volume15/chapter08-native/p-530-lower-2x.png",
+      "tmp/volume15/chapter08-native/p-534-lower-2x.png",
+      "tmp/volume15/chapter08-native/p-535-lower-2x.png"
+    ],
+    "native_source_streams_preserved_under": "tmp/volume15/chapter08-native",
+    "native_crop_note": "Nearest-neighbor2x files are viewing aids only; native fullPNG/TIFF unresampled. Full native537 was generated but not separately viewed;537full260dpi was actually viewed.",
+    "generated_lower_contacts_not_claimed_viewed": true,
+    "actually_viewed_file_hashes": {
+      "tmp/volume15/main-visual/detail-p-9.png": "93e9f2daa94a072527bc6207f2cb385b45a716ce3a7ed3e44845c6ac26f8c539",
+      "tmp/volume15/main-visual/detail-p-516.png": "a6988ff86239cf9145c1beb888d51d63d41ec95806e65ac58c31a36d3415f2ac",
+      "tmp/volume15/main-visual/detail-p-517.png": "529cf51dd91b30f84536e7ad0281513406ec2d1c93d7bca6f16b98f148e6a1b6",
+      "tmp/volume15/main-visual/detail-p-518.png": "e562cc46985c5adda066190ed459bbbef5b0d906696964c17eba4c49407655c1",
+      "tmp/volume15/main-visual/detail-p-519.png": "a1e7935f6a98f77cb98594f21f571c59be519c9541ada8c507471ff9579f2d8d",
+      "tmp/volume15/main-visual/detail-p-520.png": "70f579e2a4a76e81eef06cecb7d1263d8fe6baa241a67f70b28c78d222b09f0a",
+      "tmp/volume15/main-visual/detail-p-521.png": "55d3f5d8709dd7e6bc50712a1de34e347c45559fc321f38c333c1844f1fd3021",
+      "tmp/volume15/main-visual/detail-p-522.png": "cf0cec7619291152b6ddac8c0c0fef283ca64b81856a9fc89a8d63e10570c9c4",
+      "tmp/volume15/main-visual/detail-p-523.png": "ea493568227f56a348ff04a0281c5bef2c8955ca034b6ef2fb9bd717c8452b03",
+      "tmp/volume15/main-visual/detail-p-524.png": "505c554ecc78d5a3a9f62a75da6c844b4266897a7fcb6cf6fe243720c29e8957",
+      "tmp/volume15/main-visual/detail-p-525.png": "82199500da310105b009671dc1f33cdfb3331d23d58f600c52ecab2135c5fad0",
+      "tmp/volume15/main-visual/detail-p-526.png": "619ddf589fce4e2691bfa26051413e4a067f181909f5a05caf0d4b097ac0b3c2",
+      "tmp/volume15/main-visual/detail-p-527.png": "cabb82f6f1c1f469cb383a7b3526b5368695f1dee6a61c31036c877b847a101d",
+      "tmp/volume15/main-visual/detail-p-528.png": "6106e8183e96e16dae35331070e27d0e1f914e0648406988f3deccd514a9d47c",
+      "tmp/volume15/main-visual/detail-p-529.png": "c8b5107ed0d0faf4292a866a22f0b6e35c8fb9f28a11e2fd036a0961f0b5a340",
+      "tmp/volume15/main-visual/detail-p-530.png": "416b6f586e8a2dc1b4f5d6a2a89b5d7c4408e77646ae8ffe4b6887202693941c",
+      "tmp/volume15/main-visual/detail-p-531.png": "2330b0b5c6a90ffa3eb8fdcb33121983445695e071ffe7bdeb6dd0a7d87ca415",
+      "tmp/volume15/main-visual/detail-p-532.png": "67962994a82d567f9c5ac3b7e336e346800d40684afb324528726f95eeaa9dad",
+      "tmp/volume15/main-visual/detail-p-533.png": "f82626d6faf53f1c047b93a120c3121be19232db3cf8405bac5b295f6ddc3c6e",
+      "tmp/volume15/main-visual/detail-p-534.png": "c5d6460f17d83e469299783264941ff2ade96e2413819b4aefefc1fed29b1377",
+      "tmp/volume15/main-visual/detail-p-535.png": "7a5f26eb1d40ccf3d3041eaac283eaad5ed09f971b0932d48cd73ba39b5524ed",
+      "tmp/volume15/main-visual/detail-p-536.png": "7f95f336e83bbc217eb1c07be3dc91ba28bafb730b49ac8c0903d1fa81f72f76",
+      "tmp/volume15/main-visual/detail-p-537.png": "dbb53f07a02ad61906c9f7ad01abe88d1a25cffed282fe0ba4b71289ba289a0e",
+      "tmp/volume15/main-visual/detail-p-538.png": "b60470b7c64afe1f9a13cbb03c1fe49067adc35f68675bd1315165e1204901e1",
+      "tmp/volume15/main-visual/detail-p-539.png": "04a320aba32dfc0f6fc6c8c45996dfe86a3961aedbe34663ab54a28fea1bd5b7",
+      "tmp/volume15/main-visual/detail-p-540.png": "3dde77edd82850f1583a6a4db9dfe0d0905633bfed18ec04be6ffa80e8f3e771",
+      "tmp/volume15/main-visual/main-contact-516-520.jpg": "055832012f190cad284f4a955368b11726404a26e187cc1b85eed3f156b5f386",
+      "tmp/volume15/main-visual/main-contact-521-525.jpg": "50daf2eff1af314497a3f01c87151dcfeeff3b0bd986143f4df1932753b9d169",
+      "tmp/volume15/main-visual/main-contact-526-530.jpg": "b203daa297e4c17a0ec8ee2af1d2dbf85477adcaebe95f23de5407665c9672a1",
+      "tmp/volume15/main-visual/main-contact-531-535.jpg": "d6f8b1466530c1f61bb93472f7bb07270b694ff8f3de273d58ea1961c142594d",
+      "tmp/volume15/main-visual/main-contact-536-540.jpg": "6a9100921134ed41b11ffa1e5d20a4d73a5ca37970b6bcf2fe5751e4e65d05e5",
+      "tmp/volume15/chapter08-native/p-519-lower-2x.png": "6ad8c52429667966519c7b59169a89ba25993e8a0964145f60d0c6ccddbce5b1",
+      "tmp/volume15/chapter08-native/p-524-lower-2x.png": "9ae358538ffa7b239999a90e892830e3641f1419145dd47eb0175147a2491f56",
+      "tmp/volume15/chapter08-native/p-525-lower-2x.png": "9c0fa92a4de581594bfe0a52f4d35d072a935f921b4e88ae666f7e4d7fd36b7d",
+      "tmp/volume15/chapter08-native/p-526-lower-2x.png": "6d7ab5495b1ba6583bf2eac32b39b41cf4eb5167b72cb7370197d7e7258cbcf6",
+      "tmp/volume15/chapter08-native/p-529-lower-2x.png": "27f2630d54b0f17137b9771cb3fe0cdb3ac6b561a57d78ac520be9af74d1cffb",
+      "tmp/volume15/chapter08-native/p-530-lower-2x.png": "be21e9b92d7f98de8fb2534a26ace4be2d68dacc3def4ca6587199a59fc7d037",
+      "tmp/volume15/chapter08-native/p-534-lower-2x.png": "398c92879e196bf52ae2b3083f73f3163447729e00db29432d53a26ded0e0460",
+      "tmp/volume15/chapter08-native/p-535-lower-2x.png": "2cb4ad74d11438deb68efa9ac2421243a7b87f4dd6b92dc4a9dc00bb8f3b591c"
+    }
+  },
+  "candidate_file": "data\\volume15\\chapter08-corrections-candidates-p516-540.json",
+  "candidate_count": 83,
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "current_unique_match_every_row": true,
+    "sequential_in_memory_unique_every_row": true,
+    "same_page_find_ranges_nonoverlapping": true,
+    "target_raw_equals_current_before_candidate_changes": true,
+    "shared_files_modified": false
+  },
+  "shared_pages_corrections_english_chinese_progress_readme_edited": false,
+  "candidate_sha256": "2231ed62798b4bc010329c9a25ad4179874f44164eb03a43331fd7f6a051ea15"
+}

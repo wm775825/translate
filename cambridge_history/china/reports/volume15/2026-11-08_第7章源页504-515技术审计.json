@@ -1,0 +1,266 @@
+{
+  "date": "2026-11-08",
+  "status": "第7章504—515技术审计；22候选未应用",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    504,
+    515
+  ],
+  "printed_page_range": [
+    582,
+    593
+  ],
+  "scope": "主核实际查看全部12页260dpi、3联系表、表31原生裁片、6张原注原像素局部；516页130dpi仅作章末边界。不是逐句语义精校或中文翻译。",
+  "candidates": {
+    "path": "data/volume15/chapter07-corrections-candidates-p504-515.json",
+    "sha256": "89842d2793ae63bbbf3091e8eda120cacd38797957cdeab8aea90fade4fb1f37",
+    "bytes": 17348
+  },
+  "candidate_count": 22,
+  "headings": [
+    {
+      "pdf_page": 508,
+      "printed_page": 586,
+      "text": "Higher-level education",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 510,
+      "printed_page": 588,
+      "text": "Employment and youth",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 511,
+      "printed_page": 589,
+      "text": "THE \"CHINESE MODEL\" IN THIRD WORLD PERSPECTIVE",
+      "style": "major centered"
+    }
+  ],
+  "original_notes": {
+    "range": [
+      40,
+      54
+    ],
+    "by_pdf_page": {
+      "504": [
+        40
+      ],
+      "505": [
+        41,
+        42
+      ],
+      "506": [],
+      "507": [
+        43
+      ],
+      "508": [
+        44,
+        45,
+        46
+      ],
+      "509": [
+        47
+      ],
+      "510": [],
+      "511": [
+        48
+      ],
+      "512": [],
+      "513": [],
+      "514": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "515": [
+        54
+      ]
+    },
+    "cross_page_definitions": []
+  },
+  "actually_viewed_full_pages_260dpi": [
+    {
+      "path": "tmp/volume15/main-visual/detail-p-504.png",
+      "sha256": "e8912e49db9f07db617d42527123348403a41de1a47b34e550f889e123280d9e",
+      "bytes": 151291
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-505.png",
+      "sha256": "2194871973a4102b0cd3d0afbbcda57c54d596c8e9121a46c453fa3220a3b4b3",
+      "bytes": 176339
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-506.png",
+      "sha256": "c95695c9bf46acf4017865c88bf37090d7f0945e39f8674cf06a388874ca062a",
+      "bytes": 178020
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-507.png",
+      "sha256": "88f8631eeef5d8af7b53860d04cccba1186adb405ab78195cfaeb21bcaaa322a",
+      "bytes": 180366
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-508.png",
+      "sha256": "81028b3419a3a22fbdea69be4b2586b4981e972111645f125c746b51e4557bd6",
+      "bytes": 163155
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-509.png",
+      "sha256": "537e4943977f09d2d4fa117b4e5aef9061946e0734984424b18fb7c7d8447339",
+      "bytes": 170234
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-510.png",
+      "sha256": "bf362fcba65e47288b9bdb9c71a5f42a9439ad8ec1f0c117cb12d84e62a88fbe",
+      "bytes": 173112
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-511.png",
+      "sha256": "2bbbbcff556a6ed13b7b188b2a7414afb3d36973e4fa2114097121001bc4c5b3",
+      "bytes": 168506
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-512.png",
+      "sha256": "7b41a18703a05017fd6593850d4024c2130caa928d7396a75ba6c5a63528f033",
+      "bytes": 179630
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-513.png",
+      "sha256": "9b240edba087728442a32d18b52a702c469b9d2bd24a981eab1140e8668bcd8f",
+      "bytes": 177875
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-514.png",
+      "sha256": "08c42bccb96edd7febee102b1d924d9ed36e8fe4c6999164e8a22b4b4cd8e1e9",
+      "bytes": 181454
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-515.png",
+      "sha256": "48a0ae74009e29963e543e85a8bcbb0064f6a077359bd6eb7151c4ee7111d12b",
+      "bytes": 175748
+    }
+  ],
+  "actually_viewed_contacts": [
+    {
+      "path": "tmp/volume15/main-visual/contact-504-507.jpg",
+      "sha256": "4bcaf3810283dba317ef49f3ee78e9157bae6e4881e08feaa0a33edf9eef760a",
+      "bytes": 847427
+    },
+    {
+      "path": "tmp/volume15/main-visual/contact-508-511.jpg",
+      "sha256": "2784efe108715e11e592846ad7c2b3d78535d2f1f1f830ef7933034cd0c3e6f8",
+      "bytes": 855469
+    },
+    {
+      "path": "tmp/volume15/main-visual/contact-512-515.jpg",
+      "sha256": "f1fceacdea90f5301c383e3fdcf2b5193886490fdd393f3f180d6367fa1e96b5",
+      "bytes": 905361
+    }
+  ],
+  "actually_viewed_native_note_crops": [
+    {
+      "path": "tmp/volume15/chapter07-native/notes-p-505.png",
+      "sha256": "424bc156d28c46f13d0de26c6248b767c75b66aed40da01052d96059a93545ef",
+      "bytes": 9822
+    },
+    {
+      "path": "tmp/volume15/chapter07-native/notes-p-507.png",
+      "sha256": "8afce67b0475c8bbf6d7fffe5ff237bacd1739136f70fd33c2fdccc38aff1370",
+      "bytes": 9891
+    },
+    {
+      "path": "tmp/volume15/chapter07-native/notes-p-508.png",
+      "sha256": "ac899810d963d3b741c8f4920119ef9c599e158e353a255ba9012bbf1477b89c",
+      "bytes": 9971
+    },
+    {
+      "path": "tmp/volume15/chapter07-native/notes-p-509.png",
+      "sha256": "6409d21f8343e2a39b91a8f2ceec394ec928c57634056141d37d631fb2b3d8cb",
+      "bytes": 8123
+    },
+    {
+      "path": "tmp/volume15/chapter07-native/notes-p-514.png",
+      "sha256": "f5cc426847f1b9faa718c84a2f7e81fd192b630d0b5c8176084b9379d2c24285",
+      "bytes": 12534
+    },
+    {
+      "path": "tmp/volume15/chapter07-native/notes-p-515.png",
+      "sha256": "f47f8c2f04cd0a6d6f44449fd669cea21b0e5ae70a627c4d6b7b2c3094041a56",
+      "bytes": 10061
+    }
+  ],
+  "actually_viewed_table31_native_crop": {
+    "path": "tmp/volume15/chapter07-native/table-31-crop-preview.png",
+    "sha256": "c801e6b816eea5de3ce6fbe35175c1d7cffa575d810071d37215e0549fe08fd5",
+    "bytes": 21269
+  },
+  "actually_viewed_boundary_only": {
+    "path": "tmp/volume15/main-visual/p-516.png",
+    "sha256": "779b64e1c6825822d7998f3859a6aa800b28aaa3c2fc83963b58e7adef984772",
+    "bytes": 127449
+  },
+  "prepared_native_full_pages_not_claimed_all_viewed": [
+    504,
+    515
+  ],
+  "source_cautions_preserved": [
+    {
+      "pdf_page": 504,
+      "visible": "declined by3million from17.7million…to14.1million",
+      "handling": "Source prints these values and approximation; do not calculate3.6and replace3."
+    },
+    {
+      "pdf_page": 514,
+      "visible": "56.8percent;27.2percent;15.9percent",
+      "handling": "Keep the source rounded percentages, not forced to add to100."
+    },
+    {
+      "pdf_page": 515,
+      "visible": "proportionlly",
+      "handling": "Source genuinely omits the a; retain source misspelling, no OCR correction."
+    },
+    {
+      "pdf_page": 515,
+      "visible": "The protests…was indicative",
+      "handling": "Source singular verb retained; not silently edited to were."
+    }
+  ],
+  "resolved_after_independent_reading": [
+    {
+      "pdf_page": 505,
+      "note": 41,
+      "visible": "t'ung-hsun",
+      "decision": "Append c022. Plain u is original; do not add umlaut."
+    }
+  ],
+  "remaining_unresolved": [
+    {
+      "pdf_page": 513,
+      "raw": "strategy, \"expunging its",
+      "status": "Raised mark visible before expunging may be a quote/speck; retain raw pending second source-pixel reading."
+    }
+  ],
+  "independent_table31_and_literals_reading": {
+    "path": "tmp/volume15/chapter07-table31-and-literals-independent-followup.json",
+    "sha256": "82bef5f2f8601d6c506cd20a33d2b071b8530e012ad1e458739a75cf6ff2e86e",
+    "bytes": 5066
+  },
+  "no_new_cross_page_original_notes": true,
+  "end_boundary": {
+    "last_pdf_page": 515,
+    "last_printed_page": 593,
+    "last_original_note": 54,
+    "last_note_text": "Chung-kuo t'ung-chi nien-chien, 1983, 514.",
+    "last_body_ending": "backlash against them might not have been so extreme.",
+    "next_pdf_page": 516,
+    "next_printed_page": 594,
+    "next_chapter": 8,
+    "next_title": "CREATIVITY AND POLITICS",
+    "no_intervening_blank_or_part_page": true
+  },
+  "shared_source_chinese_readme_progress_modified": false,
+  "claim_limit": "候选和资源为技术准备，英文层现仍1412条；本批22条没有应用。"
+}

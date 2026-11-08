@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-08",
+  "chapter": 7,
+  "title": "Education",
+  "author": "Suzanne Pepper",
+  "historical_affiliation": "Associate, Universities Field Staff International, Hong Kong",
+  "opening_pdf_page": 462,
+  "opening_printed_page": 540,
+  "title_evidence": "tmp/volume15/main-visual/detail-p-462.png",
+  "author_evidence": "tmp/volume15/main-visual/detail-p-9.png",
+  "author_evidence_printed_page": "ix",
+  "byline_on_opening_page": false,
+  "conclusion": "TOC chapter number/title/start540 agree with actual chapter opening. Author and historical affiliation are explicitly from TOC, not from the chapter opening.",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    462,
+    515
+  ],
+  "printed_page_range": [
+    540,
+    593
+  ],
+  "headings": [
+    {
+      "pdf_page": 462,
+      "printed_page": 540,
+      "text": "THE ROLE OF THE SCHOOLS IN THE GPCR"
+    },
+    {
+      "pdf_page": 464,
+      "printed_page": 542,
+      "text": "MASS MOBILIZATION"
+    },
+    {
+      "pdf_page": 465,
+      "printed_page": 543,
+      "text": "Targets and participants"
+    },
+    {
+      "pdf_page": 471,
+      "printed_page": 549,
+      "text": "Power seizure"
+    },
+    {
+      "pdf_page": 478,
+      "text": "The consolidation phase"
+    },
+    {
+      "pdf_page": 479,
+      "text": "EDUCATION IN THE GPCR / The Maoist–Red Guard critique of education"
+    },
+    {
+      "pdf_page": 485,
+      "text": "The Maoist transformation: national adaptation of the Yenan experience"
+    },
+    {
+      "pdf_page": 486,
+      "text": "Leadership and administration."
+    },
+    {
+      "pdf_page": 489,
+      "text": "Quantitative and structural changes at the primary and secondary levels."
+    },
+    {
+      "pdf_page": 492,
+      "printed_page": 570,
+      "text": "Content and quality at the primary and secondary levels.",
+      "style": "run-in italic"
+    },
+    {
+      "pdf_page": 494,
+      "printed_page": 572,
+      "text": "The tertiary level.",
+      "style": "run-in italic"
+    },
+    {
+      "pdf_page": 495,
+      "printed_page": 573,
+      "text": "The reverse current.",
+      "style": "run-in italic"
+    },
+    {
+      "pdf_page": 497,
+      "printed_page": 575,
+      "text": "THE NEGATION OF THE EDUCATIONAL REVOLUTION",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 499,
+      "printed_page": 577,
+      "text": "Primary schooling",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 501,
+      "printed_page": 579,
+      "text": "Secondary schooling",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 508,
+      "printed_page": 586,
+      "text": "Higher-level education",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 510,
+      "printed_page": 588,
+      "text": "Employment and youth",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 511,
+      "printed_page": 589,
+      "text": "THE \"CHINESE MODEL\" IN THIRD WORLD PERSPECTIVE",
+      "style": "major centered"
+    }
+  ],
+  "original_notes_count": 54,
+  "tables": [
+    {
+      "number": 29,
+      "pdf_page": 500,
+      "printed_page": 578
+    },
+    {
+      "number": 30,
+      "pdf_page": 503,
+      "printed_page": 581
+    },
+    {
+      "number": 31,
+      "pdf_page": 504,
+      "printed_page": 582
+    }
+  ],
+  "maps_or_other_figures": [],
+  "actual_end_boundary": {
+    "last_pdf_page": 515,
+    "last_printed_page": 593,
+    "last_original_note": 54,
+    "last_note_text": "Chung-kuo t'ung-chi nien-chien, 1983, 514.",
+    "last_body_ending": "backlash against them might not have been so extreme.",
+    "next_pdf_page": 516,
+    "next_printed_page": 594,
+    "next_chapter": 8,
+    "next_title": "CREATIVITY AND POLITICS",
+    "no_intervening_blank_or_part_page": true
+  },
+  "scope": "各批全范围原图技术审计范围相接；只有所列OCR核定，非全页逐句语义/中文精校。"
+}

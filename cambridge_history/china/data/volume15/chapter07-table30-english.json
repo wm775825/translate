@@ -1,0 +1,180 @@
+{
+  "table_number": 30,
+  "pdf_page": 503,
+  "printed_page": 581,
+  "title": "Secondary schools and students: general secondary",
+  "columns": [
+    "Year",
+    "Schools",
+    "Students"
+  ],
+  "rows": [
+    [
+      "1949",
+      "4,045",
+      "1,039,000"
+    ],
+    [
+      "1965",
+      "18,102",
+      "9,338,000"
+    ],
+    [
+      "1966",
+      null,
+      "12,498,000"
+    ],
+    [
+      "1968",
+      null,
+      "13,923,000"
+    ],
+    [
+      "1970",
+      null,
+      "26,419,000"
+    ],
+    [
+      "1972",
+      null,
+      "35,825,000"
+    ],
+    [
+      "1974",
+      null,
+      "36,503,000"
+    ],
+    [
+      "1975",
+      null,
+      "44,661,000"
+    ],
+    [
+      "1976",
+      "192,152",
+      "58,365,000"
+    ],
+    [
+      "1977",
+      null,
+      "67,799,000"
+    ],
+    [
+      "1978",
+      null,
+      "65,483,000"
+    ],
+    [
+      "1979",
+      "144,233",
+      "59,050,000"
+    ],
+    [
+      "1980",
+      null,
+      "55,081,000"
+    ],
+    [
+      "1981",
+      "106,718",
+      "48,595,600"
+    ],
+    [
+      "1982",
+      null,
+      "45,285,000"
+    ]
+  ],
+  "student_subrows": [
+    {
+      "parent_year": "1976",
+      "junior": "43,529,000",
+      "senior": "14,836,000"
+    },
+    {
+      "parent_year": "1979",
+      "junior": "46,130,000",
+      "senior": "12,920,000"
+    },
+    {
+      "parent_year": "1981",
+      "junior": "41,445,800",
+      "senior": "7,149,800"
+    },
+    {
+      "parent_year": "1982",
+      "junior": "38,880,000",
+      "senior": "6,405,000"
+    }
+  ],
+  "student_subrow_layout": "Unheaded block at the far right aligned below each parent-year total. These are subdivisions, not separate years.",
+  "notes": {},
+  "sources": "(1) Schools: Chung-kuo pai-k'o nien-chien, 1980, 535; and Chung-kuo pai-k'o nien-chien, 1982, 568. The number of schools for 1976 and 1979 do not agree with those given in other sources, for example, Suzanne Pepper, \"An interview on changes in Chinese education after the 'Gang of Four,'\" CQ, 72 (December 1977), 815–16; Chung-kuo ching-chi nien-chien, 1981, IV: 205–6; and China: socialist economic development, 3.134. (2) Students: Chung-kuo pai-k'o nien-chien, 1980, 536; Chung-kuo pai-k'o nien-chien, 1982, 568; and Chung-kuo t'ung-chi nien-chien, 1983, 511–12.",
+  "evidence": "tmp/volume15/chapter07-native/p-503-table.png",
+  "evidence_sha256": "bb5ffe21816986d257c0af3408601459053da9825bdf7c222bf53276e7005f10",
+  "native_identity": {
+    "pdf_page": 503,
+    "printed_page": 581,
+    "size": [
+      1777,
+      2716
+    ],
+    "original_stream_sha256": "e2c190ce8a2f69fa1b03120ed464496ef8d9b61b87a8d789c668a1afbc527868",
+    "tiff_sha256": "7d8f88e0cababc2c7662b27a662c2edf50acd0768d7973eb8583e023de520036",
+    "png_sha256": "3b345254ad957b1ffd7d5acfa98496a8dbe495d616c7aaa639a4a44afd095491",
+    "raw_strip_equal": true,
+    "resampled": false,
+    "crop_box": [
+      0,
+      122,
+      1777,
+      1874
+    ]
+  },
+  "caption": "Secondary schools and students: general secondary",
+  "status": "原图核定的英文表格技术资源，不含中文译文。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_assets": {
+    "table_number": 30,
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 503,
+    "printed_page": 581,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "bits_per_component": 1,
+    "pixel_dimensions": [
+      1777,
+      2716
+    ],
+    "pdf_rotate": 0,
+    "original_xobject_stream_sha256": "e2c190ce8a2f69fa1b03120ed464496ef8d9b61b87a8d789c668a1afbc527868",
+    "original_xobject_stream_bytes": 32248,
+    "original_stream_preserved": true,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "full_original_page_asset": "第十五卷/assets/table-30-source-page-p503.tiff",
+    "full_asset_sha256": "7d8f88e0cababc2c7662b27a662c2edf50acd0768d7973eb8583e023de520036",
+    "cropped_table_asset": "第十五卷/assets/table-30-source-p503.png",
+    "cropped_table_asset_sha256": "27b51067fb511b881975ada386cba01b6698a26efd67840d030c14e0c022b727",
+    "crop_box_native_pixels": [
+      180,
+      280,
+      1620,
+      1740
+    ],
+    "crop_dimensions": [
+      1440,
+      1460
+    ],
+    "crop_pixels_sha256": "b1aece0733b2fb9c25a7c75f2a82d854cd3b19af1f7545f3e63fe5ae0f6e9631",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_viewed_preview_bytes": true,
+    "english_transcription": "data/volume15/chapter07-table30-english.json",
+    "scope": "完整表号、表题、分组表头、表体及全表注/来源，裁片不重采样；整页TIFF保留原始CCITT图像流。"
+  },
+  "historical_candidate_file": "data/volume15/chapter07-tables29-30-english-candidates.json",
+  "historical_candidate_sha256": "3d2b8b3ece80f7e7d7ed1ac659c9bcb26051743a0a352f07cc411654bfd25a0e",
+  "text_correction_layer_status": "本次资源操作不应用任何新候选，不改共有英文提取层。"
+}

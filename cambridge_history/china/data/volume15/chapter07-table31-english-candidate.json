@@ -1,0 +1,146 @@
+{
+  "table_number": 31,
+  "pdf_page": 504,
+  "printed_page": 582,
+  "caption": "Secondary schools and students: specialized secondary",
+  "column_groups": [
+    {
+      "label": "Professional (chuan-yeh) technical and teacher training",
+      "columns": [
+        "Schools",
+        "Students"
+      ]
+    },
+    {
+      "label": "Vocational/agricultural (Chih-yeh) (nung-yeh)",
+      "columns": [
+        "Schools",
+        "Students"
+      ],
+      "unlabelled_type_column": true
+    }
+  ],
+  "columns": [
+    "Year",
+    "Professional schools",
+    "Professional students",
+    "Vocational/agricultural schools",
+    "Unlabelled type",
+    "Vocational/agricultural students"
+  ],
+  "rows": [
+    [
+      "1949",
+      "1,171",
+      "229,000",
+      "",
+      "",
+      ""
+    ],
+    [
+      "1957",
+      "1,320",
+      "778,000",
+      "",
+      "",
+      ""
+    ],
+    [
+      "1965",
+      "1,265",
+      "547,000",
+      "61,626",
+      "",
+      "4,433,000"
+    ],
+    [
+      "1976",
+      "2,443",
+      "690,000",
+      "",
+      "",
+      ""
+    ],
+    [
+      "1979",
+      "3,033",
+      "1,199,000",
+      "",
+      "",
+      ""
+    ],
+    [
+      "1980",
+      "3,069",
+      "1,243,000",
+      "3,314",
+      "",
+      "453,600"
+    ],
+    [
+      "",
+      "",
+      "",
+      "390",
+      "vocational",
+      "133,600"
+    ],
+    [
+      "",
+      "",
+      "",
+      "2,924",
+      "agricultural",
+      "320,000"
+    ],
+    [
+      "1981",
+      "3,132",
+      "1,069,000",
+      "2,655",
+      "",
+      "480,900"
+    ],
+    [
+      "",
+      "",
+      "",
+      "561",
+      "vocational",
+      "213,100"
+    ],
+    [
+      "",
+      "",
+      "",
+      "2,094",
+      "agricultural",
+      "267,800"
+    ],
+    [
+      "1982",
+      "",
+      "1,039,000",
+      "",
+      "",
+      "704,000"
+    ]
+  ],
+  "sources": "1949–79: Chung-kuo pai-k'o nien-chien, 1980, 535–36; 1980: Chung-kuo ching-chi nien-chien, 1981, IV-205–6; 1981: Chung-kuo pai-k'o nien-chien, 1982, 568; 1982: Chung-kuo t'ung-chi nien-chien, 1983, 511–12.",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "applied": false,
+  "source_blank_handling": "Empty strings preserve printed blank cells. The type subcolumn is unlabelled in the source; subrows beneath1980/1981 retain blank year and left-hand fields. No missing school count is replaced by0.",
+  "evidence": "tmp/volume15/chapter07-native/table-31-crop-preview.png",
+  "evidence_sha256": "c801e6b816eea5de3ce6fbe35175c1d7cffa575d810071d37215e0549fe08fd5",
+  "crop_box_native_pixels": [
+    150,
+    280,
+    1660,
+    1290
+  ],
+  "source_cautions": [
+    "Caption prints specialized with z; Chih-yeh has an initial capital C. Source spells chuan-yeh without an umlaut.",
+    "1965vocational/agricultural students4,433,000;1980schools3,314;1981professional schools3,132 are image-confirmed by a second technical reader."
+  ]
+}

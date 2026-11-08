@@ -1,0 +1,376 @@
+{
+  "schema": 1,
+  "date": "2026-11-08",
+  "status": "前五章阶段PDF技术核验通过",
+  "stage_only": true,
+  "pdf": {
+    "path": "tmp/volume15/pdfs/chapter1-5/15-阶段译稿.pdf",
+    "sha256": "a3b6044dfd6bcd462bf5cfa152bafd48d7aeedd14ae67e04aafa2b61072eb51b",
+    "bytes": 4223296
+  },
+  "pages": 384,
+  "build_manifest": {
+    "path": "tmp/volume15/pdfs/chapter1-5/15-阶段译稿.build.json",
+    "sha256": "1c013990f79a61e3bf01433d7903dfa1a1da760d93b210c92a480c8a912b3a9c",
+    "bytes": 1173823
+  },
+  "qa_report": {
+    "path": "tmp/volume15/pdfs/chapter1-5/15-阶段译稿.qa.json",
+    "sha256": "be85d34fde1a92324035f00f181dcf4ecb12624011003305f92c285fb051d409",
+    "bytes": 4011
+  },
+  "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）与第2—5章同版全文（第2章物理29—139页／原书107—217页；第3章物理140—224页／原书218—302页；第4章物理227—323页／原书305—401页；第5章物理324—394页／原书402—472页），共1149条原注、463个来源物理页锚。全卷其余内容仍在翻译。",
+  "missing_notice": "原卷同版第1章（原书1—104页）及1025页起词汇索引仍缺失。第1章来自施拉姆1989年专著第二部分，有编辑差异，不视作恢复同版原章。",
+  "frozen_inputs": [
+    {
+      "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·中文）.md",
+      "sha256": "78598df78a150f04a0e329586c3c50d02ab66d3aa3a06cf91df6555827e98268"
+    },
+    {
+      "path": "第十五卷/第02章 危机中的中国政权（中文）.md",
+      "sha256": "f3a292f28bbbd4bef6e0cfc584ea885256600fded5a3c23f15c76682c0554267"
+    },
+    {
+      "path": "第十五卷/第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md",
+      "sha256": "34115770d029ca2cd6f37ab7d3ccf929f324f66675d582eca6fa0a9ff01809f5"
+    },
+    {
+      "path": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
+      "sha256": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74"
+    },
+    {
+      "path": "第十五卷/第05章 向美国开放（中文）.md",
+      "sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7"
+    }
+  ],
+  "all_frozen_inputs_unchanged": true,
+  "source_pdf_identity_checks": [
+    {
+      "path": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "bytes": 57381766,
+      "matches_audited_source_identity": true
+    },
+    {
+      "path": "补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+      "sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+      "bytes": 8221004,
+      "matches_audited_source_identity": true
+    }
+  ],
+  "preserved_legacy_329_page_output_and_reports": {
+    "tmp/volume15/pdfs/chapter1-4/15-阶段译稿.pdf": "c21fac223416472a7d3c7697ec6536234feb6d9fca1b7d2f2bba1dc973603429",
+    "tmp/volume15/pdfs/chapter1-4/15-阶段译稿.build.json": "30d1b7722e071d0df2b29b5a09e7c8c21fc74cc90c694f0499453c468f5d8725",
+    "tmp/volume15/pdfs/chapter1-4/15-阶段译稿.qa.json": "9eada789836889596399a4509c0d111eaba8dab4b3b16bdbcf4faaec0fa739a2",
+    "reports/volume15/2026-11-08_前四章阶段PDF技术核验.json": "c6febb0a7660958e0b214ffc9073b9e6c3bb822c34da4952fcf42b0598558829",
+    "reports/volume15/2026-11-08_第4章四表试排技术核验.json": "e8807c4e96e2932a9310f7a554e80ba5906b2b4ae41d38b04db8cdbb36871fd4"
+  },
+  "preserved_legacy_246_page_output_and_reports": {
+    "tmp/volume15/pdfs/chapter1-3/15-阶段译稿.pdf": "b0b49693d6d23d80e39d06c2b8db21f6bcc67dbae798d58d30cb0a8fedf0212e",
+    "tmp/volume15/pdfs/chapter1-3/15-阶段译稿.build.json": "88afde7f471d114e1b7437b982e9ed327ebaf3c8c06c5baa39dcad071e2c4077",
+    "tmp/volume15/pdfs/chapter1-3/15-阶段译稿.qa.json": "8575127eb42928920c1b2d9a153381933adf05bf1d23ea26f8e76323daf007e3"
+  },
+  "legacy_all_byte_identical": true,
+  "build_plan": {
+    "path": "tmp/volume15/pdfs/chapter1-5/build-plan.json",
+    "sha256": "86019a7ee052f73ee85e4f4eb834149fd716af19e0d495c4ff419470e5190863",
+    "bytes": 2535
+  },
+  "unchanged_builder": {
+    "path": "scripts/build_volume15_stage.py",
+    "sha256": "af492b651ac82907a1de61af8468d1ecec555e5a6a92dd2842a0f45d7b2e85de",
+    "bytes": 31775
+  },
+  "automatic_checks": {
+    "passed": true,
+    "issues": [],
+    "notes": 1149,
+    "notes_by_chapter": {
+      "c01s": 264,
+      "c02": 170,
+      "c03": 253,
+      "c04": 337,
+      "c05": 125
+    },
+    "note_references": 1149,
+    "source_physical_page_anchors": 463,
+    "all_named_source_anchors": 480,
+    "named_destinations": 2893,
+    "links": {
+      "total": 2551,
+      "internal": 2527,
+      "external": 24
+    },
+    "manifest_text_units": 4255,
+    "missing_manifest_text_units": 0,
+    "independent_markdown_probes": 4157,
+    "missing_markdown_probes": 0,
+    "embedded_map_pixel_checks": [
+      {
+        "pdf_page": 93,
+        "asset": "第十五卷/assets/map-01-source-p031.jpg",
+        "pixels": [
+          1710,
+          1429
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 122,
+        "asset": "第十五卷/assets/map-02-source-p077.tiff",
+        "pixels": [
+          3379,
+          2711
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 123,
+        "asset": "第十五卷/assets/map-03-source-p079.tiff",
+        "pixels": [
+          3335,
+          2697
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 202,
+        "asset": "第十五卷/assets/map-04-source-p180.tiff",
+        "pixels": [
+          2571,
+          1855
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 203,
+        "asset": "第十五卷/assets/map-05-source-p181.tiff",
+        "pixels": [
+          2570,
+          1879
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 360,
+        "asset": "第十五卷/assets/map-06-source-p368.tiff",
+        "pixels": [
+          2870,
+          1959
+        ],
+        "rgb_pixels_identical": true
+      }
+    ]
+  },
+  "render_preparation": {
+    "path": "tmp/volume15/pdfs/chapter1-5/review/render-manifest.json",
+    "sha256": "d59c7f2b6977dd6023165a63c89b081681c58eef8f3276a7ccb211c8525fde75",
+    "bytes": 31722
+  },
+  "primary_visual_record": {
+    "path": "tmp/volume15/pdfs/chapter1-5/review/primary-visual.json",
+    "sha256": "1a3182e72539e6fb045bbb9c7ad34ac69b3353073e542fabb7dbe54dbc024f94",
+    "bytes": 21100
+  },
+  "independent_c5_visual_record": {
+    "path": "tmp/volume15/pdfs/chapter1-5/review/independent-c5-visual.json",
+    "sha256": "5767c3864dd0e3c9fd0fd1020fe02427aa45e802eb52e72ba6780e2823d9b238",
+    "bytes": 9139
+  },
+  "independent_c5_pre_pdf_content_check": {
+    "path": "tmp/volume15/chapter5-special-content-check-independent.json",
+    "sha256": "4394070decd30bf50d8c832a066dc1ccf04c2e05ed5e165b887850cb3b03ba09",
+    "bytes": 6464
+  },
+  "actually_viewed": {
+    "primary_contacts": "全部32张，PDF1—384页",
+    "primary_zoom_count": 42,
+    "primary_zoom_pages": [
+      1,
+      5,
+      7,
+      13,
+      38,
+      79,
+      85,
+      92,
+      93,
+      122,
+      123,
+      173,
+      177,
+      202,
+      203,
+      225,
+      227,
+      228,
+      229,
+      239,
+      249,
+      251,
+      252,
+      263,
+      264,
+      275,
+      276,
+      284,
+      287,
+      299,
+      310,
+      313,
+      314,
+      325,
+      326,
+      331,
+      360,
+      361,
+      368,
+      378,
+      383,
+      384
+    ],
+    "second_reader_contacts": "5张，PDF325—384页，含C5全部331—384页",
+    "second_reader_zoom_count": 14,
+    "second_reader_zoom_pages": [
+      331,
+      332,
+      360,
+      361,
+      362,
+      363,
+      368,
+      369,
+      378,
+      379,
+      380,
+      382,
+      383,
+      384
+    ],
+    "combined_unique_zoom_count": 49,
+    "combined_unique_zoom_pages": [
+      1,
+      5,
+      7,
+      13,
+      38,
+      79,
+      85,
+      92,
+      93,
+      122,
+      123,
+      173,
+      177,
+      202,
+      203,
+      225,
+      227,
+      228,
+      229,
+      239,
+      249,
+      251,
+      252,
+      263,
+      264,
+      275,
+      276,
+      284,
+      287,
+      299,
+      310,
+      313,
+      314,
+      325,
+      326,
+      331,
+      332,
+      360,
+      361,
+      362,
+      363,
+      368,
+      369,
+      378,
+      379,
+      380,
+      382,
+      383,
+      384
+    ],
+    "prepared_zoom_count": 88,
+    "prepared_zoom_is_not_claimed_viewed": true
+  },
+  "chapter_starts": [
+    {
+      "title": "第1章 毛泽东思想：1949—1976（补译）",
+      "key": "heading-002",
+      "level": 0,
+      "page": 7
+    },
+    {
+      "title": "第2章 危机中的中国政权",
+      "key": "heading-018",
+      "level": 0,
+      "page": 92
+    },
+    {
+      "title": "第3章 中国与苏联的对峙：中国内亚边疆的战争与外交",
+      "key": "heading-043",
+      "level": 0,
+      "page": 177
+    },
+    {
+      "title": "第4章 毛泽东的接班问题与毛主义的终结",
+      "key": "heading-066",
+      "level": 0,
+      "page": 249
+    },
+    {
+      "title": "第5章 向美国开放",
+      "key": "heading-104",
+      "level": 0,
+      "page": 331
+    }
+  ],
+  "special_verified": [
+    "C4不编号致谢独立，注4为三段、注66第二段跨313—314连续，注250/254完整。表4/6/7各自分类说明及粗体不混用，表5Chou Chien-p’ing按未核原拼保留。",
+    "C5图6完整且原图像素校验一致；17标签均在361，Ban Nam Coum待核汉字说明保留。",
+    "C5原书380错行缺文的正文提示在368，注107在383分三段保留原注、错行缺文说明、单列外部中文参照；未据参照拼补英文或混入正文。",
+    "C5作者声明在378独立不编号；125条原注末条在384。"
+  ],
+  "pagination_change": "新增C5使目录增加1页，旧C1—4正文相对旧329页版后移1页；C5从331页起，新版共384页。",
+  "modification_scope": "仅新增本轮tmp阶段PDF、图片、执行辅助及reports技术记录；未改中文、原书、共有英文提取层、README或进度，未提交。",
+  "unresolved_visual_issues": [],
+  "limits": [
+    "检查技术结构、文字进入PDF、链接、原图像素及实际列明的版面，不证明逐句语义完整或独立专业精校。",
+    "第1章是另版补译，同版第1章及索引仍缺；第6章及以后不在本阶段PDF。",
+    "旧329及246页版本和报告保持字节不变；新版384页有独立实际看图记录。"
+  ],
+  "root_visual_review": {
+    "pdf_sha256": "a3b6044dfd6bcd462bf5cfa152bafd48d7aeedd14ae67e04aafa2b61072eb51b",
+    "technical_report": "reports/volume15/2026-11-08_前五章阶段PDF技术核验.json",
+    "technical_actually_viewed": "主技术读者全部32联系表及42放大页；独立读者第5章全部联系表及14放大页；合计49个不同放大页。",
+    "root_actually_viewed_pages": [
+      331,
+      360,
+      361,
+      368,
+      378,
+      383,
+      384
+    ],
+    "root_image_paths": [
+      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-331.png",
+      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-360.png",
+      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-361.png",
+      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-368.png",
+      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-378.png",
+      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-383.png",
+      "tmp/volume15/pdfs/chapter1-5/review/zoom/p-384.png"
+    ],
+    "root_result": "第5章起始、图6及地名对照、380错行正文提示、作者声明、三段原注107和末页原注均可读，无重叠或裁切。",
+    "independent_professional_semantic_review": false
+  }
+}

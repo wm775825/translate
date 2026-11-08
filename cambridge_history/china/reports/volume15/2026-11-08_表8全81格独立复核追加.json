@@ -1,0 +1,1058 @@
+{
+  "date": "2026-11-08",
+  "status": "表8全81格独立据图复核完成；四格已依授权再纠错，当前81格均匹配",
+  "independent_preapplication_snapshot": {
+    "path": "tmp/volume15/chapter06-table8-glyph-review/independent-full81-cells.json",
+    "sha256": "1d385398829b1d0394f9d6e8508f86088574291ee28fbd83cf9fcd9d02328f7a",
+    "contents": {
+      "date": "2026-11-08",
+      "status": "Complete 81-cell read-only visual recheck; no additional differences beyond the previously identified four cells.",
+      "table_number": 8,
+      "source_pdf_page": 403,
+      "printed_page": 481,
+      "source_pdf_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "prior_four_cell_report_preserved": {
+        "path": "tmp/volume15/chapter06-table8-glyph-review/independent-four-cells.json",
+        "sha256": "63de95fd000bf78c4320680697fa62b55bc6e8c34a22f97b54a85fd2b5f0ebab"
+      },
+      "formal_english_json": {
+        "path": "data/volume15/chapter06-table08-english.json",
+        "sha256_at_comparison": "31daf4920748cef13423d414287d6ab93d8f8344a33a82026afa57e139cec9b8"
+      },
+      "actually_viewed_images": [
+        {
+          "path": "第十五卷/assets/table-08-source-p403.png",
+          "sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467"
+        },
+        {
+          "path": "tmp/volume15/chapter06-table8-glyph-review/table08-qa-enlargement.png",
+          "sha256": "ca81d020c7d8ff78211a5afcfae25139b3fadf240ac1c58d0292575e438e028e"
+        }
+      ],
+      "actual_visual_scope": "The complete native-pixel table crop and its complete 2x nearest-neighbour enlargement were actually viewed again. All 9 rows by 9 year columns were read and compared cell by cell; table number, caption, nine year headings, nine row labels and complete source line were also checked. This is a table-specific numerical/source-form recheck, not a whole-chapter semantic review.",
+      "caption_visible_and_matching": "Indexes of industrial output during the Cultural Revolution (1966 = 100)",
+      "years_visible_and_matching": [
+        "1957",
+        "1962",
+        "1965",
+        "1966",
+        "1967",
+        "1968",
+        "1969",
+        "1970",
+        "1975"
+      ],
+      "source_line_visible_and_matching": "Source: State Statistical Bureau, Statistical yearbook of China, 1981, 225–31.",
+      "table_notes": [],
+      "all_rows_independently_read": [
+        {
+          "label": "Electric power",
+          "values": [
+            "23",
+            "56",
+            "82",
+            "100",
+            "94",
+            "87",
+            "114",
+            "140",
+            "237"
+          ]
+        },
+        {
+          "label": "Steel",
+          "values": [
+            "35",
+            "44",
+            "80",
+            "100",
+            "67",
+            "59",
+            "87",
+            "116",
+            "156"
+          ]
+        },
+        {
+          "label": "Coal",
+          "values": [
+            "52",
+            "87",
+            "92",
+            "100",
+            "82",
+            "87",
+            "106",
+            "140",
+            "191"
+          ]
+        },
+        {
+          "label": "Petroleum",
+          "values": [
+            "10",
+            "40",
+            "78",
+            "100",
+            "95",
+            "110",
+            "149",
+            "211",
+            "530"
+          ]
+        },
+        {
+          "label": "Cement",
+          "values": [
+            "34",
+            "30",
+            "81",
+            "100",
+            "73",
+            "63",
+            "91",
+            "128",
+            "230"
+          ]
+        },
+        {
+          "label": "Chemical fertilizer",
+          "values": [
+            "6",
+            "19",
+            "72",
+            "100",
+            "68",
+            "46",
+            "73",
+            "101",
+            "218"
+          ]
+        },
+        {
+          "label": "Machine tools",
+          "values": [
+            "51",
+            "41",
+            "74",
+            "100",
+            "74",
+            "85",
+            "156",
+            "253",
+            "319"
+          ]
+        },
+        {
+          "label": "Cloth",
+          "values": [
+            "69",
+            "35",
+            "86",
+            "100",
+            "90",
+            "88",
+            "112",
+            "125",
+            "129"
+          ]
+        },
+        {
+          "label": "Bicycles",
+          "values": [
+            "39",
+            "67",
+            "90",
+            "100",
+            "86",
+            "97",
+            "142",
+            "180",
+            "304"
+          ]
+        }
+      ],
+      "cells": [
+        {
+          "row": "Electric power",
+          "year": "1957",
+          "json_pointer": "/rows/0/values/0",
+          "visible_original_value": "23",
+          "current_json_value_at_this_report": "23",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Electric power",
+          "year": "1962",
+          "json_pointer": "/rows/0/values/1",
+          "visible_original_value": "56",
+          "current_json_value_at_this_report": "56",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Electric power",
+          "year": "1965",
+          "json_pointer": "/rows/0/values/2",
+          "visible_original_value": "82",
+          "current_json_value_at_this_report": "82",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Electric power",
+          "year": "1966",
+          "json_pointer": "/rows/0/values/3",
+          "visible_original_value": "100",
+          "current_json_value_at_this_report": "100",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Electric power",
+          "year": "1967",
+          "json_pointer": "/rows/0/values/4",
+          "visible_original_value": "94",
+          "current_json_value_at_this_report": "94",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Electric power",
+          "year": "1968",
+          "json_pointer": "/rows/0/values/5",
+          "visible_original_value": "87",
+          "current_json_value_at_this_report": "87",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Electric power",
+          "year": "1969",
+          "json_pointer": "/rows/0/values/6",
+          "visible_original_value": "114",
+          "current_json_value_at_this_report": "114",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Electric power",
+          "year": "1970",
+          "json_pointer": "/rows/0/values/7",
+          "visible_original_value": "140",
+          "current_json_value_at_this_report": "140",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Electric power",
+          "year": "1975",
+          "json_pointer": "/rows/0/values/8",
+          "visible_original_value": "237",
+          "current_json_value_at_this_report": "237",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Steel",
+          "year": "1957",
+          "json_pointer": "/rows/1/values/0",
+          "visible_original_value": "35",
+          "current_json_value_at_this_report": "35",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Steel",
+          "year": "1962",
+          "json_pointer": "/rows/1/values/1",
+          "visible_original_value": "44",
+          "current_json_value_at_this_report": "44",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Steel",
+          "year": "1965",
+          "json_pointer": "/rows/1/values/2",
+          "visible_original_value": "80",
+          "current_json_value_at_this_report": "80",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Steel",
+          "year": "1966",
+          "json_pointer": "/rows/1/values/3",
+          "visible_original_value": "100",
+          "current_json_value_at_this_report": "100",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Steel",
+          "year": "1967",
+          "json_pointer": "/rows/1/values/4",
+          "visible_original_value": "67",
+          "current_json_value_at_this_report": "67",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Steel",
+          "year": "1968",
+          "json_pointer": "/rows/1/values/5",
+          "visible_original_value": "59",
+          "current_json_value_at_this_report": "59",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Steel",
+          "year": "1969",
+          "json_pointer": "/rows/1/values/6",
+          "visible_original_value": "87",
+          "current_json_value_at_this_report": "87",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Steel",
+          "year": "1970",
+          "json_pointer": "/rows/1/values/7",
+          "visible_original_value": "116",
+          "current_json_value_at_this_report": "116",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Steel",
+          "year": "1975",
+          "json_pointer": "/rows/1/values/8",
+          "visible_original_value": "156",
+          "current_json_value_at_this_report": "156",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Coal",
+          "year": "1957",
+          "json_pointer": "/rows/2/values/0",
+          "visible_original_value": "52",
+          "current_json_value_at_this_report": "52",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Coal",
+          "year": "1962",
+          "json_pointer": "/rows/2/values/1",
+          "visible_original_value": "87",
+          "current_json_value_at_this_report": "87",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Coal",
+          "year": "1965",
+          "json_pointer": "/rows/2/values/2",
+          "visible_original_value": "92",
+          "current_json_value_at_this_report": "92",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Coal",
+          "year": "1966",
+          "json_pointer": "/rows/2/values/3",
+          "visible_original_value": "100",
+          "current_json_value_at_this_report": "100",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Coal",
+          "year": "1967",
+          "json_pointer": "/rows/2/values/4",
+          "visible_original_value": "82",
+          "current_json_value_at_this_report": "82",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Coal",
+          "year": "1968",
+          "json_pointer": "/rows/2/values/5",
+          "visible_original_value": "87",
+          "current_json_value_at_this_report": "87",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Coal",
+          "year": "1969",
+          "json_pointer": "/rows/2/values/6",
+          "visible_original_value": "106",
+          "current_json_value_at_this_report": "106",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Coal",
+          "year": "1970",
+          "json_pointer": "/rows/2/values/7",
+          "visible_original_value": "140",
+          "current_json_value_at_this_report": "140",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Coal",
+          "year": "1975",
+          "json_pointer": "/rows/2/values/8",
+          "visible_original_value": "191",
+          "current_json_value_at_this_report": "191",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Petroleum",
+          "year": "1957",
+          "json_pointer": "/rows/3/values/0",
+          "visible_original_value": "10",
+          "current_json_value_at_this_report": "10",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Petroleum",
+          "year": "1962",
+          "json_pointer": "/rows/3/values/1",
+          "visible_original_value": "40",
+          "current_json_value_at_this_report": "40",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Petroleum",
+          "year": "1965",
+          "json_pointer": "/rows/3/values/2",
+          "visible_original_value": "78",
+          "current_json_value_at_this_report": "78",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Petroleum",
+          "year": "1966",
+          "json_pointer": "/rows/3/values/3",
+          "visible_original_value": "100",
+          "current_json_value_at_this_report": "100",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Petroleum",
+          "year": "1967",
+          "json_pointer": "/rows/3/values/4",
+          "visible_original_value": "95",
+          "current_json_value_at_this_report": "95",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Petroleum",
+          "year": "1968",
+          "json_pointer": "/rows/3/values/5",
+          "visible_original_value": "110",
+          "current_json_value_at_this_report": "110",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Petroleum",
+          "year": "1969",
+          "json_pointer": "/rows/3/values/6",
+          "visible_original_value": "149",
+          "current_json_value_at_this_report": "149",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Petroleum",
+          "year": "1970",
+          "json_pointer": "/rows/3/values/7",
+          "visible_original_value": "211",
+          "current_json_value_at_this_report": "211",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Petroleum",
+          "year": "1975",
+          "json_pointer": "/rows/3/values/8",
+          "visible_original_value": "530",
+          "current_json_value_at_this_report": "530",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cement",
+          "year": "1957",
+          "json_pointer": "/rows/4/values/0",
+          "visible_original_value": "34",
+          "current_json_value_at_this_report": "34",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cement",
+          "year": "1962",
+          "json_pointer": "/rows/4/values/1",
+          "visible_original_value": "30",
+          "current_json_value_at_this_report": "50",
+          "equal": false,
+          "previous_four_cell_scope": true,
+          "new_difference": false
+        },
+        {
+          "row": "Cement",
+          "year": "1965",
+          "json_pointer": "/rows/4/values/2",
+          "visible_original_value": "81",
+          "current_json_value_at_this_report": "81",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cement",
+          "year": "1966",
+          "json_pointer": "/rows/4/values/3",
+          "visible_original_value": "100",
+          "current_json_value_at_this_report": "100",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cement",
+          "year": "1967",
+          "json_pointer": "/rows/4/values/4",
+          "visible_original_value": "73",
+          "current_json_value_at_this_report": "75",
+          "equal": false,
+          "previous_four_cell_scope": true,
+          "new_difference": false
+        },
+        {
+          "row": "Cement",
+          "year": "1968",
+          "json_pointer": "/rows/4/values/5",
+          "visible_original_value": "63",
+          "current_json_value_at_this_report": "63",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cement",
+          "year": "1969",
+          "json_pointer": "/rows/4/values/6",
+          "visible_original_value": "91",
+          "current_json_value_at_this_report": "91",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cement",
+          "year": "1970",
+          "json_pointer": "/rows/4/values/7",
+          "visible_original_value": "128",
+          "current_json_value_at_this_report": "128",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cement",
+          "year": "1975",
+          "json_pointer": "/rows/4/values/8",
+          "visible_original_value": "230",
+          "current_json_value_at_this_report": "230",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1957",
+          "json_pointer": "/rows/5/values/0",
+          "visible_original_value": "6",
+          "current_json_value_at_this_report": "6",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1962",
+          "json_pointer": "/rows/5/values/1",
+          "visible_original_value": "19",
+          "current_json_value_at_this_report": "19",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1965",
+          "json_pointer": "/rows/5/values/2",
+          "visible_original_value": "72",
+          "current_json_value_at_this_report": "72",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1966",
+          "json_pointer": "/rows/5/values/3",
+          "visible_original_value": "100",
+          "current_json_value_at_this_report": "100",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1967",
+          "json_pointer": "/rows/5/values/4",
+          "visible_original_value": "68",
+          "current_json_value_at_this_report": "68",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1968",
+          "json_pointer": "/rows/5/values/5",
+          "visible_original_value": "46",
+          "current_json_value_at_this_report": "46",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1969",
+          "json_pointer": "/rows/5/values/6",
+          "visible_original_value": "73",
+          "current_json_value_at_this_report": "75",
+          "equal": false,
+          "previous_four_cell_scope": true,
+          "new_difference": false
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1970",
+          "json_pointer": "/rows/5/values/7",
+          "visible_original_value": "101",
+          "current_json_value_at_this_report": "101",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1975",
+          "json_pointer": "/rows/5/values/8",
+          "visible_original_value": "218",
+          "current_json_value_at_this_report": "218",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Machine tools",
+          "year": "1957",
+          "json_pointer": "/rows/6/values/0",
+          "visible_original_value": "51",
+          "current_json_value_at_this_report": "51",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Machine tools",
+          "year": "1962",
+          "json_pointer": "/rows/6/values/1",
+          "visible_original_value": "41",
+          "current_json_value_at_this_report": "41",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Machine tools",
+          "year": "1965",
+          "json_pointer": "/rows/6/values/2",
+          "visible_original_value": "74",
+          "current_json_value_at_this_report": "74",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Machine tools",
+          "year": "1966",
+          "json_pointer": "/rows/6/values/3",
+          "visible_original_value": "100",
+          "current_json_value_at_this_report": "100",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Machine tools",
+          "year": "1967",
+          "json_pointer": "/rows/6/values/4",
+          "visible_original_value": "74",
+          "current_json_value_at_this_report": "74",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Machine tools",
+          "year": "1968",
+          "json_pointer": "/rows/6/values/5",
+          "visible_original_value": "85",
+          "current_json_value_at_this_report": "85",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Machine tools",
+          "year": "1969",
+          "json_pointer": "/rows/6/values/6",
+          "visible_original_value": "156",
+          "current_json_value_at_this_report": "156",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Machine tools",
+          "year": "1970",
+          "json_pointer": "/rows/6/values/7",
+          "visible_original_value": "253",
+          "current_json_value_at_this_report": "253",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Machine tools",
+          "year": "1975",
+          "json_pointer": "/rows/6/values/8",
+          "visible_original_value": "319",
+          "current_json_value_at_this_report": "319",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cloth",
+          "year": "1957",
+          "json_pointer": "/rows/7/values/0",
+          "visible_original_value": "69",
+          "current_json_value_at_this_report": "69",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cloth",
+          "year": "1962",
+          "json_pointer": "/rows/7/values/1",
+          "visible_original_value": "35",
+          "current_json_value_at_this_report": "55",
+          "equal": false,
+          "previous_four_cell_scope": true,
+          "new_difference": false
+        },
+        {
+          "row": "Cloth",
+          "year": "1965",
+          "json_pointer": "/rows/7/values/2",
+          "visible_original_value": "86",
+          "current_json_value_at_this_report": "86",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cloth",
+          "year": "1966",
+          "json_pointer": "/rows/7/values/3",
+          "visible_original_value": "100",
+          "current_json_value_at_this_report": "100",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cloth",
+          "year": "1967",
+          "json_pointer": "/rows/7/values/4",
+          "visible_original_value": "90",
+          "current_json_value_at_this_report": "90",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cloth",
+          "year": "1968",
+          "json_pointer": "/rows/7/values/5",
+          "visible_original_value": "88",
+          "current_json_value_at_this_report": "88",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cloth",
+          "year": "1969",
+          "json_pointer": "/rows/7/values/6",
+          "visible_original_value": "112",
+          "current_json_value_at_this_report": "112",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cloth",
+          "year": "1970",
+          "json_pointer": "/rows/7/values/7",
+          "visible_original_value": "125",
+          "current_json_value_at_this_report": "125",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Cloth",
+          "year": "1975",
+          "json_pointer": "/rows/7/values/8",
+          "visible_original_value": "129",
+          "current_json_value_at_this_report": "129",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Bicycles",
+          "year": "1957",
+          "json_pointer": "/rows/8/values/0",
+          "visible_original_value": "39",
+          "current_json_value_at_this_report": "39",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Bicycles",
+          "year": "1962",
+          "json_pointer": "/rows/8/values/1",
+          "visible_original_value": "67",
+          "current_json_value_at_this_report": "67",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Bicycles",
+          "year": "1965",
+          "json_pointer": "/rows/8/values/2",
+          "visible_original_value": "90",
+          "current_json_value_at_this_report": "90",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Bicycles",
+          "year": "1966",
+          "json_pointer": "/rows/8/values/3",
+          "visible_original_value": "100",
+          "current_json_value_at_this_report": "100",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Bicycles",
+          "year": "1967",
+          "json_pointer": "/rows/8/values/4",
+          "visible_original_value": "86",
+          "current_json_value_at_this_report": "86",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Bicycles",
+          "year": "1968",
+          "json_pointer": "/rows/8/values/5",
+          "visible_original_value": "97",
+          "current_json_value_at_this_report": "97",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Bicycles",
+          "year": "1969",
+          "json_pointer": "/rows/8/values/6",
+          "visible_original_value": "142",
+          "current_json_value_at_this_report": "142",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Bicycles",
+          "year": "1970",
+          "json_pointer": "/rows/8/values/7",
+          "visible_original_value": "180",
+          "current_json_value_at_this_report": "180",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        },
+        {
+          "row": "Bicycles",
+          "year": "1975",
+          "json_pointer": "/rows/8/values/8",
+          "visible_original_value": "304",
+          "current_json_value_at_this_report": "304",
+          "equal": true,
+          "previous_four_cell_scope": false,
+          "new_difference": false
+        }
+      ],
+      "cells_checked_count": 81,
+      "cells_outside_prior_scope_checked_count": 77,
+      "differences_against_comparison_snapshot_count": 4,
+      "differences_against_comparison_snapshot": [
+        {
+          "row": "Cement",
+          "year": "1962",
+          "json_pointer": "/rows/4/values/1",
+          "visible_original_value": "30",
+          "current_json_value_at_this_report": "50",
+          "equal": false,
+          "previous_four_cell_scope": true,
+          "new_difference": false
+        },
+        {
+          "row": "Cement",
+          "year": "1967",
+          "json_pointer": "/rows/4/values/4",
+          "visible_original_value": "73",
+          "current_json_value_at_this_report": "75",
+          "equal": false,
+          "previous_four_cell_scope": true,
+          "new_difference": false
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1969",
+          "json_pointer": "/rows/5/values/6",
+          "visible_original_value": "73",
+          "current_json_value_at_this_report": "75",
+          "equal": false,
+          "previous_four_cell_scope": true,
+          "new_difference": false
+        },
+        {
+          "row": "Cloth",
+          "year": "1962",
+          "json_pointer": "/rows/7/values/1",
+          "visible_original_value": "35",
+          "current_json_value_at_this_report": "55",
+          "equal": false,
+          "previous_four_cell_scope": true,
+          "new_difference": false
+        }
+      ],
+      "new_differences_beyond_prior_four_count": 0,
+      "new_differences_beyond_prior_four": [],
+      "glyph_evidence": {
+        "digit3": "Curved upper lobe, inset waist and lower lobe; Cement 1957 = 34, Cement 1968 = 63, Bicycles 1957 = 39 and Bicycles 1975 = 304 give within-table comparators.",
+        "digit5": "Flatter top with left shoulder and distinct lower bend; Coal 1957 = 52, Electric power 1962 = 56, Machine tools 1957 = 51, Petroleum 1975 = 530 and Steel 1975 = 156 retain their visible 5s.",
+        "mixed3and5": "Steel 1957 = 35, Machine tools 1970 = 253, and Cloth 1962 = 35 distinguish the two glyphs within the same displayed value."
+      },
+      "uncertain_cells": [],
+      "external_statistics_or_recalculation_used": false,
+      "applied": false,
+      "shared_data_or_source_or_chinese_modified_by_this_audit": false,
+      "comparison_snapshot_note": "The parent may serially apply the already-authorized four corrections. This report binds the English JSON bytes actually read when this independent report was written; earlier four-cell findings and their prior JSON hash remain in the preserved prior report."
+    }
+  },
+  "current_english_table": {
+    "path": "data/volume15/chapter06-table08-english.json",
+    "sha256": "aaf968991c40e9fdd104c2cb32970c751627005e41e4eb39a3e8979104b7abb4"
+  },
+  "all81_current_values_equal_independent_source_reading": true,
+  "cell_count": 81,
+  "added_differences_beyond_authorized_four": 0,
+  "application_report": {
+    "path": "reports/volume15/2026-11-08_表8四格再纠错应用与恒等校核.json",
+    "sha256": "5be7a5bc9d9a362e8b8d5bb55176a682b20265bbfe1cd3d76d66d8549d42ad7b"
+  },
+  "limits": "独立读者实际看全表81格；本追加仅整合其绑定证据并核当前JSON，未改原图/共有层/中文。旧记录保留原形成时数值及身份。"
+}

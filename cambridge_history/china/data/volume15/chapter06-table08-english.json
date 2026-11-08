@@ -78,10 +78,10 @@
       "label": "Cement",
       "values": [
         "34",
-        "50",
+        "30",
         "81",
         "100",
-        "75",
+        "73",
         "63",
         "91",
         "128",
@@ -97,7 +97,7 @@
         "100",
         "68",
         "46",
-        "75",
+        "73",
         "101",
         "218"
       ]
@@ -120,7 +120,7 @@
       "label": "Cloth",
       "values": [
         "69",
-        "55",
+        "35",
         "86",
         "100",
         "90",
@@ -196,5 +196,44 @@
   },
   "historical_candidate_file": "data/volume15/chapter06-tables08-11-english-candidates.json",
   "historical_candidate_sha256": "0cce6482fbbe89a0a8a9bcf3fc4df467fa0f6840990e7a10e473f5de04c8cedd",
-  "audit_report": "reports/volume15/2026-11-08_第6章397-425技术审计及候选合并.json"
+  "audit_report": "reports/volume15/2026-11-08_第6章397-425技术审计及候选合并.json",
+  "verification_history": [
+    {
+      "date": "2026-11-08",
+      "type": "four_cell_transcription_recheck",
+      "record": "data/volume15/table08-four-cell-recheck-2026-11-08.json",
+      "source_asset_sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467",
+      "changes": [
+        {
+          "row": "Cement",
+          "year": "1962",
+          "from": "50",
+          "to": "30",
+          "json_pointer": "/rows/4/values/1"
+        },
+        {
+          "row": "Cement",
+          "year": "1967",
+          "from": "75",
+          "to": "73",
+          "json_pointer": "/rows/4/values/4"
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1969",
+          "from": "75",
+          "to": "73",
+          "json_pointer": "/rows/5/values/6"
+        },
+        {
+          "row": "Cloth",
+          "year": "1962",
+          "from": "55",
+          "to": "35",
+          "json_pointer": "/rows/7/values/1"
+        }
+      ],
+      "note": "据原像素双读确认3/5误读，旧候选和审计形成时身份保留，不以外部转载直接改本书。"
+    }
+  ]
 }

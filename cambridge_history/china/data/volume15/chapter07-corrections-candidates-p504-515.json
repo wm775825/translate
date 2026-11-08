@@ -1,0 +1,405 @@
+{
+  "date": "2026-11-08",
+  "chapter": 7,
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    504,
+    515
+  ],
+  "printed_page_range": [
+    582,
+    593
+  ],
+  "applied": false,
+  "candidate_count": 22,
+  "corrections": [
+    {
+      "pdf_page": 504,
+      "printed_page": 582,
+      "find": "TABLE 3 I\n                    Secondary schools and students: specialised secondary\n\n                   Professional {chuan-yeh)                          Vocational/ agricultural\n                technical and teacher training                        (Cbib-jeb) [nung-yeh)\n\nYear             Schools             Students           Schools                                 Students\n\n1949              1,171               229,000\n'9)7              1,320               778,000\n1965              1,265               547,000            61,626                                 4,435,000\n1976              2,44}               690,000\n•979              3.°33             1,199,000\n1980              3,069             1,245,000              3,5'4                                 453,600\n                                                             390            vocational           133,600\n                                                           2,9^4           agricultural          320,000\n1981              5.'32             1,069,000              2,6)5                                 480,900\n                                                             561            vocational           213,100\n                                                           2,094           agricultural          267,800\n1982                                1,039,000                                                    704,000\n\n\nSources: 1949—79: Chung-kuo pai-k'o nien-chien, 1980, 535-36; 1980: Chung-kuo ching-chi nien-cbien, 1981,\nIV-205 - 6 ; 1981: Chung-kuopai-k'onim-chien, 1982,568; 1982: Chung-kuo t'ung-chinien-cbien, 198), 511 - 1 2 .\n\n",
+      "replace": "TABLE 31\nSecondary schools and students: specialized secondary\n\nProfessional (chuan-yeh) technical and teacher training | Vocational/agricultural (Chih-yeh) (nung-yeh)\nYear | Schools | Students | Schools |  | Students\n1949 | 1,171 | 229,000 |  |  |\n1957 | 1,320 | 778,000 |  |  |\n1965 | 1,265 | 547,000 | 61,626 |  | 4,433,000\n1976 | 2,443 | 690,000 |  |  |\n1979 | 3,033 | 1,199,000 |  |  |\n1980 | 3,069 | 1,243,000 | 3,314 |  | 453,600\n     |       |           | 390 | vocational | 133,600\n     |       |           | 2,924 | agricultural | 320,000\n1981 | 3,132 | 1,069,000 | 2,655 |  | 480,900\n     |       |           | 561 | vocational | 213,100\n     |       |           | 2,094 | agricultural | 267,800\n1982 |       | 1,039,000 |  |  | 704,000\n\nSources: 1949–79: Chung-kuo pai-k'o nien-chien, 1980, 535–36; 1980: Chung-kuo ching-chi nien-chien, 1981,\nIV-205–6; 1981: Chung-kuo pai-k'o nien-chien, 1982, 568; 1982: Chung-kuo t'ung-chi nien-chien, 1983, 511–12.\n\n",
+      "reason": "Table31 complete image-checked structural transcription; grouped columns,12display rows, blank cells and subrows preserved. The source type subcolumn keeps its original blank heading.",
+      "evidence": "tmp/volume15/chapter07-native/table-31-crop-preview.png",
+      "evidence_sha256": "c801e6b816eea5de3ce6fbe35175c1d7cffa575d810071d37215e0549fe08fd5",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c001"
+    },
+    {
+      "pdf_page": 504,
+      "printed_page": 582,
+      "find": "economic development, 5.205;",
+      "replace": "economic development, 3.205;",
+      "reason": "Original note40 volume/page printed3.205.",
+      "evidence": "tmp/volume15/main-visual/detail-p-504.png",
+      "evidence_sha256": "e8912e49db9f07db617d42527123348403a41de1a47b34e550f889e123280d9e",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c002"
+    },
+    {
+      "pdf_page": 504,
+      "printed_page": 582,
+      "find": "Cbung-kuo pai-k'o nien-cbien, 1982, 568.",
+      "replace": "Chung-kuo pai-k'o nien-chien, 1982, 568.",
+      "reason": "Original note40 bibliographic title.",
+      "evidence": "tmp/volume15/main-visual/detail-p-504.png",
+      "evidence_sha256": "e8912e49db9f07db617d42527123348403a41de1a47b34e550f889e123280d9e",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c003"
+    },
+    {
+      "pdf_page": 505,
+      "printed_page": 583,
+      "find": "T^u-jan pien-cheng-fa",
+      "replace": "Tzu-jan pien-cheng-fa",
+      "reason": "Original note41 initial romanized title letters.",
+      "evidence": "tmp/volume15/main-visual/detail-p-505.png",
+      "evidence_sha256": "2194871973a4102b0cd3d0afbbcda57c54d596c8e9121a46c453fa3220a3b4b3",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c004"
+    },
+    {
+      "pdf_page": 505,
+      "printed_page": 583,
+      "find": "trans, in JPRS",
+      "replace": "trans. in JPRS",
+      "reason": "Original note41 abbreviation punctuation.",
+      "evidence": "tmp/volume15/main-visual/detail-p-505.png",
+      "evidence_sha256": "2194871973a4102b0cd3d0afbbcda57c54d596c8e9121a46c453fa3220a3b4b3",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c005"
+    },
+    {
+      "pdf_page": 505,
+      "printed_page": 583,
+      "find": "China rtport: political",
+      "replace": "China report: political",
+      "reason": "Original note41 English periodical title.",
+      "evidence": "tmp/volume15/main-visual/detail-p-505.png",
+      "evidence_sha256": "2194871973a4102b0cd3d0afbbcda57c54d596c8e9121a46c453fa3220a3b4b3",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c006"
+    },
+    {
+      "pdf_page": 505,
+      "printed_page": 583,
+      "find": "Cbung-hua jen-min kung-ho-kuo kuo-au-juan kung-pao",
+      "replace": "Chung-hua jen-min kung-ho-kuo kuo-wu-yuan kung-pao",
+      "reason": "Original note42 bibliographic romanization.",
+      "evidence": "tmp/volume15/main-visual/detail-p-505.png",
+      "evidence_sha256": "2194871973a4102b0cd3d0afbbcda57c54d596c8e9121a46c453fa3220a3b4b3",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c007"
+    },
+    {
+      "pdf_page": 507,
+      "printed_page": 585,
+      "find": "Chung-kuo ch'ing-men pao",
+      "replace": "Chung-kuo ch'ing-nien pao",
+      "reason": "Original note43 newspaper romanization.",
+      "evidence": "tmp/volume15/main-visual/detail-p-507.png",
+      "evidence_sha256": "88f8631eeef5d8af7b53860d04cccba1186adb405ab78195cfaeb21bcaaa322a",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c008"
+    },
+    {
+      "pdf_page": 507,
+      "printed_page": 585,
+      "find": "Cbung-kuo ch'ing-nun pao",
+      "replace": "Chung-kuo ch'ing-nien pao",
+      "reason": "Original note43 repeated newspaper romanization.",
+      "evidence": "tmp/volume15/main-visual/detail-p-507.png",
+      "evidence_sha256": "88f8631eeef5d8af7b53860d04cccba1186adb405ab78195cfaeb21bcaaa322a",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c009"
+    },
+    {
+      "pdf_page": 507,
+      "printed_page": 585,
+      "find": "Pei-cbing jih-pao",
+      "replace": "Pei-ching jih-pao",
+      "reason": "Original note43 newspaper city romanization.",
+      "evidence": "tmp/volume15/main-visual/detail-p-507.png",
+      "evidence_sha256": "88f8631eeef5d8af7b53860d04cccba1186adb405ab78195cfaeb21bcaaa322a",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c010"
+    },
+    {
+      "pdf_page": 507,
+      "printed_page": 585,
+      "find": "and j December 1981",
+      "replace": "and 5 December 1981",
+      "reason": "Original note43 calendar day5.",
+      "evidence": "tmp/volume15/main-visual/detail-p-507.png",
+      "evidence_sha256": "88f8631eeef5d8af7b53860d04cccba1186adb405ab78195cfaeb21bcaaa322a",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c011"
+    },
+    {
+      "pdf_page": 508,
+      "printed_page": 586,
+      "find": "Pei-chingjib-pao",
+      "replace": "Pei-ching jih-pao",
+      "reason": "Original note44 newspaper title.",
+      "evidence": "tmp/volume15/main-visual/detail-p-508.png",
+      "evidence_sha256": "81028b3419a3a22fbdea69be4b2586b4981e972111645f125c746b51e4557bd6",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c012"
+    },
+    {
+      "pdf_page": 508,
+      "printed_page": 586,
+      "find": "Chung-kuopai-k'0 nisn-cbien, 1980, j38; and ibid., 1982, )68.",
+      "replace": "Chung-kuo pai-k'o nien-chien, 1980, 538; and ibid., 1982, 568.",
+      "reason": "Original note45 complete bibliographic title and page numbers.",
+      "evidence": "tmp/volume15/main-visual/detail-p-508.png",
+      "evidence_sha256": "81028b3419a3a22fbdea69be4b2586b4981e972111645f125c746b51e4557bd6",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c013"
+    },
+    {
+      "pdf_page": 508,
+      "printed_page": 586,
+      "find": "Chung-kuopai-k'0nien-chien, /pSo, 535—36; a n d i b i d . , 1982, 5 6 8 .",
+      "replace": "Chung-kuo pai-k'o nien-chien, 1980, 535—36; and ibid., 1982, 568.",
+      "reason": "Original note46 complete bibliographic title, year and page numbers.",
+      "evidence": "tmp/volume15/main-visual/detail-p-508.png",
+      "evidence_sha256": "81028b3419a3a22fbdea69be4b2586b4981e972111645f125c746b51e4557bd6",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c014"
+    },
+    {
+      "pdf_page": 509,
+      "printed_page": 587,
+      "find": "Cbung-htopai-k'0men-Men,     rpS2,573.",
+      "replace": "Chung-kuo pai-k'o nien-chien, 1982, 573.",
+      "reason": "Original note47 title, year and page number.",
+      "evidence": "tmp/volume15/main-visual/detail-p-509.png",
+      "evidence_sha256": "537e4943977f09d2d4fa117b4e5aef9061946e0734984424b18fb7c7d8447339",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c015"
+    },
+    {
+      "pdf_page": 514,
+      "printed_page": 592,
+      "find": "over 2 5 years of age",
+      "replace": "over 25 years of age",
+      "reason": "Body source age25; OCR spacing.",
+      "evidence": "tmp/volume15/main-visual/detail-p-514.png",
+      "evidence_sha256": "08c42bccb96edd7febee102b1d924d9ed36e8fe4c6999164e8a22b4b4cd8e1e9",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c016"
+    },
+    {
+      "pdf_page": 514,
+      "printed_page": 592,
+      "find": "4 9 China: socialist   economic development,   3 1 4 7 , 1 5 2 - 5 3 1 *\"•",
+      "replace": "49 China: socialist economic development, 3.147, 152–53, 211.",
+      "reason": "Original note49 number, volume3 and pages147,152–53,211.",
+      "evidence": "tmp/volume15/main-visual/detail-p-514.png",
+      "evidence_sha256": "08c42bccb96edd7febee102b1d924d9ed36e8fe4c6999164e8a22b4b4cd8e1e9",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c017"
+    },
+    {
+      "pdf_page": 514,
+      "printed_page": 592,
+      "find": "50 Ibid., 13;.",
+      "replace": "50 Ibid., 135.",
+      "reason": "Original note50 page135.",
+      "evidence": "tmp/volume15/main-visual/detail-p-514.png",
+      "evidence_sha256": "08c42bccb96edd7febee102b1d924d9ed36e8fe4c6999164e8a22b4b4cd8e1e9",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c018"
+    },
+    {
+      "pdf_page": 514,
+      "printed_page": 592,
+      "find": "Ibid., 135, 164, 2 i i .",
+      "replace": "Ibid., 135, 164, 211.",
+      "reason": "Original note52 page211.",
+      "evidence": "tmp/volume15/main-visual/detail-p-514.png",
+      "evidence_sha256": "08c42bccb96edd7febee102b1d924d9ed36e8fe4c6999164e8a22b4b4cd8e1e9",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c019"
+    },
+    {
+      "pdf_page": 515,
+      "printed_page": 593,
+      "find": "learning was 4:i.",
+      "replace": "learning was 4:1.",
+      "reason": "Body source student-teacher ratio4:1.",
+      "evidence": "tmp/volume15/main-visual/detail-p-515.png",
+      "evidence_sha256": "48a0ae74009e29963e543e85a8bcbb0064f6a077359bd6eb7151c4ee7111d12b",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c020"
+    },
+    {
+      "pdf_page": 515,
+      "printed_page": 593,
+      "find": "j4 Chung-kuo t'ung-cht nien-cbien, 198), J14.",
+      "replace": "54 Chung-kuo t'ung-chi nien-chien, 1983, 514.",
+      "reason": "Original note54 number, romanized title, year1983 and page514.",
+      "evidence": "tmp/volume15/main-visual/detail-p-515.png",
+      "evidence_sha256": "48a0ae74009e29963e543e85a8bcbb0064f6a077359bd6eb7151c4ee7111d12b",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c021"
+    },
+    {
+      "pdf_page": 505,
+      "printed_page": 583,
+      "find": "t'ung-hsm",
+      "replace": "t'ung-hsun",
+      "reason": "Original note41 source prints hsun without an umlaut; a second technical reader confirms no dots over u. Do not infer hsün from the word.",
+      "evidence": "tmp/volume15/chapter07-native/notes-p-505.png",
+      "evidence_sha256": "424bc156d28c46f13d0de26c6248b767c75b66aed40da01052d96059a93545ef",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter07-p504-515-c022"
+    }
+  ],
+  "validation": {
+    "raw_unique_every_row": true,
+    "sequential_current_unique_every_row": true,
+    "shared_layer_modified": false,
+    "same_page_raw_find_spans_nonoverlapping": true
+  },
+  "original_notes": {
+    "range": [
+      40,
+      54
+    ],
+    "by_pdf_page": {
+      "504": [
+        40
+      ],
+      "505": [
+        41,
+        42
+      ],
+      "506": [],
+      "507": [
+        43
+      ],
+      "508": [
+        44,
+        45,
+        46
+      ],
+      "509": [
+        47
+      ],
+      "510": [],
+      "511": [
+        48
+      ],
+      "512": [],
+      "513": [],
+      "514": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "515": [
+        54
+      ]
+    },
+    "cross_page_definitions": []
+  },
+  "source_cautions_preserved": [
+    {
+      "pdf_page": 504,
+      "visible": "declined by3million from17.7million…to14.1million",
+      "handling": "Source prints these values and approximation; do not calculate3.6and replace3."
+    },
+    {
+      "pdf_page": 514,
+      "visible": "56.8percent;27.2percent;15.9percent",
+      "handling": "Keep the source rounded percentages, not forced to add to100."
+    },
+    {
+      "pdf_page": 515,
+      "visible": "proportionlly",
+      "handling": "Source genuinely omits the a; retain source misspelling, no OCR correction."
+    },
+    {
+      "pdf_page": 515,
+      "visible": "The protests…was indicative",
+      "handling": "Source singular verb retained; not silently edited to were."
+    }
+  ],
+  "unresolved": [
+    {
+      "pdf_page": 513,
+      "raw": "strategy, \"expunging its",
+      "status": "Raised mark visible before expunging may be a quote/speck; retain raw pending second source-pixel reading."
+    }
+  ],
+  "table31_candidate": "data/volume15/chapter07-table31-english-candidate.json",
+  "initially_unresolved": [
+    {
+      "pdf_page": 505,
+      "note": 41,
+      "raw": "t'ung-hsm",
+      "status": "Romanized final syllable requires second literal reading; do not infer an umlaut from known word."
+    },
+    {
+      "pdf_page": 513,
+      "raw": "strategy, \"expunging its",
+      "status": "Raised mark visible before expunging may be a quote/speck; retain raw pending second source-pixel reading."
+    }
+  ],
+  "resolved_after_independent_reading": [
+    {
+      "pdf_page": 505,
+      "note": 41,
+      "visible": "t'ung-hsun",
+      "decision": "Append c022. Plain u is original; do not add umlaut."
+    }
+  ]
+}

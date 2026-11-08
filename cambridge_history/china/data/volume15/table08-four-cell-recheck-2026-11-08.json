@@ -1,0 +1,168 @@
+{
+  "date": "2026-11-08",
+  "table_number": 8,
+  "pdf_page": 403,
+  "printed_page": 481,
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_asset": "第十五卷/assets/table-08-source-p403.png",
+  "source_asset_sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467",
+  "kind": "旧人工修复/转录的再纠错；非原书错数",
+  "applied_in_separate_report": "reports/volume15/2026-11-08_表8四格再纠错应用与恒等校核.json",
+  "independent_report": {
+    "path": "tmp/volume15/chapter06-table8-glyph-review/independent-four-cells.json",
+    "sha256": "63de95fd000bf78c4320680697fa62b55bc6e8c34a22f97b54a85fd2b5f0ebab",
+    "contents": {
+      "date": "2026-11-08",
+      "status": "four differences confirmed; read-only",
+      "table_number": 8,
+      "source_pdf_page": 403,
+      "printed_page": 481,
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "source_asset": "第十五卷\\assets\\table-08-source-p403.png",
+      "source_asset_sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467",
+      "viewing_enlargement": "tmp\\volume15\\chapter06-table8-glyph-review\\table08-qa-enlargement.png",
+      "viewing_enlargement_sha256": "ca81d020c7d8ff78211a5afcfae25139b3fadf240ac1c58d0292575e438e028e",
+      "formal_english_json": "data\\volume15\\chapter06-table08-english.json",
+      "formal_english_json_sha256_at_review": "31daf4920748cef13423d414287d6ab93d8f8344a33a82026afa57e139cec9b8",
+      "source_manifest": "data\\volume15\\table-08-source.json",
+      "source_manifest_sha256": "6ebf9b9283b5a0c2cff95c2645386779dec6aaa10fceeeb59e2bd132fc584367",
+      "independence": "All4literalvalues and within-table3/5comparators were read and sent to parent before opening current EnglishJSON. No external numerical sources or parent proposed values were used for the first reading.",
+      "cells": [
+        {
+          "row": "Cement",
+          "year": "1962",
+          "visible_original_value": "30",
+          "current_json_value_at_review": "50",
+          "different": true,
+          "json_pointer": "/rows/4/values/1",
+          "decision": "OCR/transcription3/5misreading; literal source reading only, not externally inferred."
+        },
+        {
+          "row": "Cement",
+          "year": "1967",
+          "visible_original_value": "73",
+          "current_json_value_at_review": "75",
+          "different": true,
+          "json_pointer": "/rows/4/values/4",
+          "decision": "OCR/transcription3/5misreading; literal source reading only, not externally inferred."
+        },
+        {
+          "row": "Chemical fertilizer",
+          "year": "1969",
+          "visible_original_value": "73",
+          "current_json_value_at_review": "75",
+          "different": true,
+          "json_pointer": "/rows/5/values/6",
+          "decision": "OCR/transcription3/5misreading; literal source reading only, not externally inferred."
+        },
+        {
+          "row": "Cloth",
+          "year": "1962",
+          "visible_original_value": "35",
+          "current_json_value_at_review": "55",
+          "different": true,
+          "json_pointer": "/rows/7/values/1",
+          "decision": "OCR/transcription3/5misreading; literal source reading only, not externally inferred."
+        }
+      ],
+      "glyph_evidence": {
+        "digit3": "Targets have a rounded/right-curving upper portion and an indented waist continuing into a lower curved lobe; they match3inSteel1957=35(firstdigit),Cement1957=34(firstdigit),andCement1968=63(lastdigit).",
+        "digit5": "5has the flatter top/left-shoulder construction visible inCoal1957=52(firstdigit),Electricpower1962=56(firstdigit),andSteel1957=35(lastdigit).",
+        "cement1962": "30: first glyph matches3inCement1957=34, not the flat-top5inCoal1957=52.",
+        "cement1967_and_fertilizer1969": "Both73: final glyph matches3inCement1968=63 and first3inCement1957=34.",
+        "cloth1962": "35: its first glyph is3and final glyph5; same3/5pair asSteel1957=35."
+      },
+      "actually_viewed": [
+        "第十五卷\\assets\\table-08-source-p403.png",
+        "tmp\\volume15\\chapter06-table8-glyph-review\\table08-qa-enlargement.png"
+      ],
+      "differences_count": 4,
+      "applied": false,
+      "shared_data_or_source_or_chinese_modified": false,
+      "limits": "Only the4requested cells were independently resolved in this report; no claim to a new full-table or whole-chapter numerical audit."
+    }
+  },
+  "primary_actually_viewed": [
+    "第十五卷/assets/table-08-source-p403.png",
+    "tmp/volume15/chapter06-table8-glyph-review/table08-qa-enlargement.png"
+  ],
+  "glyph_comparison": "3的右弧上部、收腰和下弧可对Cement1957=34、Steel1957=35首位及Cement1968=63末位；5的平顶左肩可对Coal1957=52及Steel1957=35末位。未以外部转载数值替代原图。",
+  "cell_count": 4,
+  "corrections": [
+    {
+      "id": "volume15-p403-table08-recheck-cement-1962",
+      "pdf_page": 403,
+      "find": "Cement    34    50    81    100    75    63    91    128    230",
+      "replace": "Cement    34    30    81    100    75    63    91    128    230",
+      "evidence": "第十五卷/assets/table-08-source-p403.png",
+      "evidence_sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467",
+      "reason": "原像素及独立读者复辨：旧人工修复/转录将3误为5；据图再纠错，非原书错数。",
+      "table_number": 8,
+      "cell": "Cement/1962",
+      "old_value": "50",
+      "new_value": "30",
+      "recheck_record": "data/volume15/table08-four-cell-recheck-2026-11-08.json",
+      "revision_of": "volume15-p403-ocr-d9c828e017",
+      "raw_evidence_find": "Cement                 34         5°          81       100         75         63          91      128      230",
+      "raw_evidence_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "json_pointer": "/rows/4/values/1"
+    },
+    {
+      "id": "volume15-p403-table08-recheck-cement-1967",
+      "pdf_page": 403,
+      "find": "Cement    34    30    81    100    75    63    91    128    230",
+      "replace": "Cement    34    30    81    100    73    63    91    128    230",
+      "evidence": "第十五卷/assets/table-08-source-p403.png",
+      "evidence_sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467",
+      "reason": "原像素及独立读者复辨：旧人工修复/转录将3误为5；据图再纠错，非原书错数。",
+      "table_number": 8,
+      "cell": "Cement/1967",
+      "old_value": "75",
+      "new_value": "73",
+      "recheck_record": "data/volume15/table08-four-cell-recheck-2026-11-08.json",
+      "revision_of": "volume15-p403-ocr-d9c828e017",
+      "raw_evidence_find": "Cement                 34         5°          81       100         75         63          91      128      230",
+      "raw_evidence_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "json_pointer": "/rows/4/values/4"
+    },
+    {
+      "id": "volume15-p403-table08-recheck-chemical-1969",
+      "pdf_page": 403,
+      "find": "Chemical    6    19    72    100    68    46    75    101    218",
+      "replace": "Chemical    6    19    72    100    68    46    73    101    218",
+      "evidence": "第十五卷/assets/table-08-source-p403.png",
+      "evidence_sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467",
+      "reason": "原像素及独立读者复辨：旧人工修复/转录将3误为5；据图再纠错，非原书错数。",
+      "table_number": 8,
+      "cell": "Chemical fertilizer/1969",
+      "old_value": "75",
+      "new_value": "73",
+      "recheck_record": "data/volume15/table08-four-cell-recheck-2026-11-08.json",
+      "revision_of": "volume15-p403-ocr-219f1d0104",
+      "raw_evidence_find": "Chemical                6         •9          7*       100         68         46          75      101      218",
+      "raw_evidence_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "json_pointer": "/rows/5/values/6"
+    },
+    {
+      "id": "volume15-p403-table08-recheck-cloth-1962",
+      "pdf_page": 403,
+      "find": "Cloth                  69         55          86       100         90         88         112      125      129",
+      "replace": "Cloth                  69         35          86       100         90         88         112      125      129",
+      "evidence": "第十五卷/assets/table-08-source-p403.png",
+      "evidence_sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467",
+      "reason": "原像素及独立读者复辨：旧人工修复/转录将3误为5；据图再纠错，非原书错数。",
+      "table_number": 8,
+      "cell": "Cloth/1962",
+      "old_value": "55",
+      "new_value": "35",
+      "recheck_record": "data/volume15/table08-four-cell-recheck-2026-11-08.json",
+      "raw_evidence_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "json_pointer": "/rows/7/values/1"
+    }
+  ]
+}

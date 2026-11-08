@@ -2,13 +2,13 @@
   "date": "2026-11-08",
   "status": "第6章阶段译稿，原章未完成",
   "markdown": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
-  "markdown_sha256": "04afdd8a033ef74b7eb57eb3e0b505f4ca5ec972fb30f4f73b2abc897710df62",
+  "markdown_sha256": "c1aa885e8586ed42153f1dd73a7273756b09aa6a3cb2df234acbe7dcb73119bd",
   "full_pdf_pages": [
     397,
-    404
+    409
   ],
-  "partial_pdf_page": 405,
-  "partial_page_end": "The Soviet withdrawal of technical assistance in 1960 with only two weeks notice, of course, had more than a little to do with the slowness of this recovery.",
+  "partial_pdf_page": 410,
+  "partial_page_end": "Thus, even the turmoil of a year such as 1976, which saw the deaths of Chou En-lai and Mao Tse-tung plus the T’ang-shan earthquake, did not have a lasting impact on economic performance comparable to that of 1967–68 and even less to that of the Great Leap Forward.",
   "notes": {
     "references": 5,
     "definitions": 5,
@@ -19,21 +19,32 @@
     "missing": []
   },
   "anchors": {
-    "count": 9,
+    "count": 14,
     "range": [
       397,
-      405
+      410
     ],
     "ordered_unique": true
   },
-  "content_review": "405粮棉/猪与工业恢复两段逐段回看英文并通读中文。26%/38%以1958峰为基、猪52%以1957为基，1958—59工业峰值虚增与计划既投产能的反事实、1965最早复原及苏援撤离双因果完整；原注4—5齐。下一段跨两地图，待原图图例/地名全核后连续接译。",
-  "next": "主卷PDF405／原书483，In many respects the best comparisons of the degree of disruption…跨406—407图至408。",
+  "content_review": "408工业战略起至410林死/1976经济表现段，逐段回看英文并通读中文。战略延续与瘫痪原因、316官员两种比例非同一清洗统计、计划仍有作用的限定完整；表11根代理实际看原像素PNG，11行66格（含原短横）逐格同英文资源，原斜体及增长百分比/预算内/来源说明保留。新正文在地图对照前，未打乱主文本顺序，原注仍1—5。",
+  "next": "主卷PDF410／原书488，What was the industrial strategy that Chinese planners pursued so consistently? 继续正文放在“## 地图地名对照”前。",
   "independent_professional_review": false,
   "formal_pdf": false,
   "automatic_structure_check": {
     "tool": "scripts/record_volume15_block.py",
-    "checked_at": "2026-11-08T19:51:58.163970+08:00",
-    "local_images": [],
+    "checked_at": "2026-11-08T20:01:01.393067+08:00",
+    "local_images": [
+      {
+        "target": "assets/map-08-source-p406.tiff",
+        "path": "第十五卷/assets/map-08-source-p406.tiff",
+        "sha256": "d78f256a65f7595d465ce8d0db930c7548e464ec5efa8a88316aae95bc5b8d67"
+      },
+      {
+        "target": "assets/map-09-source-p407.tiff",
+        "path": "第十五卷/assets/map-09-source-p407.tiff",
+        "sha256": "05a49203a5e273b226fff009b2c4a1fe260d50df83218c9897029adc7b29c681"
+      }
+    ],
     "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
   },
   "map7_status_record": "data/volume15/map-07-source-status.json",
@@ -65,6 +76,42 @@
       "partial_page_end": "Overall, the growth rate of national product in the 3rd Five-Year Plan (FYP) period (1966–70) may have averaged as much as 6 percent per year.",
       "content_review": "402经济中断小节至405三五增长段，逐段回看英文并通读中文。表8—10原像素PNG根代理实际查看，27数据行/243数值逐格与核定英文资源相等，单位保留百万/十亿，表9总重量/养分表注全译；115.35、棉花指数52与ton/km原印保留另注。跨402—404被三表分开的句先接齐再放表，原注2—3齐，百分率及作者短/长时段论证未省略。",
       "next": "主卷PDF405／原书483，The contrast between the disruption caused by the Cultural Revolution…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "04afdd8a033ef74b7eb57eb3e0b505f4ca5ec972fb30f4f73b2abc897710df62",
+      "full_pdf_pages": [
+        397,
+        404
+      ],
+      "partial_pdf_page": 405,
+      "partial_page_end": "The Soviet withdrawal of technical assistance in 1960 with only two weeks notice, of course, had more than a little to do with the slowness of this recovery.",
+      "content_review": "405粮棉/猪与工业恢复两段逐段回看英文并通读中文。26%/38%以1958峰为基、猪52%以1957为基，1958—59工业峰值虚增与计划既投产能的反事实、1965最早复原及苏援撤离双因果完整；原注4—5齐。下一段跨两地图，待原图图例/地名全核后连续接译。",
+      "next": "主卷PDF405／原书483，In many respects the best comparisons of the degree of disruption…跨406—407图至408。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "b5fe9a1cb8d472c672102ea6dc7b184f5917637c297de8fd19b166fc409b05dc",
+      "full_pdf_pages": [
+        397,
+        404
+      ],
+      "partial_pdf_page": 405,
+      "partial_page_end": "The Soviet withdrawal of technical assistance in 1960 with only two weeks notice, of course, had more than a little to do with the slowness of this recovery.",
+      "content_review": "本轮放大复辨表8，根代理实际查看QA最近邻二倍放大图，确认水泥1962=30/1967=73、化肥1969=73、布1962=35；这四处是旧英文数据把3误作5，并非原书错误。中文四格先据原像素修正，独立技术读者正在同步核定英文JSON与共有层。其他27行/243数值不变，不能把上一轮相等检查当作新表已再次通过。",
+      "next": "主卷PDF405／原书483，In many respects the best comparisons of the degree of disruption…跨406—407图至408。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c24568582d628bf5a2ee30ed2cf3ed32d661479aa296e7d90f00eb96a3c21003",
+      "full_pdf_pages": [
+        397,
+        407
+      ],
+      "partial_pdf_page": 408,
+      "partial_page_end": "More fundamental changes in strategy were required, but Chinese planners did not fully realize this until a decade later.",
+      "content_review": "405末至408中断小节末逐段回看英文并通读中文。资本产出比较1958—65/1966—78两分母、短期中断与长期战略损害区分完整。根代理实际看406/407两幅原像素全图，保留原TIFF，图题/图例/两比例尺、20编号地区和143项地图文字均列中文对应；Tukung/Tukou未核、Lupanshui对应明示推定。跨405—408句不被两图割断，图后再接末段；原注仍1—5。",
+      "next": "主卷PDF408／原书486，INDUSTRIAL DEVELOPMENT STRATEGY, 1966–1976小节；后续正文插在“## 地图地名对照”之前。"
     }
   ],
   "tables8_10": {
@@ -80,6 +127,71 @@
       "表9化肥供给1970原印115.35",
       "表9棉花1962指数52",
       "表10原单位ton/km未静改吨公里"
-    ]
+    ],
+    "prior_data_comparison": "此前与旧技术转录相等，后发现表8四格转录3/5误辨，不再据旧比较称原表全部无误。",
+    "table8_recheck": {
+      "root_actually_viewed": [
+        "第十五卷/assets/table-08-source-p403.png",
+        "tmp/volume15/chapter06-table8-glyph-review/table08-qa-enlargement.png"
+      ],
+      "qa_enlargement": "2倍最近邻仅用于辨字，不改原资产",
+      "corrections": [
+        {
+          "row": "水泥",
+          "year": 1962,
+          "old": "50",
+          "source": "30"
+        },
+        {
+          "row": "水泥",
+          "year": 1967,
+          "old": "75",
+          "source": "73"
+        },
+        {
+          "row": "化肥",
+          "year": 1969,
+          "old": "75",
+          "source": "73"
+        },
+        {
+          "row": "布",
+          "year": 1962,
+          "old": "55",
+          "source": "35"
+        }
+      ],
+      "english_data_sync": "四格已完成独立原图复辨与英文JSON/共有层串行再纠错；根代理重新逐格核对表8—10全部243格，全部相等。",
+      "source_report": "reports/volume15/2026-11-08_表8四格再纠错应用与恒等校核.json",
+      "independent_81_cell_report": "reports/volume15/2026-11-08_表8全81格独立复核追加.json"
+    }
+  },
+  "maps8_9": {
+    "root_actually_viewed": [
+      "第十五卷/assets/map-08-source-p406.png",
+      "第十五卷/assets/map-09-source-p407.png"
+    ],
+    "english_record": "data/volume15/map08-09-all-geographical-labels-candidate.json",
+    "chinese_record": "data/volume15/map08-09-chinese-labels.json",
+    "labels_by_map": [
+      81,
+      62
+    ],
+    "numbered_regions": 20,
+    "unresolved_hanzi": [
+      "Tukung",
+      "Tukou"
+    ],
+    "inferred_correspondence": [
+      "Lupanshui→六盘水，原拼保留"
+    ],
+    "body_append_boundary": "## 地图地名对照之前，不能把后续正文追加到地名表之后。"
+  },
+  "table11": {
+    "root_actually_viewed": "第十五卷/assets/table-11-source-p409.png",
+    "rows": 11,
+    "data_cells_including_dashes": 66,
+    "all_cells_match_english_data": true,
+    "qualifiers_and_source_note": "增长百分比、预算内、两类来源已译齐，原斜体按表保留"
   }
 }

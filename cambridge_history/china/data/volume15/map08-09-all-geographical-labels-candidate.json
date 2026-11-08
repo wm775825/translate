@@ -1,0 +1,3040 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "English-only technical transcription candidate, unapplied; no Chinese translation or shared-file changes.",
+  "applied": false,
+  "purpose": "Supplement existing map08/09 records with all readable geographical word labels in map bodies; existing caption/legend/20 numbered-region entries remain authoritative and unchanged.",
+  "transcription_method": "Human visual reading of both complete native PNGs and8unresampled overlapping native crops; no OCR-generated labels or external geographical lookup.",
+  "candidate_label_count": 143,
+  "maps": [
+    {
+      "map_number": 8,
+      "pdf_page": 406,
+      "nominal_printed_page": 484,
+      "visible_printed_page_number": false,
+      "asset_png": "第十五卷/assets/map-08-source-p406.png",
+      "asset_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+      "asset_tiff": "第十五卷/assets/map-08-source-p406.tiff",
+      "asset_tiff_sha256": "d78f256a65f7595d465ce8d0db930c7548e464ec5efa8a88316aae95bc5b8d67",
+      "pixel_dimensions": [
+        1965,
+        2533
+      ],
+      "source_png_tiff_decoded_pixels_equal_verified": true,
+      "existing_english_labels_file": "data/volume15/map-08-english-labels.json",
+      "existing_english_labels_sha256": "41e23c96f7fdfe789715ddfd501cdebab3eaca8cf9e99a25f123358ce532c893",
+      "caption_previously_recorded": "MAP 8. Railways",
+      "candidate_scope": "All visible geographical word labels in map body, including political-area lettering, named points, rivers, and landform/destination labels. Existing numbered-region legend entries are not replaced.",
+      "new_map_body_label_count": 81,
+      "counts_by_visual_kind": {
+        "area_label": 5,
+        "point_label": 72,
+        "river_label": 3,
+        "route_destination_label": 1
+      },
+      "new_geographical_labels": [
+        {
+          "candidate_id": "map08-body-label-001",
+          "text": "USSR",
+          "kind_from_map_presentation": "area_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png",
+          "source_crop_sha256": "c03c5f93ca14cb82cce4c8246ee2ff1d33d65cad3710f43419c8d4d788f32063",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1150,
+            1050
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Letter-spaced U S S R in source.",
+          "typography": "letter spacing collapsed for text transcription; case preserved"
+        },
+        {
+          "candidate_id": "map08-body-label-002",
+          "text": "MONGOLIA",
+          "kind_from_map_presentation": "area_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png",
+          "source_crop_sha256": "c03c5f93ca14cb82cce4c8246ee2ff1d33d65cad3710f43419c8d4d788f32063",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1150,
+            1050
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Letter-spaced capitals in source.",
+          "typography": "letter spacing collapsed for text transcription; case preserved"
+        },
+        {
+          "candidate_id": "map08-body-label-003",
+          "text": "NORTH KOREA",
+          "kind_from_map_presentation": "area_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Two source lines: NORTH / KOREA."
+        },
+        {
+          "candidate_id": "map08-body-label-004",
+          "text": "SOUTH KOREA",
+          "kind_from_map_presentation": "area_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Two source lines: SOUTH / KOREA."
+        },
+        {
+          "candidate_id": "map08-body-label-005",
+          "text": "TAIWAN",
+          "kind_from_map_presentation": "area_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-006",
+          "text": "UlanBator",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png",
+          "source_crop_sha256": "c03c5f93ca14cb82cce4c8246ee2ff1d33d65cad3710f43419c8d4d788f32063",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1150,
+            1050
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Tight source word spacing retained; no space inserted between Ulan and Bator."
+        },
+        {
+          "candidate_id": "map08-body-label-007",
+          "text": "Manchouli",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-008",
+          "text": "Tsitsihar",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-009",
+          "text": "Harbin",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-010",
+          "text": "Vladivostok",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-011",
+          "text": "Changchun",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-012",
+          "text": "Kirin",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-013",
+          "text": "Yenki",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-014",
+          "text": "Shenyang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-015",
+          "text": "Chihfeng",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-016",
+          "text": "Chinchow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-017",
+          "text": "Erhlien",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png",
+          "source_crop_sha256": "c03c5f93ca14cb82cce4c8246ee2ff1d33d65cad3710f43419c8d4d788f32063",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1150,
+            1050
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-018",
+          "text": "to Urumchi",
+          "kind_from_map_presentation": "route_destination_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png",
+          "source_crop_sha256": "c03c5f93ca14cb82cce4c8246ee2ff1d33d65cad3710f43419c8d4d788f32063",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1150,
+            1050
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Source includes the word to beside an off-map arrow; preserve the whole visible label."
+        },
+        {
+          "candidate_id": "map08-body-label-019",
+          "text": "Ansi",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png",
+          "source_crop_sha256": "c03c5f93ca14cb82cce4c8246ee2ff1d33d65cad3710f43419c8d4d788f32063",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1150,
+            1050
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-020",
+          "text": "Tsining",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png",
+          "source_crop_sha256": "c03c5f93ca14cb82cce4c8246ee2ff1d33d65cad3710f43419c8d4d788f32063",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1150,
+            1050
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-021",
+          "text": "Huhehot",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png",
+          "source_crop_sha256": "c03c5f93ca14cb82cce4c8246ee2ff1d33d65cad3710f43419c8d4d788f32063",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1150,
+            1050
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-022",
+          "text": "Paot'ou",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Source apostrophe retained as ASCII transcription."
+        },
+        {
+          "candidate_id": "map08-body-label-023",
+          "text": "Kalgan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-024",
+          "text": "Peking",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-025",
+          "text": "Tatung",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-026",
+          "text": "Tientsin",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-027",
+          "text": "Luta",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png",
+          "source_crop_sha256": "4568e0bab0a53b6468f420f447f4918cf4af21c4560af8b37229557fbedf68bd",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1760,
+            1080
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-028",
+          "text": "Yentai",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-029",
+          "text": "Yumen",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-030",
+          "text": "Yinchuan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-031",
+          "text": "Shihchiachuang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-032",
+          "text": "Taiyuan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-033",
+          "text": "Tehchow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-034",
+          "text": "Tsinan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-035",
+          "text": "Tsingtao",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-036",
+          "text": "Golmud",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-037",
+          "text": "Hsining",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-038",
+          "text": "Lanchow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-039",
+          "text": "Tienshui",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-040",
+          "text": "Paoki",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-041",
+          "text": "Tungkwan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Diagonal lettering; retained as printed, not replaced by the different legend spelling on Map9."
+        },
+        {
+          "candidate_id": "map08-body-label-042",
+          "text": "Sian",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-043",
+          "text": "Loyang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-044",
+          "text": "Chengchow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Diagonal lettering."
+        },
+        {
+          "candidate_id": "map08-body-label-045",
+          "text": "Kaifeng",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-046",
+          "text": "Lienyunkang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-047",
+          "text": "Suchow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-048",
+          "text": "Nanking",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-049",
+          "text": "Hofei",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-050",
+          "text": "Shanghai",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-051",
+          "text": "Wuhu",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-052",
+          "text": "Siangfan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Map8 starts with S; Map9 separately prints Hsiangfan."
+        },
+        {
+          "candidate_id": "map08-body-label-053",
+          "text": "Chengtu",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-054",
+          "text": "Wuhan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-055",
+          "text": "Hangchow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-056",
+          "text": "Ningpo",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-057",
+          "text": "Kiukiang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-058",
+          "text": "Chungking",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-059",
+          "text": "Ipin",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-060",
+          "text": "Hsichang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-061",
+          "text": "Nanchang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-062",
+          "text": "Changsha",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-063",
+          "text": "Wenchow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-064",
+          "text": "Kweiyang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-065",
+          "text": "Hengyang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-066",
+          "text": "Foochow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-067",
+          "text": "Kunming",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-068",
+          "text": "Kweilin",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-069",
+          "text": "Amoy",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-070",
+          "text": "Taipei",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-071",
+          "text": "Liuchow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-072",
+          "text": "Canton",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-073",
+          "text": "Tainan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-074",
+          "text": "Kaohsiung",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-075",
+          "text": "Kowloon",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-076",
+          "text": "Nanning",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-077",
+          "text": "Hokow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map08-body-label-078",
+          "text": "Chankiang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Source prints Chankiang; no alternative romanization substituted."
+        },
+        {
+          "candidate_id": "map08-body-label-079",
+          "text": "Hwang-ho",
+          "kind_from_map_presentation": "river_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Italic diagonal lettering following the river."
+        },
+        {
+          "candidate_id": "map08-body-label-080",
+          "text": "Yangtze",
+          "kind_from_map_presentation": "river_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png",
+          "source_crop_sha256": "de7e5b9b7684ed19d579b893d9480aad4076d804542657bf48ccc14a4f3a9138",
+          "source_crop_bbox_xyxy": [
+            205,
+            990,
+            1760,
+            1620
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Italic lettering following the river."
+        },
+        {
+          "candidate_id": "map08-body-label-081",
+          "text": "Si",
+          "kind_from_map_presentation": "river_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png",
+          "source_crop_sha256": "fb40b81e77128808b541380b99b15af87aa30b15d833f7a164eadba2f82a0600",
+          "source_crop_bbox_xyxy": [
+            205,
+            1510,
+            1760,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-08-source-p406.png",
+          "source_full_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Italic lettering following the river."
+        }
+      ],
+      "existing_numbered_region_entries_preserved": 0,
+      "legend_and_scale_cross_check": {
+        "caption_agrees_with_existing_record": true,
+        "all_legend_text_agrees_with_existing_record": true,
+        "km_scale_zero": "0",
+        "km_scale_max_visible": "500 km",
+        "miles_scale_zero": "0",
+        "miles_scale_max_visible": "300 miles",
+        "scale_values_agree_with_existing_record": true
+      },
+      "unlabeled_symbols": {
+        "present": true,
+        "decision": "Only visible textual labels are transcribed; no names are inferred for unlabeled railway points or industrial-centre squares."
+      },
+      "ambiguous_or_unreadable_text_labels": []
+    },
+    {
+      "map_number": 9,
+      "pdf_page": 407,
+      "nominal_printed_page": 485,
+      "visible_printed_page_number": false,
+      "asset_png": "第十五卷/assets/map-09-source-p407.png",
+      "asset_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+      "asset_tiff": "第十五卷/assets/map-09-source-p407.tiff",
+      "asset_tiff_sha256": "05a49203a5e273b226fff009b2c4a1fe260d50df83218c9897029adc7b29c681",
+      "pixel_dimensions": [
+        1906,
+        2533
+      ],
+      "source_png_tiff_decoded_pixels_equal_verified": true,
+      "existing_english_labels_file": "data/volume15/map-09-english-labels.json",
+      "existing_english_labels_sha256": "54a8af8c9f9c4cb8ca91a37d96ecf0e43a33b9f8317111ac9a7bf9671452c0eb",
+      "caption_previously_recorded": "MAP 9. PRC: economic",
+      "candidate_scope": "All visible geographical word labels in map body, including political-area lettering, named points, rivers, and landform/destination labels. Existing numbered-region legend entries are not replaced.",
+      "new_map_body_label_count": 62,
+      "counts_by_visual_kind": {
+        "area_label": 5,
+        "landform_label": 1,
+        "point_label": 53,
+        "river_label": 3
+      },
+      "new_geographical_labels": [
+        {
+          "candidate_id": "map09-body-label-001",
+          "text": "USSR",
+          "kind_from_map_presentation": "area_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Letter-spaced U S S R across the upper source map; whole native PNG additionally supplies the initial U.",
+          "typography": "letter spacing collapsed for text transcription; case preserved"
+        },
+        {
+          "candidate_id": "map09-body-label-002",
+          "text": "MONGOLIA",
+          "kind_from_map_presentation": "area_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png",
+          "source_crop_sha256": "9941d2ccee99870c998bfee5011ca205e960290c0b798b3970953e07b148989d",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1120,
+            1100
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Letter-spaced capitals.",
+          "typography": "letter spacing collapsed for text transcription; case preserved"
+        },
+        {
+          "candidate_id": "map09-body-label-003",
+          "text": "NORTH KOREA",
+          "kind_from_map_presentation": "area_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Two source lines: NORTH / KOREA."
+        },
+        {
+          "candidate_id": "map09-body-label-004",
+          "text": "SOUTH KOREA",
+          "kind_from_map_presentation": "area_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Two source lines: SOUTH / KOREA."
+        },
+        {
+          "candidate_id": "map09-body-label-005",
+          "text": "TAIWAN",
+          "kind_from_map_presentation": "area_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png",
+          "source_crop_sha256": "d4d619b9e04b60f6ec92d897d43909d3b5978cf1063d2b52ae7cc1cc64f5c4d8",
+          "source_crop_bbox_xyxy": [
+            205,
+            1550,
+            1700,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-006",
+          "text": "Yakoshih",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-007",
+          "text": "Hailar",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png",
+          "source_crop_sha256": "9941d2ccee99870c998bfee5011ca205e960290c0b798b3970953e07b148989d",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1120,
+            1100
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-008",
+          "text": "Ichun",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-009",
+          "text": "Hokang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Source spelling retained."
+        },
+        {
+          "candidate_id": "map09-body-label-010",
+          "text": "Tsitsihar",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-011",
+          "text": "Taching",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-012",
+          "text": "Harbin",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-013",
+          "text": "Chihsi",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Source spelling retained."
+        },
+        {
+          "candidate_id": "map09-body-label-014",
+          "text": "Changchun",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-015",
+          "text": "Shenyang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-016",
+          "text": "Anshan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-017",
+          "text": "Huhehot",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png",
+          "source_crop_sha256": "9941d2ccee99870c998bfee5011ca205e960290c0b798b3970953e07b148989d",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1120,
+            1100
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-018",
+          "text": "Paot'ou",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png",
+          "source_crop_sha256": "9941d2ccee99870c998bfee5011ca205e960290c0b798b3970953e07b148989d",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1120,
+            1100
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false,
+          "source_reading_note": "Source apostrophe retained as ASCII transcription."
+        },
+        {
+          "candidate_id": "map09-body-label-019",
+          "text": "Peking",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png",
+          "source_crop_sha256": "9941d2ccee99870c998bfee5011ca205e960290c0b798b3970953e07b148989d",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1120,
+            1100
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-020",
+          "text": "Tatung",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png",
+          "source_crop_sha256": "9941d2ccee99870c998bfee5011ca205e960290c0b798b3970953e07b148989d",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1120,
+            1100
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-021",
+          "text": "Tientsin",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-022",
+          "text": "Luta",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "northeast",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png",
+          "source_crop_sha256": "5885179c42402b772ab89f254baa22250b6c7509b606c3bf277c7bb28bb3b56d",
+          "source_crop_bbox_xyxy": [
+            1030,
+            205,
+            1700,
+            1150
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-023",
+          "text": "Yinchuan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-024",
+          "text": "Shihchiachuang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-025",
+          "text": "Taiyuan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-026",
+          "text": "Tsinan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Map body says Tsinan; existing legend14 says Chinan. Both remain as printed."
+        },
+        {
+          "candidate_id": "map09-body-label-027",
+          "text": "Tsingtao",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-028",
+          "text": "Hsining",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-029",
+          "text": "Linfen",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-030",
+          "text": "Anyang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-031",
+          "text": "Lanchow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-032",
+          "text": "Loyang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-033",
+          "text": "Chengchow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-034",
+          "text": "Huaipei",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-035",
+          "text": "Pengpu",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-036",
+          "text": "Sian",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-037",
+          "text": "Pingtingshan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-038",
+          "text": "Shihyen",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-039",
+          "text": "Hsiangfan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Map9 has initial H; Map8 separately prints Siangfan."
+        },
+        {
+          "candidate_id": "map09-body-label-040",
+          "text": "Hofei",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-041",
+          "text": "Nanking",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-042",
+          "text": "Maanshan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-043",
+          "text": "Shanghai",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-044",
+          "text": "Wuhan",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-045",
+          "text": "Tungling",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-046",
+          "text": "Huangshi",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-047",
+          "text": "Hangchow",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-048",
+          "text": "Ichang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-049",
+          "text": "Chengtu",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-050",
+          "text": "Neikiang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-051",
+          "text": "Tukung",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png",
+          "source_crop_sha256": "d4d619b9e04b60f6ec92d897d43909d3b5978cf1063d2b52ae7cc1cc64f5c4d8",
+          "source_crop_bbox_xyxy": [
+            205,
+            1550,
+            1700,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Source prints Tukung; do not harmonize with the separate southwestern Tukou label."
+        },
+        {
+          "candidate_id": "map09-body-label-052",
+          "text": "Chungking",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-053",
+          "text": "Changsha",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png",
+          "source_crop_sha256": "d4d619b9e04b60f6ec92d897d43909d3b5978cf1063d2b52ae7cc1cc64f5c4d8",
+          "source_crop_bbox_xyxy": [
+            205,
+            1550,
+            1700,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-054",
+          "text": "Lupanshui",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png",
+          "source_crop_sha256": "d4d619b9e04b60f6ec92d897d43909d3b5978cf1063d2b52ae7cc1cc64f5c4d8",
+          "source_crop_bbox_xyxy": [
+            205,
+            1550,
+            1700,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-055",
+          "text": "Tukou",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png",
+          "source_crop_sha256": "d4d619b9e04b60f6ec92d897d43909d3b5978cf1063d2b52ae7cc1cc64f5c4d8",
+          "source_crop_bbox_xyxy": [
+            205,
+            1550,
+            1700,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Source begins with T; no replacement from geographic knowledge."
+        },
+        {
+          "candidate_id": "map09-body-label-056",
+          "text": "Kweiyang",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png",
+          "source_crop_sha256": "d4d619b9e04b60f6ec92d897d43909d3b5978cf1063d2b52ae7cc1cc64f5c4d8",
+          "source_crop_bbox_xyxy": [
+            205,
+            1550,
+            1700,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-057",
+          "text": "Kunming",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png",
+          "source_crop_sha256": "d4d619b9e04b60f6ec92d897d43909d3b5978cf1063d2b52ae7cc1cc64f5c4d8",
+          "source_crop_bbox_xyxy": [
+            205,
+            1550,
+            1700,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-058",
+          "text": "Canton",
+          "kind_from_map_presentation": "point_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png",
+          "source_crop_sha256": "d4d619b9e04b60f6ec92d897d43909d3b5978cf1063d2b52ae7cc1cc64f5c4d8",
+          "source_crop_bbox_xyxy": [
+            205,
+            1550,
+            1700,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false
+        },
+        {
+          "candidate_id": "map09-body-label-059",
+          "text": "Hwang-ho",
+          "kind_from_map_presentation": "river_label",
+          "map_area": "northwest",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png",
+          "source_crop_sha256": "9941d2ccee99870c998bfee5011ca205e960290c0b798b3970953e07b148989d",
+          "source_crop_bbox_xyxy": [
+            205,
+            205,
+            1120,
+            1100
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Italic lettering following the river."
+        },
+        {
+          "candidate_id": "map09-body-label-060",
+          "text": "Yangtze",
+          "kind_from_map_presentation": "river_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": true,
+          "applied": false,
+          "source_reading_note": "Italic diagonal lettering following the river."
+        },
+        {
+          "candidate_id": "map09-body-label-061",
+          "text": "Si",
+          "kind_from_map_presentation": "river_label",
+          "map_area": "south",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png",
+          "source_crop_sha256": "d4d619b9e04b60f6ec92d897d43909d3b5978cf1063d2b52ae7cc1cc64f5c4d8",
+          "source_crop_bbox_xyxy": [
+            205,
+            1550,
+            1700,
+            2250
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Italic lettering following the river."
+        },
+        {
+          "candidate_id": "map09-body-label-062",
+          "text": "Liukia Gorge",
+          "kind_from_map_presentation": "landform_label",
+          "map_area": "middle",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png",
+          "source_crop_sha256": "7e2f9db68c4a4a91ae0cd5101255f0c33cf4b81fc68515d20b6a0a74f0611c1e",
+          "source_crop_bbox_xyxy": [
+            205,
+            1040,
+            1700,
+            1650
+          ],
+          "source_full_png": "第十五卷/assets/map-09-source-p407.png",
+          "source_full_png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "transcription_status": "letters_read_from_native_image",
+          "geographical_label_instance_not_yet_recorded_in_existing_structured_map_body": true,
+          "same_literal_text_also_present_in_existing_legend": false,
+          "applied": false,
+          "source_reading_note": "Italic source label; Gorge retained as part of visible English."
+        }
+      ],
+      "existing_numbered_region_entries_preserved": 20,
+      "legend_and_scale_cross_check": {
+        "caption_agrees_with_existing_record": true,
+        "all_legend_text_agrees_with_existing_record": true,
+        "km_scale_zero": "0",
+        "km_scale_max_visible": "500 km",
+        "miles_scale_zero": "0",
+        "miles_scale_max_visible": "300 miles",
+        "scale_values_agree_with_existing_record": true
+      },
+      "unlabeled_symbols": {
+        "present": true,
+        "decision": "Only visible textual labels are transcribed; no names are inferred for unlabeled railway points or industrial-centre squares."
+      },
+      "ambiguous_or_unreadable_text_labels": []
+    }
+  ],
+  "source_spellings_preserved": [
+    {
+      "map_number": 8,
+      "text": "UlanBator",
+      "decision": "Retain tight source word spacing; root may cite source label directly."
+    },
+    {
+      "map_number": 8,
+      "text": "Siangfan",
+      "contrasting_map_number": 9,
+      "contrasting_text": "Hsiangfan",
+      "decision": "Both source spellings retained separately."
+    },
+    {
+      "map_number": 8,
+      "text": "Tungkwan",
+      "contrasting_map_number": 9,
+      "contrasting_legend_text": "T'ungkuan",
+      "decision": "Map8 visible point and Map9 previously recorded region3 use different spellings; not harmonized."
+    },
+    {
+      "map_number": 8,
+      "text": "Chankiang",
+      "decision": "Retain source spelling without external geographical emendation."
+    },
+    {
+      "map_number": 9,
+      "text": "Tsinan",
+      "existing_legend14_text": "Along the Chinan-Tsingtao railway",
+      "decision": "Source map-body and legend spellings differ; retain both."
+    },
+    {
+      "map_number": 9,
+      "text": "Tukung; Tukou",
+      "decision": "Distinct visible labels retained, no silent initial-letter or spelling repair."
+    },
+    {
+      "map_number": 9,
+      "text": "Hokang; Chihsi; Liukia Gorge",
+      "decision": "Retain literal source forms; no substitution from geographical knowledge."
+    }
+  ],
+  "unresolved": [],
+  "limits": [
+    "Presentation-based kinds describe the visible label role, not an external geographical or political classification.",
+    "Letter spacing in uppercase area names is collapsed, line-wrapped area names use a space; spelling/case and distinct source forms are preserved.",
+    "Unlabeled point symbols are not unreadable names and receive no invented English label.",
+    "No claimed replacement of the existing map caption, legend, numbered regions, source assets, Chinese manuscript or shared extraction layer."
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-08",
+  "status": "第7章490—515技术审计与61条候选合并完成，候选未应用",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    490,
+    515
+  ],
+  "printed_page_range": [
+    568,
+    593
+  ],
+  "candidate_count": 61,
+  "candidate_record": {
+    "path": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+    "sha256": "5864591b5ef8d86207c8823ac55114c153046e6ec0cfe013241dd7465638c67b",
+    "bytes": 41084
+  },
+  "candidate_inputs": [
+    {
+      "path": "data/volume15/chapter07-corrections-candidates-p490-503.json",
+      "sha256": "3e86dc34bf806a516efc1121542c2bb71d79d4e71ae00c470ae1268643afc961",
+      "bytes": 25862
+    },
+    {
+      "path": "data/volume15/chapter07-corrections-candidates-p504-515.json",
+      "sha256": "89842d2793ae63bbbf3091e8eda120cacd38797957cdeab8aea90fade4fb1f37",
+      "bytes": 17348
+    }
+  ],
+  "validation": {
+    "raw_unique_every_row": true,
+    "sequential_current_unique_every_row": true,
+    "nonoverlapping_raw_find_spans": true,
+    "duplicate_or_conflicting_rows": 0,
+    "every_evidence_hash_verified": true,
+    "shared_layer_modified": false
+  },
+  "original_notes_in_new_range": [
+    24,
+    54
+  ],
+  "whole_chapter_note_inventory": {
+    "path": "data/volume15/chapter07-note-inventory.json",
+    "sha256": "baa45ae83e2c4ff2b1cea60e8963396b11ad25d393b9c48be331bfafea970f50",
+    "bytes": 2312
+  },
+  "chapter_source_structure": {
+    "path": "data/volume15/chapter07-source-structure.json",
+    "sha256": "47fbb3576dc00b281fad3cbe3639952da4b6252bdf683b02f62f6a126ebbdc97",
+    "bytes": 3931
+  },
+  "technical_audit_reports": [
+    {
+      "path": "reports/volume15/2026-11-08_第7章源页490-503技术审计.json",
+      "sha256": "7935281b187718e2cba8b5a10eb813383be1b84e67d96dce62a89a602dafb6b4",
+      "bytes": 12109
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第7章源页504-515技术审计.json",
+      "sha256": "03b7cde54894db818fd3ec8054373b15cdacdf69cce28a30ed9f0def2cda3c76",
+      "bytes": 8140
+    }
+  ],
+  "source_cautions_preserved": [
+    {
+      "pdf_page": 491,
+      "find": "sustanied",
+      "evidence": "tmp/volume15/main-visual/detail-p-491.png",
+      "decision": "Original visibly prints sustanied. Retain source typo, do not silently change to sustained."
+    },
+    {
+      "pdf_page": 492,
+      "find": "enrollments as shown in Table 29",
+      "evidence": "tmp/volume15/main-visual/detail-p-492.png",
+      "decision": "Original secondary-school passage refers to Table 29; Table 29 actually concerns primary schools. Preserve original cross-reference and flag discrepancy separately."
+    },
+    {
+      "pdf_page": 495,
+      "find": "suppositioin",
+      "evidence": "tmp/volume15/main-visual/detail-p-495.png",
+      "decision": "Original visibly prints suppositioin. Retain source typo."
+    },
+    {
+      "pdf_page": 500,
+      "item": "table29 note a",
+      "decision": "Original explicitly discusses contradictory1965 school/age-group figures between sources. Preserve1,681,900/84.7 in table and682,000/70 in note; do not harmonize."
+    },
+    {
+      "pdf_page": 503,
+      "item": "table30 Sources",
+      "decision": "Original explicitly flags disagreement in1976/1979 school counts with other sources. Preserve192,152 and144,233; do not harmonize."
+    },
+    {
+      "pdf_page": 489,
+      "find": "The nationwide program",
+      "evidence": "tmp/volume15/main-visual/detail-p-489.png",
+      "decision": "Boundary-only recheck: original has capital T following preceding namely,. No change proposed outside this range."
+    },
+    {
+      "pdf_page": 504,
+      "visible": "declined by3million from17.7million…to14.1million",
+      "handling": "Source prints these values and approximation; do not calculate3.6and replace3."
+    },
+    {
+      "pdf_page": 514,
+      "visible": "56.8percent;27.2percent;15.9percent",
+      "handling": "Keep the source rounded percentages, not forced to add to100."
+    },
+    {
+      "pdf_page": 515,
+      "visible": "proportionlly",
+      "handling": "Source genuinely omits the a; retain source misspelling, no OCR correction."
+    },
+    {
+      "pdf_page": 515,
+      "visible": "The protests…was indicative",
+      "handling": "Source singular verb retained; not silently edited to were."
+    }
+  ],
+  "remaining_unresolved": [
+    {
+      "pdf_page": 513,
+      "raw": "strategy, \"expunging its",
+      "status": "Raised mark visible before expunging may be a quote/speck; retain raw pending second source-pixel reading."
+    }
+  ],
+  "permanent_table_resources_report": {
+    "path": "reports/volume15/2026-11-08_第7章表29-31原像素及英文资源.json",
+    "sha256": "2437410726cdc084c635f25576a0d04e9fd396e66e73caa96e602d0e25664d4b",
+    "bytes": 8310
+  },
+  "actually_viewed_asset_contact": {
+    "path": "tmp/volume15/chapter07-native/tables29-31-asset-contact.jpg",
+    "sha256": "785c35153bfab5d0ba0fc2241d8c5c0f67ab7014a3c25d8d32f5e182dd3ed370",
+    "bytes": 404651
+  },
+  "actual_view_scope": "第二技术读者看490—503全14页260dpi及三联系表、表29/30原图并转录；主核看504—515全12页260dpi及三联系表、6原注局部、表31原像素，并另实际看两张正式裁片预览及三表联系表。表31由第二读者完整复核72展示字段。516仅章末边界看图。",
+  "shared_layer_count_still": 1412,
+  "shared_identity_unchanged": {
+    "pages_sha256": "913638ef6de3b6c5f051c12561a26e009fef3a46410bfa6b0af613046e35684d",
+    "correction_layer_sha256": "ef73d02c965283f395219155133e244e5d776824a2cf946688c89ca168dc620f"
+  },
+  "chinese_readme_progress_written": false,
+  "all_original_files_unchanged": true,
+  "claim_limit": "完整技术页范围覆盖不等于全文逐句语义复核；源拼写/事实问题与OCR分列。61条仍待明确串行应用通知。"
+}

@@ -3,7 +3,7 @@
   "volume": 15,
   "title": "中华人民共和国下册：1966—1982",
   "translation_order": "卷册15、14、13……；卷内按原书顺序",
-  "status": "第1章另版补译及第2—4章同版全文通过329页阶段PDF核验；第5章可得内容与章节整理完成、PDF待核验；第6章翻译进行中，全卷未完成",
+  "status": "第1章另版补译及第2—5章可得同版全文译齐并通过384页阶段PDF核验；第6章翻译进行中，全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -32,26 +32,26 @@
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
       397,
-      404
+      409
     ],
-    "translated_partial_pdf_page": 405,
-    "partial_page_end": "The Soviet withdrawal of technical assistance in 1960 with only two weeks notice, of course, had more than a little to do with the slowness of this recovery.",
-    "last_source_sentence": "The Soviet withdrawal of technical assistance in 1960 with only two weeks notice, of course, had more than a little to do with the slowness of this recovery.",
+    "translated_partial_pdf_page": 410,
+    "partial_page_end": "Thus, even the turmoil of a year such as 1976, which saw the deaths of Chou En-lai and Mao Tse-tung plus the T’ang-shan earthquake, did not have a lasting impact on economic performance comparable to that of 1967–68 and even less to that of the Great Leap Forward.",
+    "last_source_sentence": "Thus, even the turmoil of a year such as 1976, which saw the deaths of Chou En-lai and Mao Tse-tung plus the T’ang-shan earthquake, did not have a lasting impact on economic performance comparable to that of 1967–68 and even less to that of the Great Leap Forward.",
     "notes_translated": [
       1,
       5
     ],
-    "next_source": "主卷PDF405／原书483，In many respects the best comparisons of the degree of disruption…跨406—407图至408。",
-    "review": "405粮棉/猪与工业恢复两段逐段回看英文并通读中文。26%/38%以1958峰为基、猪52%以1957为基，1958—59工业峰值虚增与计划既投产能的反事实、1965最早复原及苏援撤离双因果完整；原注4—5齐。下一段跨两地图，待原图图例/地名全核后连续接译。",
-    "markdown_sha256": "04afdd8a033ef74b7eb57eb3e0b505f4ca5ec972fb30f4f73b2abc897710df62"
+    "next_source": "主卷PDF410／原书488，What was the industrial strategy that Chinese planners pursued so consistently? 继续正文放在“## 地图地名对照”前。",
+    "review": "408工业战略起至410林死/1976经济表现段，逐段回看英文并通读中文。战略延续与瘫痪原因、316官员两种比例非同一清洗统计、计划仍有作用的限定完整；表11根代理实际看原像素PNG，11行66格（含原短横）逐格同英文资源，原斜体及增长百分比/预算内/来源说明保留。新正文在地图对照前，未打乱主文本顺序，原注仍1—5。",
+    "markdown_sha256": "c1aa885e8586ed42153f1dd73a7273756b09aa6a3cb2df234acbe7dcb73119bd"
   },
   "completed_chapters": [
     2,
     3,
-    4
+    4,
+    5
   ],
   "pending_chapters": [
-    5,
     6,
     7,
     8,
@@ -73,20 +73,20 @@
     "图7人口地图已由出版方从现存主源398页移出，仅余说明，尚未取得原图"
   ],
   "stage_pdf": {
-    "pdf": "tmp/volume15/pdfs/chapter1-4/15-阶段译稿.pdf",
-    "sha256": "c21fac223416472a7d3c7697ec6536234feb6d9fca1b7d2f2bba1dc973603429",
-    "bytes": 3778963,
-    "pages": 329,
-    "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）、第2章同版全文（主源物理29—139页／原书107—217页）、第3章同版全文（物理140—224页／原书218—302页）及第4章同版全文（物理227—323页／原书305—401页），共1024条原注、392个来源物理页锚。全卷其余内容仍在翻译。",
-    "path_from_progress": "../tmp/volume15/pdfs/chapter1-4/15-阶段译稿.pdf",
-    "automatic_check": "通过：3767独立Markdown文字单元、3865构建单元、1024原注、392物理来源页锚及16图表锚、2253内部/21外部链接；问题0",
-    "visual_check": "主技术读者全部28联系表与40放大页，第二技术读者241—329联系表及28放大页（合计54个不同放大页）；根代理另实际查看248、250、263、274、283、298、309、329页。五图原始RGB像素一致。",
+    "pdf": "tmp/volume15/pdfs/chapter1-5/15-阶段译稿.pdf",
+    "sha256": "a3b6044dfd6bcd462bf5cfa152bafd48d7aeedd14ae67e04aafa2b61072eb51b",
+    "bytes": 4223296,
+    "pages": 384,
+    "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）与第2—5章同版全文（第2章物理29—139页／原书107—217页；第3章物理140—224页／原书218—302页；第4章物理227—323页／原书305—401页；第5章物理324—394页／原书402—472页），共1149条原注、463个来源物理页锚。全卷其余内容仍在翻译。",
+    "path_from_progress": "../tmp/volume15/pdfs/chapter1-5/15-阶段译稿.pdf",
+    "automatic_check": "通过：4157独立Markdown文字单元、4255构建单元、1149原注、463物理来源页锚及17图表锚、2527内部/24外部链接；问题0",
+    "visual_check": "主技术读者全部32联系表与42放大页，独立读者第5章全部联系表及14放大页（合计49个不同放大页）；根代理另实际查看331、360、361、368、378、383、384页。六图原始RGB像素一致。",
     "formal_full_volume": false,
     "translation_current": true,
-    "note": "第1章另版补译及第2—4章同版全文；第5章已译齐但尚未收入，当前续译第6章。"
+    "note": "第1章另版补译及第2—5章可得同版全文；第5章380页原印缺文照录，当前第6章未收入。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF含第1章另版补译及第2—4章同版全文；当前维护稿已另行推进至第6章主卷PDF405页部分。",
+  "stage_scope": "阶段PDF含第1章另版补译及第2—5章可得同版全文；当前维护稿已另行推进至第6章主卷PDF410页部分。",
   "chapters": [
     {
       "number": 1,
@@ -152,7 +152,7 @@
         324,
         394
       ],
-      "translation_status": "可得324—394全文、125注、图6及17标签对照译齐（1地名未核），63项语言/术语整理完成；380原印错行缺文明确保留，PDF待核验，非独立专业精校",
+      "translation_status": "可得324—394全文、125注、图6及17标签对照译齐（1地名未核）；63项语言/术语整理（64处）及384页阶段PDF自动/实际视觉核验完成，380原印错行缺文明示，非独立专业精校",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -166,7 +166,7 @@
         397,
         461
       ],
-      "translation_status": "已译主源397—404页及405页部分；原注1—5；仍在推进",
+      "translation_status": "已译主源397—409页及410页部分；原注1—5；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {

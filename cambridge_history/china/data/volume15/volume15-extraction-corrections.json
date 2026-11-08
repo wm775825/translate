@@ -2,7 +2,7 @@
   "source_key": "volume15",
   "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
   "date": "2026-11-08",
-  "scope": "只修已看图的35—489页所列OCR及已核表格提取。当前1412条保留前1362条历史，追加第7章462—489核定50条；未列字形仍须逐页核对。raw与原始提取不变；源书疑误/拼写/日期均按图保留。260原注114和433原注33未决字形不猜修。第7章原注20跨484—485页，续文首21是日期。技术审计不等于全页逐句语义复核。",
+  "scope": "只修已看图的35—515页所列OCR及已核表格提取。当前1473条保留前1412条历史，追加第7章490—515核定61条。raw与原始提取不变；未列字形仍须逐页核对。原书真实拼写/日期/数值矛盾保持原归属。260原注114、433原注33未决字形和513孤立黑块不猜修；第7章原注20跨484—485。技术审计不等于逐句语义精校。 另追加表8物理403页四格再纠错，当前1477条；保留1473条旧记录精确前缀。修正先前人工把3误为5，原书数值为30/73/73/35；不改raw或原书。revision_of记录依赖已应用旧修复并绑定该旧条目的唯一raw原行。",
   "corrections": [
     {
       "pdf_page": 35,
@@ -11940,6 +11940,617 @@
       "candidate_id": "chapter07-p476-489-c033",
       "candidate_record": "data/volume15/chapter07-corrections-candidates-p462-489-merged.json",
       "reason": "Original note22 serial title."
+    },
+    {
+      "pdf_page": 490,
+      "find": "\" T h e United Front in Cultural W o r k , \"",
+      "replace": "\"The United Front in Cultural Work,\"",
+      "evidence": "tmp/volume15/main-visual/detail-p-490.png",
+      "candidate_id": "chapter07-p490-503-c001",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 490,
+      "find": "HC, 6(1971), 38, and HC, 6 (1973), 7i-",
+      "replace": "HC, 6 (1971), 38, and HC, 6 (1973), 75.",
+      "evidence": "tmp/volume15/chapter07-native/p-490-notes-y2150-2550.png",
+      "candidate_id": "chapter07-p490-503-c002",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 491,
+      "find": "Ch'iian-chou",
+      "replace": "Ch'üan-chou",
+      "evidence": "tmp/volume15/main-visual/detail-p-491.png",
+      "candidate_id": "chapter07-p490-503-c003",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 491,
+      "find": "2j Education Ministry",
+      "replace": "25 Education Ministry",
+      "evidence": "tmp/volume15/main-visual/detail-p-491.png",
+      "candidate_id": "chapter07-p490-503-c004",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 493,
+      "find": "i960—if So",
+      "replace": "1960–1980",
+      "evidence": "tmp/volume15/main-visual/detail-p-493.png",
+      "candidate_id": "chapter07-p490-503-c005",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 493,
+      "find": "pan 2.",
+      "replace": "part 2.",
+      "evidence": "tmp/volume15/main-visual/detail-p-493.png",
+      "candidate_id": "chapter07-p490-503-c006",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 494,
+      "find": "923, 94), 95 5, 975",
+      "replace": "923, 945, 955, 975",
+      "evidence": "tmp/volume15/main-visual/detail-p-494.png",
+      "candidate_id": "chapter07-p490-503-c007",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 495,
+      "find": "jo Further conclusions",
+      "replace": "30 Further conclusions",
+      "evidence": "tmp/volume15/main-visual/detail-p-495.png",
+      "candidate_id": "chapter07-p490-503-c008",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 495,
+      "find": "i94)-/)?8.",
+      "replace": "1949–1978.",
+      "evidence": "tmp/volume15/main-visual/detail-p-495.png",
+      "candidate_id": "chapter07-p490-503-c009",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 497,
+      "find": "51 On the mid-1970s",
+      "replace": "31 On the mid-1970s",
+      "evidence": "tmp/volume15/main-visual/detail-p-497.png",
+      "candidate_id": "chapter07-p490-503-c010",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 499,
+      "find": "Cbung-km cb'ing-men poo",
+      "replace": "Chung-kuo ch'ing-nien pao",
+      "evidence": "tmp/volume15/main-visual/detail-p-499.png",
+      "candidate_id": "chapter07-p490-503-c011",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 499,
+      "find": "Kuang-choujib-pao",
+      "replace": "Kuang-chou jih-pao",
+      "evidence": "tmp/volume15/main-visual/detail-p-499.png",
+      "candidate_id": "chapter07-p490-503-c012",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 500,
+      "find": "'949                        346,800",
+      "replace": "1949                        346,800",
+      "evidence": "tmp/volume15/main-visual/detail-p-500.png",
+      "candidate_id": "chapter07-p490-503-c013",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 500,
+      "find": "1,681,900°",
+      "replace": "1,681,900[a]",
+      "evidence": "tmp/volume15/main-visual/detail-p-500.png",
+      "candidate_id": "chapter07-p490-503-c014",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 500,
+      "find": "84-7°",
+      "replace": "84.7[a]",
+      "evidence": "tmp/volume15/main-visual/detail-p-500.png",
+      "candidate_id": "chapter07-p490-503-c015",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 500,
+      "find": "155,704,000",
+      "replace": "135,704,000",
+      "evidence": "tmp/volume15/chapter07-native/p-500-table.png",
+      "candidate_id": "chapter07-p490-503-c016",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 500,
+      "find": "'975                                                     150,941,000",
+      "replace": "1975                                                     150,941,000",
+      "evidence": "tmp/volume15/main-visual/detail-p-500.png",
+      "candidate_id": "chapter07-p490-503-c017",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 500,
+      "find": "1,044,500",
+      "replace": "1,044,300",
+      "evidence": "tmp/volume15/chapter07-native/p-500-table.png",
+      "candidate_id": "chapter07-p490-503-c018",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 500,
+      "find": "'977                                                      146,176,000",
+      "replace": "1977                                                      146,176,000",
+      "evidence": "tmp/volume15/main-visual/detail-p-500.png",
+      "candidate_id": "chapter07-p490-503-c019",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 500,
+      "find": "•979                        923,500",
+      "replace": "1979                        923,500",
+      "evidence": "tmp/volume15/main-visual/detail-p-500.png",
+      "candidate_id": "chapter07-p490-503-c020",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 500,
+      "find": "\" Official statistics",
+      "replace": "a Official statistics",
+      "evidence": "tmp/volume15/main-visual/detail-p-500.png",
+      "candidate_id": "chapter07-p490-503-c021",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图为表注上标a；源文转写为a，表内标记以[a]保留。"
+    },
+    {
+      "pdf_page": 500,
+      "find": "{China: socialist economic development",
+      "replace": "(China: socialist economic development",
+      "evidence": "tmp/volume15/main-visual/detail-p-500.png",
+      "candidate_id": "chapter07-p490-503-c022",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 500,
+      "find": "The number of schools from 1949-79 is from Cbung-kuo pai-k'o nien-chien, ipSo, 535. The\nnumber of schools in 1981 is from the same publication in 1982, 568. The number of students and\npercent of age group for 1949 and 1965 is from PR, j (3 February 1978), 16-17. The number of\nstudents from 1966-81 is from Cbung-kuo t'ung-chi nien-chien, if Si, 441. The number of students in\n1982 is from ibid., 198), 511. The figure of 9; + percent of the age group was given at the end of the\n1976—77 academic year together with a 150 million primary school enrollment figure, by a represen-\ntative of the Education Ministry, in an interview with the author, 19 July 1977; see also, CQ, 72\n(December 1977), 81;—16. The 93 percent of the age group figure is from China: socialist economic\ndevelopment, 3.134.",
+      "replace": "The number of schools from 1949–79 is from Chung-kuo pai-k'o nien-chien, 1980, 535. The number of schools in 1981 is from the same publication in 1982, 568. The number of students and percent of age group for 1949 and 1965 is from PR, 5 (3 February 1978), 16–17. The number of students from 1966–81 is from Chung-kuo t'ung-chi nien-chien, 1981, 441. The number of students in 1982 is from ibid., 1983, 511. The figure of 95+ percent of the age group was given at the end of the 1976–77 academic year together with a 150 million primary school enrollment figure, by a representative of the Education Ministry, in an interview with the author, 19 July 1977; see also, CQ, 72 (December 1977), 815–16. The 93 percent of the age group figure is from China: socialist economic development, 3.134.",
+      "evidence": "tmp/volume15/chapter07-native/p-500-table.png",
+      "candidate_id": "chapter07-p490-503-c023",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "完整表29来源据原尺寸原图转录，修复刊名、年份、期号和定位；保留原书字面，不重算数据。"
+    },
+    {
+      "pdf_page": 501,
+      "find": "howerer",
+      "replace": "however",
+      "evidence": "tmp/volume15/main-visual/detail-p-501.png",
+      "candidate_id": "chapter07-p490-503-c024",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 501,
+      "find": "{p'u-cbi)",
+      "replace": "(p'u-chi)",
+      "evidence": "tmp/volume15/main-visual/detail-p-501.png",
+      "candidate_id": "chapter07-p490-503-c025",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 501,
+      "find": "{tan-i-hud)",
+      "replace": "(tan-i-hua)",
+      "evidence": "tmp/volume15/main-visual/detail-p-501.png",
+      "candidate_id": "chapter07-p490-503-c026",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 501,
+      "find": "economic development', 3.205",
+      "replace": "economic development, 3.205",
+      "evidence": "tmp/volume15/main-visual/detail-p-501.png",
+      "candidate_id": "chapter07-p490-503-c027",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 501,
+      "find": "Cbung-kuo pai-k'o nien-chien",
+      "replace": "Chung-kuo pai-k'o nien-chien",
+      "evidence": "tmp/volume15/main-visual/detail-p-501.png",
+      "candidate_id": "chapter07-p490-503-c028",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 501,
+      "find": "chiao-yu tiao-cheng",
+      "replace": "chiao-yü tiao-cheng",
+      "evidence": "tmp/volume15/main-visual/detail-p-501.png",
+      "candidate_id": "chapter07-p490-503-c029",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 501,
+      "find": "The new official figure is used in Table",
+      "replace": "The new official figure is used in Table\n   30.",
+      "evidence": "tmp/volume15/main-visual/detail-p-501.png",
+      "candidate_id": "chapter07-p490-503-c030",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "260dpi原图注37底行明确另印30.，raw漏提；补回同页脚注末行，非跨页续注。"
+    },
+    {
+      "pdf_page": 502,
+      "find": "tning Daily",
+      "replace": "ming Daily",
+      "evidence": "tmp/volume15/main-visual/detail-p-502.png",
+      "candidate_id": "chapter07-p490-503-c031",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 502,
+      "find": "Wtn-buipao",
+      "replace": "Wen-hui pao",
+      "evidence": "tmp/volume15/main-visual/detail-p-502.png",
+      "candidate_id": "chapter07-p490-503-c032",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 502,
+      "find": "JMJP, n November 1981.",
+      "replace": "JMJP, 12 November 1981.",
+      "evidence": "tmp/volume15/main-visual/detail-p-502.png",
+      "candidate_id": "chapter07-p490-503-c033",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 503,
+      "find": "'949                               4,045",
+      "replace": "1949                               4,045",
+      "evidence": "tmp/volume15/main-visual/detail-p-503.png",
+      "candidate_id": "chapter07-p490-503-c034",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 503,
+      "find": "'974                                                                 36,503,000",
+      "replace": "1974                                                                 36,503,000",
+      "evidence": "tmp/volume15/main-visual/detail-p-503.png",
+      "candidate_id": "chapter07-p490-503-c035",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 503,
+      "find": "•97)                                                                 44,661,000",
+      "replace": "1975                                                                 44,661,000",
+      "evidence": "tmp/volume15/main-visual/detail-p-503.png",
+      "candidate_id": "chapter07-p490-503-c036",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 503,
+      "find": "'977                                                                 67,799,000",
+      "replace": "1977                                                                 67,799,000",
+      "evidence": "tmp/volume15/main-visual/detail-p-503.png",
+      "candidate_id": "chapter07-p490-503-c037",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 503,
+      "find": "'979                             144.233",
+      "replace": "1979                             144,233",
+      "evidence": "tmp/volume15/main-visual/detail-p-503.png",
+      "candidate_id": "chapter07-p490-503-c038",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "原图明确字形/数字，修复OCR；不应用。"
+    },
+    {
+      "pdf_page": 503,
+      "find": "(1) S c h o o l s : Cbung-kuo pai-k'o   nien-cbien, 1980,    535; a n d Cbung-kuopai-k'o   men-Men,   1982,   568.\nThe number of schools for 1976 and 1979 do not agree with those given in other sources, for\nexample, Suzanne Pepper, \"An interview on changes in Chinese education after the 'Gang of\nFour,'\" CQ, jz (December 1977), 815-16; Cbung-kuo cbing-chi men-Men, if Si, IV: 205-6; and China:\nsocialist economic development, 3.134. (2) Students: Chutig-kuo pai-k'o nien-cbien, ipSo, 536; Cbung-kuo\npai-k'o nien-chien, 1982, )68'; and Cbung-kuo t'ung-Mmen-Men,, i$8), j 11-12.\n",
+      "replace": "(1) Schools: Chung-kuo pai-k'o nien-chien, 1980, 535; and Chung-kuo pai-k'o nien-chien, 1982, 568. The number of schools for 1976 and 1979 do not agree with those given in other sources, for example, Suzanne Pepper, \"An interview on changes in Chinese education after the 'Gang of Four,'\" CQ, 72 (December 1977), 815–16; Chung-kuo ching-chi nien-chien, 1981, IV: 205–6; and China: socialist economic development, 3.134. (2) Students: Chung-kuo pai-k'o nien-chien, 1980, 536; Chung-kuo pai-k'o nien-chien, 1982, 568; and Chung-kuo t'ung-chi nien-chien, 1983, 511–12.",
+      "evidence": "tmp/volume15/chapter07-native/p-503-table.png",
+      "candidate_id": "chapter07-p490-503-c039",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "完整表30来源据原尺寸原图转录，修复刊名、年份、期号和定位；保留原书字面。"
+    },
+    {
+      "pdf_page": 504,
+      "find": "TABLE 3 I\n                    Secondary schools and students: specialised secondary\n\n                   Professional {chuan-yeh)                          Vocational/ agricultural\n                technical and teacher training                        (Cbib-jeb) [nung-yeh)\n\nYear             Schools             Students           Schools                                 Students\n\n1949              1,171               229,000\n'9)7              1,320               778,000\n1965              1,265               547,000            61,626                                 4,435,000\n1976              2,44}               690,000\n•979              3.°33             1,199,000\n1980              3,069             1,245,000              3,5'4                                 453,600\n                                                             390            vocational           133,600\n                                                           2,9^4           agricultural          320,000\n1981              5.'32             1,069,000              2,6)5                                 480,900\n                                                             561            vocational           213,100\n                                                           2,094           agricultural          267,800\n1982                                1,039,000                                                    704,000\n\n\nSources: 1949—79: Chung-kuo pai-k'o nien-chien, 1980, 535-36; 1980: Chung-kuo ching-chi nien-cbien, 1981,\nIV-205 - 6 ; 1981: Chung-kuopai-k'onim-chien, 1982,568; 1982: Chung-kuo t'ung-chinien-cbien, 198), 511 - 1 2 .\n\n",
+      "replace": "TABLE 31\nSecondary schools and students: specialized secondary\n\nProfessional (chuan-yeh) technical and teacher training | Vocational/agricultural (Chih-yeh) (nung-yeh)\nYear | Schools | Students | Schools |  | Students\n1949 | 1,171 | 229,000 |  |  |\n1957 | 1,320 | 778,000 |  |  |\n1965 | 1,265 | 547,000 | 61,626 |  | 4,433,000\n1976 | 2,443 | 690,000 |  |  |\n1979 | 3,033 | 1,199,000 |  |  |\n1980 | 3,069 | 1,243,000 | 3,314 |  | 453,600\n     |       |           | 390 | vocational | 133,600\n     |       |           | 2,924 | agricultural | 320,000\n1981 | 3,132 | 1,069,000 | 2,655 |  | 480,900\n     |       |           | 561 | vocational | 213,100\n     |       |           | 2,094 | agricultural | 267,800\n1982 |       | 1,039,000 |  |  | 704,000\n\nSources: 1949–79: Chung-kuo pai-k'o nien-chien, 1980, 535–36; 1980: Chung-kuo ching-chi nien-chien, 1981,\nIV-205–6; 1981: Chung-kuo pai-k'o nien-chien, 1982, 568; 1982: Chung-kuo t'ung-chi nien-chien, 1983, 511–12.\n\n",
+      "evidence": "tmp/volume15/chapter07-native/table-31-crop-preview.png",
+      "candidate_id": "chapter07-p504-515-c001",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Table31 complete image-checked structural transcription; grouped columns,12display rows, blank cells and subrows preserved. The source type subcolumn keeps its original blank heading."
+    },
+    {
+      "pdf_page": 504,
+      "find": "economic development, 5.205;",
+      "replace": "economic development, 3.205;",
+      "evidence": "tmp/volume15/main-visual/detail-p-504.png",
+      "candidate_id": "chapter07-p504-515-c002",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note40 volume/page printed3.205."
+    },
+    {
+      "pdf_page": 504,
+      "find": "Cbung-kuo pai-k'o nien-cbien, 1982, 568.",
+      "replace": "Chung-kuo pai-k'o nien-chien, 1982, 568.",
+      "evidence": "tmp/volume15/main-visual/detail-p-504.png",
+      "candidate_id": "chapter07-p504-515-c003",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note40 bibliographic title."
+    },
+    {
+      "pdf_page": 505,
+      "find": "T^u-jan pien-cheng-fa",
+      "replace": "Tzu-jan pien-cheng-fa",
+      "evidence": "tmp/volume15/main-visual/detail-p-505.png",
+      "candidate_id": "chapter07-p504-515-c004",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note41 initial romanized title letters."
+    },
+    {
+      "pdf_page": 505,
+      "find": "trans, in JPRS",
+      "replace": "trans. in JPRS",
+      "evidence": "tmp/volume15/main-visual/detail-p-505.png",
+      "candidate_id": "chapter07-p504-515-c005",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note41 abbreviation punctuation."
+    },
+    {
+      "pdf_page": 505,
+      "find": "China rtport: political",
+      "replace": "China report: political",
+      "evidence": "tmp/volume15/main-visual/detail-p-505.png",
+      "candidate_id": "chapter07-p504-515-c006",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note41 English periodical title."
+    },
+    {
+      "pdf_page": 505,
+      "find": "Cbung-hua jen-min kung-ho-kuo kuo-au-juan kung-pao",
+      "replace": "Chung-hua jen-min kung-ho-kuo kuo-wu-yuan kung-pao",
+      "evidence": "tmp/volume15/main-visual/detail-p-505.png",
+      "candidate_id": "chapter07-p504-515-c007",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note42 bibliographic romanization."
+    },
+    {
+      "pdf_page": 507,
+      "find": "Chung-kuo ch'ing-men pao",
+      "replace": "Chung-kuo ch'ing-nien pao",
+      "evidence": "tmp/volume15/main-visual/detail-p-507.png",
+      "candidate_id": "chapter07-p504-515-c008",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note43 newspaper romanization."
+    },
+    {
+      "pdf_page": 507,
+      "find": "Cbung-kuo ch'ing-nun pao",
+      "replace": "Chung-kuo ch'ing-nien pao",
+      "evidence": "tmp/volume15/main-visual/detail-p-507.png",
+      "candidate_id": "chapter07-p504-515-c009",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note43 repeated newspaper romanization."
+    },
+    {
+      "pdf_page": 507,
+      "find": "Pei-cbing jih-pao",
+      "replace": "Pei-ching jih-pao",
+      "evidence": "tmp/volume15/main-visual/detail-p-507.png",
+      "candidate_id": "chapter07-p504-515-c010",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note43 newspaper city romanization."
+    },
+    {
+      "pdf_page": 507,
+      "find": "and j December 1981",
+      "replace": "and 5 December 1981",
+      "evidence": "tmp/volume15/main-visual/detail-p-507.png",
+      "candidate_id": "chapter07-p504-515-c011",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note43 calendar day5."
+    },
+    {
+      "pdf_page": 508,
+      "find": "Pei-chingjib-pao",
+      "replace": "Pei-ching jih-pao",
+      "evidence": "tmp/volume15/main-visual/detail-p-508.png",
+      "candidate_id": "chapter07-p504-515-c012",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note44 newspaper title."
+    },
+    {
+      "pdf_page": 508,
+      "find": "Chung-kuopai-k'0 nisn-cbien, 1980, j38; and ibid., 1982, )68.",
+      "replace": "Chung-kuo pai-k'o nien-chien, 1980, 538; and ibid., 1982, 568.",
+      "evidence": "tmp/volume15/main-visual/detail-p-508.png",
+      "candidate_id": "chapter07-p504-515-c013",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note45 complete bibliographic title and page numbers."
+    },
+    {
+      "pdf_page": 508,
+      "find": "Chung-kuopai-k'0nien-chien, /pSo, 535—36; a n d i b i d . , 1982, 5 6 8 .",
+      "replace": "Chung-kuo pai-k'o nien-chien, 1980, 535—36; and ibid., 1982, 568.",
+      "evidence": "tmp/volume15/main-visual/detail-p-508.png",
+      "candidate_id": "chapter07-p504-515-c014",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note46 complete bibliographic title, year and page numbers."
+    },
+    {
+      "pdf_page": 509,
+      "find": "Cbung-htopai-k'0men-Men,     rpS2,573.",
+      "replace": "Chung-kuo pai-k'o nien-chien, 1982, 573.",
+      "evidence": "tmp/volume15/main-visual/detail-p-509.png",
+      "candidate_id": "chapter07-p504-515-c015",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note47 title, year and page number."
+    },
+    {
+      "pdf_page": 514,
+      "find": "over 2 5 years of age",
+      "replace": "over 25 years of age",
+      "evidence": "tmp/volume15/main-visual/detail-p-514.png",
+      "candidate_id": "chapter07-p504-515-c016",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Body source age25; OCR spacing."
+    },
+    {
+      "pdf_page": 514,
+      "find": "4 9 China: socialist   economic development,   3 1 4 7 , 1 5 2 - 5 3 1 *\"•",
+      "replace": "49 China: socialist economic development, 3.147, 152–53, 211.",
+      "evidence": "tmp/volume15/main-visual/detail-p-514.png",
+      "candidate_id": "chapter07-p504-515-c017",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note49 number, volume3 and pages147,152–53,211."
+    },
+    {
+      "pdf_page": 514,
+      "find": "50 Ibid., 13;.",
+      "replace": "50 Ibid., 135.",
+      "evidence": "tmp/volume15/main-visual/detail-p-514.png",
+      "candidate_id": "chapter07-p504-515-c018",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note50 page135."
+    },
+    {
+      "pdf_page": 514,
+      "find": "Ibid., 135, 164, 2 i i .",
+      "replace": "Ibid., 135, 164, 211.",
+      "evidence": "tmp/volume15/main-visual/detail-p-514.png",
+      "candidate_id": "chapter07-p504-515-c019",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note52 page211."
+    },
+    {
+      "pdf_page": 515,
+      "find": "learning was 4:i.",
+      "replace": "learning was 4:1.",
+      "evidence": "tmp/volume15/main-visual/detail-p-515.png",
+      "candidate_id": "chapter07-p504-515-c020",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Body source student-teacher ratio4:1."
+    },
+    {
+      "pdf_page": 515,
+      "find": "j4 Chung-kuo t'ung-cht nien-cbien, 198), J14.",
+      "replace": "54 Chung-kuo t'ung-chi nien-chien, 1983, 514.",
+      "evidence": "tmp/volume15/main-visual/detail-p-515.png",
+      "candidate_id": "chapter07-p504-515-c021",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note54 number, romanized title, year1983 and page514."
+    },
+    {
+      "pdf_page": 505,
+      "find": "t'ung-hsm",
+      "replace": "t'ung-hsun",
+      "evidence": "tmp/volume15/chapter07-native/notes-p-505.png",
+      "candidate_id": "chapter07-p504-515-c022",
+      "candidate_record": "data/volume15/chapter07-corrections-candidates-p490-515-merged.json",
+      "reason": "Original note41 source prints hsun without an umlaut; a second technical reader confirms no dots over u. Do not infer hsün from the word."
+    },
+    {
+      "id": "volume15-p403-table08-recheck-cement-1962",
+      "pdf_page": 403,
+      "find": "Cement    34    50    81    100    75    63    91    128    230",
+      "replace": "Cement    34    30    81    100    75    63    91    128    230",
+      "evidence": "第十五卷/assets/table-08-source-p403.png",
+      "evidence_sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467",
+      "reason": "原像素及独立读者复辨：旧人工修复/转录将3误为5；据图再纠错，非原书错数。",
+      "table_number": 8,
+      "cell": "Cement/1962",
+      "old_value": "50",
+      "new_value": "30",
+      "recheck_record": "data/volume15/table08-four-cell-recheck-2026-11-08.json",
+      "revision_of": "volume15-p403-ocr-d9c828e017",
+      "raw_evidence_find": "Cement                 34         5°          81       100         75         63          91      128      230"
+    },
+    {
+      "id": "volume15-p403-table08-recheck-cement-1967",
+      "pdf_page": 403,
+      "find": "Cement    34    30    81    100    75    63    91    128    230",
+      "replace": "Cement    34    30    81    100    73    63    91    128    230",
+      "evidence": "第十五卷/assets/table-08-source-p403.png",
+      "evidence_sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467",
+      "reason": "原像素及独立读者复辨：旧人工修复/转录将3误为5；据图再纠错，非原书错数。",
+      "table_number": 8,
+      "cell": "Cement/1967",
+      "old_value": "75",
+      "new_value": "73",
+      "recheck_record": "data/volume15/table08-four-cell-recheck-2026-11-08.json",
+      "revision_of": "volume15-p403-ocr-d9c828e017",
+      "raw_evidence_find": "Cement                 34         5°          81       100         75         63          91      128      230"
+    },
+    {
+      "id": "volume15-p403-table08-recheck-chemical-1969",
+      "pdf_page": 403,
+      "find": "Chemical    6    19    72    100    68    46    75    101    218",
+      "replace": "Chemical    6    19    72    100    68    46    73    101    218",
+      "evidence": "第十五卷/assets/table-08-source-p403.png",
+      "evidence_sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467",
+      "reason": "原像素及独立读者复辨：旧人工修复/转录将3误为5；据图再纠错，非原书错数。",
+      "table_number": 8,
+      "cell": "Chemical fertilizer/1969",
+      "old_value": "75",
+      "new_value": "73",
+      "recheck_record": "data/volume15/table08-four-cell-recheck-2026-11-08.json",
+      "revision_of": "volume15-p403-ocr-219f1d0104",
+      "raw_evidence_find": "Chemical                6         •9          7*       100         68         46          75      101      218"
+    },
+    {
+      "id": "volume15-p403-table08-recheck-cloth-1962",
+      "pdf_page": 403,
+      "find": "Cloth                  69         55          86       100         90         88         112      125      129",
+      "replace": "Cloth                  69         35          86       100         90         88         112      125      129",
+      "evidence": "第十五卷/assets/table-08-source-p403.png",
+      "evidence_sha256": "d9add446285a65315b97273039d8cfd4b4e5704901389614d795171f6ace1467",
+      "reason": "原像素及独立读者复辨：旧人工修复/转录将3误为5；据图再纠错，非原书错数。",
+      "table_number": 8,
+      "cell": "Cloth/1962",
+      "old_value": "55",
+      "new_value": "35",
+      "recheck_record": "data/volume15/table08-four-cell-recheck-2026-11-08.json"
     }
   ],
   "source_cautions_preserved": [
@@ -12456,6 +13067,65 @@
       "pdf_page": 489,
       "visible": "namely, The nationwide",
       "handling": "原图The首字母大写，保留。"
+    },
+    {
+      "pdf_page": 491,
+      "find": "sustanied",
+      "evidence": "tmp/volume15/main-visual/detail-p-491.png",
+      "decision": "Original visibly prints sustanied. Retain source typo, do not silently change to sustained."
+    },
+    {
+      "pdf_page": 492,
+      "find": "enrollments as shown in Table 29",
+      "evidence": "tmp/volume15/main-visual/detail-p-492.png",
+      "decision": "Original secondary-school passage refers to Table 29; Table 29 actually concerns primary schools. Preserve original cross-reference and flag discrepancy separately."
+    },
+    {
+      "pdf_page": 495,
+      "find": "suppositioin",
+      "evidence": "tmp/volume15/main-visual/detail-p-495.png",
+      "decision": "Original visibly prints suppositioin. Retain source typo."
+    },
+    {
+      "pdf_page": 500,
+      "item": "table29 note a",
+      "decision": "Original explicitly discusses contradictory1965 school/age-group figures between sources. Preserve1,681,900/84.7 in table and682,000/70 in note; do not harmonize."
+    },
+    {
+      "pdf_page": 503,
+      "item": "table30 Sources",
+      "decision": "Original explicitly flags disagreement in1976/1979 school counts with other sources. Preserve192,152 and144,233; do not harmonize."
+    },
+    {
+      "pdf_page": 489,
+      "find": "The nationwide program",
+      "evidence": "tmp/volume15/main-visual/detail-p-489.png",
+      "decision": "Boundary-only recheck: original has capital T following preceding namely,. No change proposed outside this range."
+    },
+    {
+      "pdf_page": 504,
+      "visible": "declined by3million from17.7million…to14.1million",
+      "handling": "Source prints these values and approximation; do not calculate3.6and replace3."
+    },
+    {
+      "pdf_page": 514,
+      "visible": "56.8percent;27.2percent;15.9percent",
+      "handling": "Keep the source rounded percentages, not forced to add to100."
+    },
+    {
+      "pdf_page": 515,
+      "visible": "proportionlly",
+      "handling": "Source genuinely omits the a; retain source misspelling, no OCR correction."
+    },
+    {
+      "pdf_page": 515,
+      "visible": "The protests…was indicative",
+      "handling": "Source singular verb retained; not silently edited to were."
+    },
+    {
+      "pdf_page": 513,
+      "raw": "strategy, \"expunging its",
+      "status": "Raised mark visible before expunging may be a quote/speck; retain raw pending second source-pixel reading."
     }
   ],
   "cross_page_notes_preserved": [

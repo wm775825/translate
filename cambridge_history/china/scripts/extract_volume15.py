@@ -122,6 +122,7 @@ def apply_recorded_corrections(doc: dict, source_key: str) -> None:
     layer["cross_page_notes_preserved"] = manual.get("cross_page_notes_preserved", [])
     layer["source_cautions_preserved"] = manual.get("source_cautions_preserved", [])
     ids = set()
+    applied_records = {}
     for correction in manual.get("corrections", []):
         number = correction.get("pdf_page")
         if not isinstance(number, int) or not 1 <= number <= len(doc["pages"]):
@@ -131,7 +132,19 @@ def apply_recorded_corrections(doc: dict, source_key: str) -> None:
         if not isinstance(find, str) or not find or not isinstance(replacement, str):
             raise ValueError(f"Invalid find/replace on PDF page {number}")
         row = doc["pages"][number - 1]
-        original_count = row["layout_text_without_repeated_copyright_footer"].count(find)
+        # A later source-image recheck may correct a prior human repair. Keep
+        # the old record intact and bind the revision to that record's unique
+        # raw span; its current find string must still match exactly once.
+        revision_of = correction.get("revision_of")
+        raw_find = find
+        if revision_of is not None:
+            previous = applied_records.get(revision_of)
+            if previous is None or previous["pdf_page"] != number:
+                raise ValueError(f"Revision must name an earlier correction on PDF page {number}")
+            raw_find = correction.get("raw_evidence_find")
+            if not isinstance(raw_find, str) or raw_find != previous["find"]:
+                raise ValueError(f"Revision raw evidence must equal its earlier correction's raw find on PDF page {number}")
+        original_count = row["layout_text_without_repeated_copyright_footer"].count(raw_find)
         current_count = row["layout_text_with_recorded_corrections"].count(find)
         if original_count != 1 or current_count != 1:
             raise ValueError(
@@ -144,6 +157,7 @@ def apply_recorded_corrections(doc: dict, source_key: str) -> None:
         if correction_id in ids:
             raise ValueError(f"Duplicate correction ID: {correction_id}")
         ids.add(correction_id)
+        applied_records[correction_id] = correction
         row["layout_text_with_recorded_corrections"] = row["layout_text_with_recorded_corrections"].replace(find, replacement, 1)
         row["applied_correction_ids"].append(correction_id)
         layer["applied_corrections"].append({
