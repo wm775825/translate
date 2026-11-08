@@ -22,6 +22,13 @@
     {
       "method": "curl same public URL with download=1",
       "result": "SSL/TLS handshake failed，未取得文件"
+    },
+    {
+      "date": "2026-11-09",
+      "public_pdf_url": "https://assets.cambridge.org/97805212/43377/index/9780521243377_index.pdf",
+      "web_fetch": "TimeoutError",
+      "ordinary_https_download_with_download_true_query": "HTTP503 Back-end server is at capacity",
+      "valid_pdf_saved": false
     }
   ]
 }

@@ -409,12 +409,33 @@
       "next": "主卷861／原书939，参考书目审计及整理；随后卷首、分部页与全卷校订、PDF。",
       "language_review": "146中文单元全文通读，120单元380项定向修订；外文文献在翻译分块已逐项对照，非独立专业逐句复审",
       "structure_review": "reports/volume15/2026-11-09_书目述评根代理结构复核.json"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "file": "参考书目（中文）.md",
+      "pdf_pages": [
+        861,
+        946
+      ],
+      "printed_pages": [
+        939,
+        1024
+      ],
+      "translated_full_pdf_pages": [
+        861,
+        864
+      ],
+      "completed_entries": 67,
+      "status": "首四页五段编者说明及67条目整理、译注与原图对应完成；余82页待续",
+      "markdown_sha256": "093811afd0a11953b37d2587557fb5f2fe61708cb756744ae39336ae7b207cf5",
+      "review_record": "reports/volume15/参考书目阶段校核.json",
+      "next": "主卷865／原书943，Birch条起，参考书目继续。"
     }
   },
   "active_work": {
     "kind": "back_matter",
-    "id": "bibliographical_essays",
-    "file": "书目述评（中文）.md",
-    "next": "主卷861／原书939，参考书目审计及整理；随后卷首、分部页与全卷校订、PDF。"
+    "id": "bibliography",
+    "file": "参考书目（中文）.md",
+    "next": "主卷865／原书943，Birch条起，参考书目继续。"
   }
 }

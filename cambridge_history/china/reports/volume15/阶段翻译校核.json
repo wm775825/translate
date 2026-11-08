@@ -128,11 +128,11 @@
   "chapter2_review_record": "reports/volume15/第2章阶段校核.json",
   "current_translation_record": {
     "kind": "back_matter",
-    "id": "bibliographical_essays",
-    "markdown": "第十五卷/书目述评（中文）.md",
-    "markdown_sha256": "d1148a7623c2ae1cd869e9f89b30cd7a7003a56a33e814c2501d00e0e31be34a",
-    "status": "十二篇书目述评可得全文译齐，146中文单元通读、380项语言整理与结构复核完成；待合并PDF",
-    "next": "主卷861／原书939，参考书目审计及整理；随后卷首、分部页与全卷校订、PDF。"
+    "id": "bibliography",
+    "markdown": "第十五卷/参考书目（中文）.md",
+    "markdown_sha256": "093811afd0a11953b37d2587557fb5f2fe61708cb756744ae39336ae7b207cf5",
+    "status": "首四页五段编者说明及67条目整理、译注与原图对应完成；余82页待续",
+    "next": "主卷865／原书943，Birch条起，参考书目继续。"
   },
   "pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
@@ -397,5 +397,9 @@
   "bibliographical_essays_review_record": {
     "path": "reports/volume15/书目述评阶段校核.json",
     "sha256": "28f4255cc2c329ecbe5a7aa77e4adf52e09b16bd824e6212c2816b408a966f14"
+  },
+  "bibliography_review_record": {
+    "path": "reports/volume15/参考书目阶段校核.json",
+    "sha256": "cc275d31de94ef945c1ad04d6d3ae5e740cf87d93d3496802f3939e6b57fbea7"
   }
 }

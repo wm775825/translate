@@ -1,0 +1,604 @@
+{
+  "date": "2026-11-09",
+  "source_pdf_pages": [
+    861,
+    864
+  ],
+  "original_printed_pages": [
+    939,
+    942
+  ],
+  "single_column_original_pages_actually_viewed": [
+    861,
+    862,
+    863,
+    864
+  ],
+  "layout_strategy": "按原图单栏、悬挂缩进分条；逐条核对当前67条，跨行词仅按本批白名单修复，源页原始字段保留。未把此策略或样本视作其余82页已通过核验。",
+  "translated_intro_paragraphs": 5,
+  "entry_count": 67,
+  "entries": [
+    {
+      "id": "bib-861-01",
+      "pdf_page": 861,
+      "printed_page": 939,
+      "page_entry_order": 1,
+      "source_layout_entry": "Acheson, Dean. Present at the creation: my years in the State Department. New York:\n  Norton, 1987 [1969].",
+      "manuscript_entry": "Acheson, Dean. Present at the creation: my years in the State Department. New York: Norton, 1987 [1969]."
+    },
+    {
+      "id": "bib-861-02",
+      "pdf_page": 861,
+      "printed_page": 939,
+      "page_entry_order": 2,
+      "source_layout_entry": "Adie, W. A. C. \"Chou En-lai on safari.\" CQ, 18 (April-June 1964), 174-94.",
+      "manuscript_entry": "Adie, W. A. C. \"Chou En-lai on safari.\" CQ, 18 (April-June 1964), 174-94."
+    },
+    {
+      "id": "bib-861-03",
+      "pdf_page": 861,
+      "printed_page": 939,
+      "page_entry_order": 3,
+      "source_layout_entry": "Adie, W. A. C. \"China and the war in Vietnam.\" Mizan, 8.6 (November-\n  December 1966), 233-41.",
+      "manuscript_entry": "Adie, W. A. C. \"China and the war in Vietnam.\" Mizan, 8.6 (November-December 1966), 233-41."
+    },
+    {
+      "id": "bib-862-01",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 1,
+      "source_layout_entry": "Agence France Presse. Press service. Paris.",
+      "manuscript_entry": "Agence France Presse. 通讯服务。 Paris."
+    },
+    {
+      "id": "bib-862-02",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 2,
+      "source_layout_entry": "Ahern, Emily Martin, and Gates, Hill, eds. The anthropology of Taiwanese society.\n  Stanford, Calif.: Stanford University Press, 1981.",
+      "manuscript_entry": "Ahern, Emily Martin, and Gates, Hill, eds. The anthropology of Taiwanese society. Stanford, Calif.: Stanford University Press, 1981."
+    },
+    {
+      "id": "bib-862-03",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 3,
+      "source_layout_entry": "Ahn, Byung-joon. Chinese politics and the Cultural Revolution: dynamics of policy\n  processes. Seattle: University of Washington Press, 1976.",
+      "manuscript_entry": "Ahn, Byung-joon. Chinese politics and the Cultural Revolution: dynamics of policy processes. Seattle: University of Washington Press, 1976."
+    },
+    {
+      "id": "bib-862-04",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 4,
+      "source_layout_entry": "Ahn, Byung-joon. \"The Cultural Revolution and China's search for political\n  order.\" CQ, 58 (April-June 1974), 249-85.",
+      "manuscript_entry": "Ahn, Byung-joon. \"The Cultural Revolution and China's search for political order.\" CQ, 58 (April-June 1974), 249-85."
+    },
+    {
+      "id": "bib-862-05",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 5,
+      "source_layout_entry": "Ahn, Byung-joon. \"The political economy of the People's Commune in China:\n  changes and continuities.\" JAS, 34.3 (May 1975), 631-58.",
+      "manuscript_entry": "Ahn, Byung-joon. \"The political economy of the People's Commune in China: changes and continuities.\" JAS, 34.3 (May 1975), 631-58."
+    },
+    {
+      "id": "bib-862-06",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 6,
+      "source_layout_entry": "Ai Ch'ing 艾青. \"Liao-chieh tso-chia, tsun-chung tso-chia\" 瞭解作家,尊重作家\n  (Understand writers, respect writers). CFJP, 11 March 1942.",
+      "manuscript_entry": "Ai Ch'ing 艾青. \"Liao-chieh tso-chia, tsun-chung tso-chia\" 瞭解作家,尊重作家 （了解作家，尊重作家）. CFJP, 11 March 1942."
+    },
+    {
+      "id": "bib-862-07",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 7,
+      "source_layout_entry": "Albinski, Henry S. \"Chinese and Soviet policies in the Vietnam crisis.\"\n  Australian Quarterly, 40.1 (March 1968), 65-74.",
+      "manuscript_entry": "Albinski, Henry S. \"Chinese and Soviet policies in the Vietnam crisis.\" Australian Quarterly, 40.1 (March 1968), 65-74."
+    },
+    {
+      "id": "bib-862-08",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 8,
+      "source_layout_entry": "Ambroz, Oton. Realignment of world power: the Russo-Chinese schism under the impact\n  of Mao Tse-tung's last revolution. 2 vols. New York: Speller, 1972.",
+      "manuscript_entry": "Ambroz, Oton. Realignment of world power: the Russo-Chinese schism under the impact of Mao Tse-tung's last revolution. 2卷。 New York: Speller, 1972."
+    },
+    {
+      "id": "bib-862-09",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 9,
+      "source_layout_entry": "American Association for the Advancement of Science. See Gould, Sidney H.",
+      "manuscript_entry": "American Association for the Advancement of Science. 参见 Gould, Sidney H."
+    },
+    {
+      "id": "bib-862-10",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 10,
+      "source_layout_entry": "American Political Science Review. Quarterly. Washington, D.C.: American Po-\n  litical Science Association, 1906- .",
+      "manuscript_entry": "American Political Science Review. 季刊。 Washington, D.C.: American Political Science Association, 1906- ."
+    },
+    {
+      "id": "bib-862-11",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 11,
+      "source_layout_entry": "An-hui wen-hsueh 安徽文學 (Anhwei literature). Monthly. Hofei: 1979- .",
+      "manuscript_entry": "An-hui wen-hsueh 安徽文學 （安徽文学）. 月刊。 Hofei: 1979- ."
+    },
+    {
+      "id": "bib-862-12",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 12,
+      "source_layout_entry": "An Tai-sung. The Sino-Soviet territorial dispute. Philadelphia: Westminster Press,\n  1973-",
+      "manuscript_entry": "An Tai-sung. The Sino-Soviet territorial dispute. Philadelphia: Westminster Press, 1973."
+    },
+    {
+      "id": "bib-862-13",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 13,
+      "source_layout_entry": "An Tai-sung. \"The Sino-Soviet dispute and Vietnam.\" Orbis, 9.2 (Summer 1965),\n  426-36.",
+      "manuscript_entry": "An Tai-sung. \"The Sino-Soviet dispute and Vietnam.\" Orbis, 9.2 (Summer 1965), 426-36."
+    },
+    {
+      "id": "bib-862-14",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 14,
+      "source_layout_entry": "Ando Hikotarō 安藤彦太郎. Peking. Tokyo: Kodansha International, 1986.",
+      "manuscript_entry": "Ando Hikotarō 安藤彦太郎. Peking. Tokyo: Kodansha International, 1986."
+    },
+    {
+      "id": "bib-862-15",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 15,
+      "source_layout_entry": "Ashbrook, Arthur G., Jr. \"China: economic modernization and long-term\n  performance,\" in U.S. Congress [97th], Joint Economic Committee, China\n  under the Four Modernizations, 1.99–118.",
+      "manuscript_entry": "Ashbrook, Arthur G., Jr. \"China: economic modernization and long-term performance,\" in U.S. Congress [97th], Joint Economic Committee, China under the Four Modernizations, 1.99–118."
+    },
+    {
+      "id": "bib-862-16",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 16,
+      "source_layout_entry": "Asia Quarterly: journal from Europe. Quarterly. Bruxelles: Centre d'étude du\n  Sud-Est asiatique et de l'Extrême-Orient, Institut de Sociologie, Université\n  libre de Bruxelles, 1970- . Supersedes Revue du Sud-Est asiatique et de\n  l'Extrême Orient.",
+      "manuscript_entry": "Asia Quarterly: journal from Europe. 季刊。 Bruxelles: Centre d'étude du Sud-Est asiatique et de l'Extrême-Orient, Institut de Sociologie, Université libre de Bruxelles, 1970- . 取代 Revue du Sud-Est asiatique et de l'Extrême Orient."
+    },
+    {
+      "id": "bib-862-17",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 17,
+      "source_layout_entry": "Asian Survey: a monthly review of contemporary Asian affairs. Monthly. Berkeley:\n   Institute of East Asian Studies, University of California Press, 1961- .",
+      "manuscript_entry": "Asian Survey: a monthly review of contemporary Asian affairs. 月刊。 Berkeley: Institute of East Asian Studies, University of California Press, 1961- ."
+    },
+    {
+      "id": "bib-862-18",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 18,
+      "source_layout_entry": "Asian Wall Street Journal. Weekly. [Hong Kong]: Dow Jones, April 30, 1979- .",
+      "manuscript_entry": "Asian Wall Street Journal. 周刊。 [Hong Kong]: Dow Jones, April 30, 1979- ."
+    },
+    {
+      "id": "bib-862-19",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 19,
+      "source_layout_entry": "Aspaturian, Vernon D. \"The USSR, the USA and China in the seventies.\"\n   Survey, 19.2 (87) (Spring 1973), 103-22.",
+      "manuscript_entry": "Aspaturian, Vernon D. \"The USSR, the USA and China in the seventies.\" Survey, 19.2 (87) (Spring 1973), 103-22."
+    },
+    {
+      "id": "bib-862-20",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 20,
+      "source_layout_entry": "Atlas. See World Press Review.",
+      "manuscript_entry": "Atlas. 参见 World Press Review."
+    },
+    {
+      "id": "bib-862-21",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 21,
+      "source_layout_entry": "Atlas World Press Review. See World Press Review.",
+      "manuscript_entry": "Atlas World Press Review. 参见 World Press Review."
+    },
+    {
+      "id": "bib-862-22",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 22,
+      "source_layout_entry": "Australian Journal of Chinese Affairs, The, Semi-annual. Canberra: Contemporary\n   China Centre, Australian National University, 1979—",
+      "manuscript_entry": "Australian Journal of Chinese Affairs, The, 半年刊。 Canberra: Contemporary China Centre, Australian National University, 1979—"
+    },
+    {
+      "id": "bib-862-23",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 23,
+      "source_layout_entry": "Australian Quarterly. Quarterly. Sydney: Australian Institute of Political Science,\n   1929- .",
+      "manuscript_entry": "Australian Quarterly. 季刊。 Sydney: Australian Institute of Political Science, 1929- ."
+    },
+    {
+      "id": "bib-862-24",
+      "pdf_page": 862,
+      "printed_page": 940,
+      "page_entry_order": 24,
+      "source_layout_entry": "Aviation Week & Space Technology. Weekly. New York: McGraw-Hill, 1916- .",
+      "manuscript_entry": "Aviation Week & Space Technology. 周刊。 New York: McGraw-Hill, 1916- ."
+    },
+    {
+      "id": "bib-863-01",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 1,
+      "source_layout_entry": "Badgley, John H. \"Burma and China: policy of a small neighbor,\" in A. M.\n  Halpern, ed., Policies toward China, 303-28.",
+      "manuscript_entry": "Badgley, John H. \"Burma and China: policy of a small neighbor,\" in A. M. Halpern, ed., Policies toward China, 303-28."
+    },
+    {
+      "id": "bib-863-02",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 2,
+      "source_layout_entry": "Bady, Paul. \"Death and the novel: on Lao She's 'suicide.'\" Renditions, 10\n  (Autumn 1978), 5-14.",
+      "manuscript_entry": "Bady, Paul. \"Death and the novel: on Lao She's 'suicide.'\" Renditions, 10 (Autumn 1978), 5-14."
+    },
+    {
+      "id": "bib-863-03",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 3,
+      "source_layout_entry": "Balassa, Bela, and Williamson, John. Adjusting to success: balance of payments policies\n  in the East Asian NICs. Washington, D.C.: Institute for International\n  Economics, 1987.",
+      "manuscript_entry": "Balassa, Bela, and Williamson, John. Adjusting to success: balance of payments policies in the East Asian NICs. Washington, D.C.: Institute for International Economics, 1987."
+    },
+    {
+      "id": "bib-863-04",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 4,
+      "source_layout_entry": "Ballantine, Joseph W[illiam]. Formosa: a problem for United States foreign policy.\n  Washington, D.C.: The Brookings Institution, 1952.",
+      "manuscript_entry": "Ballantine, Joseph W[illiam]. Formosa: a problem for United States foreign policy. Washington, D.C.: The Brookings Institution, 1952."
+    },
+    {
+      "id": "bib-863-05",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 5,
+      "source_layout_entry": "Banister, Judith. \"Mortality, fertility, and contraceptive use in Shanghai.\" CQ,\n  70 (June 1977), 254-95.",
+      "manuscript_entry": "Banister, Judith. \"Mortality, fertility, and contraceptive use in Shanghai.\" CQ, 70 (June 1977), 254-95."
+    },
+    {
+      "id": "bib-863-06",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 6,
+      "source_layout_entry": "Barber, Noel. The fall of Shanghai. New York: Coward, McCann & Geoghegan,\n  1979.",
+      "manuscript_entry": "Barber, Noel. The fall of Shanghai. New York: Coward, McCann & Geoghegan, 1979."
+    },
+    {
+      "id": "bib-863-07",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 7,
+      "source_layout_entry": "Barclay, George W. Colonial development and population in Taiwan. Port\n  Washington, N.Y.: Kennikat Press, 1972; Princeton, N.J.: Princeton Univer-\n  sity Press, 1954.",
+      "manuscript_entry": "Barclay, George W. Colonial development and population in Taiwan. Port Washington, N.Y.: Kennikat Press, 1972; Princeton, N.J.: Princeton University Press, 1954."
+    },
+    {
+      "id": "bib-863-08",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 8,
+      "source_layout_entry": "Barnds, William J., ed. The two Koreas in East Asian affairs. New York: New\n  York University Press, 1976.",
+      "manuscript_entry": "Barnds, William J., ed. The two Koreas in East Asian affairs. New York: New York University Press, 1976."
+    },
+    {
+      "id": "bib-863-09",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 9,
+      "source_layout_entry": "Barnds, William J., ed. China and America: the search for a new relationship. New\n  York: New York University Press, 1977.",
+      "manuscript_entry": "Barnds, William J., ed. China and America: the search for a new relationship. New York: New York University Press, 1977."
+    },
+    {
+      "id": "bib-863-10",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 10,
+      "source_layout_entry": "Barnes, A. C. See Kuo Mo-jo.",
+      "manuscript_entry": "Barnes, A. C. 参见 Kuo Mo-jo."
+    },
+    {
+      "id": "bib-863-11",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 11,
+      "source_layout_entry": "Barnett, A. Doak. China on the eve of Communist takeover. New York: Praeger,\n   1963.",
+      "manuscript_entry": "Barnett, A. Doak. China on the eve of Communist takeover. New York: Praeger, 1963."
+    },
+    {
+      "id": "bib-863-12",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 12,
+      "source_layout_entry": "Barnett, A. Doak. China policy: old problems and new challenges. Washington, D.C.:\n  The Brookings Institution, 1977.",
+      "manuscript_entry": "Barnett, A. Doak. China policy: old problems and new challenges. Washington, D.C.: The Brookings Institution, 1977."
+    },
+    {
+      "id": "bib-863-13",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 13,
+      "source_layout_entry": "Barnett, A. Doak. China and the major powers in East Asia. Washington, D.C.: The\n  Brookings Institution, 1977.",
+      "manuscript_entry": "Barnett, A. Doak. China and the major powers in East Asia. Washington, D.C.: The Brookings Institution, 1977."
+    },
+    {
+      "id": "bib-863-14",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 14,
+      "source_layout_entry": "Barnett, A. Doak. The FX decision: \"another crucial moment\" in U.S.-China-Taiwan\n  relations. Washington, D.C.: The Brookings Institution, 1981.",
+      "manuscript_entry": "Barnett, A. Doak. The FX decision: \"another crucial moment\" in U.S.-China-Taiwan relations. Washington, D.C.: The Brookings Institution, 1981."
+    },
+    {
+      "id": "bib-863-15",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 15,
+      "source_layout_entry": "Barnett, A. Doak. China's economy in global perspective. Washington, D.C.: The\n  Brookings Institution, 1981.",
+      "manuscript_entry": "Barnett, A. Doak. China's economy in global perspective. Washington, D.C.: The Brookings Institution, 1981."
+    },
+    {
+      "id": "bib-863-16",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 16,
+      "source_layout_entry": "Barnett, A. Doak. U.S. arms sales: the China-Taiwan tangle. Washington, D.C.: The\n  Brookings Institution, 1982.",
+      "manuscript_entry": "Barnett, A. Doak. U.S. arms sales: the China-Taiwan tangle. Washington, D.C.: The Brookings Institution, 1982."
+    },
+    {
+      "id": "bib-863-17",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 17,
+      "source_layout_entry": "Barnett, A. Doak. The making of foreign policy in China - structure and process.\n  Boulder, Colo.: Westview Press, 1985.",
+      "manuscript_entry": "Barnett, A. Doak. The making of foreign policy in China - structure and process. Boulder, Colo.: Westview Press, 1985."
+    },
+    {
+      "id": "bib-863-18",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 18,
+      "source_layout_entry": "Barnett, A. Doak, ed. Chinese Communist politics in action. Seattle: University of\n  Washington Press, 1969.",
+      "manuscript_entry": "Barnett, A. Doak, ed. Chinese Communist politics in action. Seattle: University of Washington Press, 1969."
+    },
+    {
+      "id": "bib-863-19",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 19,
+      "source_layout_entry": "Barnett, A. Doak, and Clough, Ralph N., eds. Modernizing China: post-Mao reform\n  and development. Boulder, Colo.: Westview Press, 1986.",
+      "manuscript_entry": "Barnett, A. Doak, and Clough, Ralph N., eds. Modernizing China: post-Mao reform and development. Boulder, Colo.: Westview Press, 1986."
+    },
+    {
+      "id": "bib-863-20",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 20,
+      "source_layout_entry": "Barnett, A. Doak, with Ezra Vogel. Cadres, bureaucracy, and political power in\n  Communist China. New York: Columbia University Press, 1967.",
+      "manuscript_entry": "Barnett, A. Doak, with Ezra Vogel. Cadres, bureaucracy, and political power in Communist China. New York: Columbia University Press, 1967."
+    },
+    {
+      "id": "bib-863-21",
+      "pdf_page": 863,
+      "printed_page": 941,
+      "page_entry_order": 21,
+      "source_layout_entry": "Bastid, Marianne. \"Levels of economic decision-making,\" in Stuart R. Schram,\n  ed., Authority, participation and cultural change in China, 159–97.",
+      "manuscript_entry": "Bastid, Marianne. \"Levels of economic decision-making,\" in Stuart R. Schram, ed., Authority, participation and cultural change in China, 159–97."
+    },
+    {
+      "id": "bib-864-01",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 1,
+      "source_layout_entry": "Bastid, Marianne. \"Economic necessity and political ideals in educational reform\n  during the Cultural Revolution.\" CQ, 42 (April-June 1970), 16-45.",
+      "manuscript_entry": "Bastid, Marianne. \"Economic necessity and political ideals in educational reform during the Cultural Revolution.\" CQ, 42 (April-June 1970), 16-45."
+    },
+    {
+      "id": "bib-864-02",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 2,
+      "source_layout_entry": "Baum, Richard. Prelude to revolution: Mao, the Party, and the peasant question, 1962-\n  66. New York: Columbia University Press, 1975.",
+      "manuscript_entry": "Baum, Richard. Prelude to revolution: Mao, the Party, and the peasant question, 1962-66. New York: Columbia University Press, 1975."
+    },
+    {
+      "id": "bib-864-03",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 3,
+      "source_layout_entry": "Baum, Richard, ed., China's four modernizations: the new technological revolution.\n  Boulder, Colo.: Westview Press, 1980.",
+      "manuscript_entry": "Baum, Richard, ed., China's four modernizations: the new technological revolution. Boulder, Colo.: Westview Press, 1980."
+    },
+    {
+      "id": "bib-864-04",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 4,
+      "source_layout_entry": "Baum, Richard. \"The Cultural Revolution in the countryside: anatomy of a\n  limited rebellion,\" in Thomas W. Robinson, ed., The Cultural Revolution in\n  China, 367-476.",
+      "manuscript_entry": "Baum, Richard. \"The Cultural Revolution in the countryside: anatomy of a limited rebellion,\" in Thomas W. Robinson, ed., The Cultural Revolution in China, 367-476."
+    },
+    {
+      "id": "bib-864-05",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 5,
+      "source_layout_entry": "Baum, Richard. \"Elite behavior under conditions of stress: the lesson of the\n  'Tang-ch'üan p'ai' in the Cultural Revolution,\" in Robert A. Scalapino, ed.,\n   Elites in the People's Republic of China, 540-74.",
+      "manuscript_entry": "Baum, Richard. \"Elite behavior under conditions of stress: the lesson of the 'Tang-ch'üan p'ai' in the Cultural Revolution,\" in Robert A. Scalapino, ed., Elites in the People's Republic of China, 540-74."
+    },
+    {
+      "id": "bib-864-06",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 6,
+      "source_layout_entry": "Baum, Richard. \"China: year of the mangoes.\" Asian Survey, 9.1 (January 1969),\n  1-17.",
+      "manuscript_entry": "Baum, Richard. \"China: year of the mangoes.\" Asian Survey, 9.1 (January 1969), 1-17."
+    },
+    {
+      "id": "bib-864-07",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 7,
+      "source_layout_entry": "Baum, Richard, ed., with Louise B. Bennett, China in ferment: perspectives on the\n  Cultural Revolution. Englewood Cliffs, N.J.: Prentice-Hall, 1971.",
+      "manuscript_entry": "Baum, Richard, ed., with Louise B. Bennett, China in ferment: perspectives on the Cultural Revolution. Englewood Cliffs, N.J.: Prentice-Hall, 1971."
+    },
+    {
+      "id": "bib-864-08",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 8,
+      "source_layout_entry": "Baum, Richard, and Teiwes, Frederick C. Ssu-ch'ing: the Socialist Education Move-\n  ment of 1962-1966. Berkeley: Center for Chinese Studies, University of Califor-\n nia, 1968.",
+      "manuscript_entry": "Baum, Richard, and Teiwes, Frederick C. Ssu-ch'ing: the Socialist Education Movement of 1962-1966. Berkeley: Center for Chinese Studies, University of California, 1968."
+    },
+    {
+      "id": "bib-864-09",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 9,
+      "source_layout_entry": "BBC. See British Broadcasting Corporation.",
+      "manuscript_entry": "BBC. 参见 British Broadcasting Corporation."
+    },
+    {
+      "id": "bib-864-10",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 10,
+      "source_layout_entry": "Bedeski, Robert E. The fragile entente: the 1978 Japan-China peace treaty in a global\n  context. Boulder, Colo.: Westview Press, 1983.",
+      "manuscript_entry": "Bedeski, Robert E. The fragile entente: the 1978 Japan-China peace treaty in a global context. Boulder, Colo.: Westview Press, 1983."
+    },
+    {
+      "id": "bib-864-11",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 11,
+      "source_layout_entry": "Bei Dao. See McDougall, Bonnie S.",
+      "manuscript_entry": "Bei Dao. 参见 McDougall, Bonnie S."
+    },
+    {
+      "id": "bib-864-12",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 12,
+      "source_layout_entry": "Beijing Review. See Peking Review.",
+      "manuscript_entry": "Beijing Review. 参见 Peking Review."
+    },
+    {
+      "id": "bib-864-13",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 13,
+      "source_layout_entry": "Bell, Carol. \"Korea and the balance of power.\" Political Quarterly, 25.1 (Jan-\n  uary—March and April-June, 1976).",
+      "manuscript_entry": "Bell, Carol. \"Korea and the balance of power.\" Political Quarterly, 25.1 (January—March and April-June, 1976)."
+    },
+    {
+      "id": "bib-864-14",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 14,
+      "source_layout_entry": "Bennett, Gordon A. China's Eighth, Ninth, and Tenth Congresses, Constitutions, and\n  Central Committees: an institutional overview and comparison. Occasional Paper, no.\n  1. Austin: Center for Asian Studies, University of Texas, 1978.",
+      "manuscript_entry": "Bennett, Gordon A. China's Eighth, Ninth, and Tenth Congresses, Constitutions, and Central Committees: an institutional overview and comparison. Occasional Paper, no. 1. Austin: Center for Asian Studies, University of Texas, 1978."
+    },
+    {
+      "id": "bib-864-15",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 15,
+      "source_layout_entry": "Bennett, Gordon A., and Montaperto, Ronald N. Red Guard: the political biography\n  of Dai Hsiao-ai. New York: Anchor Books, 1972; Garden City, N.Y.:\n  Doubleday, 1971.",
+      "manuscript_entry": "Bennett, Gordon A., and Montaperto, Ronald N. Red Guard: the political biography of Dai Hsiao-ai. New York: Anchor Books, 1972; Garden City, N.Y.: Doubleday, 1971."
+    },
+    {
+      "id": "bib-864-16",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 16,
+      "source_layout_entry": "Berninghausen, John, and Huters, Ted, eds. Revolutionary literature in China: an\n  anthology. White Plains, N.Y.: M. E. Sharpe, 1976. Originally published as two\n  special issues of Bulletin of Concerned Asian Scholars, 8.1 and 8.2 (January—March\n  and April-June, 1976).",
+      "manuscript_entry": "Berninghausen, John, and Huters, Ted, eds. Revolutionary literature in China: an anthology. White Plains, N.Y.: M. E. Sharpe, 1976. 最初作为Bulletin of Concerned Asian Scholars第8卷第1、2期两个专号发表（1976年1—3月及4—6月）。"
+    },
+    {
+      "id": "bib-864-17",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 17,
+      "source_layout_entry": "Bernstein, Richard. From the center of the earth: the search for the truth about China.\n   Boston: Little, Brown, 1982.",
+      "manuscript_entry": "Bernstein, Richard. From the center of the earth: the search for the truth about China. Boston: Little, Brown, 1982."
+    },
+    {
+      "id": "bib-864-18",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 18,
+      "source_layout_entry": "Bernstein, Thomas P. Up to the mountains and down to the villages: the transfer of youth\n  from urban to rural China. New Haven, Conn.: Yale University Press, 1977.",
+      "manuscript_entry": "Bernstein, Thomas P. Up to the mountains and down to the villages: the transfer of youth from urban to rural China. New Haven, Conn.: Yale University Press, 1977."
+    },
+    {
+      "id": "bib-864-19",
+      "pdf_page": 864,
+      "printed_page": 942,
+      "page_entry_order": 19,
+      "source_layout_entry": "Binder, Leonard, et al., contribs. Crises and sequences in political development. Studies\n   in political Development, no.7. Princeton, N.J.: Princeton University Press,\n    1971.",
+      "manuscript_entry": "Binder, Leonard, et al., contribs. Crises and sequences in political development. Studies in political Development, no.7. Princeton, N.J.: Princeton University Press, 1971."
+    }
+  ],
+  "markdown": "第十五卷/参考书目（中文）.md",
+  "markdown_sha256": "093811afd0a11953b37d2587557fb5f2fe61708cb756744ae39336ae7b207cf5",
+  "independent_professional_review": false,
+  "manuscript_repairs": {
+    "861": [
+      [
+        "November- December",
+        "November-December"
+      ]
+    ],
+    "862": [
+      [
+        "American Po- litical",
+        "American Political"
+      ],
+      [
+        "1973-",
+        "1973."
+      ]
+    ],
+    "863": [
+      [
+        "Princeton Univer- sity",
+        "Princeton University"
+      ]
+    ],
+    "864": [
+      [
+        "1962- 66",
+        "1962-66"
+      ],
+      [
+        "Move- ment",
+        "Movement"
+      ],
+      [
+        "Califor- nia",
+        "California"
+      ],
+      [
+        "Jan- uary",
+        "January"
+      ]
+    ]
+  },
+  "maintenance_source": "Chinese Markdown; inventory is evidence and QA, not a source for overwriting revised Markdown"
+}
