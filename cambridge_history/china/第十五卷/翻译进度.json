@@ -384,26 +384,27 @@
       ],
       "translated_full_pdf_pages": [
         811,
-        825
+        833
       ],
-      "translated_partial_pdf_page": 826,
-      "partial_page_end": "which, despite its title, also covers the events from January 1976.",
+      "translated_partial_pdf_page": 834,
+      "partial_page_end": "also contain important primary source documentation.",
       "numbered_essays_content_complete": [
         1,
         2,
-        3
+        3,
+        4
       ],
-      "current_numbered_essay": 4,
-      "status": "前三篇全文及第四篇至826红卫兵报刊段已译；分块中文回读完成，书目述评全篇语言整理待后续",
-      "markdown_sha256": "9bfbe527d01d20e5aeec95882260a2763925b7fcf7993fd448554c6b6087d7d6",
+      "current_numbered_essay": 5,
+      "status": "前四篇全文及第五篇至834基本一手资料段已译；分块中文回读完成，全篇语言整理待后续",
+      "markdown_sha256": "6efe25e92592abcc79340608f17fc3691194604f5e7773ce63fba28a3f5e354c",
       "notes_in_current_range": 0,
-      "next": "主卷826／原书904，Only after the end of the Cultural Revolution段，接827。"
+      "next": "主卷834／原书912，In addition, Teng Hsiao-p’ing’s speeches段，接835。"
     }
   },
   "active_work": {
     "kind": "back_matter",
     "id": "bibliographical_essays",
     "file": "书目述评（中文）.md",
-    "next": "主卷826／原书904，Only after the end of the Cultural Revolution段，接827。"
+    "next": "主卷834／原书912，In addition, Teng Hsiao-p’ing’s speeches段，接835。"
   }
 }

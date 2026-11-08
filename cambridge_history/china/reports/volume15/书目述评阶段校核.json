@@ -1,18 +1,18 @@
 {
   "date": "2026-11-09",
   "section": "bibliographical_essays",
-  "status": "前三篇全文及第四篇至826红卫兵报刊段已译；分块中文回读完成，书目述评全篇语言整理待后续",
+  "status": "前四篇全文及第五篇至834基本一手资料段已译；分块中文回读完成，全篇语言整理待后续",
   "markdown": "第十五卷/书目述评（中文）.md",
-  "markdown_sha256": "9bfbe527d01d20e5aeec95882260a2763925b7fcf7993fd448554c6b6087d7d6",
+  "markdown_sha256": "6efe25e92592abcc79340608f17fc3691194604f5e7773ce63fba28a3f5e354c",
   "full_pdf_pages": [
     811,
-    825
+    833
   ],
-  "partial_pdf_page": 826,
-  "partial_page_end": "which, despite its title, also covers the events from January 1976.",
+  "partial_pdf_page": 834,
+  "partial_page_end": "also contain important primary source documentation.",
   "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
-  "anchors": 16,
-  "source_ocr_corrections_this_block": 44,
+  "anchors": 24,
+  "source_ocr_corrections_this_block": 23,
   "actually_viewed_full_source_pages": [
     811,
     812,
@@ -29,13 +29,21 @@
     823,
     824,
     825,
-    826
+    826,
+    827,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834
   ],
-  "content_review": "本块818末段至826第二完整段，英文与原图已读，译后回看与中文分块通读；第二篇三类社会群体及理论研究完整、第三篇中苏关系的资料方法与全部英俄文献表完整、第四篇资料沿革开头完整。英文题释译中文；原印advise、Willliam保留。无原注图表。全篇独立中文语言整理仍待后续。",
+  "content_review": "本块826第三段至834基本一手资料段，英文及全部原图已读，译后原文回看与分块中文回读完成；第四篇资料沿革、各类党史文献和传记、后毛时期文献及西方研究均完整，第五篇来源论述续译中。卷次、题释与文献说明均保留，无原注图表；独立全篇中文整理待后续。",
   "original_notes": 0,
   "independent_professional_review": false,
   "pdf_verified": false,
-  "next": "主卷826／原书904，Only after the end of the Cultural Revolution段，接827。",
+  "next": "主卷834／原书912，In addition, Teng Hsiao-p’ing’s speeches段，接835。",
   "history": [
     {
       "date": "2026-11-08",
@@ -67,6 +75,45 @@
       "independent_professional_review": false,
       "pdf_verified": false,
       "next": "主卷818／原书896，Three of the social groups most centrally involved，段落接819。"
+    },
+    {
+      "date": "2026-11-09",
+      "section": "bibliographical_essays",
+      "status": "前三篇全文及第四篇至826红卫兵报刊段已译；分块中文回读完成，书目述评全篇语言整理待后续",
+      "markdown": "第十五卷/书目述评（中文）.md",
+      "markdown_sha256": "9bfbe527d01d20e5aeec95882260a2763925b7fcf7993fd448554c6b6087d7d6",
+      "full_pdf_pages": [
+        811,
+        825
+      ],
+      "partial_pdf_page": 826,
+      "partial_page_end": "which, despite its title, also covers the events from January 1976.",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "anchors": 16,
+      "source_ocr_corrections_this_block": 44,
+      "actually_viewed_full_source_pages": [
+        811,
+        812,
+        813,
+        814,
+        815,
+        816,
+        817,
+        818,
+        819,
+        820,
+        821,
+        822,
+        823,
+        824,
+        825,
+        826
+      ],
+      "content_review": "本块818末段至826第二完整段，英文与原图已读，译后回看与中文分块通读；第二篇三类社会群体及理论研究完整、第三篇中苏关系的资料方法与全部英俄文献表完整、第四篇资料沿革开头完整。英文题释译中文；原印advise、Willliam保留。无原注图表。全篇独立中文语言整理仍待后续。",
+      "original_notes": 0,
+      "independent_professional_review": false,
+      "pdf_verified": false,
+      "next": "主卷826／原书904，Only after the end of the Cultural Revolution段，接827。"
     }
   ]
 }
