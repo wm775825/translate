@@ -2,37 +2,37 @@
   "date": "2026-11-08",
   "status": "第11章阶段译稿，原章未完成",
   "markdown": "第十五卷/第11章 共产主义体制下的文学（中文）.md",
-  "markdown_sha256": "b9674b5200943341fd21722f0c2888e22a88cf7966289d4b5dfb1657ededf5e6",
+  "markdown_sha256": "c0ab84fa910ed00a8899fe3879cf60cf5af01751c52246eb45306cb6937bc4c1",
   "full_pdf_pages": [
     665,
-    688
+    713
   ],
-  "partial_pdf_page": 689,
-  "partial_page_end": "Li Tzu-ch'eng began publication in 1963, and successive volumes produced in the last few years remain very popular.",
+  "partial_pdf_page": null,
+  "partial_page_end": null,
   "notes": {
-    "references": 18,
-    "definitions": 18,
+    "references": 46,
+    "definitions": 46,
     "display_range": [
       1,
-      18
+      46
     ],
     "missing": []
   },
   "anchors": {
-    "count": 25,
+    "count": 49,
     "range": [
       665,
-      689
+      713
     ],
     "ordered_unique": true
   },
-  "content_review": "681新戏剧至689李自成段逐段回看英文并通读中文。剧目改写与制度、老舍诸剧及死因判断归属、刘宾雁和王蒙全部情节与长引文、现实主义定义及理论争论完整，原注10至18齐。688原图竖痕未辨已明示，原书胡风平反1981、刘绍棠出生1926保留。各页接续连续。",
-  "next": "主卷PDF689／原书767，Revolutionary romanticism: poetry of the Great Leap Forward。",
+  "content_review": "707至713逐段回看英文并通读中文，历史剧与反抗主题、样板戏五剧及场景、浩然两长篇的全部人物/时间/创作评述齐，原注46完整。707原页白块确实遮损一行前半，正文及README/未决记录均明示，未补造英文；余可辨内容全译。各页句段连续。",
+  "next": "主卷PDF714／原书792，New fiction in Taiwan。",
   "independent_professional_review": false,
   "formal_pdf": false,
   "automatic_structure_check": {
     "tool": "scripts/record_volume15_block.py",
-    "checked_at": "2026-11-08T22:23:50.000887+08:00",
+    "checked_at": "2026-11-08T22:38:16.861267+08:00",
     "local_images": [],
     "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
   },
@@ -60,6 +60,54 @@
       "partial_page_end": "The flashes of lightning seemed to light their path!",
       "content_review": "673至681新戏剧标题前逐段回看英文并通读中文。农村、战争及工业小说各作品评价与情节、政治和艺术关系的限定完整；李有才16行四节、开篇社会结构散文引文及杜鹏程四段引述均依英文回译。原注9齐；677原印河北省鄱阳湖及676tsou转写明示保留。所有跨页接续连续。",
       "next": "主卷PDF681／原书759，The new theater新戏剧小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "b9674b5200943341fd21722f0c2888e22a88cf7966289d4b5dfb1657ededf5e6",
+      "full_pdf_pages": [
+        665,
+        688
+      ],
+      "partial_pdf_page": 689,
+      "partial_page_end": "Li Tzu-ch'eng began publication in 1963, and successive volumes produced in the last few years remain very popular.",
+      "content_review": "681新戏剧至689李自成段逐段回看英文并通读中文。剧目改写与制度、老舍诸剧及死因判断归属、刘宾雁和王蒙全部情节与长引文、现实主义定义及理论争论完整，原注10至18齐。688原图竖痕未辨已明示，原书胡风平反1981、刘绍棠出生1926保留。各页接续连续。",
+      "next": "主卷PDF689／原书767，Revolutionary romanticism: poetry of the Great Leap Forward。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "bfe0b0b791d4289a19840149faedf689ca6b9199b8671a4e1b1360e9044a8560",
+      "full_pdf_pages": [
+        665,
+        695
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "689革命浪漫主义至695青春之歌段逐段回看英文并通读中文。多快好省及全部写作定额、诗歌运动数字、民间与专业诗作全部逐行回译，各群体和民族题材评价、短篇情节及作者论断完整；原注19至31齐。李希凡1952原印保留，英亩按acres译；未核姓名转写保留，所有跨页接续连续。",
+      "next": "主卷PDF696／原书774，The second novel, Red crag。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "eb5e10f806c235b8b44e4baf75f78ce96ab8f37b4603b042ddbf2a16dee2c389",
+      "full_pdf_pages": [
+        665,
+        700
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "696至700逐段回看英文并通读中文。红岩与青春之歌的对照、创业史全部人物和集体劳动论证、周扬茅盾两长引文及中间人物争论、工业工人小说全译；原注32至34齐，698至699长引文跨页连续。700原图实际看，未核人物汉字保留转写。",
+      "next": "主卷PDF701／原书779，The song of Ou-yang Hai。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "3e8df4bf4b21ccd2e247b7e934a0778b7b13cc7f4b64ecfc5da96238766e7937",
+      "full_pdf_pages": [
+        665,
+        706
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "701至706逐段回看英文并通读中文，并实际查看700至707全页原图，37处OCR修复单列。欧阳海之歌、六十年代诗歌全部引文与评价译齐，毛游泳两节19显示行、萧军8显示行等保留英文结构，原注35至45齐。严阵与严辰为不同人；原作者日期/水库/孔子判断不静改。",
+      "next": "主卷PDF707／原书785，The historical play as a vehicle for protest。"
     }
   ]
 }

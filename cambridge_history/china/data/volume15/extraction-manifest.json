@@ -15,7 +15,7 @@
   "english_manuscripts": [
     {
       "path": "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md",
-      "sha256": "711391a70a1905e23fc32dc4bc3155d90958d9404730a94700521e2af262e1e8"
+      "sha256": "22ee0865acc23c176d031fd4a49e1ce72089f995b55feee7cb52167043aef0fe"
     },
     {
       "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·英文）.md",
@@ -30,7 +30,7 @@
     {
       "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
       "scope": "Only explicitly recorded corrections are applied; all other text remains unreviewed. This is not a whole-page review status.",
-      "applied_count": 1924,
+      "applied_count": 1961,
       "applied_corrections": [
         {
           "id": "volume15-p35-ocr-70aa3a370b",
@@ -10041,10 +10041,195 @@
           "id": "volume15-p693-ocr-9ab2e815b0",
           "pdf_page": 693,
           "evidence": "tmp/volume15/chapter11-native/p-693-notes.png"
+        },
+        {
+          "id": "volume15-p700-ocr-a2a09f6afc",
+          "pdf_page": 700,
+          "evidence": "tmp/volume15/main-visual/detail-p-700.png"
+        },
+        {
+          "id": "volume15-p700-ocr-93df6517e0",
+          "pdf_page": 700,
+          "evidence": "tmp/volume15/main-visual/detail-p-700.png"
+        },
+        {
+          "id": "volume15-p700-ocr-6426000318",
+          "pdf_page": 700,
+          "evidence": "tmp/volume15/main-visual/detail-p-700.png"
+        },
+        {
+          "id": "volume15-p701-ocr-9a195d0a65",
+          "pdf_page": 701,
+          "evidence": "tmp/volume15/main-visual/detail-p-701.png"
+        },
+        {
+          "id": "volume15-p701-ocr-b722b6e84a",
+          "pdf_page": 701,
+          "evidence": "tmp/volume15/main-visual/detail-p-701.png"
+        },
+        {
+          "id": "volume15-p701-ocr-4cb1ce7eff",
+          "pdf_page": 701,
+          "evidence": "tmp/volume15/main-visual/detail-p-701.png"
+        },
+        {
+          "id": "volume15-p701-ocr-65d8de3bf8",
+          "pdf_page": 701,
+          "evidence": "tmp/volume15/main-visual/detail-p-701.png"
+        },
+        {
+          "id": "volume15-p701-ocr-3f1c4d818a",
+          "pdf_page": 701,
+          "evidence": "tmp/volume15/main-visual/detail-p-701.png"
+        },
+        {
+          "id": "volume15-p701-ocr-062b0c5ff2",
+          "pdf_page": 701,
+          "evidence": "tmp/volume15/main-visual/detail-p-701.png"
+        },
+        {
+          "id": "volume15-p701-ocr-6de70df082",
+          "pdf_page": 701,
+          "evidence": "tmp/volume15/main-visual/detail-p-701.png"
+        },
+        {
+          "id": "volume15-p702-ocr-b107bbfbb9",
+          "pdf_page": 702,
+          "evidence": "tmp/volume15/main-visual/detail-p-702.png"
+        },
+        {
+          "id": "volume15-p702-ocr-037fe13fb4",
+          "pdf_page": 702,
+          "evidence": "tmp/volume15/main-visual/detail-p-702.png"
+        },
+        {
+          "id": "volume15-p703-ocr-757fd67788",
+          "pdf_page": 703,
+          "evidence": "tmp/volume15/main-visual/detail-p-703.png"
+        },
+        {
+          "id": "volume15-p703-ocr-eb9cee939b",
+          "pdf_page": 703,
+          "evidence": "tmp/volume15/main-visual/detail-p-703.png"
+        },
+        {
+          "id": "volume15-p703-ocr-a7e9e7927a",
+          "pdf_page": 703,
+          "evidence": "tmp/volume15/main-visual/detail-p-703.png"
+        },
+        {
+          "id": "volume15-p704-ocr-3868fc93c3",
+          "pdf_page": 704,
+          "evidence": "tmp/volume15/main-visual/detail-p-704.png"
+        },
+        {
+          "id": "volume15-p704-ocr-3e43b52ced",
+          "pdf_page": 704,
+          "evidence": "tmp/volume15/main-visual/detail-p-704.png"
+        },
+        {
+          "id": "volume15-p704-ocr-a0428280b1",
+          "pdf_page": 704,
+          "evidence": "tmp/volume15/main-visual/detail-p-704.png"
+        },
+        {
+          "id": "volume15-p704-ocr-ed176390ff",
+          "pdf_page": 704,
+          "evidence": "tmp/volume15/main-visual/detail-p-704.png"
+        },
+        {
+          "id": "volume15-p704-ocr-5ea044339f",
+          "pdf_page": 704,
+          "evidence": "tmp/volume15/main-visual/detail-p-704.png"
+        },
+        {
+          "id": "volume15-p704-ocr-d4dd1c4dc8",
+          "pdf_page": 704,
+          "evidence": "tmp/volume15/main-visual/detail-p-704.png"
+        },
+        {
+          "id": "volume15-p704-ocr-407afd5da9",
+          "pdf_page": 704,
+          "evidence": "tmp/volume15/main-visual/detail-p-704.png"
+        },
+        {
+          "id": "volume15-p705-ocr-45e39930ad",
+          "pdf_page": 705,
+          "evidence": "tmp/volume15/main-visual/detail-p-705.png"
+        },
+        {
+          "id": "volume15-p705-ocr-b2a9c5c3c0",
+          "pdf_page": 705,
+          "evidence": "tmp/volume15/main-visual/detail-p-705.png"
+        },
+        {
+          "id": "volume15-p705-ocr-8e64eb926a",
+          "pdf_page": 705,
+          "evidence": "tmp/volume15/main-visual/detail-p-705.png"
+        },
+        {
+          "id": "volume15-p705-ocr-1b9bf48166",
+          "pdf_page": 705,
+          "evidence": "tmp/volume15/main-visual/detail-p-705.png"
+        },
+        {
+          "id": "volume15-p705-ocr-13c0e74a6b",
+          "pdf_page": 705,
+          "evidence": "tmp/volume15/main-visual/detail-p-705.png"
+        },
+        {
+          "id": "volume15-p705-ocr-73994190ba",
+          "pdf_page": 705,
+          "evidence": "tmp/volume15/main-visual/detail-p-705.png"
+        },
+        {
+          "id": "volume15-p705-ocr-de0a57546f",
+          "pdf_page": 705,
+          "evidence": "tmp/volume15/main-visual/detail-p-705.png"
+        },
+        {
+          "id": "volume15-p705-ocr-e75ab2d6dd",
+          "pdf_page": 705,
+          "evidence": "tmp/volume15/main-visual/detail-p-705.png"
+        },
+        {
+          "id": "volume15-p706-ocr-204b4d353d",
+          "pdf_page": 706,
+          "evidence": "tmp/volume15/main-visual/detail-p-706.png"
+        },
+        {
+          "id": "volume15-p706-ocr-9a95387729",
+          "pdf_page": 706,
+          "evidence": "tmp/volume15/main-visual/detail-p-706.png"
+        },
+        {
+          "id": "volume15-p706-ocr-b61d1d018c",
+          "pdf_page": 706,
+          "evidence": "tmp/volume15/main-visual/detail-p-706.png"
+        },
+        {
+          "id": "volume15-p707-ocr-31d2172a96",
+          "pdf_page": 707,
+          "evidence": "tmp/volume15/main-visual/detail-p-707.png"
+        },
+        {
+          "id": "volume15-p707-ocr-d741680d6e",
+          "pdf_page": 707,
+          "evidence": "tmp/volume15/main-visual/detail-p-707.png"
+        },
+        {
+          "id": "volume15-p703-ocr-77fc691713",
+          "pdf_page": 703,
+          "evidence": "tmp/volume15/main-visual/detail-p-703.png"
+        },
+        {
+          "id": "volume15-p703-ocr-21ad67ed5c",
+          "pdf_page": 703,
+          "evidence": "tmp/volume15/main-visual/detail-p-703.png"
         }
       ],
       "data_file": "data/volume15/volume15-extraction-corrections.json",
-      "data_sha256": "1785e6b36f0fb7d253f24b7b6b5fa89bcdd6b9bf42930952fefbacab09afde74",
+      "data_sha256": "bee1ba0797973a6b8e3d6940b372b022062e4650f24f8df8d1cfabcc3c286e32",
       "applies_to_this_source": true,
       "cross_page_notes_preserved": [
         {
@@ -11049,6 +11234,14 @@
           ],
           "technical_report": "reports/volume15/2026-11-08_第11章源页665-699技术审计.json",
           "preserved": "原书生卒年、湖泊省份、日期、姓名拼写及688竖形痕迹不按常识猜改；详见原审计。"
+        },
+        {
+          "chapter": 11,
+          "pdf_page": 707,
+          "printed_page": 785,
+          "status": "original_scan_has_white_occlusion",
+          "scope": "白毛女故事第二段runs away后下一行前半被白块遮损；右部or months in a cave, subsisting on roots and berries可辨；不猜造缺失字。",
+          "evidence": "tmp/volume15/main-visual/detail-p-707.png"
         }
       ],
       "status": "Applied all listed, uniquely matched, source-hash-bound corrections. Remaining text is not certified reviewed."

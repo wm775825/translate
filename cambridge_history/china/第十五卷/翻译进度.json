@@ -32,18 +32,18 @@
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
       665,
-      688
+      713
     ],
-    "translated_partial_pdf_page": 689,
-    "partial_page_end": "Li Tzu-ch'eng began publication in 1963, and successive volumes produced in the last few years remain very popular.",
+    "translated_partial_pdf_page": null,
+    "partial_page_end": null,
     "notes_translated": [
       1,
-      18
+      46
     ],
-    "next_source": "主卷PDF689／原书767，Revolutionary romanticism: poetry of the Great Leap Forward。",
-    "last_source_sentence": "Li Tzu-ch'eng began publication in 1963, and successive volumes produced in the last few years remain very popular.",
-    "review": "681新戏剧至689李自成段逐段回看英文并通读中文。剧目改写与制度、老舍诸剧及死因判断归属、刘宾雁和王蒙全部情节与长引文、现实主义定义及理论争论完整，原注10至18齐。688原图竖痕未辨已明示，原书胡风平反1981、刘绍棠出生1926保留。各页接续连续。",
-    "markdown_sha256": "b9674b5200943341fd21722f0c2888e22a88cf7966289d4b5dfb1657ededf5e6"
+    "next_source": "主卷PDF714／原书792，New fiction in Taiwan。",
+    "last_source_sentence": null,
+    "review": "707至713逐段回看英文并通读中文，历史剧与反抗主题、样板戏五剧及场景、浩然两长篇的全部人物/时间/创作评述齐，原注46完整。707原页白块确实遮损一行前半，正文及README/未决记录均明示，未补造英文；余可辨内容全译。各页句段连续。",
+    "markdown_sha256": "c0ab84fa910ed00a8899fe3879cf60cf5af01751c52246eb45306cb6937bc4c1"
   },
   "completed_chapters": [
     2,
@@ -72,7 +72,8 @@
     "图1少数细字尚未完全辨明；103项地名或可辨主词已附中文对照，其余仍保留原图",
     "图7主源移除；已附出版方800×626低清预览，可辨说明/17城已译；未取得高清图，最高密度档1000前细符号未辨",
     "第6章地图Tukung、Tukou两地汉字未核，保留原拼",
-    "第6章图11原印1984与五特区/海南标记，以及若干统计、时序差异，均保留另注"
+    "第6章图11原印1984与五特区/海南标记，以及若干统计、时序差异，均保留另注",
+    "第11章物理707／原书785页白毛女情节一行前半被白块遮损，已实际核图并在正文标明，可辨部分照译；未恢复缺失英文。"
   ],
   "stage_pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
@@ -238,7 +239,7 @@
         665,
         734
       ],
-      "translation_status": "已译主源665—688页及689页部分；原注1—18；仍在推进",
+      "translation_status": "已译主源665—713页；原注1—46；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {

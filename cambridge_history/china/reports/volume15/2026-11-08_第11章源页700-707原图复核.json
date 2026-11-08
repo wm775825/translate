@@ -1,0 +1,215 @@
+{
+  "date": "2026-11-08",
+  "chapter": 11,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    700,
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707
+  ],
+  "before_pages_sha256": "aabb7d21769fe242902f57388cd54066de5153bed1fa6a6e98eb1336bc5ec16a",
+  "after_pages_sha256": "9b9538cbe6f49358acd837c58f1a3be640d3dfb7690d2c19a4e9d16c90d0fff2",
+  "applied_count": 37,
+  "total_main_corrections": 1961,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    [
+      700,
+      "{Wan-nien)",
+      "(Wan-nien)"
+    ],
+    [
+      700,
+      "of 195 8,",
+      "of 1958,"
+    ],
+    [
+      700,
+      "Man ofa special cut",
+      "Man of a special cut"
+    ],
+    [
+      701,
+      "Ou-jang Hat cbih ko",
+      "Ou-yang Hai chih ko"
+    ],
+    [
+      701,
+      "In i960,",
+      "In 1960,"
+    ],
+    [
+      701,
+      "\"Snow\" (Hsueb)",
+      "\"Snow\" (Hsueh)"
+    ],
+    [
+      701,
+      "of 195 7.36",
+      "of 1957.36"
+    ],
+    [
+      701,
+      "enjoyfishof Wuchang",
+      "enjoy fish of Wuchang"
+    ],
+    [
+      701,
+      "3J Chou Yang, \"Tao-lu,\" I J .",
+      "35 Chou Yang, \"Tao-lu,\" 15."
+    ],
+    [
+      701,
+      "36 JAiJP,",
+      "36 JMJP,"
+    ],
+    [
+      702,
+      "Mao Chu-hsi shih-l^'u san-sbib-cb'i sbou",
+      "Mao Chu-hsi shih-tz'u san-shih-ch'i shou"
+    ],
+    [
+      702,
+      "3 8 The controversy",
+      "38 The controversy"
+    ],
+    [
+      703,
+      "Ofightingships",
+      "O fighting ships"
+    ],
+    [
+      703,
+      "often thousand /;'",
+      "of ten thousand li"
+    ],
+    [
+      703,
+      "trans, in S. H. Chen",
+      "trans. in S. H. Chen"
+    ],
+    [
+      704,
+      "tsu-sbih",
+      "tsu-shih"
+    ],
+    [
+      704,
+      "Cb'ung-fanjang-liu ts'un",
+      "Ch'ung-fan yang-liu ts'un"
+    ],
+    [
+      704,
+      "{Chiang-nan ch'u)",
+      "(Chiang-nan ch'ü)"
+    ],
+    [
+      704,
+      "hsin t^'u-fu",
+      "hsin tz'u-fu"
+    ],
+    [
+      704,
+      "K'o tsaipei-ta-huang ti t'u-tishang",
+      "K'o tsai pei-ta-huang ti t'u-ti shang"
+    ],
+    [
+      704,
+      "Literature of tie People's Republic",
+      "Literature of the People's Republic"
+    ],
+    [
+      704,
+      "Tang-tai wen-bsueb kai-kuan",
+      "Tang-tai wen-hsueh kai-kuan"
+    ],
+    [
+      705,
+      "Cbih ta-hai",
+      "Chih ta-hai"
+    ],
+    [
+      705,
+      "Cbih ch'ing-nien\nkung-miri",
+      "Chih ch'ing-nien\nkung-min"
+    ],
+    [
+      705,
+      "Chiang-cb'un san-pu cb'u",
+      "Chiang-chün san-pu ch'ü"
+    ],
+    [
+      705,
+      "cb'ing-sha-cbang",
+      "ch'ing-sha-chang"
+    ],
+    [
+      705,
+      "Kan-cbe I'm",
+      "Kan-che lin"
+    ],
+    [
+      705,
+      "3-7, trans, in Hsu",
+      "3-7, trans. in Hsu"
+    ],
+    [
+      705,
+      "China, 68 j .",
+      "China, 685."
+    ],
+    [
+      705,
+      "Tang-taiacn-hsucbkai-kuan",
+      "Tang-tai wen-hsueh kai-kuan"
+    ],
+    [
+      706,
+      "Pien-saiyeb-ko",
+      "Pien-sai yeh-ko"
+    ],
+    [
+      706,
+      "Sbih-k'ari",
+      "Shih-k'an"
+    ],
+    [
+      706,
+      "45 I b i d . , 5 5 .",
+      "45 Ibid., 55."
+    ],
+    [
+      707,
+      "(hua-ch'u)",
+      "(hua-chü)"
+    ],
+    [
+      707,
+      "{Pai-mao-nit)",
+      "(Pai-mao-nü)"
+    ],
+    [
+      703,
+      "Hsiao Chiin (b.",
+      "Hsiao Chün (b."
+    ],
+    [
+      703,
+      "39 Hsiao Chiin presented",
+      "39 Hsiao Chün presented"
+    ]
+  ],
+  "original_cautions": [
+    "701《长沙》《雪》首次公开日期原印1957年元旦，正文与注36照印；不按常识静改。",
+    "702Shui-tiao ko-tou与It之间原无清晰句点，未补造英语标点；孔子时间观和巫峡水库叙述按作者保留。",
+    "703萧军四行绝句译成八个显示行；705首引八个长诗行在原页显示十行，其中两行是换行续行，中文保持语句与论证。",
+    "707白块确实遮损一行前半，不能以故事常识复原。"
+  ],
+  "independent_professional_review": false
+}
