@@ -1,18 +1,18 @@
 {
   "date": "2026-11-09",
   "section": "bibliographical_essays",
-  "status": "前六篇全文及第七篇至842研究动力段已译；分块回读完成，书目述评全篇语言整理待后续",
+  "status": "前九篇全文及第十篇至850战前城市研究段已译；分块回读完成，全篇语言整理待后续",
   "markdown": "第十五卷/书目述评（中文）.md",
-  "markdown_sha256": "210dc859d2a867b6d7af50fbd863d3caeb5efd46fb7c4e47610448872d287dfd",
+  "markdown_sha256": "8bdbb12bba7d6c9cf4140e141be7bf1d318a22417fc11d6b4b12ed1c57efc61a",
   "full_pdf_pages": [
     811,
-    841
+    849
   ],
-  "partial_pdf_page": 842,
-  "partial_page_end": "even while the resources for doing so were greater than ever before.",
+  "partial_pdf_page": 850,
+  "partial_page_end": "and Old Madam Yin.",
   "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
-  "anchors": 32,
-  "source_ocr_corrections_this_block": 36,
+  "anchors": 40,
+  "source_ocr_corrections_this_block": 22,
   "actually_viewed_full_source_pages": [
     811,
     812,
@@ -45,13 +45,21 @@
     839,
     840,
     841,
-    842
+    842,
+    843,
+    844,
+    845,
+    846,
+    847,
+    848,
+    849,
+    850
   ],
-  "content_review": "本块834邓小平讲话段至842研究动力段，英文与835—842全部原图已读，译后原文回看、中文分块通读完成；第五篇全部比较研究及文献，第六篇统计与经济研究，及第七篇报刊收藏、访谈、译刊沿革和研究氛围分析完整。836漏提CQ据原图补回。无原注图表。全篇独立语言整理待后续。",
+  "content_review": "本块842教育末段至850战前城市研究段，英文与843—850全部原图已读，逐段回看及中文分块通读完成；教育篇结论、文艺资料四分法与全部著述、农村研究资料与方法完整，第十篇续译中。无原注图表。全篇语言整理仍待后续。",
   "original_notes": 0,
   "independent_professional_review": false,
   "pdf_verified": false,
-  "next": "主卷842／原书920，The study of Chinese education remained段，接843。",
+  "next": "主卷850／原书928，Several scholars have focused on post-1949 changes段，接851。",
   "history": [
     {
       "date": "2026-11-08",
@@ -169,6 +177,61 @@
       "independent_professional_review": false,
       "pdf_verified": false,
       "next": "主卷834／原书912，In addition, Teng Hsiao-p’ing’s speeches段，接835。"
+    },
+    {
+      "date": "2026-11-09",
+      "section": "bibliographical_essays",
+      "status": "前六篇全文及第七篇至842研究动力段已译；分块回读完成，书目述评全篇语言整理待后续",
+      "markdown": "第十五卷/书目述评（中文）.md",
+      "markdown_sha256": "210dc859d2a867b6d7af50fbd863d3caeb5efd46fb7c4e47610448872d287dfd",
+      "full_pdf_pages": [
+        811,
+        841
+      ],
+      "partial_pdf_page": 842,
+      "partial_page_end": "even while the resources for doing so were greater than ever before.",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "anchors": 32,
+      "source_ocr_corrections_this_block": 36,
+      "actually_viewed_full_source_pages": [
+        811,
+        812,
+        813,
+        814,
+        815,
+        816,
+        817,
+        818,
+        819,
+        820,
+        821,
+        822,
+        823,
+        824,
+        825,
+        826,
+        827,
+        828,
+        829,
+        830,
+        831,
+        832,
+        833,
+        834,
+        835,
+        836,
+        837,
+        838,
+        839,
+        840,
+        841,
+        842
+      ],
+      "content_review": "本块834邓小平讲话段至842研究动力段，英文与835—842全部原图已读，译后原文回看、中文分块通读完成；第五篇全部比较研究及文献，第六篇统计与经济研究，及第七篇报刊收藏、访谈、译刊沿革和研究氛围分析完整。836漏提CQ据原图补回。无原注图表。全篇独立语言整理待后续。",
+      "original_notes": 0,
+      "independent_professional_review": false,
+      "pdf_verified": false,
+      "next": "主卷842／原书920，The study of Chinese education remained段，接843。"
     }
   ]
 }

@@ -384,29 +384,32 @@
       ],
       "translated_full_pdf_pages": [
         811,
-        841
+        849
       ],
-      "translated_partial_pdf_page": 842,
-      "partial_page_end": "even while the resources for doing so were greater than ever before.",
+      "translated_partial_pdf_page": 850,
+      "partial_page_end": "and Old Madam Yin.",
       "numbered_essays_content_complete": [
         1,
         2,
         3,
         4,
         5,
-        6
+        6,
+        7,
+        8,
+        9
       ],
-      "current_numbered_essay": 7,
-      "status": "前六篇全文及第七篇至842研究动力段已译；分块回读完成，书目述评全篇语言整理待后续",
-      "markdown_sha256": "210dc859d2a867b6d7af50fbd863d3caeb5efd46fb7c4e47610448872d287dfd",
+      "current_numbered_essay": 10,
+      "status": "前九篇全文及第十篇至850战前城市研究段已译；分块回读完成，全篇语言整理待后续",
+      "markdown_sha256": "8bdbb12bba7d6c9cf4140e141be7bf1d318a22417fc11d6b4b12ed1c57efc61a",
       "notes_in_current_range": 0,
-      "next": "主卷842／原书920，The study of Chinese education remained段，接843。"
+      "next": "主卷850／原书928，Several scholars have focused on post-1949 changes段，接851。"
     }
   },
   "active_work": {
     "kind": "back_matter",
     "id": "bibliographical_essays",
     "file": "书目述评（中文）.md",
-    "next": "主卷842／原书920，The study of Chinese education remained段，接843。"
+    "next": "主卷850／原书928，Several scholars have focused on post-1949 changes段，接851。"
   }
 }

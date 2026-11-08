@@ -130,9 +130,9 @@
     "kind": "back_matter",
     "id": "bibliographical_essays",
     "markdown": "第十五卷/书目述评（中文）.md",
-    "markdown_sha256": "210dc859d2a867b6d7af50fbd863d3caeb5efd46fb7c4e47610448872d287dfd",
-    "status": "前六篇全文及第七篇至842研究动力段已译；分块回读完成，书目述评全篇语言整理待后续",
-    "next": "主卷842／原书920，The study of Chinese education remained段，接843。"
+    "markdown_sha256": "8bdbb12bba7d6c9cf4140e141be7bf1d318a22417fc11d6b4b12ed1c57efc61a",
+    "status": "前九篇全文及第十篇至850战前城市研究段已译；分块回读完成，全篇语言整理待后续",
+    "next": "主卷850／原书928，Several scholars have focused on post-1949 changes段，接851。"
   },
   "pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
@@ -396,6 +396,6 @@
   },
   "bibliographical_essays_review_record": {
     "path": "reports/volume15/书目述评阶段校核.json",
-    "sha256": "4c8f523a2a2c61a64018ecbe4cdbc4c1ad823313bb96e8de18f834bc4073dd43"
+    "sha256": "8716ef7c180d2d68c87dadd0b38e42bebcb3471f4e9d904aa6b4764651af7de4"
   }
 }
