@@ -3,7 +3,7 @@
   "volume": 15,
   "title": "中华人民共和国下册：1966—1982",
   "translation_order": "卷册15、14、13……；卷内按原书顺序",
-  "status": "第1章另版补译及第2—8章通过520页阶段PDF；第9、10章可得全文、中文整理与结构复核完成待合并PDF；当前翻译第11章，全卷未完成",
+  "status": "第1章另版补译及第2—8章通过520页阶段PDF；第9—11章可得全文、中文整理及结构复核完成待合并PDF；即将翻译第12章，全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -29,21 +29,21 @@
   "current_chapter": {
     "number": 11,
     "file": "第11章 共产主义体制下的文学（中文）.md",
-    "status": "翻译进行中",
+    "status": "可得正文、中文整理及结构复核完成，待PDF",
     "translated_full_pdf_pages": [
       665,
-      713
+      734
     ],
     "translated_partial_pdf_page": null,
     "partial_page_end": null,
     "notes_translated": [
       1,
-      46
+      58
     ],
-    "next_source": "主卷PDF714／原书792，New fiction in Taiwan。",
+    "next_source": "第11章可得内容及中文整理完成；第12章从主卷PDF737／原书815页起。",
     "last_source_sentence": null,
-    "review": "707至713逐段回看英文并通读中文，历史剧与反抗主题、样板戏五剧及场景、浩然两长篇的全部人物/时间/创作评述齐，原注46完整。707原页白块确实遮损一行前半，正文及README/未决记录均明示，未补造英文；余可辨内容全译。各页句段连续。",
-    "markdown_sha256": "c0ab84fa910ed00a8899fe3879cf60cf5af01751c52246eb45306cb6937bc4c1"
+    "review": "665至734可得正文、全部诗歌与长引文及58原注译齐；另行通读304个中文单元和全部原注，44项定向语言、错字与书名修订，并复读修改句。原注逐页归属待最终结构报告记录；707原印局部遮损、688竖痕及原作者出生年/时间表述照实保留。非独立专业精校；本章PDF核验尚未进行。",
+    "markdown_sha256": "f14a028cab33f59c3f1742292e6039ac4dcb5634a15534e971f02ce33d0204bd"
   },
   "completed_chapters": [
     2,
@@ -239,7 +239,7 @@
         665,
         734
       ],
-      "translation_status": "已译主源665—713页；原注1—46；仍在推进",
+      "translation_status": "665—734可得正文及58原注译齐；304中文单元和全部原注通读、44项语言修订、结构复核完成；707原印局部遮损明示，待合并阶段PDF",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -267,7 +267,8 @@
     7,
     8,
     9,
-    10
+    10,
+    11
   ],
   "completed_supplements": [
     {
