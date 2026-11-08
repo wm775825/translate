@@ -15,7 +15,7 @@
   "english_manuscripts": [
     {
       "path": "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md",
-      "sha256": "28a7cc7b590d1921861e827212bb54f2a2ffa44aa6de93a76ab3bc4182565e44"
+      "sha256": "cc88a8af43ff302bf0d87ddc842206b816e7ed71a776e5ee4bfb4a5b6f52db42"
     },
     {
       "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·英文）.md",
@@ -30,7 +30,7 @@
     {
       "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
       "scope": "Only explicitly recorded corrections are applied; all other text remains unreviewed. This is not a whole-page review status.",
-      "applied_count": 2176,
+      "applied_count": 2209,
       "applied_corrections": [
         {
           "id": "volume15-p35-ocr-70aa3a370b",
@@ -11301,10 +11301,175 @@
           "id": "volume15-p803-ocr-fedfdf6550",
           "pdf_page": 803,
           "evidence": "tmp/volume15/backmatter-native/p-803.png"
+        },
+        {
+          "id": "volume15-p805-ocr-1535a523a2",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-fd531f9ffb",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-8f91d176a7",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-99d3bc5831",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-f77328ccaf",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-7cc4bf1d0d",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-017e7a2468",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-7ef2846516",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-e5988addee",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-5c099e13d1",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-70265d1fa0",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-0d205a9a30",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-dc8158b959",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p805-ocr-598bc5f130",
+          "pdf_page": 805,
+          "evidence": "tmp/volume15/backmatter-native/p-805.png"
+        },
+        {
+          "id": "volume15-p806-ocr-9f2eb10e47",
+          "pdf_page": 806,
+          "evidence": "tmp/volume15/backmatter-native/p-806.png"
+        },
+        {
+          "id": "volume15-p806-ocr-7ca59fffcb",
+          "pdf_page": 806,
+          "evidence": "tmp/volume15/backmatter-native/p-806.png"
+        },
+        {
+          "id": "volume15-p806-ocr-ede9850f4f",
+          "pdf_page": 806,
+          "evidence": "tmp/volume15/backmatter-native/p-806.png"
+        },
+        {
+          "id": "volume15-p806-ocr-b4fa238c22",
+          "pdf_page": 806,
+          "evidence": "tmp/volume15/backmatter-native/p-806.png"
+        },
+        {
+          "id": "volume15-p806-ocr-ede70d0f0c",
+          "pdf_page": 806,
+          "evidence": "tmp/volume15/backmatter-native/p-806.png"
+        },
+        {
+          "id": "volume15-p806-ocr-95cbe0c027",
+          "pdf_page": 806,
+          "evidence": "tmp/volume15/backmatter-native/p-806.png"
+        },
+        {
+          "id": "volume15-p808-ocr-8c1bedd217",
+          "pdf_page": 808,
+          "evidence": "tmp/volume15/backmatter-native/p-808.png"
+        },
+        {
+          "id": "volume15-p808-ocr-f9104b8b4b",
+          "pdf_page": 808,
+          "evidence": "tmp/volume15/backmatter-native/p-808.png"
+        },
+        {
+          "id": "volume15-p808-ocr-c3bff05e91",
+          "pdf_page": 808,
+          "evidence": "tmp/volume15/backmatter-native/p-808.png"
+        },
+        {
+          "id": "volume15-p808-ocr-d84f455fa9",
+          "pdf_page": 808,
+          "evidence": "tmp/volume15/backmatter-native/p-808.png"
+        },
+        {
+          "id": "volume15-p808-ocr-0722f1c85e",
+          "pdf_page": 808,
+          "evidence": "tmp/volume15/backmatter-native/p-808.png"
+        },
+        {
+          "id": "volume15-p809-ocr-cd0a3a6741",
+          "pdf_page": 809,
+          "evidence": "tmp/volume15/backmatter-native/p-809.png"
+        },
+        {
+          "id": "volume15-p809-ocr-626ab85ff6",
+          "pdf_page": 809,
+          "evidence": "tmp/volume15/backmatter-native/p-809.png"
+        },
+        {
+          "id": "volume15-p809-ocr-873b110761",
+          "pdf_page": 809,
+          "evidence": "tmp/volume15/backmatter-native/p-809.png"
+        },
+        {
+          "id": "volume15-p809-ocr-74eb1ea24a",
+          "pdf_page": 809,
+          "evidence": "tmp/volume15/backmatter-native/p-809.png"
+        },
+        {
+          "id": "volume15-p809-ocr-03c5287d37",
+          "pdf_page": 809,
+          "evidence": "tmp/volume15/backmatter-native/p-809.png"
+        },
+        {
+          "id": "volume15-p809-ocr-89603ac320",
+          "pdf_page": 809,
+          "evidence": "tmp/volume15/backmatter-native/p-809.png"
+        },
+        {
+          "id": "volume15-p809-ocr-c7751fae18",
+          "pdf_page": 809,
+          "evidence": "tmp/volume15/backmatter-native/p-809.png"
+        },
+        {
+          "id": "volume15-p810-ocr-2d29ca22bd",
+          "pdf_page": 810,
+          "evidence": "tmp/volume15/backmatter-native/p-810.png"
         }
       ],
       "data_file": "data/volume15/volume15-extraction-corrections.json",
-      "data_sha256": "6c940667050edfd65779ff84b33ff990272134999698328b2d36b9f2e0571d9d",
+      "data_sha256": "a3e72f65f43160f165eddd2fe7986b7c20435afe351c0253337dd234a6df9d99",
       "applies_to_this_source": true,
       "cross_page_notes_preserved": [
         {

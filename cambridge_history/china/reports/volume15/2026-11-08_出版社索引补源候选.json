@@ -13,5 +13,15 @@
     "pages_reported": 84
   },
   "printed_page_range": "尚待实际文件与首末页核验；原卷目录范围1025—1108为84页",
-  "next": "章节翻译继续；后续再尝试公开出版社文件，取得后审计、提取及逐项翻译，不以搜索片段冒充全文。"
+  "next": "章节翻译继续；后续再尝试公开出版社文件，取得后审计、提取及逐项翻译，不以搜索片段冒充全文。",
+  "additional_retrieval_attempts": [
+    {
+      "method": "curl original public URL",
+      "result": "HTTP503，未取得文件"
+    },
+    {
+      "method": "curl same public URL with download=1",
+      "result": "SSL/TLS handshake failed，未取得文件"
+    }
+  ]
 }
