@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-08",
+  "status": "当前翻译代理第10章结构复核通过",
+  "markdown": {
+    "path": "第十五卷/第10章 中华人民共和国的城市生活（中文）.md",
+    "sha256": "a1833950d7509dca13a82b346f60583d30104f8812bcf9a9b75cca6f56013203",
+    "bytes": 134009
+  },
+  "language_record": {
+    "path": "data/volume15/chapter10-language-edits.json",
+    "sha256": "7e1ac660b611801fd27a0c4edda8906ad83c2f553e08f26f2cd803b1822bdef5",
+    "bytes": 278003
+  },
+  "range": [
+    604,
+    664
+  ],
+  "printed_range": [
+    682,
+    742
+  ],
+  "anchors": 61,
+  "notes": 78,
+  "note_references": 78,
+  "note_order_continuous": true,
+  "reference_pages_all_match_original_definition_pages": true,
+  "source_note_inventory": {
+    "path": "data/volume15/chapter10-note-inventory.json",
+    "sha256": "482d4557b1a9870b7f8f78ad6ffc2c7b42ef334ca7d2d63c196f18025e15f631",
+    "bytes": 3393
+  },
+  "tables": 0,
+  "maps": 0,
+  "illustrations": 0,
+  "heading_hierarchy": "原书章题及五个主要部分逐项对应；原注为译本附加整理层。",
+  "current_translator_actually_viewed_source_pages": [
+    612,
+    623,
+    624,
+    627,
+    633,
+    644,
+    655,
+    660,
+    661,
+    664
+  ],
+  "source_observations": [
+    "612未满员列车和站回天津依原图保留，注12归属复核。",
+    "623—624注29跨页，五组处决人数估计及不同归属完整，未合并。",
+    "627引号差异、633注44原拼Linqvist分别保留说明。",
+    "644引文为一段散文，三处四点省略号保留；660引文亦非诗歌，Socialism依原印附记。",
+    "655托尼及林迈可引文、661李一哲引文均为英文回译，未称恢复中文原典。",
+    "664末段及78原注全部，下一章从665起。"
+  ],
+  "limits": "页锚与原注归属一致不证明语义完整；逐块原文核对、147中文单元和全部78原注的中文通读另录。尚未本章PDF核验，非独立专业逐句复审。"
+}

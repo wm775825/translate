@@ -1,8 +1,8 @@
 {
   "date": "2026-11-08",
-  "status": "第10章阶段译稿，原章未完成",
+  "status": "第10章可得全文及78原注译齐，中文通读、语言整理与结构复核完成；待合并阶段PDF",
   "markdown": "第十五卷/第10章 中华人民共和国的城市生活（中文）.md",
-  "markdown_sha256": "daad419c651a8e202290d8ffbab91cd54b70f2c7b37f5c1d811f8db09af9d512",
+  "markdown_sha256": "a1833950d7509dca13a82b346f60583d30104f8812bcf9a9b75cca6f56013203",
   "full_pdf_pages": [
     604,
     664
@@ -26,8 +26,8 @@
     ],
     "ordered_unique": true
   },
-  "content_review": "659结论至664末逐段回看英文和通读中文，全部代际比较、制度/政策与人口的多因解释、仍存支持及民族自豪的正反分析、蛋头人典故完整；原注73至78齐，660独立散文引文完整，全部跨页连续。",
-  "next": "第10章正文与78原注译齐；下一步全章中文通读及结构复核，再续第11章。",
+  "content_review": "61页可得正文和78原注已逐块对照英文；另通读147个中文单元及全部78原注，138段标点整理和108项措辞修订完成。61页锚及78注连续，每条呼应页同原注清单一致；实际看过10个重点原图页。非独立专业精校，本章PDF待核。",
+  "next": "主卷PDF665第11章；第9、10章待合并阶段PDF。",
   "independent_professional_review": false,
   "formal_pdf": false,
   "automatic_structure_check": {
@@ -157,5 +157,21 @@
       "content_review": "654至659结论前已逐段回看英文和通读中文，原注68至72完整，67的工作日和每天分别保留，跨页连续。",
       "next": "主卷PDF659：CONCLUSIONS。"
     }
-  ]
+  ],
+  "language_review": {
+    "record": {
+      "path": "data/volume15/chapter10-language-edits.json",
+      "sha256": "7e1ac660b611801fd27a0c4edda8906ad83c2f553e08f26f2cd803b1822bdef5",
+      "bytes": 278003
+    },
+    "punctuation_paragraphs": 138,
+    "wording_items": 108,
+    "scope": "147个中文单元及全部78原注，当前翻译代理另行通读；非独立专业精校",
+    "after_sha256": "a1833950d7509dca13a82b346f60583d30104f8812bcf9a9b75cca6f56013203"
+  },
+  "root_structure_record": {
+    "path": "reports/volume15/2026-11-08_第10章根代理结构复核.json",
+    "sha256": "200a154cf9c26cdc4bf6d4c0205f19fe90c71f0cd6a02a9d2cf05e57a42ecc25",
+    "bytes": 1965
+  }
 }
