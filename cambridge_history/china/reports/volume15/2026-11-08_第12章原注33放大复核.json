@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-08",
+  "chapter": 12,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    787
+  ],
+  "before_pages_sha256": "1d11b3b25d7e7aa5c0a34a5de1e9aff6c492842a186734a2ddcfaaa5680a8011",
+  "after_pages_sha256": "a717ef7b05fc851d585569fe9ad2754d0bfaa960bc97ec7d7d27d982762570d4",
+  "applied_count": 1,
+  "total_main_corrections": 2159,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    {
+      "pdf_page": 787,
+      "find": "States-China normalisation",
+      "replace": "States-China normalization",
+      "evidence": "tmp/volume15/chapter12-native/p-787.png",
+      "evidence_sha256": "2e3160fadbd756c39153bb48e587d974ade58ff785aa8e8a9a75c1e9cce9697a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    }
+  ],
+  "scope": "全部所列原图已实际查看；仅这些唯一匹配条目进入修复层。历史事实及其他疑误不由修复程序改写。",
+  "independent_professional_review": false,
+  "actually_viewed_crop": {
+    "path": "tmp/volume15/chapter12-native/p-787-note33.png",
+    "sha256": "ff8a88674c590fc8c515f853966dfe93bc671e1e0e191c771385dc8fca4ed488",
+    "bytes": 578255
+  }
+}

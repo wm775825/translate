@@ -126,7 +126,20 @@
     }
   },
   "chapter2_review_record": "reports/volume15/第2章阶段校核.json",
-  "current_translation_record": "reports/volume15/第12章阶段校核.json",
+  "current_translation_record": {
+    "chapter": 12,
+    "markdown": {
+      "path": "第十五卷/第12章 国民党统治下的台湾：1949—1982年（中文）.md",
+      "sha256": "f2d1209a6dcc03cf6b8309275af2d12aa66264e7bf8851a104eb1bedb32d21b2",
+      "bytes": 131840
+    },
+    "review_record": {
+      "path": "reports/volume15/第12章阶段校核.json",
+      "sha256": "7054fa9a620d62ec2724629d1fa835f9ea3816007735bd82923f801ce30e7c7f",
+      "bytes": 10812
+    },
+    "status": "全文及中文整理/结构复核完成，待合并PDF；接续尾声"
+  },
   "pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
     "sha256": "5bd64fd701b94ea0c4c2a8b02b37bd5e5ce9a0a64e8a33a0fe28c7c28d91b6fd",
@@ -373,5 +386,10 @@
   "chapter8_review_record": "reports/volume15/第8章阶段校核.json",
   "chapter9_review_record": "reports/volume15/第9章阶段校核.json",
   "chapter10_review_record": "reports/volume15/第10章阶段校核.json",
-  "chapter11_review_record": "reports/volume15/第11章阶段校核.json"
+  "chapter11_review_record": "reports/volume15/第11章阶段校核.json",
+  "chapter12_review_record": {
+    "path": "reports/volume15/第12章阶段校核.json",
+    "sha256": "7054fa9a620d62ec2724629d1fa835f9ea3816007735bd82923f801ce30e7c7f",
+    "bytes": 10812
+  }
 }

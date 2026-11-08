@@ -15,7 +15,7 @@
   "english_manuscripts": [
     {
       "path": "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md",
-      "sha256": "5079aced8a283bb976be9d5cb6ae881fc6b013e981e53fe040bf4b45d42dfd77"
+      "sha256": "86edf7d171d4601ce03f5ad4717d20ec7d694ecbdd0074e4be5bdfe8ac8f37b7"
     },
     {
       "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·英文）.md",
@@ -30,7 +30,7 @@
     {
       "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
       "scope": "Only explicitly recorded corrections are applied; all other text remains unreviewed. This is not a whole-page review status.",
-      "applied_count": 2158,
+      "applied_count": 2159,
       "applied_corrections": [
         {
           "id": "volume15-p35-ocr-70aa3a370b",
@@ -11211,10 +11211,15 @@
           "id": "volume15-p796-ocr-bec3cdc2a7",
           "pdf_page": 796,
           "evidence": "tmp/volume15/chapter12-native/p-796.png"
+        },
+        {
+          "id": "volume15-p787-ocr-4163c5a006",
+          "pdf_page": 787,
+          "evidence": "tmp/volume15/chapter12-native/p-787.png"
         }
       ],
       "data_file": "data/volume15/volume15-extraction-corrections.json",
-      "data_sha256": "a296453fa96c7b0e21c0f4e7b2ac8f2daf5afbfd5b4c4ba8fce3dae2e57a55cf",
+      "data_sha256": "577ef759a92e15404eb3cec14f3351011c976e8f62c9ba5d57fdeebad3e7fae1",
       "applies_to_this_source": true,
       "cross_page_notes_preserved": [
         {

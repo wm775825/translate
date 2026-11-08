@@ -18830,6 +18830,15 @@
       "evidence_sha256": "10280e025a0ddf79f7acac4a52156cf19c26e4dd3c1a4643f18a436aa3005de8",
       "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
       "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 787,
+      "find": "States-China normalisation",
+      "replace": "States-China normalization",
+      "evidence": "tmp/volume15/chapter12-native/p-787.png",
+      "evidence_sha256": "2e3160fadbd756c39153bb48e587d974ade58ff785aa8e8a9a75c1e9cce9697a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
     }
   ],
   "source_cautions_preserved": [

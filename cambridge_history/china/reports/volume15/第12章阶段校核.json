@@ -1,8 +1,8 @@
 {
   "date": "2026-11-08",
-  "status": "第12章阶段译稿，原章未完成",
+  "status": "第12章可得全文、全章中文通读及结构复核完成，待合并PDF",
   "markdown": "第十五卷/第12章 国民党统治下的台湾：1949—1982年（中文）.md",
-  "markdown_sha256": "2f4a36088e117a35f9e25b3e5a1f1b451639bbd500ff6c8eb177e416414d6599",
+  "markdown_sha256": "f2d1209a6dcc03cf6b8309275af2d12aa66264e7bf8851a104eb1bedb32d21b2",
   "full_pdf_pages": [
     737,
     796
@@ -26,13 +26,13 @@
     ],
     "ordered_unique": true
   },
-  "content_review": "791末段至796全文逐段回看英文并通读中文；新刊登记、两种杂志与美丽岛事件、外资外债/外贸、全部经济成功因素、稳定与经济互促论证、1986至1988改革及九十年代预测完整。原注37齐；792至796全页原图实际看，5处唯一匹配OCR修复单列。8/6.8%、3.29/4.66亿、12/50亿、6%、8/5/23家银行、390亿、200/1800/5000美元与760亿全核。保留作者政治评价、预测时态及章题后更新段；全章独立中文通读和结构复核尚待进行。",
-  "next": "第12章可得全文译齐，进行全章中文通读、术语及原注结构复核；随后继续主卷797／原书875尾声。",
+  "content_review": "第12章737至796可得全文、37注和图12/30标签译齐。当前代理已实际看全部60页原图、743/770/787原注放大及原图裁切；分块共76项OCR修复。全章241段落块及37注已通读，122项语言修订记录单列，正文数字、60锚、原注及图表对照未改变。定向回核748外交支持、749备降基地、757孙立人指控、758至761地块/农业结构、783台湾大学生非指定台大、787原注33书名和796预测；不称独立专业逐句复审，本章PDF待合并核验。",
+  "next": "主卷797／原书875尾声。",
   "independent_professional_review": false,
   "formal_pdf": false,
   "automatic_structure_check": {
     "tool": "scripts/record_volume15_block.py",
-    "checked_at": "2026-11-08T23:28:25.944815+08:00",
+    "checked_at": "2026-11-08T23:34:37.043078+08:00",
     "local_images": [
       {
         "target": "assets/map-12-source-p738.png",
@@ -138,6 +138,34 @@
       "partial_page_end": "in part for having attended a demonstration protesting the former's imprisonment.",
       "content_review": "784至791政治紧张首段逐段回看英文并通读中文；文化三趋势与两岸比较、周邓示好及台湾回应、建交及美国法律机制、安全全部条款、军售与八一七公报、叶九条、非官方交流齐。原注31至36完整，33保留所有七项文献及报告/研讨/听证信息。784至791全页原图实际看，7处OCR修复单列；784原印traning拼写不作为OCR改写。数字与否定/预期/承诺/条件区分复核，台湾官员未具名处未自加姓名，公报及史料引文仍依英文回译。",
       "next": "主卷PDF791／原书869，The trend toward more open debate of sensitive issues，段落接792。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "2f4a36088e117a35f9e25b3e5a1f1b451639bbd500ff6c8eb177e416414d6599",
+      "full_pdf_pages": [
+        737,
+        796
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "791末段至796全文逐段回看英文并通读中文；新刊登记、两种杂志与美丽岛事件、外资外债/外贸、全部经济成功因素、稳定与经济互促论证、1986至1988改革及九十年代预测完整。原注37齐；792至796全页原图实际看，5处唯一匹配OCR修复单列。8/6.8%、3.29/4.66亿、12/50亿、6%、8/5/23家银行、390亿、200/1800/5000美元与760亿全核。保留作者政治评价、预测时态及章题后更新段；全章独立中文通读和结构复核尚待进行。",
+      "next": "第12章可得全文译齐，进行全章中文通读、术语及原注结构复核；随后继续主卷797／原书875尾声。"
     }
-  ]
+  ],
+  "language_review": {
+    "record": {
+      "path": "data/volume15/chapter12-language-edits.json",
+      "sha256": "29c7fb1b7c23f9b7c832ba8d44360f1f176d7bd9447eeb07ba811210de8f6c33",
+      "bytes": 26513
+    },
+    "edits": 122,
+    "all_chinese_and_all_37_notes_read": true
+  },
+  "structure_review": {
+    "path": "reports/volume15/2026-11-08_第12章根代理结构复核.json",
+    "sha256": "7d78150bd0c0a42b7c1a037629edfa770213dfc20e9e64c819ca495ae5262942",
+    "bytes": 3934
+  },
+  "note33_bibliography_items": 8,
+  "note33_previous_block_count_correction": "此前七项为说明计数错误，实际八项文献自初译即完整。"
 }
