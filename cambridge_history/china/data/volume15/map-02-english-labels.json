@@ -1,0 +1,56 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page": 77,
+  "map_number": 2,
+  "image_asset": "第十五卷/assets/map-02-source-p077.tiff",
+  "asset_sha256": "43fb194ac3f85a441fa4d740ac79958a8528d070205b5ef6f78c8e6149d20c07",
+  "scope": "English source-label transcription only, based on the complete existing page rendering and all four native-pixel image crops. No Chinese translation, external reference, modern-name repair, or claim of independent professional cartographic proofreading. Letterspacing and line breaks are normalized; the displayed Ching- / kang-shan is joined as Ching-kang-shan with its hyphens retained.",
+  "caption": "Map 2. PRC: political (Wade-Giles romanization)",
+  "directory_printed_page": 154,
+  "position_printed_page_range": [154, 155],
+  "image_printed_numbers": [52, 53],
+  "page_number_caution": "Native source-image bottom crops visibly show 52 and 53; the volume directory position is 154-155. Both are preserved separately without an explanation for the discrepancy.",
+  "legend": [
+    "A.R. Autonomous region",
+    "Chengtu Provincial capitals",
+    "Shaoshan Other places"
+  ],
+  "scale_labels": ["0", "500 miles", "0", "500", "1000 km"],
+  "boundary_annotation": ["Disputed boundary"],
+  "countries_and_surrounding_regions": [
+    "USSR", "MONGOLIA", "PAKISTAN", "NEPAL", "INDIA", "BANGLADESH",
+    "BURMA", "THAILAND", "LAOS", "VIETNAM", "NORTH KOREA", "SOUTH KOREA",
+    "JAPAN", "PHILIPPINES", "HONG KONG"
+  ],
+  "provinces_autonomous_regions_and_municipalities": [
+    "SINKIANG-UIGHUR A.R.", "TIBET A.R.", "TSINGHAI", "KANSU",
+    "NINGHSIA-HUI A.R.", "INNER MONGOLIA A.R.", "HEILUNGKIANG", "KIRIN",
+    "LIAONING", "PEKING", "TIENTSIN", "HOPEI", "SHANSI", "SHENSI",
+    "SHANTUNG", "HONAN", "KIANGSU", "ANHWEI", "SHANGHAI", "CHEKIANG",
+    "FUKIEN", "KIANGSI", "HUPEI", "HUNAN", "SZECHWAN", "KWEICHOW",
+    "YUNNAN", "KWANGSI-CHUANG A.R.", "KWANGTUNG"
+  ],
+  "cities_and_places": [
+    "Urumchi", "Kashgar", "Ulan Bator", "Ta-ch'ing", "Harbin", "Changchun",
+    "Shenyang", "Fushun", "Anshan", "Huhehot", "Paot'ou", "Peitaiho",
+    "Luta", "Yinchuan", "Hsining", "Lanchow", "Taiyuan", "Ta-chai",
+    "Shihchiachuang", "Tsinan", "Tsingtao", "Yenan", "Sian", "Loyang",
+    "Kaifeng", "Chengchow", "Hofei", "Nanking", "Hangchow", "Wenchow",
+    "Wuhan (Wuchang)", "Lushan", "Nanchang", "Changsha", "Shaoshan",
+    "Ching-kang-shan", "Juichin", "Foochow", "Taipei", "Amoy", "Swatow",
+    "Canton", "Nanning", "Kweiyang", "Tsunyi", "Chengtu", "Kunming",
+    "Lhasa", "New Delhi", "Hanoi", "Haiphong"
+  ],
+  "rivers": ["Yellow R.", "Yangtze R.", "West R."],
+  "islands": ["TAIWAN", "Okinawa"],
+  "not_transcribed_as_certain": [],
+  "actually_viewed": [
+    "tmp/volume15/main-visual/p-77.png",
+    "tmp/volume15/main-visual/map-02-NW-native-crop.png",
+    "tmp/volume15/main-visual/map-02-NE-native-crop.png",
+    "tmp/volume15/main-visual/map-02-SW-native-crop.png",
+    "tmp/volume15/main-visual/map-02-SE-native-crop.png",
+    "tmp/volume15/main-visual/map-02-bottom-page-numbers-native-crop.png"
+  ]
+}

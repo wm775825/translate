@@ -1,0 +1,33 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page": 31,
+  "map_number": 1,
+  "image_asset": "第十五卷/assets/map-01-source-p031.jpg",
+  "asset_sha256": "457fc6c7d65360e02dd4634bee97aebe7505197bd6b163b198a9a939b4d985c5",
+  "scope": "仅转录本次原始图像及四个原像素裁片中清晰可读的英文标签；未译中文，不表示所有细字已读清。保留旧式拼写，不据今名补写模糊地名。",
+  "caption": "MAP 1. China's physical features",
+  "legend": ["Grand Canal", "Great Wall", "Pass"],
+  "scale_labels": ["0", "500 km", "300 miles"],
+  "regions_and_countries": ["U.S.S.R.", "MONGOLIA", "SINKIANG", "TIBET", "INDIA", "BHUTAN", "BURMA", "THAILAND (SIAM)", "VIETNAM"],
+  "relief_and_deserts": ["Pamir Mts.", "Kun-lun Mts.", "Turfan Depression", "Tarim Basin", "Taklamakan Desert", "Tsaidam Basin", "Gobi Desert", "Ordos Desert", "North China Plain", "Red Basin", "Yun-nan Plateau", "Himalayas"],
+  "rivers_and_lakes": ["Irtysh R.", "Ili R.", "L. Balkhash", "Tarim R.", "Kerulen R.", "Argun R.", "Amur R.", "Sungari R.", "Liao R.", "Yellow R.", "Yangtze R.", "Huai R.", "Tungting L.", "Poyang L.", "Hsi R.", "Ganges R.", "Brahmaputra R."],
+  "cities_northwest": ["Kuldja (Ili)", "Hami", "Aksu", "Kashgar", "Yarkand", "Khotan", "Yumen", "Tunhuang", "Sining", "Lanchow"],
+  "cities_north_and_northeast": ["Tsitsihar", "Harbin", "Khabarovsk", "Vladivostok", "Shenyang (Mukden)", "Peking", "Tientsin", "Taiyuan", "Tsinan", "Luta", "Shan-hai-kuan", "Seoul"],
+  "cities_central_east_and_south": ["Sian", "Kaifeng", "Chengtu", "Wuhan", "Hankow", "Nanking", "Shanghai", "Soochow", "Ningpo", "Nanchang", "Changsha", "Weining", "Kweilin", "Nanning", "Canton", "Foochow", "Amoy", "Hong Kong", "Macao", "Kunming"],
+  "cities_southwest_and_surrounding_countries": ["Lhasa", "Ch'amdo", "Batang", "Shigatse", "New Delhi", "Kathmandu", "Darjeeling", "Patna", "Calcutta", "Mandalay", "Hanoi"],
+  "islands_and_island_groups": ["Chusan Is.", "Liu-ch'iu Is.", "Okinawa", "Taiwan", "Hainan"],
+  "not_transcribed_as_certain": [
+    {"location": "Tsinghai lake label", "partly_readable_text": "Tsinghai", "uncertain_suffix": "L.", "reason": "主体可辨，L.落在地形阴影中，未列为逐字清楚；不据此另改拼法。"},
+    {"location": "northwest", "reason": "Urumchi一带小字的变音符和标点未能确定；未据现代拼写补写。"},
+    {"location": "north of Mongolia", "reason": "若干小城市名称及旧拼写未能逐字确定。"},
+    {"location": "mountain belts", "reason": "天山、藏东等山地的部分细小或被地形阴影压住的标注未逐字读清。"}
+  ],
+  "actually_viewed": [
+    "第十五卷/assets/map-01-source-p031.jpg",
+    "tmp/volume15/main-visual/map-01-NW-native-crop.png",
+    "tmp/volume15/main-visual/map-01-NE-native-crop.png",
+    "tmp/volume15/main-visual/map-01-SW-native-crop.png",
+    "tmp/volume15/main-visual/map-01-SE-native-crop.png"
+  ]
+}

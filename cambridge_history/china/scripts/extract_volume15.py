@@ -96,7 +96,7 @@ def apply_recorded_corrections(doc: dict, source_key: str) -> None:
     for row in doc["pages"]:
         row["layout_text_with_recorded_corrections"] = row["layout_text_without_repeated_copyright_footer"]
         row["applied_correction_ids"] = []
-    path = DATA / "extraction-corrections.json"
+    path = DATA / ("volume15-extraction-corrections.json" if source_key == "volume15" else "extraction-corrections.json")
     layer = {
         "scope": "Only explicitly recorded corrections are applied; all other text remains unreviewed. This is not a whole-page review status.",
         "applied_count": 0,
@@ -243,9 +243,14 @@ def build_main(doc: dict) -> Path:
         "本文件是待逐页修订的英文布局提取底稿，不是译文，也不表示946页已经完成翻译或逐句复核。",
         "现存原卷缺第1章（原书1—104页）及原书1025页起的Glossary-Index；不以补充材料静默填充。施拉姆专著对应部分另列补译来源。",
         f"源文件：`{doc['source_file']}`；SHA256：`{doc['source_sha256']}`。",
-        "原始逐页提取见`../data/volume15/volume15-pages.json`。本底稿仅去除重复版权页脚，保留原行布局、页眉、原注和提取错误；无OCR猜改、断词合并或空白页删除。地图页及多栏表格必须另看原图，不能依此普通布局文本认定阅读顺序。",
+        "原始逐页提取见`../data/volume15/volume15-pages.json`。本底稿去除重复版权页脚，只应用有来源哈希、物理页和原图依据的已记录修复，未猜改其余OCR或合并断词，也未删除空白页。原始raw字段不变。地图页及多栏表格必须另看原图，不能依此普通布局文本认定阅读顺序。",
         "页码注释沿用独立审计的名义定位，不表示每页均印有或已逐一读出该号码；卷首采用罗马数字名义定位，地图及空白插页另保留映射例外说明。",
     ]
+    layer = doc["recorded_correction_layer"]
+    if layer.get("applies_to_this_source"):
+        output.append(
+            f"人工修复数据：`../{layer['data_file']}`；SHA256：`{layer['data_sha256']}`；已应用{layer['applied_count']}条。仅这些条目据原图修复，不表示整页或其他文字已逐字校净。修复另存`layout_text_with_recorded_corrections`及`applied_correction_ids`。"
+        )
     for row in doc["pages"]:
         physical = row["pdf_page"]
         label = main_page_label(physical, mapping)

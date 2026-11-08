@@ -151,6 +151,17 @@ def manuscript_checks(check, progress, sources):
             check.finding("error", "replacement_character_in_chinese", "中文维护稿含Unicode替换字符，应回原文核对", file=relative(path))
         if re.search(r"\(cid:\d+\)", text):
             check.finding("warning", "cid_placeholder_in_chinese", "中文维护稿含CID提取占位，需回原图核对", file=relative(path))
+        local_images = []
+        for target in re.findall(r"!\[[^\]]*\]\((<[^>]+>|[^)]+)\)", text):
+            value = target.strip("<>")
+            if value.startswith(("https://", "http://", "data:")):
+                continue
+            image_path = path_from(unquote(value.split("#", 1)[0]), path.parent)
+            if not image_path.is_relative_to(ROOT):
+                check.finding("error", "manuscript_image_outside_book", "中文稿图片链接离开本书目录", file=relative(path), target=value)
+                continue
+            image_record = check.bind(image_path, "manuscript_local_image")
+            local_images.append({"target": value, "path": relative(image_path), "exists": image_record is not None})
         files.append({
             "path": relative(path), "number": chapter_number(path),
             "sha256": check.bound[relative(path)]["sha256"],
@@ -158,6 +169,7 @@ def manuscript_checks(check, progress, sources):
             "note_definitions": len(notes), "note_definition_ids": list(defs),
             "note_references": sum(refs.values()), "note_reference_ids": dict(refs),
             "continued_note_definitions": [note["id"] for note in notes if re.search(r"\n[ \t]*\n[ \t]{4}", note["text"])],
+            "local_images": local_images,
         })
     if not files:
         check.finding("warning", "no_chinese_manuscripts", "未找到当前中文分章维护稿")
@@ -211,6 +223,8 @@ def progress_checks(check, progress, manuscripts):
             check.finding("error", "completed_chapter_without_manuscript", "进度列为完成的章节没有中文维护稿", chapter=number)
     for chapter in progress.get("chapters", []):
         number = chapter.get("number")
+        if number in completed and chapter.get("same_edition_original_status") == "missing":
+            check.finding("error", "missing_same_edition_chapter_marked_complete", "同版原章仍缺失，不能以另版补译计入completed_chapters；补译须单列completed_supplements", chapter=number)
         if number not in completed or number not in by_number:
             continue
         page_range = chapter.get("main_source_pdf_pages")
@@ -219,6 +233,36 @@ def progress_checks(check, progress, manuscripts):
             missing = sorted(set(range(page_range[0], page_range[1] + 1)) - actual)
             if missing:
                 check.finding("error", "completed_chapter_anchor_coverage", "完成章节的物理页锚未覆盖记录的来源范围", chapter=number, pages=missing)
+    supplement_paths = set()
+    for supplement in progress.get("completed_supplements", []):
+        if not isinstance(supplement, dict) or not supplement.get("file"):
+            check.finding("error", "completed_supplement_without_file", "已完成补译没有指定中文维护源")
+            continue
+        supplement_path = path_from(supplement["file"], BOOK)
+        name = relative(supplement_path)
+        if name in supplement_paths:
+            check.finding("error", "duplicate_completed_supplement", "同一补译维护源在已完成补译中重复计数", file=name)
+        supplement_paths.add(name)
+        source_item = next((row for row in manuscripts if row["path"] == name), None)
+        if source_item is None:
+            check.finding("error", "completed_supplement_without_manuscript", "已完成补译未找到对应中文维护稿", file=name)
+            continue
+        if supplement.get("markdown_sha256") and supplement["markdown_sha256"] != source_item["sha256"]:
+            check.finding("warning", "completed_supplement_hash_outdated", "已完成补译的维护稿哈希与进度记录不同，须核对当前修订范围", file=name)
+        page_range = supplement.get("pdf_pages")
+        if isinstance(page_range, list) and len(page_range) == 2:
+            actual = set(source_item["source_anchors"].get("schram", {}).get("pages", []))
+            missing = sorted(set(range(page_range[0], page_range[1] + 1)) - actual)
+            if missing:
+                check.finding("error", "completed_supplement_anchor_coverage", "已完成补译的页锚未覆盖其单列来源范围", file=name, pages=missing)
+        if isinstance(supplement.get("notes"), int):
+            expected = set(range(1, supplement["notes"] + 1))
+            actual = {int(nid.rsplit("-", 1)[-1]) for nid in source_item["note_definition_ids"] if nid.rsplit("-", 1)[-1].isdigit()}
+            if expected != actual:
+                check.finding("error", "completed_supplement_note_coverage", "已完成补译的原注范围与单列记录不一致", file=name, missing=sorted(expected - actual), additional=sorted(actual - expected))
+        chapter = next((row for row in progress.get("chapters", []) if row.get("number") == supplement.get("chapter", supplement.get("number"))), {})
+        if supplement.get("same_edition_original_restored") and chapter.get("same_edition_original_status") == "missing":
+            check.finding("error", "supplement_original_restoration_conflict", "补译声称恢复了同版原章，但章节来源仍记为缺失", file=name)
     return item
 
 
@@ -258,8 +302,16 @@ def stage_checks(check, progress):
         check.finding("info" if declared else "error", "stage_pdf_stale_as_declared" if declared else "stage_pdf_stale_but_not_declared", "阶段PDF未包含当前最新译文；旧版核验只适用于其原范围", changed_inputs=stale, explicit_stale_notice=declared)
     elif stage.get("translation_current") is False:
         check.finding("info", "stage_pdf_marked_stale_without_input_drift", "PDF输入当前一致，但进度仍标记过期；核验及其他依赖是否完成须人工确认")
-    if progress.get("stage_scope") and stage.get("scope") and progress["stage_scope"] != stage["scope"]:
-        check.finding("warning", "stage_scope_disagrees", "进度stage_scope与阶段PDF所记scope不一致")
+    # The top-level stage_scope is a progress summary and may also describe a
+    # later chapter. Only the PDF's own scope is compared to its build snapshot.
+    if manifest.get("scope") and stage.get("scope") and manifest["scope"] != stage["scope"]:
+        check.finding("warning", "stage_scope_disagrees", "阶段PDF自身范围说明与其实际构建清单不一致")
+    input_names = {relative(path_from(item["path"])) for item in manifest.get("inputs", [])}
+    current_file = progress.get("current_chapter", {}).get("file")
+    current_name = relative(path_from(current_file, BOOK)) if current_file else None
+    includes_current = current_name in input_names if current_name else None
+    if includes_current is False:
+        check.finding("info", "stage_pdf_excludes_current_chapter", "阶段PDF只覆盖清单中的已核验范围，当前在译章未收入其中；这不等于其已收录译文过期", current_chapter=current_name, stage_inputs=sorted(input_names))
     qa_path = path.with_suffix(".qa.json")
     if qa_path.is_file():
         qa = check.json(qa_path, "stage_automatic_qa")
@@ -267,7 +319,7 @@ def stage_checks(check, progress):
             check.finding("warning", "stage_qa_hash_mismatch", "阶段自动QA报告绑定的不是当前实际PDF")
         elif isinstance(qa, dict) and not qa.get("passed"):
             check.finding("error", "stage_qa_failed", "当前阶段PDF的自动检查报告未通过")
-    return {"path": relative(path), "sha256": actual["sha256"], "manifest": relative(manifest_path), "freshness": "outdated" if stale else "input_hashes_current", "changed_inputs": stale}
+    return {"path": relative(path), "sha256": actual["sha256"], "manifest": relative(manifest_path), "freshness": "outdated" if stale else "input_hashes_current", "changed_inputs": stale, "includes_current_chapter": includes_current, "stage_input_files": sorted(input_names), "scope": manifest.get("scope")}
 
 
 def readme_checks(check, progress, manuscripts):
@@ -339,6 +391,7 @@ def main():
         "checked_at": now.isoformat(), "passed": counts["error"] == 0,
         "current_chapter": {key: progress.get("current_chapter", {}).get(key) for key in ["number", "file", "translated_full_pdf_pages", "translated_partial_pdf_page", "notes_translated", "next_source"]},
         "source_pdfs": sources, "chinese_manuscripts": manuscripts,
+        "completion_categories": {"completed_same_edition_chapters": progress.get("completed_chapters", []), "completed_supplements": progress.get("completed_supplements", [])},
         "stage_pdf": stage, "counts": dict(counts), "findings": check.findings,
         "bound_files": list(check.bound.values()),
         "limits": [

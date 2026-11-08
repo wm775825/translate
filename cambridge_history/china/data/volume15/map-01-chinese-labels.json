@@ -1,0 +1,411 @@
+{
+  "map": 1,
+  "source_pdf_page": 31,
+  "source_image_sha256": "457fc6c7d65360e02dd4634bee97aebe7505197bd6b163b198a9a939b4d985c5",
+  "translator": "当前翻译代理",
+  "scope": "原图清晰可辨的97项地名，保留原书英文旧拼写与写作时代用名；不把未辨明的细字补造为标签。",
+  "entries": [
+    {
+      "original": "U.S.S.R.",
+      "chinese": "苏联"
+    },
+    {
+      "original": "MONGOLIA",
+      "chinese": "蒙古"
+    },
+    {
+      "original": "SINKIANG",
+      "chinese": "新疆"
+    },
+    {
+      "original": "TIBET",
+      "chinese": "西藏"
+    },
+    {
+      "original": "INDIA",
+      "chinese": "印度"
+    },
+    {
+      "original": "BHUTAN",
+      "chinese": "不丹"
+    },
+    {
+      "original": "BURMA",
+      "chinese": "缅甸"
+    },
+    {
+      "original": "THAILAND (SIAM)",
+      "chinese": "泰国（暹罗）"
+    },
+    {
+      "original": "VIETNAM",
+      "chinese": "越南"
+    },
+    {
+      "original": "Pamir Mts.",
+      "chinese": "帕米尔山地"
+    },
+    {
+      "original": "Kun-lun Mts.",
+      "chinese": "昆仑山脉"
+    },
+    {
+      "original": "Turfan Depression",
+      "chinese": "吐鲁番洼地"
+    },
+    {
+      "original": "Tarim Basin",
+      "chinese": "塔里木盆地"
+    },
+    {
+      "original": "Taklamakan Desert",
+      "chinese": "塔克拉玛干沙漠"
+    },
+    {
+      "original": "Tsaidam Basin",
+      "chinese": "柴达木盆地"
+    },
+    {
+      "original": "Gobi Desert",
+      "chinese": "戈壁沙漠"
+    },
+    {
+      "original": "Ordos Desert",
+      "chinese": "鄂尔多斯沙漠"
+    },
+    {
+      "original": "North China Plain",
+      "chinese": "华北平原"
+    },
+    {
+      "original": "Red Basin",
+      "chinese": "红盆地"
+    },
+    {
+      "original": "Yun-nan Plateau",
+      "chinese": "云南高原"
+    },
+    {
+      "original": "Himalayas",
+      "chinese": "喜马拉雅山脉"
+    },
+    {
+      "original": "Irtysh R.",
+      "chinese": "额尔齐斯河"
+    },
+    {
+      "original": "Ili R.",
+      "chinese": "伊犁河"
+    },
+    {
+      "original": "L. Balkhash",
+      "chinese": "巴尔喀什湖"
+    },
+    {
+      "original": "Tarim R.",
+      "chinese": "塔里木河"
+    },
+    {
+      "original": "Tsinghai L.",
+      "chinese": "青海湖"
+    },
+    {
+      "original": "Kerulen R.",
+      "chinese": "克鲁伦河"
+    },
+    {
+      "original": "Argun R.",
+      "chinese": "额尔古纳河"
+    },
+    {
+      "original": "Amur R.",
+      "chinese": "黑龙江"
+    },
+    {
+      "original": "Sungari R.",
+      "chinese": "松花江"
+    },
+    {
+      "original": "Liao R.",
+      "chinese": "辽河"
+    },
+    {
+      "original": "Yellow R.",
+      "chinese": "黄河"
+    },
+    {
+      "original": "Yangtze R.",
+      "chinese": "长江"
+    },
+    {
+      "original": "Huai R.",
+      "chinese": "淮河"
+    },
+    {
+      "original": "Tungting L.",
+      "chinese": "洞庭湖"
+    },
+    {
+      "original": "Poyang L.",
+      "chinese": "鄱阳湖"
+    },
+    {
+      "original": "Hsi R.",
+      "chinese": "西江"
+    },
+    {
+      "original": "Ganges R.",
+      "chinese": "恒河"
+    },
+    {
+      "original": "Brahmaputra R.",
+      "chinese": "布拉马普特拉河"
+    },
+    {
+      "original": "Kuldja (Ili)",
+      "chinese": "伊犁（库尔扎）"
+    },
+    {
+      "original": "Hami",
+      "chinese": "哈密"
+    },
+    {
+      "original": "Aksu",
+      "chinese": "阿克苏"
+    },
+    {
+      "original": "Kashgar",
+      "chinese": "喀什"
+    },
+    {
+      "original": "Yarkand",
+      "chinese": "叶尔羌"
+    },
+    {
+      "original": "Khotan",
+      "chinese": "和田"
+    },
+    {
+      "original": "Yumen",
+      "chinese": "玉门"
+    },
+    {
+      "original": "Tunhuang",
+      "chinese": "敦煌"
+    },
+    {
+      "original": "Sining",
+      "chinese": "西宁"
+    },
+    {
+      "original": "Lanchow",
+      "chinese": "兰州"
+    },
+    {
+      "original": "Tsitsihar",
+      "chinese": "齐齐哈尔"
+    },
+    {
+      "original": "Harbin",
+      "chinese": "哈尔滨"
+    },
+    {
+      "original": "Khabarovsk",
+      "chinese": "哈巴罗夫斯克"
+    },
+    {
+      "original": "Vladivostok",
+      "chinese": "符拉迪沃斯托克"
+    },
+    {
+      "original": "Shenyang (Mukden)",
+      "chinese": "沈阳（奉天）"
+    },
+    {
+      "original": "Peking",
+      "chinese": "北京"
+    },
+    {
+      "original": "Tientsin",
+      "chinese": "天津"
+    },
+    {
+      "original": "Taiyuan",
+      "chinese": "太原"
+    },
+    {
+      "original": "Tsinan",
+      "chinese": "济南"
+    },
+    {
+      "original": "Luta",
+      "chinese": "旅大"
+    },
+    {
+      "original": "Shan-hai-kuan",
+      "chinese": "山海关"
+    },
+    {
+      "original": "Seoul",
+      "chinese": "汉城"
+    },
+    {
+      "original": "Sian",
+      "chinese": "西安"
+    },
+    {
+      "original": "Kaifeng",
+      "chinese": "开封"
+    },
+    {
+      "original": "Chengtu",
+      "chinese": "成都"
+    },
+    {
+      "original": "Wuhan",
+      "chinese": "武汉"
+    },
+    {
+      "original": "Hankow",
+      "chinese": "汉口"
+    },
+    {
+      "original": "Nanking",
+      "chinese": "南京"
+    },
+    {
+      "original": "Shanghai",
+      "chinese": "上海"
+    },
+    {
+      "original": "Soochow",
+      "chinese": "苏州"
+    },
+    {
+      "original": "Ningpo",
+      "chinese": "宁波"
+    },
+    {
+      "original": "Nanchang",
+      "chinese": "南昌"
+    },
+    {
+      "original": "Changsha",
+      "chinese": "长沙"
+    },
+    {
+      "original": "Weining",
+      "chinese": "威宁"
+    },
+    {
+      "original": "Kweilin",
+      "chinese": "桂林"
+    },
+    {
+      "original": "Nanning",
+      "chinese": "南宁"
+    },
+    {
+      "original": "Canton",
+      "chinese": "广州"
+    },
+    {
+      "original": "Foochow",
+      "chinese": "福州"
+    },
+    {
+      "original": "Amoy",
+      "chinese": "厦门"
+    },
+    {
+      "original": "Hong Kong",
+      "chinese": "香港"
+    },
+    {
+      "original": "Macao",
+      "chinese": "澳门"
+    },
+    {
+      "original": "Kunming",
+      "chinese": "昆明"
+    },
+    {
+      "original": "Lhasa",
+      "chinese": "拉萨"
+    },
+    {
+      "original": "Ch'amdo",
+      "chinese": "昌都"
+    },
+    {
+      "original": "Batang",
+      "chinese": "巴塘"
+    },
+    {
+      "original": "Shigatse",
+      "chinese": "日喀则"
+    },
+    {
+      "original": "New Delhi",
+      "chinese": "新德里"
+    },
+    {
+      "original": "Kathmandu",
+      "chinese": "加德满都"
+    },
+    {
+      "original": "Darjeeling",
+      "chinese": "大吉岭"
+    },
+    {
+      "original": "Patna",
+      "chinese": "巴特那"
+    },
+    {
+      "original": "Calcutta",
+      "chinese": "加尔各答"
+    },
+    {
+      "original": "Mandalay",
+      "chinese": "曼德勒"
+    },
+    {
+      "original": "Hanoi",
+      "chinese": "河内"
+    },
+    {
+      "original": "Chusan Is.",
+      "chinese": "舟山群岛"
+    },
+    {
+      "original": "Liu-ch'iu Is.",
+      "chinese": "琉球群岛"
+    },
+    {
+      "original": "Okinawa",
+      "chinese": "冲绳"
+    },
+    {
+      "original": "Taiwan",
+      "chinese": "台湾"
+    },
+    {
+      "original": "Hainan",
+      "chinese": "海南"
+    }
+  ],
+  "unresolved": [
+    {
+      "location": "northwest",
+      "reason": "Urumchi一带小字的变音符和标点未能确定；未据现代拼写补写。"
+    },
+    {
+      "location": "north of Mongolia",
+      "reason": "若干小城市名称及旧拼写未能逐字确定。"
+    },
+    {
+      "location": "mountain belts",
+      "reason": "天山、藏东等山地的部分细小或被地形阴影压住的标注未逐字读清。"
+    }
+  ]
+}

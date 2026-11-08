@@ -33,7 +33,7 @@ from reportlab.pdfbase import pdfdoc, pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.platypus import (
-    BaseDocTemplate, Flowable, Frame, Image, KeepTogether, PageBreak, PageTemplate,
+    BaseDocTemplate, Flowable, Frame, Image, Indenter, KeepTogether, PageBreak, PageTemplate,
     Paragraph, Spacer, Table, TableStyle,
 )
 from reportlab.platypus.tableofcontents import TableOfContents
@@ -99,6 +99,10 @@ def markdown_blocks(text: str):
     continued paragraph must not become a new body paragraph merely because
     Markdown separates it with a blank line.
     """
+    # Source bytes stay hash-bound as read, while parsing treats Windows and
+    # Unix line endings identically. Otherwise CRLF blank lines are mistaken
+    # for soft line breaks and can collapse an entire manuscript into a block.
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
     blocks = re.split(r"\n[ \t]*\n", text)
     index = 0
     while index < len(blocks):
@@ -132,6 +136,8 @@ def style(name: str, **kwargs) -> ParagraphStyle:
 
 
 class Anchor(Flowable):
+    keepWithNext = True
+
     def __init__(self, names):
         super().__init__()
         self.names = names
@@ -210,7 +216,15 @@ class StageBook(BaseDocTemplate):
         })
         if flowable.level == 0:
             self.current = flowable.title_text
-        self.notify("TOCEntry", (min(flowable.level, 1), flowable.getPlainText(), self.page, flowable.key))
+        toc_level = min(flowable.level, 1)
+        toc_text = html.escape(flowable.title_text)
+        # Long thematic headings read more clearly as a title and subtitle than
+        # as one dense line. The second line uses the TOC's hanging indentation;
+        # dot leaders and its page number are emitted after the final line.
+        if toc_level and "：" in flowable.title_text and pdfmetrics.stringWidth(flowable.title_text, "Song", 9.5) > 210:
+            first, continuation = flowable.title_text.split("：", 1)
+            toc_text = html.escape(first + "：") + "<br/>" + html.escape(continuation)
+        self.notify("TOCEntry", (toc_level, toc_text, self.page, flowable.key))
 
 
 class Renderer:
@@ -332,29 +346,51 @@ class Renderer:
         ncol = max(map(len, data))
         data = [row + [""] * (ncol - len(row)) for row in data]
         rows = [[self.paragraph(cell, "table", bold=i == 0) for cell in row] for i, row in enumerate(data)]
-        result = Table(rows, colWidths=[BODY_WIDTH / ncol] * ncol, repeatRows=1, hAlign="LEFT")
+        headers = [plain(cell) for cell in data[0]]
+        if ncol == 3 and headers[-1] == "中文" and all("原文" in cell for cell in headers[:2]):
+            widths = [BODY_WIDTH * ratio for ratio in [.37, .37, .26]]
+        elif ncol == 4 and headers[1] == headers[3] == "中文":
+            widths = [BODY_WIDTH * ratio for ratio in [.27, .23, .27, .23]]
+        else:
+            widths = [BODY_WIDTH / ncol] * ncol
+        result = Table(rows, colWidths=widths, repeatRows=1, hAlign="LEFT", rowSplitRange=(2, -2) if len(rows) > 4 else None)
         result.setStyle(TableStyle([
             ("VALIGN", (0, 0), (-1, -1), "TOP"),
             ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#edf1f4")),
             ("LINEBELOW", (0, 0), (-1, 0), .5, RULE),
             ("LINEBELOW", (0, 1), (-1, -1), .25, RULE),
-            ("LEFTPADDING", (0, 0), (-1, -1), 5),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 5),
-            ("TOPPADDING", (0, 0), (-1, -1), 5),
-            ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
+            ("LEFTPADDING", (0, 0), (-1, -1), 4),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 4),
+            ("TOPPADDING", (0, 0), (-1, -1), 3.5),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), 3.5),
         ]))
         return result
 
     def markdown(self, text, input_path):
         story = []
         first_heading = True
-        for raw in markdown_blocks(text):
+        blocks = list(markdown_blocks(text))
+        consumed = set()
+        image_anchor_prefixes = {}
+        for block_index, raw in enumerate(blocks):
+            if block_index in consumed:
+                continue
             block = raw.strip()
             visible = strip_meta(block)
             if not block:
                 continue
             if not visible:
-                story.extend(self.anchor_block(block))
+                anchor_flows = self.anchor_block(block)
+                following_index = block_index + 1
+                while following_index < len(blocks) and not strip_meta(blocks[following_index]):
+                    following_index += 1
+                if following_index < len(blocks) and strip_meta(blocks[following_index]).startswith("!["):
+                    # A figure's explicit bookmark must follow the figure when
+                    # KeepTogether moves it to the next page, rather than being
+                    # stranded at the bottom of the preceding text page.
+                    image_anchor_prefixes.setdefault(following_index, []).extend(anchor_flows)
+                else:
+                    story.extend(anchor_flows)
                 continue
             heading = re.fullmatch(r"(#{1,4}) ([^\n]+)", visible)
             if heading:
@@ -394,8 +430,32 @@ class Renderer:
                 scale = min(BODY_WIDTH / width, 154 * mm / height)
                 picture = Image(str(path), width=width * scale, height=height * scale)
                 picture.hAlign = "LEFT"
-                story.append(KeepTogether([picture, Spacer(1, 3 * mm), self.paragraph(caption, "meta")]))
-                self.images.append({"path": relative(path), "sha256": digest(path), "caption": caption})
+                group = image_anchor_prefixes.pop(block_index, []) + [picture, Spacer(1, 3 * mm)]
+                explicit_caption = False
+                if block_index + 1 < len(blocks):
+                    following = blocks[block_index + 1]
+                    following_visible = strip_meta(following)
+                    # An image's alt text supplies its caption only when the
+                    # manuscript has not already supplied that same caption.
+                    # Keep a full translated caption/legend beside the image.
+                    explicit_caption = bool(caption) and (
+                        following_visible == caption or any(
+                            following_visible.startswith(caption + punctuation)
+                            for punctuation in "。；：，.,:;"
+                        )
+                    )
+                    if explicit_caption:
+                        group.append(self.paragraph(following.strip()))
+                        consumed.add(block_index + 1)
+                if not explicit_caption:
+                    group.append(self.paragraph(caption, "meta"))
+                story.append(KeepTogether(group))
+                self.images.append({
+                    "path": relative(path), "sha256": digest(path), "caption": caption,
+                    "explicit_caption_used": explicit_caption, "native_pixels": [width, height],
+                    "display_points": [width * scale, height * scale],
+                    "effective_dpi": 72 / scale,
+                })
                 continue
             if visible.startswith("|"):
                 story.extend(self.anchor_block(block))
@@ -425,7 +485,10 @@ class Renderer:
                 for line in visible.splitlines():
                     story.append(self.paragraph(line.strip(), "body"))
                 continue
-            story.append(self.paragraph(block))
+            paragraph = self.paragraph(block)
+            if block_index + 1 < len(blocks) and strip_meta(blocks[block_index + 1]).startswith("|"):
+                paragraph.keepWithNext = True
+            story.append(paragraph)
         return story
 
 
@@ -448,7 +511,8 @@ def build(args):
         if not path.is_relative_to(ROOT) or path.suffix.lower() != ".md" or not path.is_file():
             raise ValueError(f"输入须为本书目录中存在的 Markdown：{path}")
     progress_path = project_path(args.progress) if args.progress else ROOT / "第十五卷/翻译进度.json"
-    progress = json.loads(progress_path.read_text(encoding="utf-8")) if progress_path.is_file() else None
+    progress_payload = progress_path.read_bytes() if progress_path.is_file() else None
+    progress = json.loads(progress_payload.decode("utf-8")) if progress_payload is not None else None
     scope = args.scope or progress_scope(progress)
     if not scope:
         raise ValueError("须在进度中记录 stage_scope，或使用 --scope 明确阶段范围")
@@ -471,16 +535,22 @@ def build(args):
     story.append(renderer.heading("阅读目录", 0))
     toc = TableOfContents()
     toc.levelStyles = [
-        style("toc0", fontSize=10, leading=16, spaceAfter=5, alignment=TA_LEFT, rightIndent=24),
-        style("toc1", fontSize=9.5, leading=14.5, spaceAfter=3, alignment=TA_LEFT, leftIndent=12, rightIndent=24),
+        style("toc0", fontSize=10, leading=16, spaceAfter=5, alignment=TA_LEFT, rightIndent=32),
+        style("toc1", fontSize=9.5, leading=14.5, spaceAfter=3, alignment=TA_LEFT, leftIndent=24, firstLineIndent=-12, rightIndent=32),
     ]
-    story.extend([toc, PageBreak()])
+    # Keep the aligned page-number column slightly inside the text frame.
+    story.extend([Indenter(right=8), toc, Indenter(right=-8), PageBreak()])
     sources = []
+    expected_anchors = Counter()
     for i, path in enumerate(inputs):
         if i:
             story.append(PageBreak())
-        text = path.read_text(encoding="utf-8")
-        sources.append({"path": relative(path), "sha256": digest(path), "bytes": path.stat().st_size})
+        payload = path.read_bytes()
+        text = payload.decode("utf-8")
+        # Bind the exact bytes parsed, even when an author appends to the
+        # maintenance manuscript while another process is laying out a trial.
+        sources.append({"path": relative(path), "sha256": hashlib.sha256(payload).hexdigest(), "bytes": len(payload)})
+        expected_anchors.update(ANCHOR_RE.findall(text))
         story.extend(renderer.markdown(text, path))
     unresolved = sorted(set(renderer.refs) - set(renderer.defs))
     unreferenced = sorted(set(renderer.defs) - set(renderer.refs))
@@ -488,9 +558,6 @@ def build(args):
     if unresolved or unreferenced or any(duplicates.values()) or renderer.missing:
         raise ValueError(json.dumps({"undefined_notes": unresolved, "unreferenced_notes": unreferenced, "duplicates": duplicates, "missing_glyphs": dict(renderer.missing)}, ensure_ascii=False))
     # Verify source anchors in prose, headings, tables, and notes were all retained.
-    expected_anchors = Counter()
-    for path in inputs:
-        expected_anchors.update(ANCHOR_RE.findall(path.read_text(encoding="utf-8")))
     if expected_anchors != renderer.anchors:
         raise ValueError(f"页锚渲染不一致：{expected_anchors - renderer.anchors}")
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -512,7 +579,7 @@ def build(args):
         "missing_notice": args.missing_notice,
         "pdf": relative(output), "sha256": digest(output), "bytes": output.stat().st_size,
         "pages": len(reader.pages), "inputs": sources,
-        "progress": {"path": relative(progress_path), "sha256": digest(progress_path)} if progress_path.is_file() else None,
+        "progress": {"path": relative(progress_path), "sha256": hashlib.sha256(progress_payload).hexdigest()} if progress_payload is not None else None,
         "font_files": renderer.fonts,
         "build_tools": {
             relative(Path(__file__).resolve()): digest(Path(__file__).resolve()),

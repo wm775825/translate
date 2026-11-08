@@ -522,11 +522,15 @@
       "title": "PRC: political (Wade-Giles romanization)",
       "directory_printed_page": 154,
       "nominal_pdf_page": 76,
-      "presence_status": "visually verified complete landscape original image; physical76 blank",
+      "presence_status": "visually verified complete landscape original image; physical76 blank; bitmap carries52-53 while directory/insertion position is154-155",
       "actual_pdf_page": 77,
-      "printed_range": [
+      "directory_position_range": [
         154,
         155
+      ],
+      "image_printed_numbers": [
+        52,
+        53
       ]
     },
     {
@@ -534,11 +538,15 @@
       "title": "PRC: political (pinyin romanization)",
       "directory_printed_page": 156,
       "nominal_pdf_page": 78,
-      "presence_status": "visually verified complete landscape original image; physical78 blank",
+      "presence_status": "visually verified complete landscape original image; physical78 blank; bitmap carries54-55 while directory/insertion position is156-157",
       "actual_pdf_page": 79,
-      "printed_range": [
+      "directory_position_range": [
         156,
         157
+      ],
+      "image_printed_numbers": [
+        54,
+        55
       ]
     },
     {
@@ -903,5 +911,18 @@
     "Chapter/section starts and directory were read in extracted text; generated boundary contact sheets require actual visual inspection separately recorded in report.",
     "Map/table lists are directory inventories, not evidence that all map labels/table cells have been verified.",
     "No original PDF was edited, no missing text synthesized, and the Schram supplement was not merged."
+  ],
+  "audit_corrections": [
+    {
+      "date": "2026-11-08",
+      "pdf_pages": [
+        76,
+        77,
+        78,
+        79
+      ],
+      "finding": "旧缩略联系表把图2/3底图页码读为154—155/156—157不准确。原像素裁片确显示52—53/54—55；目录与插页位置仍为154—157，周围正文页码不重编。",
+      "evidence_report": "reports/volume15/2026-11-08_地图插页定位更正.json"
+    }
   ]
 }

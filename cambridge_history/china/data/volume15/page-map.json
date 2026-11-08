@@ -1341,7 +1341,12 @@
         637.2
       ],
       "mapping_basis": "Section-wide +78 mapping corroborated by numeric headers; absent headers remain inferred",
-      "mapping_exception": "Physical76 blank; physical77 complete landscape Map2 displaying original154-155. Treat physical76-77 as original154-155 range, not two separate map fragments."
+      "mapping_exception": "Physical76 blank; physical77 complete landscape Map2. Directory and insertion position correspond to original154-155, but embedded map image itself visibly carries52-53. Preserve both; do not use image numbers to renumber surrounding prose.",
+      "directory_position_range": [
+        154,
+        155
+      ],
+      "image_printed_numbers": []
     },
     {
       "pdf_page": 77,
@@ -1358,7 +1363,15 @@
         650.64
       ],
       "mapping_basis": "Section-wide +78 mapping corroborated by numeric headers; absent headers remain inferred",
-      "mapping_exception": "Physical76 blank; physical77 complete landscape Map2 displaying original154-155. Treat physical76-77 as original154-155 range, not two separate map fragments."
+      "mapping_exception": "Physical76 blank; physical77 complete landscape Map2. Directory and insertion position correspond to original154-155, but embedded map image itself visibly carries52-53. Preserve both; do not use image numbers to renumber surrounding prose.",
+      "directory_position_range": [
+        154,
+        155
+      ],
+      "image_printed_numbers": [
+        52,
+        53
+      ]
     },
     {
       "pdf_page": 78,
@@ -1375,7 +1388,12 @@
         637.2
       ],
       "mapping_basis": "Section-wide +78 mapping corroborated by numeric headers; absent headers remain inferred",
-      "mapping_exception": "Physical78 blank; physical79 complete landscape Map3 displaying original156-157. Treat physical78-79 as original156-157 range, not two separate map fragments."
+      "mapping_exception": "Physical78 blank; physical79 complete landscape Map3. Directory and insertion position correspond to original156-157, but embedded map image itself visibly carries54-55. Preserve both; do not use image numbers to renumber surrounding prose.",
+      "directory_position_range": [
+        156,
+        157
+      ],
+      "image_printed_numbers": []
     },
     {
       "pdf_page": 79,
@@ -1392,7 +1410,15 @@
         647.28
       ],
       "mapping_basis": "Section-wide +78 mapping corroborated by numeric headers; absent headers remain inferred",
-      "mapping_exception": "Physical78 blank; physical79 complete landscape Map3 displaying original156-157. Treat physical78-79 as original156-157 range, not two separate map fragments."
+      "mapping_exception": "Physical78 blank; physical79 complete landscape Map3. Directory and insertion position correspond to original156-157, but embedded map image itself visibly carries54-55. Preserve both; do not use image numbers to renumber surrounding prose.",
+      "directory_position_range": [
+        156,
+        157
+      ],
+      "image_printed_numbers": [
+        54,
+        55
+      ]
     },
     {
       "pdf_page": 80,
@@ -16865,6 +16891,19 @@
         634.32
       ],
       "mapping_basis": "Section-wide +78 mapping corroborated by numeric headers; absent headers remain inferred"
+    }
+  ],
+  "audit_corrections": [
+    {
+      "date": "2026-11-08",
+      "pdf_pages": [
+        76,
+        77,
+        78,
+        79
+      ],
+      "finding": "旧缩略联系表把图2/3底图页码读为154—155/156—157不准确。原像素裁片确显示52—53/54—55；目录与插页位置仍为154—157，周围正文页码不重编。",
+      "evidence_report": "reports/volume15/2026-11-08_地图插页定位更正.json"
     }
   ]
 }

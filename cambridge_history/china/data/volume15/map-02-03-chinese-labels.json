@@ -1,0 +1,620 @@
+{
+  "source_maps": [
+    2,
+    3
+  ],
+  "source_asset_sha256": [
+    "43fb194ac3f85a441fa4d740ac79958a8528d070205b5ef6f78c8e6149d20c07",
+    "60647d0074725f12ecfce7d361b41b088c147fec45c87743cf7939ba72263abb"
+  ],
+  "translator": "当前翻译代理",
+  "scope": "两幅原图100组地名并列及中文对应；保留两套源拼写和图3可见残字。中文异常项采用图2同一位置及图3图例互证，不把比较所得译名伪称为图3完整清晰拼写。",
+  "entries": [
+    {
+      "map2": "USSR",
+      "map3": "USSR",
+      "chinese": "苏联",
+      "source_note": null
+    },
+    {
+      "map2": "MONGOLIA",
+      "map3": "MONG?LIA",
+      "chinese": "蒙古",
+      "source_note": "图3蒙古位置一字形不清；依图2 MONGOLIA 对应中文，不重构图3英文。"
+    },
+    {
+      "map2": "PAKISTAN",
+      "map3": "PAKISTAN",
+      "chinese": "巴基斯坦",
+      "source_note": null
+    },
+    {
+      "map2": "NEPAL",
+      "map3": "NEPAL",
+      "chinese": "尼泊尔",
+      "source_note": null
+    },
+    {
+      "map2": "INDIA",
+      "map3": "INDIA",
+      "chinese": "印度",
+      "source_note": null
+    },
+    {
+      "map2": "BANGLADESH",
+      "map3": "BANGLADESH",
+      "chinese": "孟加拉国",
+      "source_note": null
+    },
+    {
+      "map2": "BURMA",
+      "map3": "BURMA",
+      "chinese": "缅甸",
+      "source_note": null
+    },
+    {
+      "map2": "THAILAND",
+      "map3": "THAILAND",
+      "chinese": "泰国",
+      "source_note": null
+    },
+    {
+      "map2": "LAOS",
+      "map3": "LAOS",
+      "chinese": "老挝",
+      "source_note": null
+    },
+    {
+      "map2": "VIETNAM",
+      "map3": "IETNAM",
+      "chinese": "越南",
+      "source_note": "图3越南位置首部残缺；依图2 VIETNAM 对应。"
+    },
+    {
+      "map2": "NORTH KOREA",
+      "map3": "NORTH KOREA",
+      "chinese": "朝鲜",
+      "source_note": null
+    },
+    {
+      "map2": "SOUTH KOREA",
+      "map3": "SOUTH KOREA",
+      "chinese": "韩国",
+      "source_note": null
+    },
+    {
+      "map2": "JAPAN",
+      "map3": "JAPAN",
+      "chinese": "日本",
+      "source_note": null
+    },
+    {
+      "map2": "PHILIPPINES",
+      "map3": "PHILIPPINES",
+      "chinese": "菲律宾",
+      "source_note": null
+    },
+    {
+      "map2": "HONG KONG",
+      "map3": "HONG KONG",
+      "chinese": "香港",
+      "source_note": null
+    },
+    {
+      "map2": "SINKIANG-UIGHUR A.R.",
+      "map3": "XINJIANG-UYGUR A.R.",
+      "chinese": "新疆维吾尔自治区",
+      "source_note": null
+    },
+    {
+      "map2": "TIBET A.R.",
+      "map3": "TIBET A.R.",
+      "chinese": "西藏自治区",
+      "source_note": null
+    },
+    {
+      "map2": "TSINGHAI",
+      "map3": "QINGHAI",
+      "chinese": "青海",
+      "source_note": null
+    },
+    {
+      "map2": "KANSU",
+      "map3": "GANSU",
+      "chinese": "甘肃",
+      "source_note": null
+    },
+    {
+      "map2": "NINGHSIA-HUI A.R.",
+      "map3": "NINGXIA-HUI",
+      "chinese": "宁夏回族自治区",
+      "source_note": "图3名称清楚，自治区域缩写局部遮挡；全称依图2 NINGHSIA-HUI A.R.。"
+    },
+    {
+      "map2": "INNER MONGOLIA A.R.",
+      "map3": "INNER MONGOLIA A.R.",
+      "chinese": "内蒙古自治区",
+      "source_note": null
+    },
+    {
+      "map2": "HEILUNGKIANG",
+      "map3": "HEILONGJIANG",
+      "chinese": "黑龙江",
+      "source_note": null
+    },
+    {
+      "map2": "KIRIN",
+      "map3": "JILIN",
+      "chinese": "吉林",
+      "source_note": null
+    },
+    {
+      "map2": "LIAONING",
+      "map3": "LIAONING",
+      "chinese": "辽宁",
+      "source_note": null
+    },
+    {
+      "map2": "PEKING",
+      "map3": "BEIJING",
+      "chinese": "北京",
+      "source_note": null
+    },
+    {
+      "map2": "TIENTSIN",
+      "map3": "TIANJIN",
+      "chinese": "天津",
+      "source_note": null
+    },
+    {
+      "map2": "HOPEI",
+      "map3": "HEBEI",
+      "chinese": "河北",
+      "source_note": null
+    },
+    {
+      "map2": "SHANSI",
+      "map3": "SHANXI",
+      "chinese": "山西",
+      "source_note": null
+    },
+    {
+      "map2": "SHENSI",
+      "map3": "SHAANXI",
+      "chinese": "陕西",
+      "source_note": null
+    },
+    {
+      "map2": "SHANTUNG",
+      "map3": "SHANDONG",
+      "chinese": "山东",
+      "source_note": null
+    },
+    {
+      "map2": "HONAN",
+      "map3": "HENAN",
+      "chinese": "河南",
+      "source_note": null
+    },
+    {
+      "map2": "KIANGSU",
+      "map3": "JIANGSU",
+      "chinese": "江苏",
+      "source_note": null
+    },
+    {
+      "map2": "ANHWEI",
+      "map3": "ANHUI",
+      "chinese": "安徽",
+      "source_note": null
+    },
+    {
+      "map2": "SHANGHAI",
+      "map3": "SHANGHAI",
+      "chinese": "上海",
+      "source_note": null
+    },
+    {
+      "map2": "CHEKIANG",
+      "map3": "ZHEJIANG",
+      "chinese": "浙江",
+      "source_note": null
+    },
+    {
+      "map2": "FUKIEN",
+      "map3": "FUJIAN",
+      "chinese": "福建",
+      "source_note": null
+    },
+    {
+      "map2": "KIANGSI",
+      "map3": "JIANGXI",
+      "chinese": "江西",
+      "source_note": null
+    },
+    {
+      "map2": "HUPEI",
+      "map3": "HUBEI",
+      "chinese": "湖北",
+      "source_note": null
+    },
+    {
+      "map2": "HUNAN",
+      "map3": "HUNAN",
+      "chinese": "湖南",
+      "source_note": null
+    },
+    {
+      "map2": "SZECHWAN",
+      "map3": "SICHAN",
+      "chinese": "四川",
+      "source_note": "图3四川位置可见拼写缺字；依图2 SZECHWAN 对应，不默补U。"
+    },
+    {
+      "map2": "KWEICHOW",
+      "map3": "SUIZHOU",
+      "chinese": "贵州",
+      "source_note": "图3贵州位置首字形异常；依图2 KWEICHOW 对应，不声称图3逐字清楚。"
+    },
+    {
+      "map2": "YUNNAN",
+      "map3": "YUNNAN",
+      "chinese": "云南",
+      "source_note": null
+    },
+    {
+      "map2": "KWANGSI-CHUANG A.R.",
+      "map3": "GUANGXI-ZHUANG A.R.",
+      "chinese": "广西壮族自治区",
+      "source_note": null
+    },
+    {
+      "map2": "KWANGTUNG",
+      "map3": "GUANGDONG",
+      "chinese": "广东",
+      "source_note": null
+    },
+    {
+      "map2": "Urumchi",
+      "map3": "Urumqi",
+      "chinese": "乌鲁木齐",
+      "source_note": null
+    },
+    {
+      "map2": "Kashgar",
+      "map3": "Kashgar",
+      "chinese": "喀什",
+      "source_note": null
+    },
+    {
+      "map2": "Ulan Bator",
+      "map3": "Ulan Bator",
+      "chinese": "乌兰巴托",
+      "source_note": null
+    },
+    {
+      "map2": "Ta-ch'ing",
+      "map3": "Daqing",
+      "chinese": "大庆",
+      "source_note": null
+    },
+    {
+      "map2": "Harbin",
+      "map3": "Harbin",
+      "chinese": "哈尔滨",
+      "source_note": null
+    },
+    {
+      "map2": "Changchun",
+      "map3": "Changchun",
+      "chinese": "长春",
+      "source_note": null
+    },
+    {
+      "map2": "Shenyang",
+      "map3": "Shenyang",
+      "chinese": "沈阳",
+      "source_note": null
+    },
+    {
+      "map2": "Fushun",
+      "map3": "Fushun",
+      "chinese": "抚顺",
+      "source_note": null
+    },
+    {
+      "map2": "Anshan",
+      "map3": "Anshan",
+      "chinese": "鞍山",
+      "source_note": null
+    },
+    {
+      "map2": "Huhehot",
+      "map3": "Hohhot",
+      "chinese": "呼和浩特",
+      "source_note": null
+    },
+    {
+      "map2": "Paot'ou",
+      "map3": "Baotou",
+      "chinese": "包头",
+      "source_note": null
+    },
+    {
+      "map2": "Peitaiho",
+      "map3": "Beidaihe",
+      "chinese": "北戴河",
+      "source_note": null
+    },
+    {
+      "map2": "Luta",
+      "map3": "Luda",
+      "chinese": "旅大",
+      "source_note": null
+    },
+    {
+      "map2": "Yinchuan",
+      "map3": "Yinchuan",
+      "chinese": "银川",
+      "source_note": null
+    },
+    {
+      "map2": "Hsining",
+      "map3": "Xining",
+      "chinese": "西宁",
+      "source_note": null
+    },
+    {
+      "map2": "Lanchow",
+      "map3": "Lanzhou",
+      "chinese": "兰州",
+      "source_note": null
+    },
+    {
+      "map2": "Taiyuan",
+      "map3": "Taiyuan",
+      "chinese": "太原",
+      "source_note": null
+    },
+    {
+      "map2": "Ta-chai",
+      "map3": "Dazhai",
+      "chinese": "大寨",
+      "source_note": null
+    },
+    {
+      "map2": "Shihchiachuang",
+      "map3": "Shijiazhuang",
+      "chinese": "石家庄",
+      "source_note": null
+    },
+    {
+      "map2": "Tsinan",
+      "map3": "Jinan",
+      "chinese": "济南",
+      "source_note": null
+    },
+    {
+      "map2": "Tsingtao",
+      "map3": "Qingdao",
+      "chinese": "青岛",
+      "source_note": null
+    },
+    {
+      "map2": "Yenan",
+      "map3": "Yan'an",
+      "chinese": "延安",
+      "source_note": null
+    },
+    {
+      "map2": "Sian",
+      "map3": "Xian",
+      "chinese": "西安",
+      "source_note": null
+    },
+    {
+      "map2": "Loyang",
+      "map3": "Luoyang",
+      "chinese": "洛阳",
+      "source_note": null
+    },
+    {
+      "map2": "Kaifeng",
+      "map3": "Kaifeng",
+      "chinese": "开封",
+      "source_note": null
+    },
+    {
+      "map2": "Chengchow",
+      "map3": "Zhengzhou",
+      "chinese": "郑州",
+      "source_note": null
+    },
+    {
+      "map2": "Hofei",
+      "map3": "Hefei",
+      "chinese": "合肥",
+      "source_note": null
+    },
+    {
+      "map2": "Nanking",
+      "map3": "Nanjing",
+      "chinese": "南京",
+      "source_note": null
+    },
+    {
+      "map2": "Hangchow",
+      "map3": "Hangzhou",
+      "chinese": "杭州",
+      "source_note": null
+    },
+    {
+      "map2": "Wenchow",
+      "map3": "Wenzhou",
+      "chinese": "温州",
+      "source_note": null
+    },
+    {
+      "map2": "Wuhan (Wuchang)",
+      "map3": "Wuhan (Wuchang)",
+      "chinese": "武汉（武昌）",
+      "source_note": null
+    },
+    {
+      "map2": "Lushan",
+      "map3": "Lushan",
+      "chinese": "庐山",
+      "source_note": null
+    },
+    {
+      "map2": "Nanchang",
+      "map3": "Nanchang",
+      "chinese": "南昌",
+      "source_note": null
+    },
+    {
+      "map2": "Changsha",
+      "map3": "Changsha",
+      "chinese": "长沙",
+      "source_note": null
+    },
+    {
+      "map2": "Shaoshan",
+      "map3": "Shaoshan",
+      "chinese": "韶山",
+      "source_note": null
+    },
+    {
+      "map2": "Ching-kang-shan",
+      "map3": "Jing-gangshan",
+      "chinese": "井冈山",
+      "source_note": null
+    },
+    {
+      "map2": "Juichin",
+      "map3": "Ruijin",
+      "chinese": "瑞金",
+      "source_note": null
+    },
+    {
+      "map2": "Foochow",
+      "map3": "Fuzhou",
+      "chinese": "福州",
+      "source_note": null
+    },
+    {
+      "map2": "Taipei",
+      "map3": "Taipei",
+      "chinese": "台北",
+      "source_note": null
+    },
+    {
+      "map2": "Amoy",
+      "map3": "Xiamen",
+      "chinese": "厦门",
+      "source_note": null
+    },
+    {
+      "map2": "Swatow",
+      "map3": "Shantou",
+      "chinese": "汕头",
+      "source_note": null
+    },
+    {
+      "map2": "Canton",
+      "map3": "Guangzhou",
+      "chinese": "广州",
+      "source_note": null
+    },
+    {
+      "map2": "Nanning",
+      "map3": "Nanning",
+      "chinese": "南宁",
+      "source_note": null
+    },
+    {
+      "map2": "Kweiyang",
+      "map3": "Guiyang",
+      "chinese": "贵阳",
+      "source_note": null
+    },
+    {
+      "map2": "Tsunyi",
+      "map3": "Zunyi",
+      "chinese": "遵义",
+      "source_note": null
+    },
+    {
+      "map2": "Chengtu",
+      "map3": "Chengd",
+      "chinese": "成都",
+      "source_note": "图3主图成都末字缺失，但其图例 Chengdu 完整；同时依图2 Chengtu 对应。"
+    },
+    {
+      "map2": "Kunming",
+      "map3": "Kunming",
+      "chinese": "昆明",
+      "source_note": null
+    },
+    {
+      "map2": "Lhasa",
+      "map3": "Lhasa",
+      "chinese": "拉萨",
+      "source_note": null
+    },
+    {
+      "map2": "New Delhi",
+      "map3": "New Delhi",
+      "chinese": "新德里",
+      "source_note": null
+    },
+    {
+      "map2": "Hanoi",
+      "map3": "Hanoi",
+      "chinese": "河内",
+      "source_note": null
+    },
+    {
+      "map2": "Haiphong",
+      "map3": "Haiphong",
+      "chinese": "海防",
+      "source_note": null
+    },
+    {
+      "map2": "Yellow R.",
+      "map3": "Yellow R.",
+      "chinese": "黄河",
+      "source_note": null
+    },
+    {
+      "map2": "Yangtze R.",
+      "map3": "Yangtze R.",
+      "chinese": "长江",
+      "source_note": null
+    },
+    {
+      "map2": "West R.",
+      "map3": "West R.",
+      "chinese": "西江",
+      "source_note": null
+    },
+    {
+      "map2": "TAIWAN",
+      "map3": "TAIWAN",
+      "chinese": "台湾",
+      "source_note": null
+    },
+    {
+      "map2": "Okinawa",
+      "map3": "Okinawa",
+      "chinese": "冲绳",
+      "source_note": null
+    }
+  ],
+  "source_spelling_notes": [
+    "Xian has no visible apostrophe; the source spelling is preserved.",
+    "Luda has no visible diaeresis; the source spelling is preserved.",
+    "The black squares following Lhasa and Kunming are separate city symbols, not letters.",
+    "USSR is shown with widely spaced letters and no visible periods."
+  ]
+}

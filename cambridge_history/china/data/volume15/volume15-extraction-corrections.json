@@ -1,0 +1,512 @@
+{
+  "source_key": "volume15",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "date": "2026-11-08",
+  "scope": "只修本轮已看图的35—90页所列OCR；raw_layout_text保持不变，不表示整页/正文已逐字校净。",
+  "corrections": [
+    {
+      "pdf_page": 35,
+      "find": "Chinese politics andthe CulturalRevolution: dynamics ofpolicy processes",
+      "replace": "Chinese politics and the Cultural Revolution: dynamics of policy processes",
+      "evidence": "tmp/volume15/main-visual/p-35.png，原注2，已放大查看"
+    },
+    {
+      "pdf_page": 35,
+      "find": "Organi^ingChina",
+      "replace": "Organizing China",
+      "evidence": "tmp/volume15/main-visual/p-35.png，原注2，已放大查看"
+    },
+    {
+      "pdf_page": 35,
+      "find": "the Great heap Forward /fjS-60",
+      "replace": "the Great Leap Forward 1958-60",
+      "evidence": "tmp/volume15/main-visual/p-35.png，原注2，书名和1958—60清楚可见"
+    },
+    {
+      "pdf_page": 36,
+      "find": "if 16-1971.,",
+      "replace": "1956-1971,",
+      "evidence": "tmp/volume15/main-visual/p-36.png，原注5，talks and letters后年份为1956—1971，后接逗号"
+    },
+    {
+      "pdf_page": 37,
+      "find": "Jen-min jib-pao",
+      "replace": "Jen-min jih-pao",
+      "evidence": "tmp/volume15/main-visual/p-37.png，原注7第二组报刊，已放大查看"
+    },
+    {
+      "pdf_page": 37,
+      "find": "Cbieb-fang-chun pao",
+      "replace": "Chieh-fang-chun pao",
+      "evidence": "tmp/volume15/main-visual/p-37.png，原注7，已放大查看"
+    },
+    {
+      "pdf_page": 37,
+      "find": "Cbung-hio kung-ch'an-tang li-shih cbiang-i",
+      "replace": "Chung-kuo kung-ch'an-tang li-shih chiang-i",
+      "evidence": "tmp/volume15/main-visual/p-37.png，原注7中文书名罗马字，已放大查看"
+    },
+    {
+      "pdf_page": 37,
+      "find": "U-ihib cbiang-i.",
+      "replace": "Li-shih chiang-i.",
+      "evidence": "tmp/volume15/main-visual/p-37.png，原注7末尾Hereafter缩写，已放大查看"
+    },
+    {
+      "pdf_page": 38,
+      "find": "ch. iz;",
+      "replace": "ch. 12;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-38.png，原注8，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 40,
+      "find": "Organising China",
+      "replace": "Organizing China",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-40.png，原注9，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 40,
+      "find": "II Kenneth Lieberthal",
+      "replace": "11 Kenneth Lieberthal",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-40.png，原注11，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 40,
+      "find": "China 1949-197!,",
+      "replace": "China 1949-1975,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-40.png，原注11，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 40,
+      "find": "The Un Piao affair: power politics andmilitary coup",
+      "replace": "The Lin Piao affair: power politics and military coup",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-40.png，原注12，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 41,
+      "find": "1} Ross Terrill, The white-boned demon: a biography of Madam; Mao Zedong, 1 j 4.",
+      "replace": "13 Ross Terrill, The white-boned demon: a biography of Madame Mao Zedong, 154.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-41.png，原注13，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 41,
+      "find": "Ch'ing, 3*1-22.",
+      "replace": "Ch'ing, 321-22.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-41.png，原注14，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 41,
+      "find": "1J The distinction",
+      "replace": "15 The distinction",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-41.png，原注15，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 42,
+      "find": "World Politics, JI.I",
+      "replace": "World Politics, 31.1",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-42.png，原注16，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 43,
+      "find": "The city in communist China, 23J—86",
+      "replace": "The city in communist China, 235—86",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-43.png，原注17，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 49,
+      "find": "December 11)66,",
+      "replace": "December 1966,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-49.png，原注28，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 49,
+      "find": "(2; August 1967), 5.",
+      "replace": "(25 August 1967), 3.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-49.png，原注28，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 50,
+      "find": "Wen-bui pao",
+      "replace": "Wen-hui pao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-50.png，原注29，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 50,
+      "find": "CB, 78}",
+      "replace": "CB, 783",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-50.png，原注29，260dpi据原图核定；未借外部书目猜补"
+    },
+    {
+      "pdf_page": 46,
+      "find": "1 9 5 9 ^ 0",
+      "replace": "1959, Lo",
+      "evidence": "tmp/volume15/main-visual/main-lower-46-49.jpg，正文专名/接续，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 46,
+      "find": "Lo Jui-cb'ing",
+      "replace": "Lo Jui-ch'ing",
+      "evidence": "tmp/volume15/main-visual/main-lower-46-49.jpg，原注21，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 46,
+      "find": "32-7J.",
+      "replace": "32-75.",
+      "evidence": "tmp/volume15/main-visual/main-lower-46-49.jpg，原注21，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 47,
+      "find": "Lojui-cb'ing",
+      "replace": "Lo Jui-ch'ing",
+      "evidence": "tmp/volume15/main-visual/main-lower-46-49.jpg，原注22，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 48,
+      "find": "Lang live the victory ojPeople's War",
+      "replace": "Long live the victory of People's War",
+      "evidence": "tmp/volume15/main-visual/main-lower-46-49.jpg，原注25，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 49,
+      "find": "Politics 0/ the Cultural Revolution",
+      "replace": "Politics of the Cultural Revolution",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-49.png，原注27，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 51,
+      "find": "1967, 7-' 2 -",
+      "replace": "1967, 7-12.",
+      "evidence": "tmp/volume15/main-visual/main-lower-50-53.jpg，原注30，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 52,
+      "find": "Hat Jut",
+      "replace": "Hai Jui",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-52.png，正文专名/接续，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 53,
+      "find": "52 Miscellany ofMao Tse-tung Thought",
+      "replace": "32 Miscellany of Mao Tse-tung Thought",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-53.png，原注32，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 53,
+      "find": "33 Ahn, Chinesepo/ifics, IOJ.",
+      "replace": "33 Ahn, Chinese politics, 207.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-53.png，原注33，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 54,
+      "find": "}6 \"Circular",
+      "replace": "36 \"Circular",
+      "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注36，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 54,
+      "find": "Chiang Cb'ing",
+      "replace": "Chiang Ch'ing",
+      "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注36，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 56,
+      "find": "LJ-shib cbiang-i",
+      "replace": "Li-shih chiang-i",
+      "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注37，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 56,
+      "find": "Hai ]ui",
+      "replace": "Hai Jui",
+      "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，正文专名/接续，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 57,
+      "find": "59 On the Fifty Days",
+      "replace": "39 On the Fifty Days",
+      "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注39，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 57,
+      "find": "A history oj the Chinese Cultural",
+      "replace": "A history of the Chinese Cultural",
+      "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注39，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 57,
+      "find": "Organising China",
+      "replace": "Organizing China",
+      "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注39，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 58,
+      "find": "LJ-shib cbiang-i",
+      "replace": "Li-shih chiang-i",
+      "evidence": "tmp/volume15/main-visual/main-lower-58-60.jpg，原注40，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 59,
+      "find": "\"Record of Major Events,\" 2).",
+      "replace": "\"Record of Major Events,\" 25.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-59.png，原注42，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 59,
+      "find": "Organising China",
+      "replace": "Organizing China",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-59.png，原注44，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 60,
+      "find": "Cj2, 28",
+      "replace": "CQ, 28",
+      "evidence": "tmp/volume15/main-visual/main-lower-58-60.jpg，原注45，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 60,
+      "find": "L.i-sbib cbiang-i",
+      "replace": "Li-shih chiang-i",
+      "evidence": "tmp/volume15/main-visual/main-lower-58-60.jpg，原注47，实际查看原图，未借外部书目猜补"
+    },
+    {
+      "pdf_page": 61,
+      "find": "25 j - j 7.",
+      "replace": "255-57.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-61.png，原注48，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 61,
+      "find": "2.4J 7—j8.",
+      "replace": "2.457-58.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-61.png，原注49，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 62,
+      "find": "; o S u n T u n - f a n , Li-shihchiang-i,",
+      "replace": "50 Sun Tun-fan, Li-shih chiang-i,",
+      "evidence": "tmp/volume15/main-visual/main-lower-61-64.jpg，原注50，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 62,
+      "find": "j 1 Decision",
+      "replace": "51 Decision",
+      "evidence": "tmp/volume15/main-visual/main-lower-61-64.jpg，原注51，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 62,
+      "find": "of tie Chinese Communist Party",
+      "replace": "of the Chinese Communist Party",
+      "evidence": "tmp/volume15/main-visual/main-lower-61-64.jpg，原注51，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 62,
+      "find": "tural Wevolution.",
+      "replace": "tural Revolution.",
+      "evidence": "tmp/volume15/main-visual/main-lower-61-64.jpg，原注51，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 63,
+      "find": "J2 JMJP",
+      "replace": "52 JMJP",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-63.png，原注52，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 65,
+      "find": "J4 On the interplay",
+      "replace": "54 On the interplay",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-65.png，原注54，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 65,
+      "find": ") j Sun Tun-fan, LJ-shih ebiang-i, 2.Z14.",
+      "replace": "55 Sun Tun-fan, Li-shih chiang-i, 2.254.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-65.png，原注55，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 65,
+      "find": "Organising China",
+      "replace": "Organizing China",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-65.png，原注54，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 67,
+      "find": "j6 SCMM",
+      "replace": "56 SCMM",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-67.png，原注56，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 67,
+      "find": "j7 For descriptions",
+      "replace": "57 For descriptions",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-67.png，原注57，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 67,
+      "find": "The revenge of heaven, journal of a joung",
+      "replace": "The revenge of heaven: journal of a young",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-67.png，原注57，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 67,
+      "find": "j8 On cleavages",
+      "replace": "58 On cleavages",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-67.png，原注58，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 69,
+      "find": "Kau, LJn Piao",
+      "replace": "Kau, Lin Piao",
+      "evidence": "tmp/volume15/main-visual/main-lower-69-72.jpg，原注60，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 70,
+      "find": "LiuSbao-cb'i",
+      "replace": "Liu Shao-ch'i",
+      "evidence": "tmp/volume15/main-visual/main-lower-69-72.jpg，原注61，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 70,
+      "find": "China, joi-39",
+      "replace": "China, 501-39",
+      "evidence": "tmp/volume15/main-visual/main-lower-69-72.jpg，原注62，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 70,
+      "find": "Elites, 54°-74-",
+      "replace": "Elites, 540-74.",
+      "evidence": "tmp/volume15/main-visual/main-lower-69-72.jpg，原注62，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 71,
+      "find": "6} Lee, Politics of the Cultural Revolution, 8 j .",
+      "replace": "63 Lee, Politics of the Cultural Revolution, 85.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-71.png，原注63，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 72,
+      "find": "LJ-sbibcbiang-i, 2.25 j .",
+      "replace": "Li-shih chiang-i, 2.255.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-72.png，原注64，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 72,
+      "find": "6j Ch'en",
+      "replace": "65 Ch'en",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-72.png，原注65，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 73,
+      "find": "U-shihcbiang-i, 2.25J.",
+      "replace": "Li-shih chiang-i, 2.255.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-73.png，原注66，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 74,
+      "find": "Lin Biao and jiangQing",
+      "replace": "Lin Biao and Jiang Qing",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-74.png，原注68，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 74,
+      "find": "/pio-Jan. 1981",
+      "replace": "1980-Jan. 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-74.png，原注68，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 75,
+      "find": "Chang Ch'un-cb'iao ana\" Shanghai's\n   January Kevolution.",
+      "replace": "Chang Ch'un-ch'iao and Shanghai's\n   January Revolution.",
+      "evidence": "tmp/volume15/main-visual/main-lower-73-75.jpg，原注69，实际查看原图，未按外部书目推算"
+    },
+    {
+      "pdf_page": 80,
+      "find": "The \"January devolution\"",
+      "replace": "The \"January Revolution\"",
+      "evidence": "tmp/volume15/main-visual/p-80.png，页中小标题，实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 80,
+      "find": "Chang Ch'un-cb'iao",
+      "replace": "Chang Ch'un-ch'iao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-80.png，原注70，实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 81,
+      "find": "8 8 - I O J .",
+      "replace": "88-105.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-81.png，原注71，实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 81,
+      "find": "Cbang Cb'un-cb'iao",
+      "replace": "Chang Ch'un-ch'iao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-81.png，原注72，实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 82,
+      "find": "PR, 10.;",
+      "replace": "PR, 10.5",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-82.png，原注73，实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 86,
+      "find": "2 . 4 5 1 - ; ; ;",
+      "replace": "2.451-55;",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-86.png，原注80，实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 86,
+      "find": "44—4;.",
+      "replace": "44-45.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-86.png，原注80，实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 87,
+      "find": "Organising China, 2)3.",
+      "replace": "Organizing China, 253.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-87.png，原注82，实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 89,
+      "find": "8j On Chou",
+      "replace": "83 On Chou",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-89.png，原注83，实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 89,
+      "find": "i 6 j - j i 2",
+      "replace": "165-312",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-89.png，原注83，实际查看原图，不按外部书目推算"
+    },
+    {
+      "pdf_page": 89,
+      "find": "LJ-shih chiang-i",
+      "replace": "Li-shih chiang-i",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-89.png，原注84，实际查看原图，不按外部书目推算"
+    }
+  ],
+  "source_cautions_preserved": [
+    {
+      "pdf_page": 49,
+      "printed_page": 127,
+      "source_spelling": "Chia-ch'ing",
+      "handling": "原图皇帝转写确有撇号；明代海瑞语境下存在原书转写疑点，不作为OCR去撇号修复。中文处理与译校说明由主代理决定。",
+      "evidence": "tmp/volume15/main-visual/p-49.png"
+    },
+    {
+      "pdf_page": 52,
+      "printed_page": 130,
+      "original_note": 31,
+      "source_reading": "PR, 10.25 (2 June 1967), 10-16",
+      "handling": "260dpi原图确印2 June，期号亦25；保留两者，不按期号推算改日期，另作源书待核定位。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-52.png"
+    },
+    {
+      "pdf_page": 72,
+      "printed_page": 150,
+      "original_note": 64,
+      "handling": "作者原注明说本文采用日期与Lieberthal略有不同，日期来自Sun Tun-fan,Li-shih chiang-i,2.255；保留作者明示，不能机械统一。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-72.png"
+    }
+  ]
+}

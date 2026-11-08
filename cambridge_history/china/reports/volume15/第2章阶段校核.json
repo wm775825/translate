@@ -2,38 +2,82 @@
   "date": "2026-11-08",
   "status": "第2章阶段译稿，原章未完成",
   "markdown": "第十五卷/第02章 危机中的中国政权（中文）.md",
-  "markdown_sha256": "5b42d15271f4016aeeb696301dc1329d9ba25e21d0895de45d40b27119d6e0bc",
+  "markdown_sha256": "60443375ca85254a85ccd06db15f1beb675efcb7028db9e1f7509620ee1f37cc",
   "full_pdf_pages": [
     29,
-    55
+    94
   ],
-  "partial_pdf_page": 56,
-  "partial_page_end": "Rather than appeasing Mao, in other words, each purge simply made it easier for him to escalate his assault on revisionism in the Party.",
+  "partial_pdf_page": null,
+  "partial_page_end": null,
   "notes": {
-    "references": 36,
-    "definitions": 36,
+    "references": 96,
+    "definitions": 96,
     "display_range": [
       1,
-      36
+      96
     ],
     "missing": []
   },
   "anchors": {
-    "count": 28,
+    "count": 66,
     "range": [
       29,
-      56
+      94
     ],
     "ordered_unique": true
   },
-  "content_review": "本章当前译文按完整段落回看英文并通读中文；跨地图、跨页接续已检查。吴晗事件与二月提纲/纪要的论证、原注解释文字均保留。原注28定位据原图为3，33为207；原书Chia-ch’ing转写疑误已单列译校说明；原注31期号/日期按原图并存，不据推算改。",
+  "content_review": "当前译文按完整段落回看英文、通读中文；保留干部、群众组织与军队网络各自利益及内部裂痕的完整论证。原注87据原图为3898、83为165—312，其余疑似OCR数字也已据图核定。图1—3原图、图例、97项图1地名及100组图2/3对应译名已保留；图3残字依双图互证作中文对应，未补造英文源拼写。",
   "quotation_policy": "中文史料据英文回译；未核中文原典。",
   "unresolved": [
-    "图1清晰地名中文对照待补，部分细字须继续核图",
+    "图1少数过小或被阴影遮挡的字尚未辨明，原图保留；97项清晰地名已有中文对照",
     "原书Chia-ch’ing送气号与明代人物不合，已单列说明",
-    "原注31 PR10.25与2 June 1967按原图并存，未擅改"
+    "原注31 PR10.25与2 June 1967按原图并存，未擅改",
+    "原图3少数字形残缺，未补造英文源标签"
   ],
-  "next": "主卷PDF56/原书134，The Fifty Days起；地图中文地名对照待补",
+  "next": "主卷PDF95／原书173，The shifting balance（不断变化的力量平衡）起。",
   "independent_professional_review": false,
-  "formal_pdf": false
+  "formal_pdf": false,
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "53dcdbb1fb47e1cd3bcdd808d6d75ae5e37f8e2324434e8c2d47488471cddeef",
+      "full_pdf_pages": [
+        29,
+        86
+      ],
+      "partial_pdf_page": 87,
+      "partial_page_end": "In essence, the army became a national work team, with responsibility for deciding not only which cadres would survive the Cultural Revolution, but also which mass organizations deserved representation on the revolutionary committees.",
+      "content_review": "各分块均按完整段落回看英文并通读中文，保留上海反向动员、夺权、三结合与公社模式的完整论证；跨75—80双地图接续已连贯。原注71据图88—105、73期号10.5、80为2.451—455及44—45、82为253均已核定。图2/3原始压缩图保留，中文地名对照待补。",
+      "next": "主卷PDF87/原书165，The overthrow of the Party committees…起"
+    }
+  ],
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T16:10:44.058347+08:00",
+    "local_images": [
+      {
+        "target": "assets/map-01-source-p031.jpg",
+        "path": "第十五卷/assets/map-01-source-p031.jpg",
+        "sha256": "457fc6c7d65360e02dd4634bee97aebe7505197bd6b163b198a9a939b4d985c5"
+      },
+      {
+        "target": "assets/map-02-source-p077.tiff",
+        "path": "第十五卷/assets/map-02-source-p077.tiff",
+        "sha256": "43fb194ac3f85a441fa4d740ac79958a8528d070205b5ef6f78c8e6149d20c07"
+      },
+      {
+        "target": "assets/map-03-source-p079.tiff",
+        "path": "第十五卷/assets/map-03-source-p079.tiff",
+        "sha256": "60647d0074725f12ecfce7d361b41b088c147fec45c87743cf7939ba72263abb"
+      }
+    ],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "map_translation": {
+    "map1_clear_names": 97,
+    "map2_map3_paired_names": 100,
+    "map3_anomalous_source_labels": 6,
+    "source_labels_silently_completed": false,
+    "map3_chinese_basis": "图2同位置清晰标签及图3图例互证；保留图3可见残字"
+  }
 }

@@ -1,0 +1,458 @@
+{
+  "date": "2026-11-08",
+  "scope": "主卷物理61—75原图/原注/OCR技术审计，不翻译，不改中文及进度，不改历史报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "rendering": {
+    "generated_png_pdf_pages": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "resolution_dpi": 130,
+    "directory": "tmp/volume15/main-visual",
+    "body_contacts": [
+      "tmp/volume15/main-visual/main-contact-61-65.jpg",
+      "tmp/volume15/main-visual/main-contact-66-70.jpg",
+      "tmp/volume15/main-visual/main-contact-71-75.jpg"
+    ],
+    "detail_png_pdf_pages": [
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      72,
+      73,
+      74
+    ],
+    "detail_resolution_dpi": 260
+  },
+  "actual_visual_review": {
+    "body_contact_pdf_pages": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "lower_page_contact_pdf_pages": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "lower_page_contacts": [
+      "tmp/volume15/main-visual/main-lower-61-64.jpg",
+      "tmp/volume15/main-visual/main-lower-65-68.jpg",
+      "tmp/volume15/main-visual/main-lower-69-72.jpg",
+      "tmp/volume15/main-visual/main-lower-73-75.jpg"
+    ],
+    "detail_note_crop_pdf_pages": [
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      72,
+      73,
+      74
+    ],
+    "full_png_pdf_pages": [],
+    "scope_limit": "正文联系表用于结构/边界；下半页与列明细图用于注号和明确OCR，非逐句语义复审。"
+  },
+  "note_inventory": [
+    {
+      "pdf_page": 61,
+      "nominal_printed_page": 139,
+      "original_note_numbers": [
+        48,
+        49
+      ]
+    },
+    {
+      "pdf_page": 62,
+      "nominal_printed_page": 140,
+      "original_note_numbers": [
+        50,
+        51
+      ]
+    },
+    {
+      "pdf_page": 63,
+      "nominal_printed_page": 141,
+      "original_note_numbers": [
+        52,
+        53
+      ]
+    },
+    {
+      "pdf_page": 64,
+      "nominal_printed_page": 142,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 65,
+      "nominal_printed_page": 143,
+      "original_note_numbers": [
+        54,
+        55
+      ]
+    },
+    {
+      "pdf_page": 66,
+      "nominal_printed_page": 144,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 67,
+      "nominal_printed_page": 145,
+      "original_note_numbers": [
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "pdf_page": 68,
+      "nominal_printed_page": 146,
+      "original_note_numbers": [
+        59
+      ]
+    },
+    {
+      "pdf_page": 69,
+      "nominal_printed_page": 147,
+      "original_note_numbers": [
+        60
+      ]
+    },
+    {
+      "pdf_page": 70,
+      "nominal_printed_page": 148,
+      "original_note_numbers": [
+        61,
+        62
+      ]
+    },
+    {
+      "pdf_page": 71,
+      "nominal_printed_page": 149,
+      "original_note_numbers": [
+        63
+      ]
+    },
+    {
+      "pdf_page": 72,
+      "nominal_printed_page": 150,
+      "original_note_numbers": [
+        64,
+        65
+      ]
+    },
+    {
+      "pdf_page": 73,
+      "nominal_printed_page": 151,
+      "original_note_numbers": [
+        66,
+        67
+      ]
+    },
+    {
+      "pdf_page": 74,
+      "nominal_printed_page": 152,
+      "original_note_numbers": [
+        68
+      ]
+    },
+    {
+      "pdf_page": 75,
+      "nominal_printed_page": 153,
+      "original_note_numbers": [
+        69
+      ]
+    }
+  ],
+  "note_result": {
+    "first": 48,
+    "last": 69,
+    "definitions": 22,
+    "gaps": [],
+    "duplicate_definitions": 0,
+    "cross_page_note_definitions": []
+  },
+  "section_boundaries": [
+    {
+      "pdf_page": 64,
+      "printed_page": 142,
+      "title": "The collapse of authority",
+      "position": "页顶大节标题"
+    },
+    {
+      "pdf_page": 64,
+      "printed_page": 142,
+      "title": "The emergence of the Red Guards",
+      "position": "大节标题下小节"
+    },
+    {
+      "pdf_page": 69,
+      "printed_page": 147,
+      "title": "The reaction of the Party establishment",
+      "position": "页顶小节"
+    },
+    {
+      "pdf_page": 72,
+      "printed_page": 150,
+      "title": "The response of the Maoists",
+      "position": "页顶小节"
+    },
+    {
+      "pdf_page": 74,
+      "printed_page": 152,
+      "title": "The collapse of provincial authority",
+      "position": "页中小节，前段属于上一小节"
+    }
+  ],
+  "correction_layer": {
+    "path": "data/volume15/volume15-extraction-corrections.json",
+    "sha256": "8dfd94103110e7f808458c9871ffedf66b9f7f0125c9c36974e5483e4a195e79",
+    "applied_in_this_range": [
+      {
+        "pdf_page": 61,
+        "find": "25 j - j 7.",
+        "replace": "255-57.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-61.png，原注48，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 61,
+        "find": "2.4J 7—j8.",
+        "replace": "2.457-58.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-61.png，原注49，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 62,
+        "find": "; o S u n T u n - f a n , Li-shihchiang-i,",
+        "replace": "50 Sun Tun-fan, Li-shih chiang-i,",
+        "evidence": "tmp/volume15/main-visual/main-lower-61-64.jpg，原注50，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 62,
+        "find": "j 1 Decision",
+        "replace": "51 Decision",
+        "evidence": "tmp/volume15/main-visual/main-lower-61-64.jpg，原注51，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 62,
+        "find": "of tie Chinese Communist Party",
+        "replace": "of the Chinese Communist Party",
+        "evidence": "tmp/volume15/main-visual/main-lower-61-64.jpg，原注51，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 62,
+        "find": "tural Wevolution.",
+        "replace": "tural Revolution.",
+        "evidence": "tmp/volume15/main-visual/main-lower-61-64.jpg，原注51，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 63,
+        "find": "J2 JMJP",
+        "replace": "52 JMJP",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-63.png，原注52，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 65,
+        "find": "J4 On the interplay",
+        "replace": "54 On the interplay",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-65.png，原注54，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 65,
+        "find": ") j Sun Tun-fan, LJ-shih ebiang-i, 2.Z14.",
+        "replace": "55 Sun Tun-fan, Li-shih chiang-i, 2.254.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-65.png，原注55，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 65,
+        "find": "Organising China",
+        "replace": "Organizing China",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-65.png，原注54，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 67,
+        "find": "j6 SCMM",
+        "replace": "56 SCMM",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-67.png，原注56，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 67,
+        "find": "j7 For descriptions",
+        "replace": "57 For descriptions",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-67.png，原注57，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 67,
+        "find": "The revenge of heaven, journal of a joung",
+        "replace": "The revenge of heaven: journal of a young",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-67.png，原注57，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 67,
+        "find": "j8 On cleavages",
+        "replace": "58 On cleavages",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-67.png，原注58，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 69,
+        "find": "Kau, LJn Piao",
+        "replace": "Kau, Lin Piao",
+        "evidence": "tmp/volume15/main-visual/main-lower-69-72.jpg，原注60，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 70,
+        "find": "LiuSbao-cb'i",
+        "replace": "Liu Shao-ch'i",
+        "evidence": "tmp/volume15/main-visual/main-lower-69-72.jpg，原注61，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 70,
+        "find": "China, joi-39",
+        "replace": "China, 501-39",
+        "evidence": "tmp/volume15/main-visual/main-lower-69-72.jpg，原注62，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 70,
+        "find": "Elites, 54°-74-",
+        "replace": "Elites, 540-74.",
+        "evidence": "tmp/volume15/main-visual/main-lower-69-72.jpg，原注62，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 71,
+        "find": "6} Lee, Politics of the Cultural Revolution, 8 j .",
+        "replace": "63 Lee, Politics of the Cultural Revolution, 85.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-71.png，原注63，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 72,
+        "find": "LJ-sbibcbiang-i, 2.25 j .",
+        "replace": "Li-shih chiang-i, 2.255.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-72.png，原注64，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 72,
+        "find": "6j Ch'en",
+        "replace": "65 Ch'en",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-72.png，原注65，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 73,
+        "find": "U-shihcbiang-i, 2.25J.",
+        "replace": "Li-shih chiang-i, 2.255.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-73.png，原注66，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 74,
+        "find": "Lin Biao and jiangQing",
+        "replace": "Lin Biao and Jiang Qing",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-74.png，原注68，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 74,
+        "find": "/pio-Jan. 1981",
+        "replace": "1980-Jan. 1981",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-74.png，原注68，实际查看原图，未按外部书目推算"
+      },
+      {
+        "pdf_page": 75,
+        "find": "Chang Ch'un-cb'iao ana\" Shanghai's\n   January Kevolution.",
+        "replace": "Chang Ch'un-ch'iao and Shanghai's\n   January Revolution.",
+        "evidence": "tmp/volume15/main-visual/main-lower-73-75.jpg，原注69，实际查看原图，未按外部书目推算"
+      }
+    ],
+    "raw_fields_preserved": true
+  },
+  "source_cautions": [
+    {
+      "pdf_page": 72,
+      "printed_page": 150,
+      "original_note": 64,
+      "handling": "作者原注明说本文采用日期与Lieberthal略有不同，日期来自Sun Tun-fan,Li-shih chiang-i,2.255；保留作者明示，不能机械统一。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-72.png"
+    }
+  ],
+  "limits": [
+    "原注连续只证明展示编号结构，不证明语义及译文已完整。",
+    "原书PDF、中文稿、翻译进度及历史报告未改。"
+  ],
+  "detail_numeric_readings": [
+    {
+      "pdf_page": 61,
+      "note": 48,
+      "reading": "255–57"
+    },
+    {
+      "pdf_page": 61,
+      "note": 49,
+      "reading": "2.457–58"
+    },
+    {
+      "pdf_page": 65,
+      "note": 55,
+      "reading": "2.254"
+    },
+    {
+      "pdf_page": 71,
+      "note": 63,
+      "reading": "85"
+    },
+    {
+      "pdf_page": 72,
+      "note": 64,
+      "reading": "259–62及2.255；作者明示日期略有差别"
+    },
+    {
+      "pdf_page": 73,
+      "note": 66,
+      "reading": "2.255"
+    },
+    {
+      "pdf_page": 74,
+      "note": 68,
+      "reading": "Nov.1980–Jan.1981,35"
+    }
+  ]
+}

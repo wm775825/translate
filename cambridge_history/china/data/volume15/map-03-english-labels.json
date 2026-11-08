@@ -1,0 +1,96 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page": 79,
+  "map_number": 3,
+  "image_asset": "第十五卷/assets/map-03-source-p079.tiff",
+  "asset_sha256": "60647d0074725f12ecfce7d361b41b088c147fec45c87743cf7939ba72263abb",
+  "scope": "English source-label transcription only, based on the complete existing page rendering, all four native-pixel image crops, and three smaller native crops. No Chinese translation, external reference, modern-name repair, or claim of independent professional cartographic proofreading. Letterspacing and line breaks are normalized; the displayed Jing- / gangshan is joined as Jing-gangshan with its visible hyphen retained. Visible incomplete or anomalous strings are separately recorded rather than silently completed.",
+  "caption": "Map 3. PRC: political (pinyin romanization)",
+  "directory_printed_page": 156,
+  "position_printed_page_range": [156, 157],
+  "image_printed_numbers": [54, 55],
+  "page_number_caution": "Native source-image bottom crops visibly show 54 and 55; the volume directory position is 156-157. Both are preserved separately without an explanation for the discrepancy.",
+  "legend": [
+    "A.R. Autonomous region",
+    "Chengdu Provincial capitals",
+    "Shaoshan Other places"
+  ],
+  "scale_labels": ["0", "500 miles", "0", "500", "1000 km"],
+  "boundary_annotation": ["Disputed boundary"],
+  "countries_and_surrounding_regions": [
+    "USSR", "PAKISTAN", "NEPAL", "INDIA", "BANGLADESH", "BURMA",
+    "THAILAND", "LAOS", "NORTH KOREA", "SOUTH KOREA", "JAPAN",
+    "PHILIPPINES", "HONG KONG"
+  ],
+  "provinces_autonomous_regions_and_municipalities": [
+    "XINJIANG-UYGUR A.R.", "TIBET A.R.", "QINGHAI", "GANSU",
+    "NINGXIA-HUI", "INNER MONGOLIA A.R.", "HEILONGJIANG", "JILIN",
+    "LIAONING", "BEIJING", "TIANJIN", "HEBEI", "SHANXI", "SHAANXI",
+    "SHANDONG", "HENAN", "JIANGSU", "ANHUI", "SHANGHAI", "ZHEJIANG",
+    "FUJIAN", "JIANGXI", "HUBEI", "HUNAN", "YUNNAN",
+    "GUANGXI-ZHUANG A.R.", "GUANGDONG"
+  ],
+  "cities_and_places": [
+    "Urumqi", "Kashgar", "Ulan Bator", "Daqing", "Harbin", "Changchun",
+    "Shenyang", "Fushun", "Anshan", "Hohhot", "Baotou", "Beidaihe",
+    "Luda", "Yinchuan", "Xining", "Lanzhou", "Taiyuan", "Dazhai",
+    "Shijiazhuang", "Jinan", "Qingdao", "Yan'an", "Xian", "Luoyang",
+    "Kaifeng", "Zhengzhou", "Hefei", "Nanjing", "Hangzhou", "Wenzhou",
+    "Wuhan (Wuchang)", "Lushan", "Nanchang", "Changsha", "Shaoshan",
+    "Jing-gangshan", "Ruijin", "Fuzhou", "Taipei", "Xiamen", "Shantou",
+    "Guangzhou", "Nanning", "Guiyang", "Zunyi", "Kunming", "Lhasa",
+    "New Delhi", "Hanoi", "Haiphong"
+  ],
+  "rivers": ["Yellow R.", "Yangtze R.", "West R."],
+  "islands": ["TAIWAN", "Okinawa"],
+  "not_transcribed_as_certain": [
+    {
+      "location": "main-map city near SICHAN label",
+      "visible_fragment": "Chengd",
+      "reason": "The main map visibly ends at Chengd. The legend separately displays Chengdu clearly. No final letter has been supplied to the main-map label."
+    },
+    {
+      "location": "province label below Chengd",
+      "visible_fragment": "SICHAN",
+      "reason": "Only SICHAN is visible; no U is visible between H and A. The intended complete label is not reconstructed."
+    },
+    {
+      "location": "province label below Guiyang",
+      "visible_fragment": "SUIZHOU",
+      "reason": "The first glyph is anomalous and looks like S in the native image. The label is not silently replaced with a geographically expected spelling."
+    },
+    {
+      "location": "country label above Hanoi and Haiphong",
+      "visible_fragment": "IETNAM",
+      "reason": "Only IETNAM is clearly visible; the first part is missing or obscured in the source image. No initial letter is supplied."
+    },
+    {
+      "location": "country label below Ulan Bator",
+      "visible_fragment": "MONG?LIA",
+      "reason": "The glyph directly after G is attached to G and resembles D rather than a clean isolated O. Full spelling is not asserted as individually clear."
+    },
+    {
+      "location": "vertical NINGXIA-HUI annotation",
+      "visible_fragment": "NINGXIA-HUI",
+      "reason": "The main name is readable, but adjacent autonomous-region abbreviation is overlapped by boundary/city marks and is not added as a fully clear continuation."
+    }
+  ],
+  "source_spelling_notes": [
+    "Xian has no visible apostrophe; the source spelling is preserved.",
+    "Luda has no visible diaeresis; the source spelling is preserved.",
+    "The black squares following Lhasa and Kunming are separate city symbols, not letters.",
+    "USSR is shown with widely spaced letters and no visible periods."
+  ],
+  "actually_viewed": [
+    "tmp/volume15/main-visual/p-79.png",
+    "tmp/volume15/main-visual/map-03-NW-native-crop.png",
+    "tmp/volume15/main-visual/map-03-NE-native-crop.png",
+    "tmp/volume15/main-visual/map-03-SW-native-crop.png",
+    "tmp/volume15/main-visual/map-03-SE-native-crop.png",
+    "tmp/volume15/main-visual/map-03-bottom-page-numbers-native-crop.png",
+    "tmp/volume15/main-visual/map-03-ningxia-inner-mongolia-native-crop.png",
+    "tmp/volume15/main-visual/map-03-source-label-anomalies-native-crop.png",
+    "tmp/volume15/main-visual/map-03-mongolia-native-crop.png"
+  ]
+}

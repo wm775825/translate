@@ -175,9 +175,9 @@ def main() -> None:
         if i in (30, 31):
             record["mapping_exception"] = "Physical30 blank; physical31 complete landscape Map1, listed as original108; map image has no visible Arabic page number. Treat physical30-31 as original108-109 range."
         if i in (76, 77):
-            record["mapping_exception"] = "Physical76 blank; physical77 complete landscape Map2 displaying original154-155. Treat physical76-77 as original154-155 range, not two separate map fragments."
+            record["mapping_exception"] = "Physical76 blank; physical77 complete landscape Map2. Directory and insertion position correspond to original154-155, but embedded map image itself visibly carries52-53. Preserve both; do not use image numbers to renumber surrounding prose."
         if i in (78, 79):
-            record["mapping_exception"] = "Physical78 blank; physical79 complete landscape Map3 displaying original156-157. Treat physical78-79 as original156-157 range, not two separate map fragments."
+            record["mapping_exception"] = "Physical78 blank; physical79 complete landscape Map3. Directory and insertion position correspond to original156-157, but embedded map image itself visibly carries54-55. Preserve both; do not use image numbers to renumber surrounding prose."
         page_map.append(record)
     save_json(DATA / "page-map.json", {
         "source_sha256": hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
@@ -200,8 +200,8 @@ def main() -> None:
             chapters.append(item)
     maps = [{"number": n, "title": title, "directory_printed_page": p, "nominal_pdf_page": p - 78, "presence_status": "directory listed; individual image verification pending"} for n, title, p in MAPS]
     maps[0].update(actual_pdf_page=31, presence_status="visually verified complete landscape original image; physical30 blank")
-    maps[1].update(actual_pdf_page=77, printed_range=[154, 155], presence_status="visually verified complete landscape original image; physical76 blank")
-    maps[2].update(actual_pdf_page=79, printed_range=[156, 157], presence_status="visually verified complete landscape original image; physical78 blank")
+    maps[1].update(actual_pdf_page=77, directory_position_range=[154, 155], image_printed_numbers=[52, 53], presence_status="visually verified complete landscape image; physical76 blank; bitmap carries52-53 while directory/insertion position is154-155")
+    maps[2].update(actual_pdf_page=79, directory_position_range=[156, 157], image_printed_numbers=[54, 55], presence_status="visually verified complete landscape image; physical78 blank; bitmap carries54-55 while directory/insertion position is156-157")
     tables = [{"number": n, "title": title, "directory_printed_page": p, "nominal_pdf_page": p - 78, "presence_status": "directory listed; individual values/layout verification pending"} for n, title, p in TABLES]
     audit = {
         "date": "2026-11-08",

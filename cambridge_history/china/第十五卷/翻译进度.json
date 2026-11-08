@@ -32,18 +32,18 @@
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
       29,
-      55
+      94
     ],
-    "translated_partial_pdf_page": 56,
-    "partial_page_end": "Rather than appeasing Mao, in other words, each purge simply made it easier for him to escalate his assault on revisionism in the Party.",
-    "last_source_sentence": "Rather than appeasing Mao, in other words, each purge simply made it easier for him to escalate his assault on revisionism in the Party.",
+    "translated_partial_pdf_page": null,
+    "partial_page_end": null,
+    "last_source_sentence": "In addition, Mao and his representatives could label particular organizations as either revolutionary or counterrevolutionary, depending on their subservience to central directives, and could give local military units the authority to suppress and disband mass organizations that had been deemed counterrevolutionary.",
     "notes_translated": [
       1,
-      36
+      96
     ],
-    "next_source": "主卷PDF56/原书134，The Fifty Days起；地图中文地名对照待补",
-    "review": "本章当前译文按完整段落回看英文并通读中文；跨地图、跨页接续已检查。吴晗事件与二月提纲/纪要的论证、原注解释文字均保留。原注28定位据原图为3，33为207；原书Chia-ch’ing转写疑误已单列译校说明；原注31期号/日期按原图并存，不据推算改。",
-    "markdown_sha256": "5b42d15271f4016aeeb696301dc1329d9ba25e21d0895de45d40b27119d6e0bc"
+    "next_source": "主卷PDF95／原书173，The shifting balance（不断变化的力量平衡）起。",
+    "review": "当前译文按完整段落回看英文、通读中文；保留干部、群众组织与军队网络各自利益及内部裂痕的完整论证。原注87据原图为3898、83为165—312，其余疑似OCR数字也已据图核定。图1—3原图、图例、97项图1地名及100组图2/3对应译名已保留；图3残字依双图互证作中文对应，未补造英文源拼写。",
+    "markdown_sha256": "60443375ca85254a85ccd06db15f1beb675efcb7028db9e1f7509620ee1f37cc"
   },
   "completed_chapters": [],
   "pending_chapters": [
@@ -67,7 +67,8 @@
     "所有中文史料引文目前据英文回译，尚未核中文原典",
     "全卷正文、原注、地图和表格仍需随翻译逐页核对",
     "Shou-shih生产队名称汉字尚未核定，保留原书转写",
-    "原书相邻段落1952/1951年文本修订日期差异，已据图保留并说明"
+    "原书相邻段落1952/1951年文本修订日期差异，已据图保留并说明",
+    "图1少数细字尚未完全辨明；97项清晰地名已附中文对照，其余仍保留原图"
   ],
   "stage_pdf": {
     "pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
@@ -83,7 +84,7 @@
     "note": "此PDF覆盖完整的第1章另版补译；当前第2章正在另行翻译，不含于此文件。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF为第1章另版补译全文，99来源页、264注；当前维护稿已另行推进至第2章主卷PDF56页首段。",
+  "stage_scope": "阶段PDF为第1章另版补译全文，99来源页、264注；当前维护稿已另行推进至第2章主卷PDF94页。",
   "chapters": [
     {
       "number": 1,
@@ -107,7 +108,7 @@
         29,
         139
       ],
-      "translation_status": "已译主源29—55页及56页首段；原注1—36；仍在推进",
+      "translation_status": "已译主源29—94页；原注1—96；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
