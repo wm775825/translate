@@ -3,7 +3,7 @@
   "volume": 15,
   "title": "中华人民共和国下册：1966—1982",
   "translation_order": "卷册15、14、13……；卷内按原书顺序",
-  "status": "第1章另版补译及第2—8章通过520页阶段PDF；第9、10章可得全文、中文整理与结构复核完成待合并PDF；接续第11章，全卷未完成",
+  "status": "第1章另版补译及第2—8章通过520页阶段PDF；第9、10章可得全文、中文整理与结构复核完成待合并PDF；当前翻译第11章，全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -27,23 +27,23 @@
   },
   "editing_source": "各章中文Markdown；英文提取底稿和PDF均非中文编辑源",
   "current_chapter": {
-    "number": 10,
-    "file": "第10章 中华人民共和国的城市生活（中文）.md",
-    "status": "可得全文及原注译齐，中文整理及结构复核完成，待合并阶段PDF",
+    "number": 11,
+    "file": "第11章 共产主义体制下的文学（中文）.md",
+    "status": "翻译进行中",
     "translated_full_pdf_pages": [
-      604,
-      664
+      665,
+      688
     ],
-    "translated_partial_pdf_page": null,
-    "partial_page_end": null,
+    "translated_partial_pdf_page": 689,
+    "partial_page_end": "Li Tzu-ch'eng began publication in 1963, and successive volumes produced in the last few years remain very popular.",
     "notes_translated": [
       1,
-      78
+      18
     ],
-    "next_source": "主卷PDF665／原书743，第11章共产主义体制下的文学。",
-    "last_source_sentence": null,
-    "review": "61页可得正文和78原注已逐块对照英文；另通读147个中文单元及全部78原注，138段标点整理和108项措辞修订完成。61页锚及78注连续，每条呼应页同原注清单一致；实际看过10个重点原图页。非独立专业精校，本章PDF待核。",
-    "markdown_sha256": "a1833950d7509dca13a82b346f60583d30104f8812bcf9a9b75cca6f56013203"
+    "next_source": "主卷PDF689／原书767，Revolutionary romanticism: poetry of the Great Leap Forward。",
+    "last_source_sentence": "Li Tzu-ch'eng began publication in 1963, and successive volumes produced in the last few years remain very popular.",
+    "review": "681新戏剧至689李自成段逐段回看英文并通读中文。剧目改写与制度、老舍诸剧及死因判断归属、刘宾雁和王蒙全部情节与长引文、现实主义定义及理论争论完整，原注10至18齐。688原图竖痕未辨已明示，原书胡风平反1981、刘绍棠出生1926保留。各页接续连续。",
+    "markdown_sha256": "b9674b5200943341fd21722f0c2888e22a88cf7966289d4b5dfb1657ededf5e6"
   },
   "completed_chapters": [
     2,
@@ -238,7 +238,7 @@
         665,
         734
       ],
-      "translation_status": "尚未翻译",
+      "translation_status": "已译主源665—688页及689页部分；原注1—18；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {

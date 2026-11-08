@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-08",
+  "status": "第11章阶段译稿，原章未完成",
+  "markdown": "第十五卷/第11章 共产主义体制下的文学（中文）.md",
+  "markdown_sha256": "b9674b5200943341fd21722f0c2888e22a88cf7966289d4b5dfb1657ededf5e6",
+  "full_pdf_pages": [
+    665,
+    688
+  ],
+  "partial_pdf_page": 689,
+  "partial_page_end": "Li Tzu-ch'eng began publication in 1963, and successive volumes produced in the last few years remain very popular.",
+  "notes": {
+    "references": 18,
+    "definitions": 18,
+    "display_range": [
+      1,
+      18
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 25,
+    "range": [
+      665,
+      689
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "681新戏剧至689李自成段逐段回看英文并通读中文。剧目改写与制度、老舍诸剧及死因判断归属、刘宾雁和王蒙全部情节与长引文、现实主义定义及理论争论完整，原注10至18齐。688原图竖痕未辨已明示，原书胡风平反1981、刘绍棠出生1926保留。各页接续连续。",
+  "next": "主卷PDF689／原书767，Revolutionary romanticism: poetry of the Great Leap Forward。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T22:23:50.000887+08:00",
+    "local_images": [],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "1f522625434c4687970d03a6f53152c2c0aaffca789298208ae9ad143d70dc01",
+      "full_pdf_pages": [
+        665,
+        672
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "665至672逐段回看英文并通读中文。文学组织十个领域、177部分类数字、作家创作与诗歌形式评述全译；原注1至8齐，冯至10行、田间19行及12行、艾青2行、李季2/2/6行、邵燕祥6行引文完整依英文回译。667出生年1903及670归来1975照原图保留另注；Lan-ni和Tieh-ta-jen原题不猜汉字。跨页连续。",
+      "next": "主卷PDF673／原书751，Fiction小说小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "90a286cb532d84a8543a18591ab6c3ad30beaabe360a399aab896d2b9b54fcc5",
+      "full_pdf_pages": [
+        665,
+        680
+      ],
+      "partial_pdf_page": 681,
+      "partial_page_end": "The flashes of lightning seemed to light their path!",
+      "content_review": "673至681新戏剧标题前逐段回看英文并通读中文。农村、战争及工业小说各作品评价与情节、政治和艺术关系的限定完整；李有才16行四节、开篇社会结构散文引文及杜鹏程四段引述均依英文回译。原注9齐；677原印河北省鄱阳湖及676tsou转写明示保留。所有跨页接续连续。",
+      "next": "主卷PDF681／原书759，The new theater新戏剧小节。"
+    }
+  ]
+}

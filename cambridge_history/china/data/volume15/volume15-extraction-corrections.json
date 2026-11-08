@@ -15224,6 +15224,1506 @@
       "candidate_id": "chapter10-p651-664-c013",
       "reason": "原注78定位552，原生图数字5/5/2明确。",
       "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 665,
+      "find": "I 949—I 9 5 6",
+      "replace": "1949—1956",
+      "evidence": "tmp/volume15/main-visual/detail-p-665.png",
+      "evidence_sha256": "548045e93232b3d25d9c0cc0740cf9ef5b0cda41a0e4c1bfa9282d6a7381dc1c",
+      "candidate_id": "chapter11-p665-699-c001",
+      "reason": "大节标题年份1误识I及碎空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 665,
+      "find": "1953, i960, 1979",
+      "replace": "1953, 1960, 1979",
+      "evidence": "tmp/volume15/main-visual/detail-p-665.png",
+      "evidence_sha256": "548045e93232b3d25d9c0cc0740cf9ef5b0cda41a0e4c1bfa9282d6a7381dc1c",
+      "candidate_id": "chapter11-p665-699-c002",
+      "reason": "正文国会年份1960首位1。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 665,
+      "find": "{Wen-i pao)",
+      "replace": "(Wen-i pao)",
+      "evidence": "tmp/volume15/main-visual/detail-p-665.png",
+      "evidence_sha256": "548045e93232b3d25d9c0cc0740cf9ef5b0cda41a0e4c1bfa9282d6a7381dc1c",
+      "candidate_id": "chapter11-p665-699-c003",
+      "reason": "正文书名圆括号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 665,
+      "find": "LJu-shib-men wen-i ta-shih-cbi",
+      "replace": "Liu-shih-nien wen-i ta-shih-chi",
+      "evidence": "tmp/volume15/chapter11-native/p-665-notes.png",
+      "evidence_sha256": "1a27d2603908e2db6de8426ffb479ad0cf5ecf9aea97d6b1cf437c795ad10f10",
+      "candidate_id": "chapter11-p665-699-c004",
+      "reason": "原注1罗马字题名字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 666,
+      "find": "jang-ko plays",
+      "replace": "yang-ko plays",
+      "evidence": "tmp/volume15/main-visual/detail-p-666.png",
+      "evidence_sha256": "aa179b09fb53049e86665777f15fa044dcac665782a419ca9346703ed7c53359",
+      "candidate_id": "chapter11-p665-699-c005",
+      "reason": "正文罗马字yang-ko首y。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 668,
+      "find": "the.d€fiance",
+      "replace": "the defiance",
+      "evidence": "tmp/volume15/main-visual/detail-p-668.png",
+      "evidence_sha256": "9e6d06ee3020d7ccb61a996ffadb0739448ae062e9e80c625e1c0d5b46c98d41",
+      "candidate_id": "chapter11-p665-699-c006",
+      "reason": "正文defiance误识及扫描痕迹。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 668,
+      "find": "hundredflowers{Pai-hua ch'ifang)",
+      "replace": "hundred flowers (Pai-hua ch'i fang)",
+      "evidence": "tmp/volume15/main-visual/detail-p-668.png",
+      "evidence_sha256": "9e6d06ee3020d7ccb61a996ffadb0739448ae062e9e80c625e1c0d5b46c98d41",
+      "candidate_id": "chapter11-p665-699-c007",
+      "reason": "正文题名词间空格及圆括号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 668,
+      "find": "a hundred andfiftymetres",
+      "replace": "a hundred and fifty metres",
+      "evidence": "tmp/volume15/main-visual/detail-p-668.png",
+      "evidence_sha256": "9e6d06ee3020d7ccb61a996ffadb0739448ae062e9e80c625e1c0d5b46c98d41",
+      "candidate_id": "chapter11-p665-699-c008",
+      "reason": "诗行内部词间空格；不改变十行诗原行序。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 668,
+      "find": "{Yu ti Jen)",
+      "replace": "(Yu ti jen)",
+      "evidence": "tmp/volume15/main-visual/detail-p-668.png",
+      "evidence_sha256": "9e6d06ee3020d7ccb61a996ffadb0739448ae062e9e80c625e1c0d5b46c98d41",
+      "candidate_id": "chapter11-p665-699-c009",
+      "reason": "正文题名圆括号及小写j。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 668,
+      "find": "Ma Fa/i-\nt'o",
+      "replace": "Ma Fan-\nt'o",
+      "evidence": "tmp/volume15/main-visual/detail-p-668.png",
+      "evidence_sha256": "9e6d06ee3020d7ccb61a996ffadb0739448ae062e9e80c625e1c0d5b46c98d41",
+      "candidate_id": "chapter11-p665-699-c010",
+      "reason": "跨行书名Fan中n误识/i，保留原换行断词。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 668,
+      "find": "{Shih-nien shib-cb'ao)",
+      "replace": "(Shih-nien shih-ch'ao)",
+      "evidence": "tmp/volume15/chapter11-native/p-668-notes.png",
+      "evidence_sha256": "c20693e33354434e8f1df21a4b0e0b38779aff052609359f2bb2c8c270f7d706",
+      "candidate_id": "chapter11-p665-699-c011",
+      "reason": "原注3圆括号和题名h字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 668,
+      "find": "ture, 5 2.",
+      "replace": "ture, 52.",
+      "evidence": "tmp/volume15/chapter11-native/p-668-notes.png",
+      "evidence_sha256": "c20693e33354434e8f1df21a4b0e0b38779aff052609359f2bb2c8c270f7d706",
+      "candidate_id": "chapter11-p665-699-c012",
+      "reason": "原注3定位52碎空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 669,
+      "find": "Hai-chia sbang",
+      "replace": "Hai-chia shang",
+      "evidence": "tmp/volume15/main-visual/detail-p-669.png",
+      "evidence_sha256": "64b87956d817693d61d7c527af372ec30b04dbaa91655a56dfa91468722aef07",
+      "candidate_id": "chapter11-p665-699-c013",
+      "reason": "正文题名shang的h。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 669,
+      "find": ") Quoted in Chang",
+      "replace": "5 Quoted in Chang",
+      "evidence": "tmp/volume15/chapter11-native/p-669-notes.png",
+      "evidence_sha256": "4ba48db692d02333c907cef3e97099e03e45071bde1e0c63388d92e6ce2528af",
+      "candidate_id": "chapter11-p665-699-c014",
+      "reason": "原注5定义编号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 669,
+      "find": "literature), 59.",
+      "replace": "literature), 39.",
+      "evidence": "tmp/volume15/chapter11-native/p-669-notes.png",
+      "evidence_sha256": "4ba48db692d02333c907cef3e97099e03e45071bde1e0c63388d92e6ce2528af",
+      "candidate_id": "chapter11-p665-699-c015",
+      "reason": "原注5定位39，中位3/5混识。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 670,
+      "find": "{Chung-kuo jen-min wen-i ts'ung-sbu)",
+      "replace": "(Chung-kuo jen-min wen-i ts'ung-shu)",
+      "evidence": "tmp/volume15/main-visual/detail-p-670.png",
+      "evidence_sha256": "71b83875e9f1635442d8e174918b663de69acd5b8c9e2f0dd06ca380d5c36fa3",
+      "candidate_id": "chapter11-p665-699-c016",
+      "reason": "正文罗马字系列名圆括号与sh字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 670,
+      "find": "Kan-ch'e chuari",
+      "replace": "Kan-ch'e chuan",
+      "evidence": "tmp/volume15/main-visual/detail-p-670.png",
+      "evidence_sha256": "71b83875e9f1635442d8e174918b663de69acd5b8c9e2f0dd06ca380d5c36fa3",
+      "candidate_id": "chapter11-p665-699-c017",
+      "reason": "正文题名chuan末n。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 670,
+      "find": "{T'ieh-ta-jen)",
+      "replace": "(T'ieh-ta-jen)",
+      "evidence": "tmp/volume15/main-visual/detail-p-670.png",
+      "evidence_sha256": "71b83875e9f1635442d8e174918b663de69acd5b8c9e2f0dd06ca380d5c36fa3",
+      "candidate_id": "chapter11-p665-699-c018",
+      "reason": "正文诗题圆括号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 671,
+      "find": "afineyoung lad",
+      "replace": "a fine young lad",
+      "evidence": "tmp/volume15/main-visual/detail-p-671.png",
+      "evidence_sha256": "67663f0928d7242b122baef05d57418bf3a1ecfdd9f5d2909d42444cca738f93",
+      "candidate_id": "chapter11-p665-699-c019",
+      "reason": "两行诗末行词间空格，不改变诗行。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 671,
+      "find": "Sbib-k'an",
+      "replace": "Shih-k'an",
+      "evidence": "tmp/volume15/chapter11-native/p-671-notes.png",
+      "evidence_sha256": "db823292f7b0d5707e4ffc84eb72a6ad61ff86e6ca81f63987ab9cef1b7756d2",
+      "candidate_id": "chapter11-p665-699-c020",
+      "reason": "原注6刊名h误识b。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 671,
+      "find": "Hiin-ti cb'i-tien",
+      "replace": "Hsin-ti ch'i-tien",
+      "evidence": "tmp/volume15/chapter11-native/p-671-notes.png",
+      "evidence_sha256": "db823292f7b0d5707e4ffc84eb72a6ad61ff86e6ca81f63987ab9cef1b7756d2",
+      "candidate_id": "chapter11-p665-699-c021",
+      "reason": "原注7题名s与h字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 672,
+      "find": "a wild gooseflysouth",
+      "replace": "a wild goose fly south",
+      "evidence": "tmp/volume15/main-visual/detail-p-672.png",
+      "evidence_sha256": "13affacdac9e43307602afc2ac4afadbeb7da52b6a0dcc135a3bf785d99bc0e6",
+      "candidate_id": "chapter11-p665-699-c022",
+      "reason": "诗行内部词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 672,
+      "find": "t The romantic appeal",
+      "replace": "The romantic appeal",
+      "evidence": "tmp/volume15/main-visual/detail-p-672.png",
+      "evidence_sha256": "13affacdac9e43307602afc2ac4afadbeb7da52b6a0dcc135a3bf785d99bc0e6",
+      "candidate_id": "chapter11-p665-699-c023",
+      "reason": "扫描痕迹误提为t；原图此段从The起。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 672,
+      "find": "Yii-men oil fields",
+      "replace": "Yü-men oil fields",
+      "evidence": "tmp/volume15/main-visual/detail-p-672.png",
+      "evidence_sha256": "13affacdac9e43307602afc2ac4afadbeb7da52b6a0dcc135a3bf785d99bc0e6",
+      "candidate_id": "chapter11-p665-699-c024",
+      "reason": "正文第一处地名ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 672,
+      "find": "fields at Yii-men.",
+      "replace": "fields at Yü-men.",
+      "evidence": "tmp/volume15/main-visual/detail-p-672.png",
+      "evidence_sha256": "13affacdac9e43307602afc2ac4afadbeb7da52b6a0dcc135a3bf785d99bc0e6",
+      "candidate_id": "chapter11-p665-699-c025",
+      "reason": "正文第二处地名ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 672,
+      "find": "Poetryjournal (Shik-k'ari)",
+      "replace": "Poetry journal (Shih-k'an)",
+      "evidence": "tmp/volume15/main-visual/detail-p-672.png",
+      "evidence_sha256": "13affacdac9e43307602afc2ac4afadbeb7da52b6a0dcc135a3bf785d99bc0e6",
+      "candidate_id": "chapter11-p665-699-c026",
+      "reason": "刊名空格与罗马字字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 672,
+      "find": "Taoyuan-fang\nch'u",
+      "replace": "Tao yuan-fang\nch'ü",
+      "evidence": "tmp/volume15/main-visual/detail-p-672.png",
+      "evidence_sha256": "13affacdac9e43307602afc2ac4afadbeb7da52b6a0dcc135a3bf785d99bc0e6",
+      "candidate_id": "chapter11-p665-699-c027",
+      "reason": "正文诗题分词与ü双点；保留换行。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 672,
+      "find": "kimg-jen",
+      "replace": "kung-jen",
+      "evidence": "tmp/volume15/main-visual/detail-p-672.png",
+      "evidence_sha256": "13affacdac9e43307602afc2ac4afadbeb7da52b6a0dcc135a3bf785d99bc0e6",
+      "candidate_id": "chapter11-p665-699-c028",
+      "reason": "正文书名kung-jen的u。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 672,
+      "find": "of 19 5 6.",
+      "replace": "of 1956.",
+      "evidence": "tmp/volume15/main-visual/detail-p-672.png",
+      "evidence_sha256": "13affacdac9e43307602afc2ac4afadbeb7da52b6a0dcc135a3bf785d99bc0e6",
+      "candidate_id": "chapter11-p665-699-c029",
+      "reason": "正文年份碎空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 672,
+      "find": "Taojuan-fangch''i(¥at journey)",
+      "replace": "Tao yuan-fang ch'ü (Far journey)",
+      "evidence": "tmp/volume15/chapter11-native/p-672-notes.png",
+      "evidence_sha256": "1aaf557ac9a907cd6ab4d65d9eac4c62f9da3a7870f675952246807ca9cd6177",
+      "candidate_id": "chapter11-p665-699-c030",
+      "reason": "原注8题名罗马字及Far字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 673,
+      "find": "75 I",
+      "replace": "751",
+      "evidence": "tmp/volume15/main-visual/detail-p-673.png",
+      "evidence_sha256": "f40467fbbce9214925973631e57ce5cc54468a55644eff0c0072b2fcafbf8553",
+      "candidate_id": "chapter11-p665-699-c031",
+      "reason": "页眉印刷页751，末1及碎空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 673,
+      "find": "{Hsiao Erb-bei cbieh-bun)",
+      "replace": "(Hsiao Erh-hei chieh-hun)",
+      "evidence": "tmp/volume15/main-visual/detail-p-673.png",
+      "evidence_sha256": "f40467fbbce9214925973631e57ce5cc54468a55644eff0c0072b2fcafbf8553",
+      "candidate_id": "chapter11-p665-699-c032",
+      "reason": "正文题名圆括号及多处h字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 673,
+      "find": "{Li Yu-ts'aipan-hud)",
+      "replace": "(Li Yu-ts'ai pan-hua)",
+      "evidence": "tmp/volume15/main-visual/detail-p-673.png",
+      "evidence_sha256": "f40467fbbce9214925973631e57ce5cc54468a55644eff0c0072b2fcafbf8553",
+      "candidate_id": "chapter11-p665-699-c033",
+      "reason": "正文题名圆括号、分词和末a。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 673,
+      "find": "selling their property, (p. 1)",
+      "replace": "selling their property. (p. 1)",
+      "evidence": "tmp/volume15/main-visual/detail-p-673.png",
+      "evidence_sha256": "f40467fbbce9214925973631e57ce5cc54468a55644eff0c0072b2fcafbf8553",
+      "candidate_id": "chapter11-p665-699-c034",
+      "reason": "长引文末原图为句号，不是逗号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 674,
+      "find": "Ten years the only one.\n                    Every year",
+      "replace": "Ten years the only one.\n\n                    Every year",
+      "evidence": "tmp/volume15/main-visual/detail-p-674.png",
+      "evidence_sha256": "719413c3a9a7dffc88084e893a6626df7b71f76d3302d853da733c9e82572c9a",
+      "candidate_id": "chapter11-p665-699-c035",
+      "reason": "十六行歌谣第4行后原图有分节空行。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 674,
+      "find": "Still it's Yen Heng-yuan.\n                    Why don't",
+      "replace": "Still it's Yen Heng-yuan.\n\n                    Why don't",
+      "evidence": "tmp/volume15/main-visual/detail-p-674.png",
+      "evidence_sha256": "719413c3a9a7dffc88084e893a6626df7b71f76d3302d853da733c9e82572c9a",
+      "candidate_id": "chapter11-p665-699-c036",
+      "reason": "歌谣第8行后恢复原图分节。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 674,
+      "find": "Just mark it with your thumb;\n                    Save us",
+      "replace": "Just mark it with your thumb;\n\n                    Save us",
+      "evidence": "tmp/volume15/main-visual/detail-p-674.png",
+      "evidence_sha256": "719413c3a9a7dffc88084e893a6626df7b71f76d3302d853da733c9e82572c9a",
+      "candidate_id": "chapter11-p665-699-c037",
+      "reason": "歌谣第12行后恢复原图分节。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 674,
+      "find": "{Li-chia-chuang\ntipien-ch'ieri)",
+      "replace": "(Li-chia-chuang\nti pien-ch'ien)",
+      "evidence": "tmp/volume15/main-visual/detail-p-674.png",
+      "evidence_sha256": "719413c3a9a7dffc88084e893a6626df7b71f76d3302d853da733c9e82572c9a",
+      "candidate_id": "chapter11-p665-699-c038",
+      "reason": "正文题名圆括号、ti分词与n字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 674,
+      "find": "In 195 5,",
+      "replace": "In 1955,",
+      "evidence": "tmp/volume15/main-visual/detail-p-674.png",
+      "evidence_sha256": "719413c3a9a7dffc88084e893a6626df7b71f76d3302d853da733c9e82572c9a",
+      "candidate_id": "chapter11-p665-699-c039",
+      "reason": "正文年份1955碎空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 674,
+      "find": "San-li-wari",
+      "replace": "San-li-wan",
+      "evidence": "tmp/volume15/main-visual/detail-p-674.png",
+      "evidence_sha256": "719413c3a9a7dffc88084e893a6626df7b71f76d3302d853da733c9e82572c9a",
+      "candidate_id": "chapter11-p665-699-c040",
+      "reason": "正文题名wan末n。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 675,
+      "find": "Ling-cb'uan-tung",
+      "replace": "Ling-ch'uan-tung",
+      "evidence": "tmp/volume15/main-visual/detail-p-675.png",
+      "evidence_sha256": "01e10cca91939aab0b2f8d4b86a7668c2e61249a98f59cc85a2d149d661dd22d",
+      "candidate_id": "chapter11-p665-699-c041",
+      "reason": "正文题名h字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 675,
+      "find": "T'ai-jiang chao",
+      "replace": "T'ai-yang chao",
+      "evidence": "tmp/volume15/main-visual/detail-p-675.png",
+      "evidence_sha256": "01e10cca91939aab0b2f8d4b86a7668c2e61249a98f59cc85a2d149d661dd22d",
+      "candidate_id": "chapter11-p665-699-c042",
+      "reason": "正文题名yang首y。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 675,
+      "find": "Prize in 19 51.",
+      "replace": "Prize in 1951.",
+      "evidence": "tmp/volume15/main-visual/detail-p-675.png",
+      "evidence_sha256": "01e10cca91939aab0b2f8d4b86a7668c2e61249a98f59cc85a2d149d661dd22d",
+      "candidate_id": "chapter11-p665-699-c043",
+      "reason": "正文年份1951碎空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 676,
+      "find": "Pao-feng tsou-y'ii",
+      "replace": "Pao-feng tsou-yü",
+      "evidence": "tmp/volume15/main-visual/detail-p-676.png",
+      "evidence_sha256": "24959386888d84e22941fcbd9f4d143657a6de8200a21f49b258c21447f1cf9c",
+      "candidate_id": "chapter11-p665-699-c044",
+      "reason": "正文题名yü双点；保留源书tsou，不按常见转写改写。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 676,
+      "find": "{Shan-hsiang chu-\npien)",
+      "replace": "(Shan-hsiang chü-\npien)",
+      "evidence": "tmp/volume15/main-visual/detail-p-676.png",
+      "evidence_sha256": "24959386888d84e22941fcbd9f4d143657a6de8200a21f49b258c21447f1cf9c",
+      "candidate_id": "chapter11-p665-699-c045",
+      "reason": "正文题名圆括号与ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 676,
+      "find": "Hsin erh-n'u jing-hsiung chuan",
+      "replace": "Hsin erh-nü ying-hsiung chuan",
+      "evidence": "tmp/volume15/main-visual/detail-p-676.png",
+      "evidence_sha256": "24959386888d84e22941fcbd9f4d143657a6de8200a21f49b258c21447f1cf9c",
+      "candidate_id": "chapter11-p665-699-c046",
+      "reason": "正文题名nü双点与ying首y。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 677,
+      "find": "Heroes of Uu-liang (JJu-liang jing-hsiung chuari)",
+      "replace": "Heroes of Lü-liang (Lü-liang ying-hsiung chuan)",
+      "evidence": "tmp/volume15/main-visual/detail-p-677.png",
+      "evidence_sha256": "24fce6394696537463975b1a401ddfb7543b839ecc1e2277d876478d1bb4aae6",
+      "candidate_id": "chapter11-p665-699-c047",
+      "reason": "第一次书名Lü与罗马字ying/chuan。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 677,
+      "find": "career. Heroes of Uu-liang",
+      "replace": "career. Heroes of Lü-liang",
+      "evidence": "tmp/volume15/main-visual/detail-p-677.png",
+      "evidence_sha256": "24fce6394696537463975b1a401ddfb7543b839ecc1e2277d876478d1bb4aae6",
+      "candidate_id": "chapter11-p665-699-c048",
+      "reason": "第二次英文书名Lü字形及双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 677,
+      "find": "{Ssu-yang-yuan Chao ta-shu)",
+      "replace": "(Ssu-yang-yuan Chao ta-shu)",
+      "evidence": "tmp/volume15/main-visual/detail-p-677.png",
+      "evidence_sha256": "24fce6394696537463975b1a401ddfb7543b839ecc1e2277d876478d1bb4aae6",
+      "candidate_id": "chapter11-p665-699-c049",
+      "reason": "正文题名圆括号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 677,
+      "find": "Liu Pai-yii",
+      "replace": "Liu Pai-yü",
+      "evidence": "tmp/volume15/main-visual/detail-p-677.png",
+      "evidence_sha256": "24fce6394696537463975b1a401ddfb7543b839ecc1e2277d876478d1bb4aae6",
+      "candidate_id": "chapter11-p665-699-c050",
+      "reason": "正文人名ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 678,
+      "find": "{San-ch'ien-li chiang-shan)",
+      "replace": "(San-ch'ien-li chiang-shan)",
+      "evidence": "tmp/volume15/main-visual/detail-p-678.png",
+      "evidence_sha256": "d0d6e234c4c4706d62e0e26fc6ce52b4cb176334de5f596f3a1d407b851e132e",
+      "candidate_id": "chapter11-p665-699-c051",
+      "reason": "正文题名圆括号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 678,
+      "find": "in A. thousand miles",
+      "replace": "in A thousand miles",
+      "evidence": "tmp/volume15/main-visual/detail-p-678.png",
+      "evidence_sha256": "d0d6e234c4c4706d62e0e26fc6ce52b4cb176334de5f596f3a1d407b851e132e",
+      "candidate_id": "chapter11-p665-699-c052",
+      "reason": "英文书名A后扫描点误入句点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 679,
+      "find": "Snow {Hsueh)",
+      "replace": "Snow (Hsueh)",
+      "evidence": "tmp/volume15/main-visual/detail-p-679.png",
+      "evidence_sha256": "6ac6be96f5d36154e05fba0004700fb2f6b43ac414021dd937450e5819ef1fb3",
+      "candidate_id": "chapter11-p665-699-c053",
+      "reason": "正文题名圆括号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 679,
+      "find": "force {Yuan-tung-li)",
+      "replace": "force (Yuan-tung-li)",
+      "evidence": "tmp/volume15/main-visual/detail-p-679.png",
+      "evidence_sha256": "6ac6be96f5d36154e05fba0004700fb2f6b43ac414021dd937450e5819ef1fb3",
+      "candidate_id": "chapter11-p665-699-c054",
+      "reason": "正文题名圆括号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 680,
+      "find": "{Ch'eng-fengp'o-lang)",
+      "replace": "(Ch'eng-feng p'o-lang)",
+      "evidence": "tmp/volume15/main-visual/detail-p-680.png",
+      "evidence_sha256": "b838f469b09023ad55a6f6a1276ea8c4a399ef8d98110153ead2c48e3c0e937b",
+      "candidate_id": "chapter11-p665-699-c055",
+      "reason": "正文题名圆括号与分词空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 680,
+      "find": "Ya-l'u-chiang",
+      "replace": "Ya-lü-chiang",
+      "evidence": "tmp/volume15/main-visual/detail-p-680.png",
+      "evidence_sha256": "b838f469b09023ad55a6f6a1276ea8c4a399ef8d98110153ead2c48e3c0e937b",
+      "candidate_id": "chapter11-p665-699-c056",
+      "reason": "正文河名lü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 680,
+      "find": "Potential [Ch'ien-li)",
+      "replace": "Potential (Ch'ien-li)",
+      "evidence": "tmp/volume15/main-visual/detail-p-680.png",
+      "evidence_sha256": "b838f469b09023ad55a6f6a1276ea8c4a399ef8d98110153ead2c48e3c0e937b",
+      "candidate_id": "chapter11-p665-699-c057",
+      "reason": "正文题名圆括号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 680,
+      "find": "Prime movingforce",
+      "replace": "Prime moving force",
+      "evidence": "tmp/volume15/main-visual/detail-p-680.png",
+      "evidence_sha256": "b838f469b09023ad55a6f6a1276ea8c4a399ef8d98110153ead2c48e3c0e937b",
+      "candidate_id": "chapter11-p665-699-c058",
+      "reason": "正文英文书名词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 681,
+      "find": "{Tsai ho-p'ing ti jih-t^u-li)",
+      "replace": "(Tsai ho-p'ing ti jih-tzu-li)",
+      "evidence": "tmp/volume15/main-visual/detail-p-681.png",
+      "evidence_sha256": "a2e995741034bdc230879182864f9cac6d33de28b564dbdac74f9557b98621ac",
+      "candidate_id": "chapter11-p665-699-c059",
+      "reason": "正文题名圆括号与tzu的z。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 681,
+      "find": "Theflashesof lightning",
+      "replace": "The flashes of lightning",
+      "evidence": "tmp/volume15/main-visual/detail-p-681.png",
+      "evidence_sha256": "a2e995741034bdc230879182864f9cac6d33de28b564dbdac74f9557b98621ac",
+      "candidate_id": "chapter11-p665-699-c060",
+      "reason": "散文引文词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 681,
+      "find": "Tsai bo-p'ing ti jib-t^u li",
+      "replace": "Tsai ho-p'ing ti jih-tzu li",
+      "evidence": "tmp/volume15/chapter11-native/p-681-notes.png",
+      "evidence_sha256": "9edc6225c98c8bf80153b567c3b5f4ded02354271678630c3b6344e1e01cb3dc",
+      "candidate_id": "chapter11-p665-699-c061",
+      "reason": "原注9转写h/z误识；保留本注源书tzu li不连字符。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 682,
+      "find": "Pai-sbe-chuan",
+      "replace": "Pai-she-chuan",
+      "evidence": "tmp/volume15/main-visual/detail-p-682.png",
+      "evidence_sha256": "147bb02a97f07589739a794c355458886e919106faa153a0f35a7cbfb05af38b",
+      "candidate_id": "chapter11-p665-699-c062",
+      "reason": "正文题名h误识b。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 682,
+      "find": "K'un-ch'u\ndrama",
+      "replace": "K'un-ch'ü\ndrama",
+      "evidence": "tmp/volume15/main-visual/detail-p-682.png",
+      "evidence_sha256": "147bb02a97f07589739a794c355458886e919106faa153a0f35a7cbfb05af38b",
+      "candidate_id": "chapter11-p665-699-c063",
+      "reason": "正文剧种名ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 682,
+      "find": "[Sbih-wu-kuan)",
+      "replace": "(Shih-wu-kuan)",
+      "evidence": "tmp/volume15/main-visual/detail-p-682.png",
+      "evidence_sha256": "147bb02a97f07589739a794c355458886e919106faa153a0f35a7cbfb05af38b",
+      "candidate_id": "chapter11-p665-699-c064",
+      "reason": "正文剧名圆括号及h。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 682,
+      "find": "Tsai bsin shih-wu",
+      "replace": "Tsai hsin shih-wu",
+      "evidence": "tmp/volume15/main-visual/detail-p-682.png",
+      "evidence_sha256": "147bb02a97f07589739a794c355458886e919106faa153a0f35a7cbfb05af38b",
+      "candidate_id": "chapter11-p665-699-c065",
+      "reason": "正文剧名hsin的h。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 682,
+      "find": "Ts'ao Yii",
+      "replace": "Ts'ao Yü",
+      "evidence": "tmp/volume15/main-visual/detail-p-682.png",
+      "evidence_sha256": "147bb02a97f07589739a794c355458886e919106faa153a0f35a7cbfb05af38b",
+      "candidate_id": "chapter11-p665-699-c066",
+      "reason": "正文人名ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 682,
+      "find": "Ming-/ang",
+      "replace": "Ming-lang",
+      "evidence": "tmp/volume15/main-visual/detail-p-682.png",
+      "evidence_sha256": "147bb02a97f07589739a794c355458886e919106faa153a0f35a7cbfb05af38b",
+      "candidate_id": "chapter11-p665-699-c067",
+      "reason": "正文剧名l误识斜线。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 683,
+      "find": "Cb'un-miao",
+      "replace": "Ch'un-miao",
+      "evidence": "tmp/volume15/main-visual/detail-p-683.png",
+      "evidence_sha256": "24069ad998f11f81b56a8ba8303db12c57eb3038e15fc40c39eb08553102c7f9",
+      "candidate_id": "chapter11-p665-699-c068",
+      "reason": "正文剧名h误识b。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 683,
+      "find": "Tafeng ko",
+      "replace": "Ta feng ko",
+      "evidence": "tmp/volume15/main-visual/detail-p-683.png",
+      "evidence_sha256": "24069ad998f11f81b56a8ba8303db12c57eb3038e15fc40c39eb08553102c7f9",
+      "candidate_id": "chapter11-p665-699-c069",
+      "reason": "正文剧名词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 683,
+      "find": "chia p'u-t^u",
+      "replace": "chia p'u-tzu",
+      "evidence": "tmp/volume15/main-visual/detail-p-683.png",
+      "evidence_sha256": "24069ad998f11f81b56a8ba8303db12c57eb3038e15fc40c39eb08553102c7f9",
+      "candidate_id": "chapter11-p665-699-c070",
+      "reason": "正文电影名tzu的z。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 683,
+      "find": "[Ch'ien-wan pu-yao wang-chi)",
+      "replace": "(Ch'ien-wan pu-yao wang-chi)",
+      "evidence": "tmp/volume15/main-visual/detail-p-683.png",
+      "evidence_sha256": "24069ad998f11f81b56a8ba8303db12c57eb3038e15fc40c39eb08553102c7f9",
+      "candidate_id": "chapter11-p665-699-c071",
+      "reason": "正文剧名圆括号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 683,
+      "find": "Mao-ch'engchi",
+      "replace": "Mao-ch'eng chi",
+      "evidence": "tmp/volume15/main-visual/detail-p-683.png",
+      "evidence_sha256": "24069ad998f11f81b56a8ba8303db12c57eb3038e15fc40c39eb08553102c7f9",
+      "candidate_id": "chapter11-p665-699-c072",
+      "reason": "正文书名词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 683,
+      "find": "hsiang-t^u",
+      "replace": "hsiang-tzu",
+      "evidence": "tmp/volume15/main-visual/detail-p-683.png",
+      "evidence_sha256": "24069ad998f11f81b56a8ba8303db12c57eb3038e15fc40c39eb08553102c7f9",
+      "candidate_id": "chapter11-p665-699-c073",
+      "reason": "正文书名tzu的z。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 683,
+      "find": "great eclat",
+      "replace": "great éclat",
+      "evidence": "tmp/volume15/main-visual/detail-p-683.png",
+      "evidence_sha256": "24069ad998f11f81b56a8ba8303db12c57eb3038e15fc40c39eb08553102c7f9",
+      "candidate_id": "chapter11-p665-699-c074",
+      "reason": "正文é重音，原图可见。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 684,
+      "find": "habitues of a Peking",
+      "replace": "habitués of a Peking",
+      "evidence": "tmp/volume15/main-visual/detail-p-684.png",
+      "evidence_sha256": "e49fd1c5f9f758ef5e324f16096d073750b8e8fc4c53f164b5e569459d8cb5b3",
+      "candidate_id": "chapter11-p665-699-c075",
+      "reason": "正文é重音，原图可见。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 684,
+      "find": ")-i4.",
+      "replace": "5-14.",
+      "evidence": "tmp/volume15/chapter11-native/p-684-notes.png",
+      "evidence_sha256": "797bdaef2056b4691873211df50e16ae2f14b7dc45b2e28337a069001553f6b6",
+      "candidate_id": "chapter11-p665-699-c076",
+      "reason": "原注10定位5—14，需原像素补核。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 685,
+      "find": "1956.n Its accusations",
+      "replace": "1956.11 Its accusations",
+      "evidence": "tmp/volume15/main-visual/detail-p-685.png",
+      "evidence_sha256": "ffe4a4e4029e502ebb106ba26994d369eba2db4af51cac7d9e2376b55cae47b5",
+      "candidate_id": "chapter11-p665-699-c077",
+      "reason": "原注11正文上标被误识n。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 685,
+      "find": "Tsu-chib-pu",
+      "replace": "Tsu-chih-pu",
+      "evidence": "tmp/volume15/main-visual/detail-p-685.png",
+      "evidence_sha256": "ffe4a4e4029e502ebb106ba26994d369eba2db4af51cac7d9e2376b55cae47b5",
+      "candidate_id": "chapter11-p665-699-c078",
+      "reason": "正文题名h误识b。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 685,
+      "find": "]en-minmm-hsutb, 6 (19)6), 6-21. and 10 (1956), 48-J9.",
+      "replace": "Jen-min wen-hsueh, 6 (1956), 6-21. and 10 (1956), 48-59.",
+      "evidence": "tmp/volume15/chapter11-native/p-685-notes.png",
+      "evidence_sha256": "8f41df216d9b4cc93ba0b000f74e445444751ded70cbdc5188e6740bf2bbd7ee",
+      "candidate_id": "chapter11-p665-699-c079",
+      "reason": "原注11刊名、年份和末定位59，保留源书21后的句点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 685,
+      "find": "Ibid., 9(19)6),",
+      "replace": "Ibid., 9 (1956),",
+      "evidence": "tmp/volume15/chapter11-native/p-685-notes.png",
+      "evidence_sha256": "8f41df216d9b4cc93ba0b000f74e445444751ded70cbdc5188e6740bf2bbd7ee",
+      "candidate_id": "chapter11-p665-699-c080",
+      "reason": "原注12卷期与年份。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 686,
+      "find": "newjang-ko works",
+      "replace": "new yang-ko works",
+      "evidence": "tmp/volume15/main-visual/detail-p-686.png",
+      "evidence_sha256": "e1e6dd36dfa3c3621c55f50217df6aee96803e95b9b78db00b700026ec938ed4",
+      "candidate_id": "chapter11-p665-699-c081",
+      "reason": "引文yang-ko首y及词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 686,
+      "find": "Lai-fang-d>e",
+      "replace": "Lai-fang-che",
+      "evidence": "tmp/volume15/main-visual/detail-p-686.png",
+      "evidence_sha256": "e1e6dd36dfa3c3621c55f50217df6aee96803e95b9b78db00b700026ec938ed4",
+      "candidate_id": "chapter11-p665-699-c082",
+      "reason": "正文题名che字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 686,
+      "find": "15 Chou Yang,",
+      "replace": "13 Chou Yang,",
+      "evidence": "tmp/volume15/chapter11-native/p-686-notes.png",
+      "evidence_sha256": "96caeff3d57b09becee94c4946048425c05bd0f553837b33a676eaa2f1a417d8",
+      "candidate_id": "chapter11-p665-699-c083",
+      "reason": "原注13定义编号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 686,
+      "find": "Piao-hsien bsin ti cb'iin-cbung ti sbib-tai",
+      "replace": "Piao-hsien hsin ti ch'ün-chung ti shih-tai",
+      "evidence": "tmp/volume15/chapter11-native/p-686-notes.png",
+      "evidence_sha256": "96caeff3d57b09becee94c4946048425c05bd0f553837b33a676eaa2f1a417d8",
+      "candidate_id": "chapter11-p665-699-c084",
+      "reason": "原注13题名h与ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 686,
+      "find": "jen-min wen-hsmb, 7(19)6),",
+      "replace": "Jen-min wen-hsueh, 7 (1956),",
+      "evidence": "tmp/volume15/chapter11-native/p-686-notes.png",
+      "evidence_sha256": "96caeff3d57b09becee94c4946048425c05bd0f553837b33a676eaa2f1a417d8",
+      "candidate_id": "chapter11-p665-699-c085",
+      "reason": "原注14刊名首J及字形、年份。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 687,
+      "find": "teria comefirstand artistic",
+      "replace": "teria come first and artistic",
+      "evidence": "tmp/volume15/main-visual/detail-p-687.png",
+      "evidence_sha256": "eece4bdef4efb377fc5f632948ab3ede35739d4e202d42ee59e9294d55787cd3",
+      "candidate_id": "chapter11-p665-699-c086",
+      "reason": "散文引文词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 687,
+      "find": "1 j Ho Chih,",
+      "replace": "15 Ho Chih,",
+      "evidence": "tmp/volume15/chapter11-native/p-687-notes.png",
+      "evidence_sha256": "0449c44b9b062e7a7348aa30ad6f9d1bf0e4835352dfa5ac29e2a568c60dc6aa",
+      "candidate_id": "chapter11-p665-699-c087",
+      "reason": "原注15定义编号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 687,
+      "find": "]en-min wen-",
+      "replace": "Jen-min wen-",
+      "evidence": "tmp/volume15/chapter11-native/p-687-notes.png",
+      "evidence_sha256": "0449c44b9b062e7a7348aa30ad6f9d1bf0e4835352dfa5ac29e2a568c60dc6aa",
+      "candidate_id": "chapter11-p665-699-c088",
+      "reason": "原注15刊名首字母J。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 687,
+      "find": "9 (19)6), 1-13.",
+      "replace": "9 (1956), 1-13.",
+      "evidence": "tmp/volume15/chapter11-native/p-687-notes.png",
+      "evidence_sha256": "0449c44b9b062e7a7348aa30ad6f9d1bf0e4835352dfa5ac29e2a568c60dc6aa",
+      "candidate_id": "chapter11-p665-699-c089",
+      "reason": "原注15刊期年份1956。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 687,
+      "find": "Wen-ibsueh-hii, j (19)7),",
+      "replace": "Wen-i hsueh-hsi, 5 (1957),",
+      "evidence": "tmp/volume15/chapter11-native/p-687-notes.png",
+      "evidence_sha256": "0449c44b9b062e7a7348aa30ad6f9d1bf0e4835352dfa5ac29e2a568c60dc6aa",
+      "candidate_id": "chapter11-p665-699-c090",
+      "reason": "原注16刊名分词/hsi及卷期年份。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 688,
+      "find": "Ch'ii Ch'iu-pai",
+      "replace": "Ch'ü Ch'iu-pai",
+      "evidence": "tmp/volume15/main-visual/detail-p-688.png",
+      "evidence_sha256": "00c4e007340ced998c78382e37740291ffda6887e57a9a05b4fc4c7d30013779",
+      "candidate_id": "chapter11-p665-699-c091",
+      "reason": "正文人名ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 688,
+      "find": "Fokkemain Literary doctrine in China and Soviet influence, if)6-6o,",
+      "replace": "Fokkema in Literary doctrine in China and Soviet influence, 1956-60,",
+      "evidence": "tmp/volume15/chapter11-native/p-688-notes.png",
+      "evidence_sha256": "0fc47dff0090437fd7d0e22c3fb3541575282eddec5b568ef75e8ca4917c4bb0",
+      "candidate_id": "chapter11-p665-699-c092",
+      "reason": "原注17作者与介词空格、书名年段1956—60。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 689,
+      "find": "Li T^u-ch'eng",
+      "replace": "Li Tzu-ch'eng",
+      "evidence": "tmp/volume15/main-visual/detail-p-689.png",
+      "evidence_sha256": "51c3529f0ae3b6e57452d6eb6246534aab69ad6976ffdfc33b12f26814a4ee6b",
+      "candidate_id": "chapter11-p665-699-c093",
+      "reason": "正文书名Tzu的z。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 689,
+      "find": "Yii P'ing-po",
+      "replace": "Yü P'ing-po",
+      "evidence": "tmp/volume15/main-visual/detail-p-689.png",
+      "evidence_sha256": "51c3529f0ae3b6e57452d6eb6246534aab69ad6976ffdfc33b12f26814a4ee6b",
+      "candidate_id": "chapter11-p665-699-c094",
+      "reason": "正文人名Yü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 689,
+      "find": "Wen-ipao, 7(1957). i°~l'. trans. inNieh",
+      "replace": "Wen-i pao, 7 (1957), 10-11, trans. in Nieh",
+      "evidence": "tmp/volume15/chapter11-native/p-689-notes.png",
+      "evidence_sha256": "d2a7f80042609061b8862a2dfc93800d220a79a59e60b7af53c8a93dfacca942",
+      "candidate_id": "chapter11-p665-699-c095",
+      "reason": "原注18刊名空格、卷期/页码10—11与标点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 689,
+      "find": "Wen-ipao, j (1958),",
+      "replace": "Wen-i pao, 5 (1958),",
+      "evidence": "tmp/volume15/chapter11-native/p-689-notes.png",
+      "evidence_sha256": "d2a7f80042609061b8862a2dfc93800d220a79a59e60b7af53c8a93dfacca942",
+      "candidate_id": "chapter11-p665-699-c096",
+      "reason": "原注19刊名空格与卷期5。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 690,
+      "find": "as a quotafiller.",
+      "replace": "as a quota filler.",
+      "evidence": "tmp/volume15/main-visual/detail-p-690.png",
+      "evidence_sha256": "f9af520638114d27a343aa4e2b8d81a1e47165b5698887be33614afc2c71d833",
+      "candidate_id": "chapter11-p665-699-c097",
+      "reason": "正文词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 690,
+      "find": "withfivehundred men",
+      "replace": "with five hundred men",
+      "evidence": "tmp/volume15/main-visual/detail-p-690.png",
+      "evidence_sha256": "f9af520638114d27a343aa4e2b8d81a1e47165b5698887be33614afc2c71d833",
+      "candidate_id": "chapter11-p665-699-c098",
+      "reason": "四行诗内词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 690,
+      "find": "jtn-min wen-bsueb, 6\n   (i 9 S 8),",
+      "replace": "Jen-min wen-hsueh, 6\n   (1958),",
+      "evidence": "tmp/volume15/chapter11-native/p-690-notes.png",
+      "evidence_sha256": "a4045a56db73ec9f0903c4340de7f1fd527cbd1c1967944110cf1e559a25db08",
+      "candidate_id": "chapter11-p665-699-c099",
+      "reason": "原注21刊名及年份1958。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 690,
+      "find": "Tsa-kuo cbou-k'an",
+      "replace": "Tsu-kuo chou-k'an",
+      "evidence": "tmp/volume15/chapter11-native/p-690-notes.png",
+      "evidence_sha256": "a4045a56db73ec9f0903c4340de7f1fd527cbd1c1967944110cf1e559a25db08",
+      "candidate_id": "chapter11-p665-699-c100",
+      "reason": "原注22刊名u和h字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 690,
+      "find": "1959), 45-46.",
+      "replace": "1959), 43-46.",
+      "evidence": "tmp/volume15/chapter11-native/p-690-notes.png",
+      "evidence_sha256": "a4045a56db73ec9f0903c4340de7f1fd527cbd1c1967944110cf1e559a25db08",
+      "candidate_id": "chapter11-p665-699-c101",
+      "reason": "原注22定位43—46，首页末位3。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 690,
+      "find": "Hung-cb''/ ko-yao",
+      "replace": "Hung-ch'i ko-yao",
+      "evidence": "tmp/volume15/chapter11-native/p-690-notes.png",
+      "evidence_sha256": "a4045a56db73ec9f0903c4340de7f1fd527cbd1c1967944110cf1e559a25db08",
+      "candidate_id": "chapter11-p665-699-c102",
+      "reason": "原注23书名ch'i。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 691,
+      "find": "Songs of the redflag,to",
+      "replace": "Songs of the red flag, to",
+      "evidence": "tmp/volume15/main-visual/detail-p-691.png",
+      "evidence_sha256": "49c8eaac5e654a783e7fd921a8473326a7d87d427f8b4d8ee2efc20100bf17e0",
+      "candidate_id": "chapter11-p665-699-c103",
+      "reason": "正文英文书名词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 691,
+      "find": "andfiveholy peaks",
+      "replace": "and five holy peaks",
+      "evidence": "tmp/volume15/main-visual/detail-p-691.png",
+      "evidence_sha256": "49c8eaac5e654a783e7fd921a8473326a7d87d427f8b4d8ee2efc20100bf17e0",
+      "candidate_id": "chapter11-p665-699-c104",
+      "reason": "七行诗内部词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 691,
+      "find": "Hung-th'i ko-yao",
+      "replace": "Hung-ch'i ko-yao",
+      "evidence": "tmp/volume15/chapter11-native/p-691-notes.png",
+      "evidence_sha256": "4aadd06dddecbe19b04bbd0fd8bd440ed426cea6523d050dedc8c54a8e182897",
+      "candidate_id": "chapter11-p665-699-c105",
+      "reason": "原注24书名ch'i的c。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 691,
+      "find": "2j Kuo Mo-jo,",
+      "replace": "25 Kuo Mo-jo,",
+      "evidence": "tmp/volume15/chapter11-native/p-691-notes.png",
+      "evidence_sha256": "4aadd06dddecbe19b04bbd0fd8bd440ed426cea6523d050dedc8c54a8e182897",
+      "candidate_id": "chapter11-p665-699-c106",
+      "reason": "原注25定义编号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 691,
+      "find": "jen-minacn-hsueh, 1 (19S9),",
+      "replace": "Jen-min wen-hsueh, 1 (1959),",
+      "evidence": "tmp/volume15/chapter11-native/p-691-notes.png",
+      "evidence_sha256": "4aadd06dddecbe19b04bbd0fd8bd440ed426cea6523d050dedc8c54a8e182897",
+      "candidate_id": "chapter11-p665-699-c107",
+      "reason": "原注25刊名、词间空格及年份。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 691,
+      "find": "Sbih-k'an, 3 (195 8),",
+      "replace": "Shih-k'an, 3 (1958),",
+      "evidence": "tmp/volume15/chapter11-native/p-691-notes.png",
+      "evidence_sha256": "4aadd06dddecbe19b04bbd0fd8bd440ed426cea6523d050dedc8c54a8e182897",
+      "candidate_id": "chapter11-p665-699-c108",
+      "reason": "原注26刊名h和年份碎空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 692,
+      "find": "77°",
+      "replace": "770",
+      "evidence": "tmp/volume15/main-visual/detail-p-692.png",
+      "evidence_sha256": "e7ff531c6e5922def46a68dab4623eff1c7d221aca6a7fa7c1ab67eb5d50754f",
+      "candidate_id": "chapter11-p665-699-c109",
+      "reason": "页眉印刷页770，末0误识度符。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 692,
+      "find": "Liang Shang-ch'iian (b.",
+      "replace": "Liang Shang-ch'üan (b.",
+      "evidence": "tmp/volume15/main-visual/detail-p-692.png",
+      "evidence_sha256": "e7ff531c6e5922def46a68dab4623eff1c7d221aca6a7fa7c1ab67eb5d50754f",
+      "candidate_id": "chapter11-p665-699-c110",
+      "reason": "正文人名ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 692,
+      "find": "A rainbowfloatsin",
+      "replace": "A rainbow floats in",
+      "evidence": "tmp/volume15/main-visual/detail-p-692.png",
+      "evidence_sha256": "e7ff531c6e5922def46a68dab4623eff1c7d221aca6a7fa7c1ab67eb5d50754f",
+      "candidate_id": "chapter11-p665-699-c111",
+      "reason": "六行诗内词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 692,
+      "find": "Tang-taiaitn-bsuibkai-kuant(s>).",
+      "replace": "Tang-tai wen-hsueh kai-kuan, 63.",
+      "evidence": "tmp/volume15/chapter11-native/p-692-notes.png",
+      "evidence_sha256": "37f12f0c4c5a58acf92b9c615f0188d5072e2171a089f1ec7520d9271c2d38d3",
+      "candidate_id": "chapter11-p665-699-c112",
+      "reason": "原注27题名与定位63严重误识，依原图核。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 692,
+      "find": "28 Liang Shang-ch'iian,",
+      "replace": "28 Liang Shang-ch'üan,",
+      "evidence": "tmp/volume15/chapter11-native/p-692-notes.png",
+      "evidence_sha256": "37f12f0c4c5a58acf92b9c615f0188d5072e2171a089f1ec7520d9271c2d38d3",
+      "candidate_id": "chapter11-p665-699-c113",
+      "reason": "原注28作者ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 692,
+      "find": "Shan-cb'uan\n   cbi",
+      "replace": "Shan-ch'uan\n   chi",
+      "evidence": "tmp/volume15/chapter11-native/p-692-notes.png",
+      "evidence_sha256": "37f12f0c4c5a58acf92b9c615f0188d5072e2171a089f1ec7520d9271c2d38d3",
+      "candidate_id": "chapter11-p665-699-c114",
+      "reason": "原注28书名h字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 692,
+      "find": "Republic ojChina",
+      "replace": "Republic of China",
+      "evidence": "tmp/volume15/chapter11-native/p-692-notes.png",
+      "evidence_sha256": "37f12f0c4c5a58acf92b9c615f0188d5072e2171a089f1ec7520d9271c2d38d3",
+      "candidate_id": "chapter11-p665-699-c115",
+      "reason": "原注28书名of字形和词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 693,
+      "find": "Rabchai Tsazang (b. 1955)",
+      "replace": "Rabchai Tsazang (b. 1935)",
+      "evidence": "tmp/volume15/main-visual/detail-p-693.png",
+      "evidence_sha256": "a249d65d63e457f49c568b2957a22e92f8141bd2f7aebc6dc72efea27b4d54cb",
+      "candidate_id": "chapter11-p665-699-c116",
+      "reason": "正文生年原图1935，中位3误识5。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 693,
+      "find": "Ts'ao Yii",
+      "replace": "Ts'ao Yü",
+      "evidence": "tmp/volume15/main-visual/detail-p-693.png",
+      "evidence_sha256": "a249d65d63e457f49c568b2957a22e92f8141bd2f7aebc6dc72efea27b4d54cb",
+      "candidate_id": "chapter11-p665-699-c117",
+      "reason": "正文人名ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 693,
+      "find": "Wang Chao-ch'un",
+      "replace": "Wang Chao-chün",
+      "evidence": "tmp/volume15/main-visual/detail-p-693.png",
+      "evidence_sha256": "a249d65d63e457f49c568b2957a22e92f8141bd2f7aebc6dc72efea27b4d54cb",
+      "candidate_id": "chapter11-p665-699-c118",
+      "reason": "正文剧名ü双点，非撇号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 693,
+      "find": "1959 Liang Shang-ch'iian",
+      "replace": "1959 Liang Shang-ch'üan",
+      "evidence": "tmp/volume15/main-visual/detail-p-693.png",
+      "evidence_sha256": "a249d65d63e457f49c568b2957a22e92f8141bd2f7aebc6dc72efea27b4d54cb",
+      "candidate_id": "chapter11-p665-699-c119",
+      "reason": "正文作者名ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 693,
+      "find": "Pai-jun 0-po chiao-hsiang\nshib",
+      "replace": "Pai-yun O-po chiao-hsiang\nshih",
+      "evidence": "tmp/volume15/main-visual/detail-p-693.png",
+      "evidence_sha256": "a249d65d63e457f49c568b2957a22e92f8141bd2f7aebc6dc72efea27b4d54cb",
+      "candidate_id": "chapter11-p665-699-c120",
+      "reason": "正文题名yun首y、字母O及shih的h。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 693,
+      "find": "29 Liang Shang-ch'iian,",
+      "replace": "29 Liang Shang-ch'üan,",
+      "evidence": "tmp/volume15/chapter11-native/p-693-notes.png",
+      "evidence_sha256": "60ec3e5ab28c68b599df498aa11432b3fb2182af01430157c59f5ccca741ee4c",
+      "candidate_id": "chapter11-p665-699-c121",
+      "reason": "原注29作者ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 693,
+      "find": "Shib-k'an",
+      "replace": "Shih-k'an",
+      "evidence": "tmp/volume15/chapter11-native/p-693-notes.png",
+      "evidence_sha256": "60ec3e5ab28c68b599df498aa11432b3fb2182af01430157c59f5ccca741ee4c",
+      "candidate_id": "chapter11-p665-699-c122",
+      "reason": "原注29刊名h误识b。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 693,
+      "find": "PRC, J49.",
+      "replace": "PRC, 549.",
+      "evidence": "tmp/volume15/chapter11-native/p-693-notes.png",
+      "evidence_sha256": "60ec3e5ab28c68b599df498aa11432b3fb2182af01430157c59f5ccca741ee4c",
+      "candidate_id": "chapter11-p665-699-c123",
+      "reason": "原注29定位549。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 693,
+      "find": "50 Liang Shang-ch'iian, K'aihua ti hio-l'u",
+      "replace": "30 Liang Shang-ch'üan, K'ai hua ti kuo-t'u",
+      "evidence": "tmp/volume15/chapter11-native/p-693-notes.png",
+      "evidence_sha256": "60ec3e5ab28c68b599df498aa11432b3fb2182af01430157c59f5ccca741ee4c",
+      "candidate_id": "chapter11-p665-699-c124",
+      "reason": "原注30编号、作者ü及题名kuo-t'u，需原像素补核。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 694,
+      "find": "Chang-bo shut",
+      "replace": "Chang-ho shui",
+      "evidence": "tmp/volume15/main-visual/detail-p-694.png",
+      "evidence_sha256": "c80445cf2f9937813c8b5c719b3359bbaaa0cf7bc6a66a55c9a2d830b0a3218a",
+      "candidate_id": "chapter11-p665-699-c125",
+      "reason": "正文题名h与末i字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 694,
+      "find": "Ch'uan-cb'ang",
+      "replace": "Ch'uan-ch'ang",
+      "evidence": "tmp/volume15/main-visual/detail-p-694.png",
+      "evidence_sha256": "c80445cf2f9937813c8b5c719b3359bbaaa0cf7bc6a66a55c9a2d830b0a3218a",
+      "candidate_id": "chapter11-p665-699-c126",
+      "reason": "正文题名h误识b。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 695,
+      "find": "petrel {Hai-yen)",
+      "replace": "petrel (Hai-yen)",
+      "evidence": "tmp/volume15/main-visual/detail-p-695.png",
+      "evidence_sha256": "8603f998d3201987db6a167515f02173b40a0e7766ba3db0d9a5c985016dd8c6",
+      "candidate_id": "chapter11-p665-699-c127",
+      "reason": "正文题名圆括号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 695,
+      "find": "Thefirst,Song of youth",
+      "replace": "The first, Song of youth",
+      "evidence": "tmp/volume15/main-visual/detail-p-695.png",
+      "evidence_sha256": "8603f998d3201987db6a167515f02173b40a0e7766ba3db0d9a5c985016dd8c6",
+      "candidate_id": "chapter11-p665-699-c128",
+      "reason": "正文词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 695,
+      "find": "]en-min wen-bsmh, 5 (19j8), j I-JO.",
+      "replace": "Jen-min wen-hsueh, 5 (1958), 31-50.",
+      "evidence": "tmp/volume15/chapter11-native/p-695-notes.png",
+      "evidence_sha256": "de565fc109de3edb75e119ec4f997af89bcb00115bbc1364c4079cb9198a943c",
+      "candidate_id": "chapter11-p665-699-c129",
+      "reason": "原注31刊名、年份与书目定位31—50。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 696,
+      "find": "(Hungyen)",
+      "replace": "(Hung yen)",
+      "evidence": "tmp/volume15/main-visual/detail-p-696.png",
+      "evidence_sha256": "588d492a062e38ac99dddff0e6a6172a650d457fe63c5c4e01979fee6a01be4f",
+      "candidate_id": "chapter11-p665-699-c130",
+      "reason": "正文书名转写分词空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 696,
+      "find": "Song ofyouth",
+      "replace": "Song of youth",
+      "evidence": "tmp/volume15/main-visual/detail-p-696.png",
+      "evidence_sha256": "588d492a062e38ac99dddff0e6a6172a650d457fe63c5c4e01979fee6a01be4f",
+      "candidate_id": "chapter11-p665-699-c131",
+      "reason": "正文英文书名词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 696,
+      "find": "Immortality in blamingfire(Tsai lieh-\nhuo cbungyung-sheng)",
+      "replace": "Immortality in blazing fire (Tsai lieh-\nhuo chung yung-sheng)",
+      "evidence": "tmp/volume15/main-visual/detail-p-696.png",
+      "evidence_sha256": "588d492a062e38ac99dddff0e6a6172a650d457fe63c5c4e01979fee6a01be4f",
+      "candidate_id": "chapter11-p665-699-c132",
+      "reason": "正文英文书名blazing及分词、转写chung的h。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 696,
+      "find": "preparations.for her",
+      "replace": "preparations for her",
+      "evidence": "tmp/volume15/main-visual/detail-p-696.png",
+      "evidence_sha256": "588d492a062e38ac99dddff0e6a6172a650d457fe63c5c4e01979fee6a01be4f",
+      "candidate_id": "chapter11-p665-699-c133",
+      "reason": "正文词间扫描点误入句点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 697,
+      "find": "Ch'uang-jeb shih",
+      "replace": "Ch'uang-yeh shih",
+      "evidence": "tmp/volume15/main-visual/detail-p-697.png",
+      "evidence_sha256": "eb16c52d0e5e157a3646f1b626854e8dfa2c5e7bb3364a6ce8938c6f91f8d7b8",
+      "candidate_id": "chapter11-p665-699-c134",
+      "reason": "正文题名yeh首y和h字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 697,
+      "find": "{Chung-ku chi)",
+      "replace": "(Chung-ku chi)",
+      "evidence": "tmp/volume15/main-visual/detail-p-697.png",
+      "evidence_sha256": "eb16c52d0e5e157a3646f1b626854e8dfa2c5e7bb3364a6ce8938c6f91f8d7b8",
+      "candidate_id": "chapter11-p665-699-c135",
+      "reason": "正文题名圆括号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 698,
+      "find": "I'homme moyen sensuel",
+      "replace": "l'homme moyen sensuel",
+      "evidence": "tmp/volume15/main-visual/detail-p-698.png",
+      "evidence_sha256": "be7e883958d3a98808c26d55c250ca7fb40465988a66d8b69e37ca4af81c5241",
+      "candidate_id": "chapter11-p665-699-c136",
+      "reason": "正文法文小写l误识大写I。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 699,
+      "find": "Shao Ch'iian-lin",
+      "replace": "Shao Ch'üan-lin",
+      "evidence": "tmp/volume15/main-visual/detail-p-699.png",
+      "evidence_sha256": "49e330a64b0037dd93c10208dda60aae449dffae4ce080bdec3a2e23806606d6",
+      "candidate_id": "chapter11-p665-699-c137",
+      "reason": "正文人名ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 699,
+      "find": "K'en-huang ch'ii",
+      "replace": "K'en-huang ch'ü",
+      "evidence": "tmp/volume15/main-visual/detail-p-699.png",
+      "evidence_sha256": "49e330a64b0037dd93c10208dda60aae449dffae4ce080bdec3a2e23806606d6",
+      "candidate_id": "chapter11-p665-699-c138",
+      "reason": "正文题名ü双点。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 699,
+      "find": "}j Chou Yang",
+      "replace": "32 Chou Yang",
+      "evidence": "tmp/volume15/chapter11-native/p-699-notes.png",
+      "evidence_sha256": "7ddeaef6c06297ce7b54076edcb2e3a07c0a03b33d5461b4c317b89e4f06a3bb",
+      "candidate_id": "chapter11-p665-699-c139",
+      "reason": "原注32定义编号。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 699,
+      "find": "tao-Iu",
+      "replace": "tao-lu",
+      "evidence": "tmp/volume15/chapter11-native/p-699-notes.png",
+      "evidence_sha256": "7ddeaef6c06297ce7b54076edcb2e3a07c0a03b33d5461b4c317b89e4f06a3bb",
+      "candidate_id": "chapter11-p665-699-c140",
+      "reason": "原注32题名小写l误识大写I。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 699,
+      "find": "Wtn-ipao, 13-14(1960),",
+      "replace": "Wen-i pao, 13-14 (1960),",
+      "evidence": "tmp/volume15/chapter11-native/p-699-notes.png",
+      "evidence_sha256": "7ddeaef6c06297ce7b54076edcb2e3a07c0a03b33d5461b4c317b89e4f06a3bb",
+      "candidate_id": "chapter11-p665-699-c141",
+      "reason": "原注32刊名与词间空格。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 699,
+      "find": "jen-min atn-hsueb",
+      "replace": "Jen-min wen-hsueh",
+      "evidence": "tmp/volume15/chapter11-native/p-699-notes.png",
+      "evidence_sha256": "7ddeaef6c06297ce7b54076edcb2e3a07c0a03b33d5461b4c317b89e4f06a3bb",
+      "candidate_id": "chapter11-p665-699-c142",
+      "reason": "原注33刊名及大小写字形。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 666,
+      "find": "Chung-bua cb'ian-kuo\n  mn-bsuch i-shu kung-tso-cht tai-piao ta-hui chi-nien tven-chi",
+      "replace": "Chung-hua ch'üan-kuo\n  wen-hsueh i-shu kung-tso-che tai-piao ta-hui chi-nien wen-chi",
+      "evidence": "tmp/volume15/chapter11-native/p-666-notes.png",
+      "evidence_sha256": "2ed715b01a29ee4bd3de99a10ea1ff6aa7b184b0d12795baafbbbd4a4f0e62cc",
+      "candidate_id": "chapter11-p665-699-c143",
+      "reason": "原注2完整罗马字经原像素确认，ü双点及h/e误识。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 671,
+      "find": "trans, in K. Y.",
+      "replace": "trans. in K. Y.",
+      "evidence": "tmp/volume15/chapter11-native/p-671-notes.png",
+      "evidence_sha256": "db823292f7b0d5707e4ffc84eb72a6ad61ff86e6ca81f63987ab9cef1b7756d2",
+      "candidate_id": "chapter11-p665-699-c144",
+      "reason": "原注6 trans.末为句点，原像素确认。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 677,
+      "find": "Sheng-ssu-juari",
+      "replace": "Sheng-ssu-yuan",
+      "evidence": "tmp/volume15/chapter11-native/p-677-body.png",
+      "evidence_sha256": "c78990c2ce5afac3d035181bae85434ddd0928a8e65fa21be9a314906f1008c4",
+      "candidate_id": "chapter11-p665-699-c145",
+      "reason": "正文题名yuan首y与末n；原图没有ü双点，不据惯例添入。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 683,
+      "find": "{Cheng-hung ch'i-hsid)",
+      "replace": "(Cheng-hung ch'i-hsia)",
+      "evidence": "tmp/volume15/chapter11-native/p-683-body.png",
+      "evidence_sha256": "7a4732cbb58414e699de8b71f9a265e0c17148149aac6b827c430f296eae955f",
+      "candidate_id": "chapter11-p665-699-c146",
+      "reason": "正文题名圆括号与末a，原像素确认闭括号实际存在。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 684,
+      "find": "                        LITERATURE UNDER COMMUNISM\n\nintimate",
+      "replace": "762                     LITERATURE UNDER COMMUNISM\n\nintimate",
+      "evidence": "tmp/volume15/main-visual/detail-p-684.png",
+      "evidence_sha256": "e49fd1c5f9f758ef5e324f16096d073750b8e8fc4c53f164b5e569459d8cb5b3",
+      "candidate_id": "chapter11-p665-699-c147",
+      "reason": "原图页眉印刷页762确有，提取漏掉全部页码。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 687,
+      "find": "7-10, trans, in",
+      "replace": "7-10, trans. in",
+      "evidence": "tmp/volume15/chapter11-native/p-687-notes.png",
+      "evidence_sha256": "0449c44b9b062e7a7348aa30ad6f9d1bf0e4835352dfa5ac29e2a568c60dc6aa",
+      "candidate_id": "chapter11-p665-699-c148",
+      "reason": "原注16 trans.句点，原像素确认。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 692,
+      "find": "76-78, trans, in",
+      "replace": "76-78, trans. in",
+      "evidence": "tmp/volume15/chapter11-native/p-692-notes.png",
+      "evidence_sha256": "37f12f0c4c5a58acf92b9c615f0188d5072e2171a089f1ec7520d9271c2d38d3",
+      "candidate_id": "chapter11-p665-699-c149",
+      "reason": "原注28 trans.句点，原像素确认。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
+    },
+    {
+      "pdf_page": 693,
+      "find": "trans, in Hsu",
+      "replace": "trans. in Hsu",
+      "evidence": "tmp/volume15/chapter11-native/p-693-notes.png",
+      "evidence_sha256": "60ec3e5ab28c68b599df498aa11432b3fb2182af01430157c59f5ccca741ee4c",
+      "candidate_id": "chapter11-p665-699-c150",
+      "reason": "原注29 trans.句点，原像素确认。",
+      "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json"
     }
   ],
   "source_cautions_preserved": [
@@ -16169,6 +17669,15 @@
       "decision": "原图确印Cultrual（字母次序如此），保留源书错拼；不静默改为Cultural。",
       "evidence": "tmp/volume15/chapter10-native/p-656-lower-2x.png",
       "evidence_sha256": "3c480620f3b7bb6f93c3b8b184937a152fe311322f838f8c07990377434489ec"
+    },
+    {
+      "chapter": 11,
+      "pdf_pages": [
+        665,
+        699
+      ],
+      "technical_report": "reports/volume15/2026-11-08_第11章源页665-699技术审计.json",
+      "preserved": "原书生卒年、湖泊省份、日期、姓名拼写及688竖形痕迹不按常识猜改；详见原审计。"
     }
   ],
   "cross_page_notes_preserved": [

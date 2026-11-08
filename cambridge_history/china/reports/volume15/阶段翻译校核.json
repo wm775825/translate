@@ -1,6 +1,6 @@
 {
   "date": "2026-11-08",
-  "status": "第1章另版补译及第2—8章通过520页阶段PDF；第9、10章可得全文、中文整理与结构复核完成待合并PDF；接续第11章，全卷未完成",
+  "status": "第1章另版补译及第2—8章通过520页阶段PDF；第9、10章可得全文、中文整理与结构复核完成待合并PDF；当前翻译第11章，全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -126,7 +126,7 @@
     }
   },
   "chapter2_review_record": "reports/volume15/第2章阶段校核.json",
-  "current_translation_record": "reports/volume15/第10章阶段校核.json",
+  "current_translation_record": "reports/volume15/第11章阶段校核.json",
   "pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
     "sha256": "5bd64fd701b94ea0c4c2a8b02b37bd5e5ce9a0a64e8a33a0fe28c7c28d91b6fd",
