@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-08",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page": 194,
+  "printed_page": 272,
+  "find": "The historic meeting between the two\nstatesmen occurred on n September.",
+  "replace": "The historic meeting between the two\nstatesmen occurred on 11 September.",
+  "evidence": "tmp/volume15/main-visual/p-194.png；根代理逐块翻译时实际查看该源图，清楚读为11 September；主技术代理本次亦实际打开130dpi原图复核。只修OCR n→11，不以其他日期推算。",
+  "original_image_sha256": "88b6a0ae3a1221b922f984a3f762d82d5781212f70caceeaf9b7cdb002ac505a",
+  "reviewers": [
+    "root translating agent: actually viewed source image",
+    "primary technical auditor: actually viewed source image"
+  ],
+  "prior_count": 672,
+  "added_count": 1,
+  "current_count": 673,
+  "verification": {
+    "raw_fields_unchanged_all_946_pages": true,
+    "corrected_text_and_ids_unchanged_other_945_pages": true,
+    "251_275_179_repairs_unchanged": true,
+    "155_October_1969_retained_exactly": true,
+    "supplement_json_and_english_manuscript_byte_identical": true,
+    "chinese_progress_readme_modified_by_operation": false
+  },
+  "current_identity": {
+    "volume15_pages_sha256": "5cca1c46ef9e040dcfaac496aa00e465a943c58c15746f6c08669dfff8055367",
+    "main_correction_layer_sha256": "51992a123f621e32cc9f19657d9046024a80dc8b3d74c50b6672b259d6efeef7",
+    "main_english_manuscript_sha256": "1171874b15050e7302798dbb08bc1604056925c7820930b84b5537b60ff1da62",
+    "extraction_manifest_sha256": "106fc0790596a5fbfe9a10ccaa15c46f11e8ae5823d5dd853b9480f3b7970eb8"
+  },
+  "previous_batch_report": "reports/volume15/2026-11-08_主卷251-275修复应用与恒等校核.json",
+  "claim_limit": "只核这一个日期OCR，不扩展为该页语义全审；未提交Git。"
+}

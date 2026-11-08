@@ -1,0 +1,2011 @@
+{
+  "source_key": "volume15",
+  "source_pdf": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "date": "2026-11-08",
+  "scope_physical_pages": [
+    227,
+    250
+  ],
+  "scope_original_pages": [
+    305,
+    328
+  ],
+  "snapshot": "tmp/volume15/ch4-source-audit-227-250/page-snapshot.json",
+  "snapshot_sha256": "0429aba7664bf64aa168c9b9eb93e79d4e290f92f0cdb9f7b5cb6127009569c9",
+  "shared_page_json": "data/volume15/volume15-pages.json",
+  "shared_page_json_sha256_at_freeze": "b0ce44333c702eb5bcbe8592ca5b175721fe7aa778d53b7092bab9881cb81ae3",
+  "base_field": "layout_text_with_recorded_corrections",
+  "scope_field_sha256": {
+    "227": "1a82e6558ad04bd4904bd6ee64008dd60e5f574169dc6118e47bf23bbe41a7ee",
+    "228": "41e07a41fbb54a449207cd2572a44f3fee2fcbdf71d06dc9867f2e909363074f",
+    "229": "9fac86d9bc31b179a609ec8de0c4626ddd64667210b81fc1f268d92f66ae1cac",
+    "230": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+    "231": "8195a84068448754086979ffa635f3b9994f45b050594ea2494f396931df5086",
+    "232": "81e17670b92d13a45e45435616306af9c856fac3d73a23f2b9cb7f72b613df06",
+    "233": "31041785e0dc7087373c05ff5f6dc3d239c0223124d0503a4582fede0cf05d53",
+    "234": "8576c14aeb7f7561f358aa550e1cd3946e2b046b3fdf990ec3d0579833c9e67c",
+    "235": "8f204d8d436c9d94eda451e34b839f5dabf66e30a7be103c42d570fab3f642f3",
+    "236": "aa01c456ba81ca7c35566809a8106ff7122fbf41522936ef8bf25e91a929399a",
+    "237": "1c91f24d1e3933fecb205c9b344378ee5f9ae37e833fcb40fc0a69fd51baa792",
+    "238": "60f2f01dec1b2136c0825dd85084188583591a32ff1e5c4f01460678c25e981a",
+    "239": "69cb9c6c95c183da4456c394cb0c3a97047af0830a6c55f53310126d925270f9",
+    "240": "e12b63d065be4a24b8bb7a76f81ec89f6dc089e2518e50c0e9c79b3697f1dfa5",
+    "241": "a7ab2b4a280f5259d189d6263c239c01261de0c2116dead8f371c488e153080b",
+    "242": "9e867677ccb0fa7e1921283b90ebe20e39540e11d0e897a839b29e89ddebde06",
+    "243": "fbc501d307509dedce943a58abd783041b856827ec37c94366542c6f5079803c",
+    "244": "2a744ba006b673deba032d5693d247b8e79bdfc7503dc591d4f81ee64f00e27d",
+    "245": "cda43bac994799a123c2e73ddc25d069e14da442ae6db413cf40da6733f616d4",
+    "246": "8ad628a054a045ef743c1bfb67bcd5c243ea24c56e33378365b52eb2680cc611",
+    "247": "1834caaee1049226dca78f49a1000d5fff0434678c4adceba667b050472537bc",
+    "248": "4b8abda7e1a18b449a6616fb2585a1086f679b693b30a776b4de316f13754620",
+    "249": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+    "250": "536b45144fb59b40baa7bf3bbec9073353f8e5b664a878507104d96fc08fa563"
+  },
+  "status": "Applied all 87 confirmed candidates after parent authorization; unresolved/original issues remain unapplied.",
+  "application_guard": "待根代理通知后才可应用；应用前核源PDF、相应逐页字段哈希及每个find唯一性，若全文件哈希因其他页修订改变，可按本范围逐页哈希核定。raw_layout_text不改。",
+  "table_marker_representation": "[a]/[b]/[c]仅是候选可读文本记号；生成Markdown或中文表格时应恢复为该表局部唯一的字母注，不能混入本章原注1—82。",
+  "corrections": [
+    {
+      "id": "c04-p227-001",
+      "pdf_page": 227,
+      "original_page": 305,
+      "find": "Creat Proletarian",
+      "replace": "Great Proletarian",
+      "kind": "ocr_word",
+      "location": "note 1",
+      "reason": "原图Great。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-227.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "1a82e6558ad04bd4904bd6ee64008dd60e5f574169dc6118e47bf23bbe41a7ee",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p227-002",
+      "pdf_page": 227,
+      "original_page": 305,
+      "find": "1967,41.",
+      "replace": "1967,42.",
+      "kind": "citation_number",
+      "location": "note 1",
+      "reason": "原图定位42。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-227.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/notes1-3-p227.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "1a82e6558ad04bd4904bd6ee64008dd60e5f574169dc6118e47bf23bbe41a7ee",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p227-003",
+      "pdf_page": 227,
+      "original_page": 305,
+      "find": "2 Ibid., 4 ; , 46.",
+      "replace": "2 Ibid., 45, 46.",
+      "kind": "citation_number",
+      "location": "note 2",
+      "reason": "原图45,46。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-227.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/notes1-3-p227.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "1a82e6558ad04bd4904bd6ee64008dd60e5f574169dc6118e47bf23bbe41a7ee",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p228-004",
+      "pdf_page": 228,
+      "original_page": 306,
+      "find": "506",
+      "replace": "306",
+      "kind": "running_page_number",
+      "location": "page header",
+      "reason": "原图印刷页306；仅本页该串。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-228.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "41e07a41fbb54a449207cd2572a44f3fee2fcbdf71d06dc9867f2e909363074f",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p229-005",
+      "pdf_page": 229,
+      "original_page": 307,
+      "find": "Ju'rgen Domes",
+      "replace": "Jürgen Domes",
+      "kind": "diacritic",
+      "location": "note 5",
+      "reason": "原图ü清楚可辨。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-229.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9fac86d9bc31b179a609ec8de0c4626ddd64667210b81fc1f268d92f66ae1cac",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p229-006",
+      "pdf_page": 229,
+      "original_page": 307,
+      "find": "f° r 'he Sui-T'ang",
+      "replace": "for the Sui-T'ang",
+      "kind": "ocr_word",
+      "location": "note 7",
+      "reason": "原图for the。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-229.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9fac86d9bc31b179a609ec8de0c4626ddd64667210b81fc1f268d92f66ae1cac",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p229-007",
+      "pdf_page": 229,
+      "original_page": 307,
+      "find": "1796-18'64",
+      "replace": "1796-1864",
+      "kind": "citation_year",
+      "location": "note 8",
+      "reason": "原图年份1864。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-229.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9fac86d9bc31b179a609ec8de0c4626ddd64667210b81fc1f268d92f66ae1cac",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p229-008",
+      "pdf_page": 229,
+      "original_page": 307,
+      "find": "SteCHOC",
+      "replace": "See CHOC",
+      "kind": "ocr_word",
+      "location": "note 9",
+      "reason": "原图See CHOC。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-229.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9fac86d9bc31b179a609ec8de0c4626ddd64667210b81fc1f268d92f66ae1cac",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p229-009",
+      "pdf_page": 229,
+      "original_page": 307,
+      "find": "s29-34",
+      "replace": "529-34",
+      "kind": "citation_number",
+      "location": "note 9",
+      "reason": "原图529—34。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-229.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9fac86d9bc31b179a609ec8de0c4626ddd64667210b81fc1f268d92f66ae1cac",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-010",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "3O8",
+      "replace": "308",
+      "kind": "running_page_number",
+      "location": "page header",
+      "reason": "原图308。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-011",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "in 19)6 and 1958",
+      "replace": "in 1956 and 1958",
+      "kind": "table_year",
+      "location": "table 4 caption explanation",
+      "reason": "原图1956。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-012",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "Iv'ang Sheng",
+      "replace": "K'ang Sheng",
+      "kind": "table_name",
+      "location": "table 4 standing committee",
+      "reason": "原图K'ang。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-013",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "pull members: unranked",
+      "replace": "Full members: unranked",
+      "kind": "table_heading",
+      "location": "table 4 group heading",
+      "reason": "原图Full members。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-014",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "Chair, CRG0",
+      "replace": "Chair, CRG[a]",
+      "kind": "table_note_marker",
+      "location": "table 4 Chen Po-ta row",
+      "reason": "原图上标a；方括号只作可读文本标记，非原注编号。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-015",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "Nanking MR\"; Chair, Kiangsu RevCom\"",
+      "replace": "Nanking MR[a]; Chair, Kiangsu RevCom[a]",
+      "kind": "table_note_marker",
+      "location": "table 4 Hsu Shih-yu row",
+      "reason": "两处均为上标a，非引号。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-016",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "Actual ranking\n",
+      "replace": "Actual ranking[b]\n",
+      "kind": "table_note_marker",
+      "location": "table 4 last group heading",
+      "reason": "原图Actual ranking后有上标b，提取丢失。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-017",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "Of 2 j members of pre-GPCR Politburo",
+      "replace": "Of 23 members of pre-GPCR Politburo",
+      "kind": "table_number",
+      "location": "table 4 note (1)",
+      "reason": "360dpi原图为23。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/table4-notes-p230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-018",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "Of 2j members of new Politburo",
+      "replace": "Of 25 members of new Politburo",
+      "kind": "table_number",
+      "location": "table 4 note (3)",
+      "reason": "360dpi原图为25，非21；按原图，未由统计推断。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/table4-notes-p230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-019",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "9th CC: civil = j»-5%",
+      "replace": "9th CC: civil = 52.5%",
+      "kind": "table_percentage",
+      "location": "table 4 note (3)",
+      "reason": "360dpi原图52.5%。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/table4-notes-p230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-020",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "\" CRG = Cultural Revolution Group",
+      "replace": "[a] CRG = Cultural Revolution Group",
+      "kind": "table_note_marker",
+      "location": "table 4 note a",
+      "reason": "原图a；与同表CRG/MR/RevCom上标对应。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/table4-notes-p230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p230-021",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "' Derived from picture",
+      "replace": "[b] Derived from picture",
+      "kind": "table_note_marker",
+      "location": "table 4 note b",
+      "reason": "原图b；对应Actual ranking。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/table4-notes-p230.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "72ef1f7090fe1d6bc34f978083e691ae8974964abdca28a8e96e13caf11e20b1",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p231-022",
+      "pdf_page": 231,
+      "original_page": 309,
+      "find": "/927-19J7",
+      "replace": "1927-1937",
+      "kind": "citation_year",
+      "location": "note 12",
+      "reason": "原图1927—1937。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-231.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/notes10-15-p231.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8195a84068448754086979ffa635f3b9994f45b050594ea2494f396931df5086",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p231-023",
+      "pdf_page": 231,
+      "original_page": 309,
+      "find": "15 Mao, SW, 2.224.",
+      "replace": "13 Mao, SW, 2.224.",
+      "kind": "note_label",
+      "location": "note 13",
+      "reason": "原图编号13；不能按提取中的15重复建注。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-231.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/notes10-15-p231.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8195a84068448754086979ffa635f3b9994f45b050594ea2494f396931df5086",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p231-024",
+      "pdf_page": 231,
+      "original_page": 309,
+      "find": "'4 SceCHOC, i ) , ch. 4.",
+      "replace": "14 See CHOC, 13, ch. 4.",
+      "kind": "note_label_and_citation",
+      "location": "note 14",
+      "reason": "原图14及卷13。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-231.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/notes10-15-p231.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8195a84068448754086979ffa635f3b9994f45b050594ea2494f396931df5086",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p231-025",
+      "pdf_page": 231,
+      "original_page": 309,
+      "find": "IJ Mao, SVC, 2.224.",
+      "replace": "15 Mao, SW, 2.224.",
+      "kind": "note_label_and_citation",
+      "location": "note 15",
+      "reason": "原图15、SW。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-231.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/notes10-15-p231.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8195a84068448754086979ffa635f3b9994f45b050594ea2494f396931df5086",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p232-026",
+      "pdf_page": 232,
+      "original_page": 310,
+      "find": "In view of he shrill",
+      "replace": "In view of the shrill",
+      "kind": "ocr_word",
+      "location": "note 16",
+      "reason": "原图the。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-232.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "81e17670b92d13a45e45435616306af9c856fac3d73a23f2b9cb7f72b613df06",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p232-027",
+      "pdf_page": 232,
+      "original_page": 310,
+      "find": "the searchfor Chinese",
+      "replace": "the search for Chinese",
+      "kind": "ocr_word_spacing",
+      "location": "note 17",
+      "reason": "原图search for。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-232.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "81e17670b92d13a45e45435616306af9c856fac3d73a23f2b9cb7f72b613df06",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p232-028",
+      "pdf_page": 232,
+      "original_page": 310,
+      "find": "i9);-i94S",
+      "replace": "1935-1945",
+      "kind": "citation_year",
+      "location": "note 17",
+      "reason": "原图1935—1945。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-232.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "81e17670b92d13a45e45435616306af9c856fac3d73a23f2b9cb7f72b613df06",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p233-029",
+      "pdf_page": 233,
+      "original_page": 311,
+      "find": "o/Cb'ingrule, 1661-1684, 74~9°-",
+      "replace": "of Ch'ing rule, 1661-1684, 74-90.",
+      "kind": "citation_ocr",
+      "location": "note 20",
+      "reason": "原图of Ch'ing rule及74—90。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-233.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/note23-p233.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "31041785e0dc7087373c05ff5f6dc3d239c0223124d0503a4582fede0cf05d53",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p233-030",
+      "pdf_page": 233,
+      "original_page": 311,
+      "find": "14.33 j - 4 2 .",
+      "replace": "14.335-42.",
+      "kind": "citation_number",
+      "location": "note 21",
+      "reason": "原图14.335—42。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-233.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/note23-p233.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "31041785e0dc7087373c05ff5f6dc3d239c0223124d0503a4582fede0cf05d53",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p234-031",
+      "pdf_page": 234,
+      "original_page": 312,
+      "find": "24 CB, 880(9 May 1969), 57.",
+      "replace": "24 CB, 880(9 May 1969), 37.",
+      "kind": "citation_number",
+      "location": "note 24",
+      "reason": "360dpi原图37。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-234.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/notes24-28-p234.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8576c14aeb7f7561f358aa550e1cd3946e2b046b3fdf990ec3d0579833c9e67c",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p234-032",
+      "pdf_page": 234,
+      "original_page": 312,
+      "find": "Party), j 59.",
+      "replace": "Party), 559.",
+      "kind": "citation_number",
+      "location": "note 27",
+      "reason": "360dpi原图559，两位5同形；非359。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-234.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/notes24-28-p234.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8576c14aeb7f7561f358aa550e1cd3946e2b046b3fdf990ec3d0579833c9e67c",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p235-033",
+      "pdf_page": 235,
+      "original_page": 313,
+      "find": "Kebuilding the state structure",
+      "replace": "Rebuilding the state structure",
+      "kind": "section_heading",
+      "location": "subheading",
+      "reason": "原图Rebuilding。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-235.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8f204d8d436c9d94eda451e34b839f5dabf66e30a7be103c42d570fab3f642f3",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p235-034",
+      "pdf_page": 235,
+      "original_page": 313,
+      "find": "jo See Domes",
+      "replace": "30 See Domes",
+      "kind": "note_label",
+      "location": "note 30",
+      "reason": "原图编号30。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-235.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8f204d8d436c9d94eda451e34b839f5dabf66e30a7be103c42d570fab3f642f3",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p235-035",
+      "pdf_page": 235,
+      "original_page": 313,
+      "find": "China, 21 j .",
+      "replace": "China, 215.",
+      "kind": "citation_number",
+      "location": "note 30",
+      "reason": "原图215。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-235.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8f204d8d436c9d94eda451e34b839f5dabf66e30a7be103c42d570fab3f642f3",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p236-036",
+      "pdf_page": 236,
+      "original_page": 314,
+      "find": "it.\"\n   Why would",
+      "replace": "it.33\n   Why would",
+      "kind": "body_note_call",
+      "location": "body call 33",
+      "reason": "原图为句号后上标33，非双引号。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-236.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "aa01c456ba81ca7c35566809a8106ff7122fbf41522936ef8bf25e91a929399a",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p236-037",
+      "pdf_page": 236,
+      "original_page": 314,
+      "find": "43 2—33.",
+      "replace": "432-33.",
+      "kind": "citation_number",
+      "location": "note 34",
+      "reason": "原图432—33。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-236.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "aa01c456ba81ca7c35566809a8106ff7122fbf41522936ef8bf25e91a929399a",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p237-038",
+      "pdf_page": 237,
+      "original_page": 315,
+      "find": "3I5",
+      "replace": "315",
+      "kind": "running_page_number",
+      "location": "page header",
+      "reason": "原图315。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-237.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "1c91f24d1e3933fecb205c9b344378ee5f9ae37e833fcb40fc0a69fd51baa792",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p237-039",
+      "pdf_page": 237,
+      "original_page": 315,
+      "find": "crimes Looking back",
+      "replace": "crimes... Looking back",
+      "kind": "quotation_punctuation",
+      "location": "indented quotation before call 37",
+      "reason": "原图crimes后有省略号；保留删节标记。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-237.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "1c91f24d1e3933fecb205c9b344378ee5f9ae37e833fcb40fc0a69fd51baa792",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p237-040",
+      "pdf_page": 237,
+      "original_page": 315,
+      "find": "has notfinallybeen",
+      "replace": "has not finally been",
+      "kind": "ocr_word_spacing",
+      "location": "indented quotation before call 37",
+      "reason": "原图三个词分开。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-237.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "1c91f24d1e3933fecb205c9b344378ee5f9ae37e833fcb40fc0a69fd51baa792",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p237-041",
+      "pdf_page": 237,
+      "original_page": 315,
+      "find": "3 5 See Chang",
+      "replace": "35 See Chang",
+      "kind": "note_label",
+      "location": "note 35",
+      "reason": "原图编号35，是一条含长解释的注。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-237.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "1c91f24d1e3933fecb205c9b344378ee5f9ae37e833fcb40fc0a69fd51baa792",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p237-042",
+      "pdf_page": 237,
+      "original_page": 315,
+      "find": "The Un Piao affair",
+      "replace": "The Lin Piao affair",
+      "kind": "citation_ocr",
+      "location": "note 37",
+      "reason": "原图Lin，非Un。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-237.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "1c91f24d1e3933fecb205c9b344378ee5f9ae37e833fcb40fc0a69fd51baa792",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p238-043",
+      "pdf_page": 238,
+      "original_page": 316,
+      "find": "58 For Mao",
+      "replace": "38 For Mao",
+      "kind": "note_label",
+      "location": "note 38",
+      "reason": "原图编号38，与正文38呼应。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-238.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "60f2f01dec1b2136c0825dd85084188583591a32ff1e5c4f01460678c25e981a",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p238-044",
+      "pdf_page": 238,
+      "original_page": 316,
+      "find": "Tie emergence ofMaoism",
+      "replace": "The emergence of Maoism",
+      "kind": "citation_ocr",
+      "location": "note 38",
+      "reason": "原图The emergence of Maoism。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-238.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "60f2f01dec1b2136c0825dd85084188583591a32ff1e5c4f01460678c25e981a",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p239-045",
+      "pdf_page": 239,
+      "original_page": 317,
+      "find": "4; Ibid., 614.",
+      "replace": "45 Ibid., 614.",
+      "kind": "note_label",
+      "location": "note 45",
+      "reason": "原图45。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-239.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "69cb9c6c95c183da4456c394cb0c3a97047af0830a6c55f53310126d925270f9",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p239-046",
+      "pdf_page": 239,
+      "original_page": 317,
+      "find": "7J-79.",
+      "replace": "75-79.",
+      "kind": "citation_number",
+      "location": "note 46",
+      "reason": "原图75—79。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-239.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "69cb9c6c95c183da4456c394cb0c3a97047af0830a6c55f53310126d925270f9",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p240-047",
+      "pdf_page": 240,
+      "original_page": 318,
+      "find": "25 5 CC members",
+      "replace": "255 CC members",
+      "kind": "body_number",
+      "location": "page opening continuation from 239",
+      "reason": "原图255，三位数字连续。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-240.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "e12b63d065be4a24b8bb7a76f81ec89f6dc089e2518e50c0e9c79b3697f1dfa5",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p240-048",
+      "pdf_page": 240,
+      "original_page": 318,
+      "find": "4 8 Cbung-kuo",
+      "replace": "48 Cbung-kuo",
+      "kind": "note_label",
+      "location": "note 48",
+      "reason": "原图编号48。只修编号，罗马字另列待核。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-240.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "e12b63d065be4a24b8bb7a76f81ec89f6dc089e2518e50c0e9c79b3697f1dfa5",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p240-049",
+      "pdf_page": 240,
+      "original_page": 318,
+      "find": "jo Hao and Tuan",
+      "replace": "50 Hao and Tuan",
+      "kind": "note_label",
+      "location": "note 50",
+      "reason": "原图编号50。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-240.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "e12b63d065be4a24b8bb7a76f81ec89f6dc089e2518e50c0e9c79b3697f1dfa5",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p240-050",
+      "pdf_page": 240,
+      "original_page": 318,
+      "find": "61 j-16.",
+      "replace": "615-16.",
+      "kind": "citation_number",
+      "location": "note 50",
+      "reason": "原图615—16。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-240.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "e12b63d065be4a24b8bb7a76f81ec89f6dc089e2518e50c0e9c79b3697f1dfa5",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p241-051",
+      "pdf_page": 241,
+      "original_page": 319,
+      "find": "; 1 Ibid., 616;",
+      "replace": "51 Ibid., 616;",
+      "kind": "note_label",
+      "location": "note 51",
+      "reason": "原图编号51。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-241.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "a7ab2b4a280f5259d189d6263c239c01261de0c2116dead8f371c488e153080b",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p242-052",
+      "pdf_page": 242,
+      "original_page": 320,
+      "find": "Disagreement overforeign policy",
+      "replace": "Disagreement over foreign policy",
+      "kind": "section_heading",
+      "location": "subheading",
+      "reason": "原图over foreign为两词。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-242.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9e867677ccb0fa7e1921283b90ebe20e39540e11d0e897a839b29e89ddebde06",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p242-053",
+      "pdf_page": 242,
+      "original_page": 320,
+      "find": "C2echoslovakia",
+      "replace": "Czechoslovakia",
+      "kind": "body_ocr",
+      "location": "main text near page end",
+      "reason": "原图z，非数字2。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-242.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9e867677ccb0fa7e1921283b90ebe20e39540e11d0e897a839b29e89ddebde06",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p242-054",
+      "pdf_page": 242,
+      "original_page": 320,
+      "find": "549-50.",
+      "replace": "349-50.",
+      "kind": "citation_number",
+      "location": "note 55",
+      "reason": "360dpi原图349—50。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-242.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/notes55-58-p242.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9e867677ccb0fa7e1921283b90ebe20e39540e11d0e897a839b29e89ddebde06",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p242-055",
+      "pdf_page": 242,
+      "original_page": 320,
+      "find": "5 7 \"Kao nien-ti pu-hsing, kao au-ti bsing\"",
+      "replace": "57 \"Kao wen-ti pu-hsing, kao wu-ti hsing\"",
+      "kind": "note_label_and_romanization",
+      "location": "note 57",
+      "reason": "360dpi可辨编号57及该引文的wen、wu、hsing。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-242.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/notes55-58-p242.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9e867677ccb0fa7e1921283b90ebe20e39540e11d0e897a839b29e89ddebde06",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p242-056",
+      "pdf_page": 242,
+      "original_page": 320,
+      "find": "j 8 See Chapter ;.",
+      "replace": "58 See Chapter 5.",
+      "kind": "note_label_and_cross_reference",
+      "location": "note 58",
+      "reason": "360dpi原图58及Chapter5；不改同页note56原印疑点。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-242.png",
+        "tmp/volume15/ch4-source-audit-227-250/detail-images/notes55-58-p242.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9e867677ccb0fa7e1921283b90ebe20e39540e11d0e897a839b29e89ddebde06",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p243-057",
+      "pdf_page": 243,
+      "original_page": 321,
+      "find": "J9 A 29-year-old",
+      "replace": "59 A 29-year-old",
+      "kind": "note_label",
+      "location": "note 59",
+      "reason": "原图编号59；正文年龄29保留。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-243.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "fbc501d307509dedce943a58abd783041b856827ec37c94366542c6f5079803c",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p243-058",
+      "pdf_page": 243,
+      "original_page": 321,
+      "find": "Cjg, j6",
+      "replace": "CQ, 56",
+      "kind": "citation_number",
+      "location": "note 60",
+      "reason": "原图CQ,56。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-243.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "fbc501d307509dedce943a58abd783041b856827ec37c94366542c6f5079803c",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p243-059",
+      "pdf_page": 243,
+      "original_page": 321,
+      "find": "7}4. See also Chapter j .",
+      "replace": "734. See also Chapter 3.",
+      "kind": "citation_number_and_cross_reference",
+      "location": "note 60",
+      "reason": "原图734及Chapter3。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-243.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "fbc501d307509dedce943a58abd783041b856827ec37c94366542c6f5079803c",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p243-060",
+      "pdf_page": 243,
+      "original_page": 321,
+      "find": "White Houseyears",
+      "replace": "White House years",
+      "kind": "citation_ocr_spacing",
+      "location": "note 61",
+      "reason": "原图House years分开。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-243.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "fbc501d307509dedce943a58abd783041b856827ec37c94366542c6f5079803c",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p244-061",
+      "pdf_page": 244,
+      "original_page": 322,
+      "find": "White House jean",
+      "replace": "White House years",
+      "kind": "citation_ocr",
+      "location": "note 65",
+      "reason": "原图years。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-244.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "2a744ba006b673deba032d5693d247b8e79bdfc7503dc591d4f81ee64f00e27d",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p245-062",
+      "pdf_page": 245,
+      "original_page": 323,
+      "find": "(The memoirs of Nieh Jung-chen, part j)",
+      "replace": "(The memoirs of Nieh Jung-chen, part 3)",
+      "kind": "citation_part_number",
+      "location": "note 66 continuation",
+      "reason": "原图part3；此处为前页原注66续文。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-245.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "cda43bac994799a123c2e73ddc25d069e14da442ae6db413cf40da6733f616d4",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p245-063",
+      "pdf_page": 245,
+      "original_page": 323,
+      "find": "White Houseyears",
+      "replace": "White House years",
+      "kind": "citation_ocr_spacing",
+      "location": "note 66 continuation",
+      "reason": "原图House years分开。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-245.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "cda43bac994799a123c2e73ddc25d069e14da442ae6db413cf40da6733f616d4",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p245-064",
+      "pdf_page": 245,
+      "original_page": 323,
+      "find": "White Housejears",
+      "replace": "White House years",
+      "kind": "citation_ocr",
+      "location": "note 67",
+      "reason": "原图years。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-245.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "cda43bac994799a123c2e73ddc25d069e14da442ae6db413cf40da6733f616d4",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p246-065",
+      "pdf_page": 246,
+      "original_page": 324,
+      "find": "6r/-ii;",
+      "replace": "617-18;",
+      "kind": "citation_number",
+      "location": "note 69",
+      "reason": "原图617—18。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-246.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8ad628a054a045ef743c1bfb67bcd5c243ea24c56e33378365b52eb2680cc611",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p246-066",
+      "pdf_page": 246,
+      "original_page": 324,
+      "find": "Tbe conspiracy and murder of Mao's bcir",
+      "replace": "The conspiracy and murder of Mao's heir",
+      "kind": "citation_ocr",
+      "location": "note 71",
+      "reason": "原图The及heir。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-246.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8ad628a054a045ef743c1bfb67bcd5c243ea24c56e33378365b52eb2680cc611",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p247-067",
+      "pdf_page": 247,
+      "original_page": 325,
+      "find": "7j Ibid.",
+      "replace": "75 Ibid.",
+      "kind": "note_label",
+      "location": "note 75",
+      "reason": "原图编号75。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-247.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "1834caaee1049226dca78f49a1000d5fff0434678c4adceba667b050472537bc",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p247-068",
+      "pdf_page": 247,
+      "original_page": 325,
+      "find": "cbiang-i, 502;",
+      "replace": "cbiang-i, 302;",
+      "kind": "citation_number",
+      "location": "note 75",
+      "reason": "原图302。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-247.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "1834caaee1049226dca78f49a1000d5fff0434678c4adceba667b050472537bc",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p247-069",
+      "pdf_page": 247,
+      "original_page": 325,
+      "find": "CLG, y3-4",
+      "replace": "CLG, 5.3-4",
+      "kind": "citation_number",
+      "location": "note 75",
+      "reason": "原图卷期5.3—4。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-247.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "1834caaee1049226dca78f49a1000d5fff0434678c4adceba667b050472537bc",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p248-070",
+      "pdf_page": 248,
+      "original_page": 326,
+      "find": "\";/i\":    Lin Piao's abortive coup",
+      "replace": "\"571\":    Lin Piao's abortive coup",
+      "kind": "section_heading_number",
+      "location": "subheading",
+      "reason": "原图标题为571。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-248.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "4b8abda7e1a18b449a6616fb2585a1086f679b693b30a776b4de316f13754620",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-071",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "Lin Piao\"",
+      "replace": "Lin Piao[a]",
+      "kind": "table_note_marker",
+      "location": "table 5 top row",
+      "reason": "原图上标a，非双引号。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-072",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "Yeh Ch'un\"",
+      "replace": "Yeh Ch'un[a]",
+      "kind": "table_note_marker",
+      "location": "table 5 top row",
+      "reason": "原图上标a。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-073",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "PLA chief of staff1",
+      "replace": "PLA chief of staff[b]",
+      "kind": "table_note_marker",
+      "location": "table 5 Huang Yung-sheng row",
+      "reason": "原图上标b，非数字1。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-074",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "PLA AF CO*",
+      "replace": "PLA AF CO[b]",
+      "kind": "table_note_marker",
+      "location": "table 5 Wu Fa-hsien row",
+      "reason": "原图上标b，非星号。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-075",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "1st political commissar*",
+      "replace": "1st political commissar[b]",
+      "kind": "table_note_marker",
+      "location": "table 5 Li Tso-peng row",
+      "reason": "原图上标b。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-076",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "PLA logistics dept.*",
+      "replace": "PLA logistics dept.[b]",
+      "kind": "table_note_marker",
+      "location": "table 5 Chiu Hui-tso row",
+      "reason": "原图上标b。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-077",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "PLA AF General Office\"",
+      "replace": "PLA AF General Office[a]",
+      "kind": "table_note_marker",
+      "location": "table 5 Lin Li-kuo row",
+      "reason": "原图上标a。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-078",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "PLA AF ;th Group",
+      "replace": "PLA AF 5th Group",
+      "kind": "table_number",
+      "location": "table 5 Chen Li-yun row",
+      "reason": "原图5th。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-079",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "PLA AF, Nanking*",
+      "replace": "PLA AF, Nanking[b]",
+      "kind": "table_note_marker",
+      "location": "table 5 Chiang Teng-chiao row",
+      "reason": "原图上标b。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-080",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "Political Dept., Peking'",
+      "replace": "Political Dept., Peking[c]",
+      "kind": "table_note_marker",
+      "location": "table 5 Chou Yu-chih row",
+      "reason": "原图上标c，非撇号。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-081",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "PLA AF HQ CCP office\"",
+      "replace": "PLA AF HQ CCP office[a]",
+      "kind": "table_note_marker",
+      "location": "table 5 Liu Pei-feng row",
+      "reason": "原图上标a。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-082",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "political dept, Peking'",
+      "replace": "political dept, Peking[c]",
+      "kind": "table_note_marker",
+      "location": "table 5 Yu Hsin-yeh row",
+      "reason": "原图上标c。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-083",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "\" Killed in air crash",
+      "replace": "[a] Killed in air crash",
+      "kind": "table_note_marker",
+      "location": "table 5 note a",
+      "reason": "原图a；表内注独立于本章编号注78。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-084",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "* Tried in 1980-81.",
+      "replace": "[b] Tried in 1980-81.",
+      "kind": "table_note_marker",
+      "location": "table 5 note b",
+      "reason": "原图b。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p249-085",
+      "pdf_page": 249,
+      "original_page": 327,
+      "find": "' Committed suicide after failure of 5 71.",
+      "replace": "[c] Committed suicide after failure of 571.",
+      "kind": "table_note_marker_and_number",
+      "location": "table 5 note c",
+      "reason": "原图c及571。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-249.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "8281877b6d0b0f72992b6ef485b1068ac934a8856fab77294f5fd70b5c379deb",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p250-086",
+      "pdf_page": 250,
+      "original_page": 328,
+      "find": "}28",
+      "replace": "328",
+      "kind": "running_page_number",
+      "location": "page header",
+      "reason": "原图印刷页328。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-250.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "536b45144fb59b40baa7bf3bbec9073353f8e5b664a878507104d96fc08fa563",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "c04-p250-087",
+      "pdf_page": 250,
+      "original_page": 328,
+      "find": "{wu[-chuang] cb'i-i)",
+      "replace": "(wu[-chuang] ch'i-i)",
+      "kind": "body_romanization",
+      "location": "571 explanation",
+      "reason": "原图圆括号及ch'i-i，非花括号/cb。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-250.png"
+      ],
+      "actual_visual_review": "已逐页查看180dpi原图；列有detail时也已查看360dpi局部图。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "536b45144fb59b40baa7bf3bbec9073353f8e5b664a878507104d96fc08fa563",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    }
+  ],
+  "unresolved_and_original_issues": [
+    {
+      "pdf_page": 228,
+      "location": "note 4, italic romanized titles",
+      "raw_excerpt": "Chiao-bsueh ts'an-\n  k'ao: cb\"uan-kuo tang-bsiao hsi-t'tmg Cbung-kung tang-sbib bsueb-shu t'ao-lun-bui, bsia",
+      "issue": "多处b/h、u/n及撇号误识；本轮整页看图可确认存在OCR问题，但未逐字转写完整书名，不能凭常见书名批量规范化。"
+    },
+    {
+      "pdf_pages": [
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        244,
+        245,
+        246,
+        247,
+        250
+      ],
+      "location": "italic romanized bibliographies, multiple notes",
+      "issue": "仍有Cbung/Chung、sbib/shih、bsia/hsia、nien/tien及拼接词等异常字形。本轮只修候选明确列出的项目；其余须翻译到对应原注时放大逐项核对，不表示已逐字校净。"
+    },
+    {
+      "pdf_page": 236,
+      "location": "note 33, final locator",
+      "raw_excerpt": "Cbung-kuo kung-ch'an-langliu-sbib-men,b\\^.",
+      "issue": "原图末定位看似613，但本轮180dpi该行过密；未列精确替换，建议下一轮360dpi复核后再确定。"
+    },
+    {
+      "pdf_page": 233,
+      "location": "note 23, source-year mismatch",
+      "source_image_reading": "1948–1989 nien-ti Chung-kuo / (China from 1949 to 1989...)",
+      "classification": "apparent_original_inconsistency",
+      "action": "360dpi原图确认两处不同。保留原书归属，必要时译校说明；不得静默把1948改成1949。",
+      "evidence_detail": "note23-p233.png"
+    },
+    {
+      "pdf_page": 242,
+      "location": "note 56, elapsed-time mismatch",
+      "source_image_reading": "from 23 August through noon on 23 August",
+      "classification": "apparent_original_inconsistency",
+      "action": "360dpi原图两处都印23，正文同时说two and a half days。保留并另列原印疑点，不自动改为25。",
+      "evidence_detail": "notes55-58-p242.png"
+    },
+    {
+      "pdf_page": 239,
+      "location": "main text, state-chairmanship paragraph",
+      "source_image_reading": "urged to Mao to assume it",
+      "classification": "apparent_original_wording",
+      "action": "原图有多余to；仅记录原印措辞，未作为OCR修复。"
+    }
+  ],
+  "tables": [
+    {
+      "pdf_page": 230,
+      "original_page": 308,
+      "number": 4,
+      "title": "Politburo named after CCP's Ninth Congress, April 1969",
+      "columns": [
+        "leader",
+        "position"
+      ],
+      "group_row_counts": {
+        "Standing committee: ranked": 2,
+        "Standing committee: unranked": 3,
+        "Full members: unranked": 16,
+        "Alternates: unranked": 4,
+        "Actual ranking": 8
+      },
+      "semantics_of_type": {
+        "ordinary": "named after the two sessions of Eighth Congress in 1956 and 1958",
+        "caps": "added at CC Eleventh Plenum in 1966",
+        "bold": "added after Ninth Congress"
+      },
+      "caps_names": [
+        "YEH CHIEN-YING",
+        "HSIEH FU-CHIH",
+        "LI HSUEH-FENG"
+      ],
+      "bold_names": [
+        "Yeh Ch'un",
+        "Chiang Ch'ing",
+        "Hsu Shih-yu",
+        "Ch'en Hsi-lien",
+        "Li Tso-p'eng",
+        "Wu Fa-hsien",
+        "Chang Ch'un-ch'iao",
+        "Ch'iu Hui-tso",
+        "Yao Wen-yuan",
+        "Huang Yung-sheng",
+        "Chi Teng-k'uei",
+        "Li Te-sheng",
+        "Wang Tung-hsing"
+      ],
+      "plain_text_loss": "现有布局文本保留大写但丢失粗体，且a/b表内上标被误读或丢失；不可直接将等宽文本当作排版表格。",
+      "letter_notes": {
+        "a": "CRG/MR/RevCom expansions; attached to Chen Po-ta CRG and Hsu Shih-yu MR/RevCom",
+        "b": "picture-source citation; attached to Actual ranking"
+      },
+      "numeric_readback": {
+        "pre_GPCR_politburo_members": 23,
+        "dropped": 14,
+        "new_members_since_GPCR": 16,
+        "new_military_members": 10,
+        "new_politburo_members": 25,
+        "military_members": 12,
+        "military_on_active_service": 10,
+        "comparison_members_1956_58": 26,
+        "comparison_military": 7,
+        "comparison_active": 2,
+        "eighth_CC_civil_percent": 76.3,
+        "eighth_CC_PLA_percent": 23.7,
+        "ninth_CC_civil_percent": 52.5,
+        "ninth_CC_PLA_percent": 47.5,
+        "provincial_pre_GPCR": 3,
+        "provincial_current": 8,
+        "eighth_CC_provincial_percent": 37,
+        "ninth_CC_provincial_percent": 58.6
+      },
+      "verification": "整页实际看表；数字另在360dpi表下注局部实际查看。数字按原印转录，未做历史事实纠正。"
+    },
+    {
+      "pdf_page": 249,
+      "original_page": 327,
+      "number": 5,
+      "title": "Lin Piao's team: allies and conspirators",
+      "group_row_counts": {
+        "top principals": 2,
+        "Allies / Politburo members": 4,
+        "Allies / Others": 1,
+        "Conspirators / Joint Fleet": 13
+      },
+      "letter_notes": {
+        "a": "Killed in air crash in Mongolia.",
+        "b": "Tried in 1980–81.",
+        "c": "Committed suicide after failure of 571."
+      },
+      "markers": {
+        "a": [
+          "Lin Piao",
+          "Yeh Ch'un",
+          "Lin Li-kuo",
+          "Liu Pei-feng"
+        ],
+        "b": [
+          "Huang Yung-sheng",
+          "Wu Fa-hsien",
+          "Li Tso-p'eng",
+          "Ch'iu Hui-tso",
+          "Chiang T'eng-chiao"
+        ],
+        "c": [
+          "Chou Yu-ch'ih",
+          "Yu Hsin-yeh"
+        ]
+      },
+      "numeric_readback": {
+        "Wang_Wei_kuo_group": 4,
+        "Chen_Li_yun_group": 5,
+        "Li_Wei_hsin_group": 4,
+        "Kuan_Kuang_lieh_unit": "0190",
+        "failed_plot": "571"
+      },
+      "preserve_original_qualification": "Cheng Wei-shan row remains parenthesized with question mark.",
+      "body_order": "248页正文末Shanghai,where的句子在249页Table5之后继续between20and24March。表内a/b/c不计为本章编号注；本页另有原注78。",
+      "verification": "整页逐行实际查看，分组/成员/数字/字母上标按原图；未复核传记事实。"
+    }
+  ],
+  "coverage_limit": "只记录所列确认项，不保证所有罗马字书名或全文字符已校净；未翻译中文，未校订语义。",
+  "remaining_glyph_review_items": [
+    {
+      "pdf_page": 230,
+      "location": "table 4 note b",
+      "raw_excerpt": "Cbung-kuo kung-cb'an-tang ti-cbiu-t^'u cb'uan-kuo tai-piao ta-hui",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-230.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 233,
+      "location": "note 23",
+      "raw_excerpt": "nien-ti Cbung-kuo",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-233.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 234,
+      "location": "note 27",
+      "raw_excerpt": "kung-cb'an-tang liu-sbih-nien ta-sbib ihien-cbieh",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-234.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 235,
+      "location": "note 29",
+      "raw_excerpt": "Chung-kuo kimg-cb'an-tang liu-shib-nien, hlia",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-235.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 235,
+      "location": "note 31",
+      "raw_excerpt": "Chung-kuo ktmg-ch'an-tang liu-shih-niin",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-235.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 237,
+      "location": "note 35",
+      "raw_excerpt": "Mao-cbia-rvan chi-sbib",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-237.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 238,
+      "location": "note 40",
+      "raw_excerpt": "K'angSbengp''ing-chuan",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-238.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 238,
+      "location": "note 40",
+      "raw_excerpt": "Mao-cbia-aan cbi-sbib",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-238.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 239,
+      "location": "note 44",
+      "raw_excerpt": "\"Wen-bua ta-ko-ming\" sbib-nien sbih",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-239.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 240,
+      "location": "note 47",
+      "raw_excerpt": "Cbung-kuo kung-tb' an-tang liu-shih-nien",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-240.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 240,
+      "location": "note 48",
+      "raw_excerpt": "Cbung-kuo kung-ck'an-tang liu-shih-tiien ta-sbib Men-cbieh",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-240.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 240,
+      "location": "note 49",
+      "raw_excerpt": "Cbung-kuo sht-hui-tbu-iko-ming bo chien-she sbih cbiang-i",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-240.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 241,
+      "location": "note 51",
+      "raw_excerpt": "Ta-timg-luan-tt nien-tai",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-241.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 241,
+      "location": "note 53",
+      "raw_excerpt": "Chimg-kiw kung-cb'an-lang liit-shih-mtn ta-shih",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-241.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 241,
+      "location": "note 54",
+      "raw_excerpt": "Cbung-kuo hmg-cb'an-lang liu-shih-nien",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-241.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 242,
+      "location": "note 57",
+      "raw_excerpt": "Chung-kuo sbc-bui-chu-i ko-ming ho cbitn-sbe sbib",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-242.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 244,
+      "location": "note 65",
+      "raw_excerpt": "Mao cbia-wan cbi-sbib",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-244.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 244,
+      "location": "note 66",
+      "raw_excerpt": "Chung-kung-tang-sbib",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-244.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 245,
+      "location": "note 66 continuation",
+      "raw_excerpt": "Nieb jung-chen hui-i-lu, bsia",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-245.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 246,
+      "location": "note 69",
+      "raw_excerpt": "Ying-ssu lu: buai-niin Yeb Cbien-jing",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-246.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 246,
+      "location": "note 70",
+      "raw_excerpt": "Sbuai sbih-t'ou, than sba-t^u, wa ch' iang-jiao",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-246.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 247,
+      "location": "note 74",
+      "raw_excerpt": "Cbung-km kung-ch'an-tang liu-shib-nien",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-247.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 247,
+      "location": "note 75",
+      "raw_excerpt": "Cbung-kuosbe-hui-cbu-iko-mingho cbien-she sbih cbiang-i",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-247.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 250,
+      "location": "note 82",
+      "raw_excerpt": "Cbung-kuo kung-cb'an-tang liu-sbib-nien",
+      "issue": "斜体罗马字OCR异常，未作整串确认修复；翻译到本注时需对照原图逐字核。",
+      "evidence": "tmp/volume15/ch4-source-audit-227-250/source-images/source-pdf-250.png",
+      "status": "pending_character_level_review"
+    }
+  ],
+  "applied_utc": "2026-11-08T09:31:25.262940+00:00",
+  "applied_to": {
+    "correction_file": "data/volume15/volume15-extraction-corrections.json",
+    "correction_sha256": "edcd2a77b013f292d1429150a5284df8fbcb366f0300319b5e1b5e04b17f9f5b",
+    "page_json": "data/volume15/volume15-pages.json",
+    "page_json_sha256": "504896351d354a0f05603efe1ebdc397855efb0d000ce8087c47798c3aad1c78",
+    "batch_count": 87,
+    "total_correction_count": 493
+  }
+}

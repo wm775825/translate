@@ -1,0 +1,804 @@
+{
+  "source_key": "volume15",
+  "source_pdf": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "date": "2026-11-08",
+  "scope_physical_pages": [
+    301,
+    323
+  ],
+  "scope_original_pages": [
+    379,
+    401
+  ],
+  "snapshot": "tmp/volume15/ch4-source-audit-301-323/page-snapshot.json",
+  "snapshot_sha256": "1c44091363ebaa57370e789fdc121e035694d3406c789945a9ce0d34a3b68c51",
+  "shared_page_json": "data/volume15/volume15-pages.json",
+  "shared_page_json_sha256_at_freeze": "504896351d354a0f05603efe1ebdc397855efb0d000ce8087c47798c3aad1c78",
+  "base_field": "layout_text_with_recorded_corrections",
+  "scope_field_sha256": {
+    "301": "b310e90b8829fa26ac15a59037cebff0ec33e8639ffd9ebf4ef23a03eacde7ee",
+    "302": "c8cb0928d8a592894dfa9f08890972c92353095a52fc61e888602855c8919467",
+    "303": "6d32ab6b56bb417534a8a0bc8ed00f7b0b2be75273368efbfbd6efd0543e3d5f",
+    "304": "9767c03cbe7ce65a67c704441250317280d9ff8083f799661bf391c8b7b0087f",
+    "305": "2739bdf30e1795d30c2c216966875c7ac5dfb5b58ea1dd79614ce5acf74464d1",
+    "306": "06f969eb9e161409483964bb453c8ef7151cf10fa3dab6294b9f7812059ca870",
+    "307": "9ac81880c84aa4d204e11eb52626b6df1b76800061568cf58833fa1b2b2fdb03",
+    "308": "322b19d62475a84d0b24d2b1bbb69d77381453d490ea0375b37315267c7f7d46",
+    "309": "851d518cdef86fe09e9cf8b83bc4ae2827214e7a1666991ac89995b4cb857a4f",
+    "310": "461a600471cb86fc80c7f26673fcc21307a1f814daa325100e3d2255d55aa4d2",
+    "311": "7ca7bb681720a1fe92e36a25b8577df8e143f89de13e27a441234bff3d955c5a",
+    "312": "e142b09928307db68d8634ed80e02993df3475457ff2b5870828e151e6581af0",
+    "313": "acd79c26796854c90047373c4776e76916552e61b4be1451b7f557eae446e001",
+    "314": "a1a9f1d8b2461aacfc13d8eb8fe27191134591b9587d2315e94af61c0479dc2b",
+    "315": "91a196f4043f656c3f74df8dc62c5ce14396b627572444082e72c3265635238d",
+    "316": "70174909aea9b731cadf077ec6e344a45a5e91c304817e52c560ed0b04159a54",
+    "317": "560bf7b2a1883aebf0d1ebae59dae43572bceac8ba7a392fc17d5bfde12682eb",
+    "318": "26235dc8483f6018e8198f3962e2b9e2651137c9da6be9780a57b8ebde3ae534",
+    "319": "6730b210b553733707b4415b4733f19f37535af0da43b9bef34cef1db87fe9ba",
+    "320": "387ca526b0ebfaaa9e3dadadbd324fe47e3d855a1510fcdc49013b5a905824b4",
+    "321": "6cae8329279e99ba5b231e15ea3f3d00a416e147a062da58d87cd8b63e29b987",
+    "322": "11d1d90b3476511177a87b1fc631fa47cf5006476170af7607b82e7dff6f048c",
+    "323": "fbde6a108a2433b7903fed00f9c70f5a8ef8ccdd15ca9eb52faa631a3f1d980b"
+  },
+  "created_utc": "2026-11-08T09:38:11.743832+00:00",
+  "status": "第4章301—323页技术审计完成；50条经根代理授权应用，共有674→724条，并重建主卷英文派生。未翻译或语义校订。",
+  "candidate_file": "data/volume15/chapter4-source-candidates-301-323.json",
+  "candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571",
+  "candidate_count": 50,
+  "candidate_kinds": {
+    "citation_ocr_and_number": 2,
+    "citation_number": 7,
+    "citation_spacing": 3,
+    "citation_ocr_and_year": 2,
+    "citation_ocr": 4,
+    "diacritic": 4,
+    "poem_number": 1,
+    "spurious_characters": 2,
+    "quotation_ellipsis": 2,
+    "note_label_and_citation": 2,
+    "section_heading": 1,
+    "body_ocr_punctuation": 1,
+    "note_label": 4,
+    "running_page_number": 1,
+    "body_spacing": 1,
+    "citation_explanation_ocr": 1,
+    "quotation_ellipsis_and_spacing": 1,
+    "body_ocr_word": 1,
+    "citation_year": 5,
+    "body_punctuation": 1,
+    "body_romanization": 2,
+    "body_number": 1,
+    "quotation_spacing": 1
+  },
+  "render_manifest": "tmp/volume15/ch4-source-audit-301-323/render-manifest.json",
+  "render_manifest_sha256": "096b28300ae43a59b53cc7d2d20f58d6da283257b018f065225720becbd6b505",
+  "input_validation": {
+    "source_sha256_verified": true,
+    "frozen_pages_complete": true,
+    "each_find_unique_in_frozen_corrected_and_original_footer_removed_fields": true,
+    "all_replacements_can_apply_sequentially_in_memory": true,
+    "shared_scope_fields_still_equal_to_freeze_when_saved": true,
+    "shared_page_json_sha256_when_saved": "5cca1c46ef9e040dcfaac496aa00e465a943c58c15746f6c08669dfff8055367",
+    "shared_applied_count_when_saved": 673
+  },
+  "visual_review": {
+    "reviewer": "pdf_stage_tools technical agent",
+    "full_pages_actually_viewed": [
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323
+    ],
+    "full_page_count": 23,
+    "contacts_actually_viewed": [
+      "tmp/volume15/ch4-source-audit-301-323/contacts-301-312.jpg",
+      "tmp/volume15/ch4-source-audit-301-323/contacts-313-323.jpg"
+    ],
+    "detail_images_actually_viewed": [
+      {
+        "path": "tmp/volume15/ch4-source-audit-301-323/detail-images/fifth-plenum-month-p308.png",
+        "sha256": "b684a22aa6b36eb3266454faf506ee24512a3509d1c492384d4ccb07afdfdc76",
+        "dpi": 360,
+        "actually_viewed": true
+      },
+      {
+        "path": "tmp/volume15/ch4-source-audit-301-323/detail-images/note288-p305.png",
+        "sha256": "951c59494737504a9db6fee1b088f6cd1137d6748ac38a0398a4f989d58c66fa",
+        "dpi": 360,
+        "actually_viewed": true
+      },
+      {
+        "path": "tmp/volume15/ch4-source-audit-301-323/detail-images/note304-month-p310.png",
+        "sha256": "a9b132335b80b2308d084789143a5a4f158a5803e335272ffb61557f0d084d77",
+        "dpi": 360,
+        "actually_viewed": true
+      },
+      {
+        "path": "tmp/volume15/ch4-source-audit-301-323/detail-images/notes269-275-p301.png",
+        "sha256": "ec7bd7ba5643f1ff8c0151db26eb7e9d5b5e103aaa5c7f49f043066b6ac18c5e",
+        "dpi": 360,
+        "actually_viewed": true
+      },
+      {
+        "path": "tmp/volume15/ch4-source-audit-301-323/detail-images/notes276-279-p302.png",
+        "sha256": "0e689fe86a33cbcf2f44f15ae9207c96b215ee85f27dcbbc6f93da3e416853c5",
+        "dpi": 360,
+        "actually_viewed": true
+      },
+      {
+        "path": "tmp/volume15/ch4-source-audit-301-323/detail-images/notes308-313-p313.png",
+        "sha256": "fb4cc4735db8c8d0dd4ae923668d74b2a0ac5b6ada4a7e3678776eca36204d1b",
+        "dpi": 360,
+        "actually_viewed": true
+      },
+      {
+        "path": "tmp/volume15/ch4-source-audit-301-323/detail-images/poem-and-ellipsis-p306.png",
+        "sha256": "23c4719828de65c2b1c33b4362989af4bd1bfa27dda83a039ec5367553d11c03",
+        "dpi": 360,
+        "actually_viewed": true
+      },
+      {
+        "path": "tmp/volume15/ch4-source-audit-301-323/detail-images/quotation-ellipsis-p313.png",
+        "sha256": "025e2b88e45e015af51cb76b4a174e9e2b82d0108d1df1dd7c173cbeb0ddf48d",
+        "dpi": 360,
+        "actually_viewed": true
+      }
+    ],
+    "observed_original_page_range": [
+      379,
+      401
+    ],
+    "mapping_note": "本范围逐页实际看到379—401印刷页；不将+78当全卷固定映射。"
+  },
+  "headings": [
+    {
+      "pdf_page": 304,
+      "level": "subsection",
+      "text": "Democracy Wall"
+    },
+    {
+      "pdf_page": 308,
+      "level": "subsection",
+      "text": "The fall of Hua Kuo-feng"
+    },
+    {
+      "pdf_page": 310,
+      "level": "section",
+      "text": "TENG HSIAO-P'ING'S PROGRAM"
+    },
+    {
+      "pdf_page": 310,
+      "level": "subsection",
+      "text": "After Mao, who?"
+    },
+    {
+      "pdf_page": 315,
+      "level": "subsection",
+      "text": "After Mao, which?"
+    },
+    {
+      "pdf_page": 318,
+      "level": "subsection",
+      "text": "After Mao, what?"
+    }
+  ],
+  "notes": {
+    "definition_range": [
+      269,
+      337
+    ],
+    "definition_count": 69,
+    "all_definition_numbers_visually_present_once": true,
+    "definition_starts_by_pdf_page": {
+      "301": [
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275
+      ],
+      "302": [
+        276,
+        277,
+        278,
+        279
+      ],
+      "303": [
+        280,
+        281,
+        282
+      ],
+      "304": [
+        283,
+        284,
+        285
+      ],
+      "305": [
+        286,
+        287,
+        288
+      ],
+      "306": [
+        289,
+        290,
+        291
+      ],
+      "307": [
+        292,
+        293,
+        294,
+        295,
+        296
+      ],
+      "308": [
+        297
+      ],
+      "309": [
+        298,
+        299,
+        300
+      ],
+      "310": [
+        301,
+        302,
+        303,
+        304
+      ],
+      "311": [
+        305
+      ],
+      "312": [
+        306,
+        307
+      ],
+      "313": [
+        308,
+        309,
+        310,
+        311,
+        312,
+        313
+      ],
+      "314": [
+        314,
+        315,
+        316
+      ],
+      "315": [],
+      "316": [
+        317,
+        318,
+        319
+      ],
+      "317": [
+        320,
+        321,
+        322
+      ],
+      "318": [
+        323
+      ],
+      "319": [
+        324,
+        325,
+        326,
+        327,
+        328
+      ],
+      "320": [
+        329
+      ],
+      "321": [
+        330,
+        331,
+        332,
+        333,
+        334
+      ],
+      "322": [
+        335,
+        336,
+        337
+      ],
+      "323": []
+    },
+    "cross_page_notes_observed": [],
+    "note_continuation_limit": "本范围内原注269—337均在各自页内结束。301页始于正文接续，无可见未编号原注续文；300页未在本轮查看。",
+    "long_notes": [
+      279,
+      280,
+      287,
+      296,
+      301,
+      303,
+      304,
+      305,
+      306,
+      310,
+      312,
+      318,
+      321,
+      323,
+      324,
+      333,
+      334
+    ],
+    "packed_definition_lines": [
+      {
+        "pdf_page": 304,
+        "notes": [
+          284,
+          285
+        ]
+      },
+      {
+        "pdf_page": 307,
+        "notes": [
+          292,
+          293,
+          294,
+          295
+        ]
+      },
+      {
+        "pdf_page": 313,
+        "notes": [
+          308,
+          309
+        ]
+      },
+      {
+        "pdf_page": 314,
+        "notes": [
+          314,
+          315
+        ]
+      }
+    ],
+    "corrected_label_candidates": [
+      293,
+      301,
+      305,
+      308,
+      334,
+      335
+    ],
+    "numbered_calls_check": "逐页对照原图呼应与页脚定义；数量连续不代表语义核净。Note293曾误提取为295，同页正确295需保留。",
+    "last_note": {
+      "number": 337,
+      "pdf_page": 322,
+      "complete": true
+    },
+    "last_page323_has_no_numbered_notes": true
+  },
+  "cross_page_body_context": [
+    {
+      "from": 301,
+      "to": 302,
+      "end": "debate on the",
+      "start": "errors of the Cultural Revolution",
+      "note": "正文跨页。"
+    },
+    {
+      "from": 302,
+      "to": 303,
+      "end": "summoned on",
+      "start": "25 December",
+      "note": "正文跨页，25为会议日期续句。"
+    },
+    {
+      "from": 303,
+      "to": 304,
+      "end": "socialist econ-",
+      "start": "omy,",
+      "note": "引文跨页且economy一词断开，延续至原注283。"
+    },
+    {
+      "from": 304,
+      "to": 305,
+      "end": "the T'ien An",
+      "start": "Men protesters",
+      "note": "同一专名跨页。"
+    },
+    {
+      "from": 305,
+      "to": 306,
+      "end": "young Chinese,",
+      "start": "mainly blue collar",
+      "note": "正文跨页。"
+    },
+    {
+      "from": 306,
+      "to": 307,
+      "end": "may have been weakened",
+      "start": "temporarily",
+      "note": "正文跨页。"
+    },
+    {
+      "from": 308,
+      "to": 309,
+      "end": "device could have",
+      "start": "deceived nobody",
+      "note": "正文跨页。"
+    },
+    {
+      "from": 309,
+      "to": 310,
+      "end": "blind advance and",
+      "start": "the resulting serious losses",
+      "note": "正文跨页。"
+    },
+    {
+      "from": 310,
+      "to": 311,
+      "end": "Ironically, Teng's",
+      "start": "eventual triumph",
+      "note": "新节首段跨页。"
+    },
+    {
+      "from": 311,
+      "to": 312,
+      "end": "if an assessment were",
+      "start": "not carefully handled",
+      "note": "正文跨页。"
+    },
+    {
+      "from": 312,
+      "to": 313,
+      "end": "point to be covered was",
+      "start": "... affirmation",
+      "note": "下一页转为缩进引文，原注308；勿把312页脚原注插入。"
+    },
+    {
+      "from": 313,
+      "to": 314,
+      "end": "during the Cul-",
+      "start": "tural Revolution",
+      "note": "同一词Cultural跨页断行。"
+    },
+    {
+      "from": 314,
+      "to": 315,
+      "end": "the urgent tasks of",
+      "start": "removing the beneficiaries",
+      "note": "正文跨页。"
+    },
+    {
+      "from": 316,
+      "to": 317,
+      "end": "to direct",
+      "start": "the PLA.",
+      "note": "正文跨页。"
+    },
+    {
+      "from": 317,
+      "to": 318,
+      "end": "new CCP general",
+      "start": "secretary, Chao Tzu-yang",
+      "note": "同一职称跨页。"
+    },
+    {
+      "from": 318,
+      "to": 319,
+      "end": "in detail in Chap-",
+      "start": "ter 6.324",
+      "note": "Chapter6交叉参照跨页；324是注呼应，不是章节号码。"
+    },
+    {
+      "from": 319,
+      "to": 320,
+      "end": "In some cases",
+      "start": "this aroused envy.",
+      "note": "正文跨页。"
+    },
+    {
+      "from": 322,
+      "to": 323,
+      "end": "circumspectly in the",
+      "start": "presence of its officials.",
+      "note": "末段跨页。"
+    }
+  ],
+  "quotation_layouts": [
+    {
+      "pdf_pages": [
+        303,
+        304
+      ],
+      "ends_at_note": 283,
+      "requirement": "跨页缩进引文，econ-/omy连续，不以页脚或分页截断。"
+    },
+    {
+      "pdf_page": 306,
+      "ends_at_note": 290,
+      "requirement": "8行诗句，4行+空行+4行；无行首双撇号。保持行分隔及两节关系。"
+    },
+    {
+      "pdf_page": 306,
+      "ends_at_note": 291,
+      "requirement": "行内引语democracy之后有4点省略标记。"
+    },
+    {
+      "pdf_page": 307,
+      "ends_at_note": 294,
+      "requirement": "缩进长引文，正文294呼应后才回普通段。"
+    },
+    {
+      "pdf_pages": [
+        312,
+        313
+      ],
+      "ends_at_note": 308,
+      "requirement": "312页引出，313页首缩进引文；两处4点省略标记和[point]方括号均保留。"
+    },
+    {
+      "pdf_page": 322,
+      "ends_at_note": 337,
+      "requirement": "官僚主义表现为缩进长引文，不能改成列表摘要；后续According to Teng句仍属于同一引用上下文。"
+    }
+  ],
+  "numeric_readbacks": {
+    "301_note270_locator": 132,
+    "301_note271_locator": 156,
+    "302_note276_years": "1956—1985",
+    "302_note278_locator": 659,
+    "305_note288_locator_unchanged": 245,
+    "309_note298_issue": 83,
+    "309_note299_locator": "175—76",
+    "309_note300_locator": "173—75",
+    "312_body_victim_numbers_unchanged": [
+      "almost730000",
+      "nearly35000"
+    ],
+    "313_note308_locators": [
+      276,
+      278
+    ],
+    "316_note319_locator": 185,
+    "317_note322_year": 1987,
+    "319_body_peasants_unchanged": "800million",
+    "320_body_cadre_proportion": 50,
+    "320_note329_year": 1983
+  },
+  "original_issues_and_annotations": [
+    {
+      "pdf_pages": [
+        308,
+        310
+      ],
+      "location": "308正文Fifth Plenum日期与310原注304",
+      "classification": "apparent_original_internal_inconsistency",
+      "source_image_reading": [
+        "Fifth Plenum from 23 to 29 March 1980",
+        "the Fifth Plenum in February 1980"
+      ],
+      "handling": "360dpi两处均已看清：正文March、注304February。保留两处原印归属，不静默统一月份；本审计未做外部历史事实裁断。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-301-323/detail-images/fifth-plenum-month-p308.png",
+        "tmp/volume15/ch4-source-audit-301-323/detail-images/note304-month-p310.png"
+      ]
+    },
+    {
+      "pdf_page": 311,
+      "location": "note305 internal cross-reference",
+      "classification": "apparent_original_cross_reference",
+      "source_image_reading": "In his letter to the Sixth Plenum (n. 304)",
+      "handling": "原图确印n.304；310页原注303谈Yeh给六中全会的信，304则谈五中全会和十二大延期。保留304并提示复核，不作为OCR改号。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-311.png",
+        "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-310.png"
+      ]
+    },
+    {
+      "pdf_page": 309,
+      "location": "main text on Hua",
+      "classification": "source_annotation_to_preserve",
+      "source_image_reading": "\"pragmatic\" [sic]",
+      "handling": "[sic]在原书中已印出，不是本审计新加；保留作者标记。",
+      "evidence": [
+        "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-309.png"
+      ]
+    }
+  ],
+  "remaining_glyph_review_items": [
+    {
+      "pdf_page": 301,
+      "location": "note272",
+      "raw_excerpt": "Cbung-kuo kung-ch'an-tang liu-shih-nien",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-301.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 301,
+      "location": "note275",
+      "raw_excerpt": "Cbung-kuo kung-ch'an-tang Hu-shib-nien",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-301.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 302,
+      "location": "note277",
+      "raw_excerpt": "Chung-kuo kung-cb' an-tang liu-sbib-nien",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-302.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 303,
+      "location": "note280",
+      "raw_excerpt": "Cbung-kuo Jbing-cb'antang li-t^'u chung-yao",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-303.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 307,
+      "location": "note296",
+      "raw_excerpt": "Chung-bua jen-min kung-ko-kuo ti-wu-ehieb cb'uan-kuo jen-min lai-piao ta-hui ti-san-t^'u bui-i aen-chien",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-307.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 308,
+      "location": "note297",
+      "raw_excerpt": "Cbutig-kw kung-th'an-tang li-t^'u chung-yao hui-i-cbi",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-308.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 309,
+      "location": "note299",
+      "raw_excerpt": "Chung-btia jen-min kung-ho-kuo ti-",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-309.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 309,
+      "location": "note300",
+      "raw_excerpt": "liu-sbib-nien",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-309.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 310,
+      "location": "note301",
+      "raw_excerpt": "Cbung-kuo kung-ch*an-tang",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-310.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 310,
+      "location": "note303",
+      "raw_excerpt": "tang li-t^u chung-jao bui-i-cbi",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-310.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 312,
+      "location": "note306",
+      "raw_excerpt": "Lin Piao, Chiang Ch'ing fan-ko-ming cbi-t'uan an ebufan chi-sbih",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-312.png",
+      "status": "pending_character_level_review"
+    },
+    {
+      "pdf_page": 317,
+      "location": "note321",
+      "raw_excerpt": "Cbung-kung tang-shihyen-chiuIim-wcnhsTian",
+      "issue": "斜体罗马字仍有h/b、u/n、字间距和撇号异常；本轮未逐字转写整串，不能按熟悉书名自动规范化。",
+      "evidence": "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-317.png",
+      "status": "pending_character_level_review"
+    }
+  ],
+  "machine_glyph_screen": {
+    "replacement_character_U_FFFD_count": 0,
+    "CID_placeholder_matches": [],
+    "NUL_count": 0,
+    "limit": "无占位不代表无OCR错；候选与待核项按实际看图记录。"
+  },
+  "chapter_end": {
+    "pdf_page": 323,
+    "original_page": 401,
+    "ends_with": "the T'ien An Men demonstrations of 1989.",
+    "paragraph_complete": true,
+    "large_remaining_blank_area": "章末正常留白，整页原图已看，不是提取缺文的证据。",
+    "next_page324": "本轮未看，不作下章完整性判断。"
+  },
+  "scope_limits": [
+    "未翻译中文，未改中文、进度、README或PDF。",
+    "只应用50条已核项；剩余12处罗马字及原书疑误不作猜改。",
+    "原始raw及原去页脚字段全部保留，301—323范围外的已修文本逐页保持一致。",
+    "原书March/February、原注305的n.304、原书[sic]均保留。",
+    "未声明本范围语义完整性、全文逐字或所有书目校净。",
+    "300与324页不在本轮实际看页范围。"
+  ],
+  "written_paths": [
+    "data/volume15/chapter4-source-candidates-301-323.json",
+    "reports/volume15/2026-11-08_第4章源页301-323技术审计.json",
+    "data/volume15/volume15-extraction-corrections.json",
+    "data/volume15/volume15-pages.json",
+    "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md",
+    "data/volume15/extraction-manifest.json"
+  ],
+  "application": {
+    "authorized_by": "parent /root latest instruction naming674-layer hashes; exclusive write window",
+    "applied_utc": "2026-11-08T09:40:23.145964+00:00",
+    "candidate_input_sha256": "7dbf035d25572ede06d707e4a697c966196ad1ea07d0c29a86e677a7884569de",
+    "candidate_output_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571",
+    "batch_count": 50,
+    "previous_correction_count": 674,
+    "new_correction_count": 724,
+    "changed_text_pages": [
+      301,
+      302,
+      303,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      319,
+      320,
+      321,
+      322,
+      323
+    ],
+    "before_hashes": {
+      "data/volume15/volume15-extraction-corrections.json": "f91553b34a26ad5036911e78327c5cfb70fe7aa7fc36feb8174886d088f48839",
+      "data/volume15/volume15-pages.json": "60281112fdc407972aa801c47b52a18cc24ca196a13d32a861315d54700c177b",
+      "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md": "e8e4eeb403c284511ea64a304b7d4e406770f3aaa062cb4c60ebc0585010cddc",
+      "data/volume15/extraction-manifest.json": "6b5c739e5dfc6e2db54b356c73cb64c654195165472942ab5a5bf03df92a5493"
+    },
+    "after_hashes": {
+      "data/volume15/volume15-extraction-corrections.json": "73abfdf49200265db20940ed94079b754ad3bee98263ed4c60a68ddd738196cb",
+      "data/volume15/volume15-pages.json": "61cd6ae277d17a5cff42664e5d2f491dc985060f92d24446a4a5a753229c9100",
+      "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md": "6a5f584b69795bb83934c3f9cdc301948c28b378b787295c9fc82c9b559b5611",
+      "data/volume15/extraction-manifest.json": "4b99062383be4eea4d6daede32e924926743ae56887f9302d08aeb97e6e87b2f"
+    },
+    "all_raw_and_original_footer_removed_fields_unchanged": true,
+    "all_corrected_fields_outside301_323_unchanged": true,
+    "previous674_correction_records_preserved": true,
+    "all724_find_spans_uniquely_matched": true,
+    "original_month_and_note_reference_discrepancies_preserved": true,
+    "main_english_page_anchor_count": 946,
+    "Schram_files_not_rewritten": true,
+    "Chinese_progress_README_not_written": true
+  }
+}

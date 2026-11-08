@@ -29,21 +29,21 @@
   "current_chapter": {
     "number": 3,
     "file": "第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md",
-    "status": "翻译进行中",
+    "status": "本章内容译齐，排版核验进行中",
     "translated_full_pdf_pages": [
       140,
-      208
+      224
     ],
     "translated_partial_pdf_page": null,
     "partial_page_end": null,
     "notes_translated": [
       1,
-      215
+      253
     ],
-    "last_source_sentence": "These sentiments were echoed in Chou's interview with C. L. Sulzberger in late October, and in the Chinese greetings to the Supreme Soviet (i.e., not to the CPSU Presidium) on the October Revolution anniversary.",
-    "next_source": "主卷PDF209／原书287，Phase three, 1974—1975小节。",
-    "review": "204第二阶段至208末已逐段回看英文并通读中文。毛林因素明确为林死后指控，保留可能性；中美接近/外交三角/十大和双方军力因素全译，189—215原注齐。刘新权据职务任期与外交部资料判断对应并明注原Liu Hsin-ch’ü，余湛官方核名；原注198/203/205/210日期差异按图保留。",
-    "markdown_sha256": "c22c7e396a6dfb9379c6f46b8cbc21ec33f5dfafc9094e4e228102718e542ab8"
+    "last_source_sentence": null,
+    "next_source": "第3章已译齐；核对三表中文排版后继续主卷PDF227／原书305第4章。",
+    "review": "末块218—224已逐段回看英文并通读中文。两处跨表句保持接续，三表49数据行完整译入并机械逐格比对；表注a/b/c及来源齐全，4空白保留，+0、+5、120-60等原印异常分别说明。全章85页锚、253原注、两地图及42/24地名对照齐备。本轮32项定向中文语言修订；章级PDF尚待排版核验。",
+    "markdown_sha256": "34115770d029ca2cd6f37ab7d3ccf929f324f66675d582eca6fa0a9ff01809f5"
   },
   "completed_chapters": [
     2
@@ -85,7 +85,7 @@
     "note": "覆盖第1章另版补译和第2章同版全文；在译第3章未收入。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF收录第1章另版补译99来源页/264注及第2章同版111来源页/170注；当前维护稿已另行推进至第3章主卷PDF208页。",
+  "stage_scope": "阶段PDF收录第1章另版补译99来源页/264注及第2章同版111来源页/170注；当前维护稿已另行推进至第3章主卷PDF224页。",
   "chapters": [
     {
       "number": 1,
@@ -123,7 +123,7 @@
         140,
         224
       ],
-      "translation_status": "已译主源140—208页；原注1—215；仍在推进",
+      "translation_status": "主卷140—224页正文、253条原注、两地图及三统计表译齐；32项定向语言修订完成；PDF待核验，非独立专业精校",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -255,7 +255,8 @@
   ],
   "continuation_instruction": "2026-11-08用户要求继续并翻译完整本书；持续到第15卷全部可得目标内容译完、校订、PDF导出核验，不以单章或阶段稿视作任务完成。",
   "content_complete_chapters": [
-    2
+    2,
+    3
   ],
   "completed_supplements": [
     {

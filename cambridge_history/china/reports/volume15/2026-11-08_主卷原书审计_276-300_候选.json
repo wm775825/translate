@@ -1,0 +1,336 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "date": "2026-11-08",
+  "chapter": 4,
+  "pdf_page_range": [
+    276,
+    300
+  ],
+  "printed_page_range": [
+    354,
+    378
+  ],
+  "scope": "局部英文技术提取审计；原注、标题、数字/转写和表7据图核对。276—288由第二技术读者处理，289—300由主技术代理处理，表7两人逐格比对。非正文逐字符或逐句语义审计。",
+  "outputs": {
+    "candidates": "data/volume15/chapter04-corrections-candidates-p276-300.json",
+    "notes": "data/volume15/chapter04-note-inventory-p276-300.json",
+    "table7": "data/volume15/chapter04-table07-candidate-english.json"
+  },
+  "candidate_count": 115,
+  "count_explanation": "两位读者各得73与50条标量候选，原表7的9条已由1条全表重建候选涵盖，故123−9＋1＝115；历史第二读者tmp记录不改。",
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "sequential_in_memory_unique_match_every_row": true,
+    "shared_source_files_written": false
+  },
+  "application_state": {
+    "applied": false,
+    "shared_layer_not_written": true,
+    "permanent_table7_assets_not_written": true,
+    "chinese_progress_readme_not_modified": true,
+    "git_commit_not_made": true,
+    "reason": "根代理安排另一技术代理独占应用301—323；本轮仅候选。"
+  },
+  "headings": [
+    {
+      "pdf_page": 278,
+      "text": "The death of Chou and the fall of Teng",
+      "printed_page": 356
+    },
+    {
+      "pdf_page": 280,
+      "text": "The Gang of Four's strategy",
+      "printed_page": 358
+    },
+    {
+      "pdf_page": 283,
+      "text": "The T'ien An Men incident, 1976",
+      "printed_page": 361
+    },
+    {
+      "pdf_page": 287,
+      "text": "The death of Mao",
+      "printed_page": 365
+    },
+    {
+      "pdf_page": 289,
+      "text": "The arrest of the Gang of Four",
+      "printed_page": 367
+    },
+    {
+      "pdf_page": 293,
+      "text": "INTERREGNUM",
+      "level": "major section",
+      "printed_page": 371
+    },
+    {
+      "pdf_page": 294,
+      "text": "Hua Kuo-feng’s dilemma",
+      "printed_page": 372
+    },
+    {
+      "pdf_page": 298,
+      "text": "Hua’s “great leap”",
+      "printed_page": 376
+    },
+    {
+      "pdf_page": 299,
+      "text": "The Third Plenum",
+      "printed_page": 377
+    }
+  ],
+  "original_notes": {
+    "range": [
+      182,
+      268
+    ],
+    "definitions": 87,
+    "continuous": true,
+    "cross_page": [
+      {
+        "note": 250,
+        "starts_pdf_page": 292,
+        "continues_pdf_page": 293,
+        "continuation_ends_before_new_note": 251,
+        "split_fragments": [
+          "elsewhere",
+          "in the Chung-nan-hai."
+        ]
+      },
+      {
+        "note": 254,
+        "starts_pdf_page": 294,
+        "continues_pdf_page": 295,
+        "continuation_ends_before_new_note": 255,
+        "split_fragments": [
+          "contributing to the Hua cult, a",
+          "small fraction, in his judgment,"
+        ]
+      }
+    ]
+  },
+  "table7": {
+    "pdf_page": 281,
+    "printed_page": 359,
+    "counts": {
+      "Radicals": 5,
+      "Beneficiaries": 9,
+      "Survivors": 9,
+      "total": 23,
+      "boldface": 7,
+      "capitals": 12,
+      "alternate": 4,
+      "parenthesized": 2
+    },
+    "style_meanings": {
+      "boldface": "members of the Standing Committee",
+      "capitals": "full members",
+      "others": "alternate members",
+      "parentheses": "probably politically dormant owing to age or illness"
+    },
+    "a_b_notes_transcribed": true,
+    "raw_image_preserved_in_tmp": {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "table_number": 7,
+      "pdf_page": 281,
+      "printed_page": 359,
+      "xobject": "/Im0",
+      "filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1774,
+        2718
+      ],
+      "original_strip_bytes_equal_source": true,
+      "stream_sha256": "64797f3da5775911855312f88fb563bd5a8b6abbe45f9d6380bebcb68e290a68",
+      "stream_bytes": 44749,
+      "tiff_sha256": "0fba2b78a39e91aa122d96a3014d9239fc29a43767eb5f713e47a2ae72dc41c5",
+      "preview_sha256": "cf3b1f3890f541e7c83d83e2e9ebab6d44138b59534a1a2db22fcb199d2737a7",
+      "resampled": false,
+      "tmp_tiff": "tmp/volume15/main-visual/table-07-source-page-p281.tiff",
+      "tmp_png": "tmp/volume15/main-visual/table-07-source-page-p281.png",
+      "permanent_assets_written": false
+    },
+    "independent_two_reader_result": "23个人名、行列空格、7粗体/12大写/4其余、2括号和a/b注未发现差异。"
+  },
+  "source_readings_preserved": [
+    {
+      "pdf_page": 283,
+      "note": 207,
+      "text": "652",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-283-520.png",
+      "comment": "放大确认652；不改为653。"
+    },
+    {
+      "pdf_page": 284,
+      "note": 212,
+      "text": "652",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-284-520.png",
+      "comment": "放大确认652；不改为653。"
+    },
+    {
+      "pdf_page": 288,
+      "note": 234,
+      "text": "the errors of the 'Great Cultural Revolution,'",
+      "comment": "原书引号/逗号相对位置按原图保留。"
+    },
+    {
+      "pdf_page": 291,
+      "note": 243,
+      "visible": "Hau Kuo-feng",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-291.png",
+      "handling": "原图实印Hau，保留，不在提取层改为Hua。"
+    },
+    {
+      "pdf_page": 291,
+      "note": 246,
+      "visible": "655-66",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-291.png",
+      "handling": "源图页码照录，不按同书其他注推算。"
+    },
+    {
+      "pdf_page": 293,
+      "location": "body on accession after Gang of Four purge",
+      "visible": "On 7 September",
+      "evidence": "tmp/volume15/main-visual/detail-p-293.png",
+      "handling": "原图实印September，保留；叙述内部月份疑点单列，不改为October。"
+    },
+    {
+      "pdf_page": 298,
+      "note": 262,
+      "visible": "Nieh Jung-chen gave the Hu text",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-298.png",
+      "handling": "原图实有该措辞，不补写宾语或重组作者原句。"
+    },
+    {
+      "pdf_page": 300,
+      "location": "left of paragraph beginning On 11 May",
+      "visible": "stray colon-like mark",
+      "evidence": "tmp/volume15/main-visual/detail-p-300.png",
+      "handling": "源图有两个点状痕，raw作单撇号；不把它计成正文词，也未纳入修复。"
+    }
+  ],
+  "unresolved": [
+    {
+      "pdf_page": 293,
+      "note": 250,
+      "raw_fragment": "Tiao-yu'-t'ai",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-293.png",
+      "handling": "ü与相邻撇号贴邻的字形不据常见转写擅删；本片段不纳入候选。"
+    }
+  ],
+  "body_continuities": [
+    {
+      "from": 288,
+      "to": 289,
+      "fragments": [
+        "When Mao died at",
+        "ten minutes past midnight on 9 September..."
+      ]
+    },
+    {
+      "from": 297,
+      "to": 298,
+      "fragments": [
+        "but did",
+        "not emulate his wisdom..."
+      ]
+    },
+    {
+      "from": 299,
+      "to": 300,
+      "fragments": [
+        "Hua was supreme leader in all branches of Party and state, Teng",
+        "was not."
+      ]
+    },
+    {
+      "pdf_page": 300,
+      "last_visible_body_fragment": "used quotations from Mao’s works to prove that",
+      "handling": "正文仍续301，未将300作为段落或章末。"
+    }
+  ],
+  "generated_images": {
+    "130dpi_pdf_pages": [
+      276,
+      300
+    ],
+    "260dpi_full_and_note_crop_pdf_pages": [
+      276,
+      300
+    ],
+    "body_contacts": [
+      "tmp/volume15/main-visual/main-contact-276-280.jpg",
+      "tmp/volume15/main-visual/main-contact-281-285.jpg",
+      "tmp/volume15/main-visual/main-contact-286-290.jpg",
+      "tmp/volume15/main-visual/main-contact-291-295.jpg",
+      "tmp/volume15/main-visual/main-contact-296-300.jpg"
+    ],
+    "table_original_preview": "tmp/volume15/main-visual/table-07-source-page-p281.png"
+  },
+  "actually_viewed": {
+    "second_reader": [
+      "tmp/volume15/main-visual/detail-notes-p-276.png",
+      "tmp/volume15/main-visual/detail-notes-p-277.png",
+      "tmp/volume15/main-visual/detail-notes-p-278.png",
+      "tmp/volume15/main-visual/detail-notes-p-279.png",
+      "tmp/volume15/main-visual/detail-notes-p-280.png",
+      "tmp/volume15/main-visual/detail-notes-p-281.png",
+      "tmp/volume15/main-visual/detail-notes-p-282.png",
+      "tmp/volume15/main-visual/detail-notes-p-283.png",
+      "tmp/volume15/main-visual/detail-notes-p-284.png",
+      "tmp/volume15/main-visual/detail-notes-p-285.png",
+      "tmp/volume15/main-visual/detail-notes-p-286.png",
+      "tmp/volume15/main-visual/detail-notes-p-287.png",
+      "tmp/volume15/main-visual/detail-notes-p-288.png",
+      "tmp/volume15/main-visual/p-276.png",
+      "tmp/volume15/main-visual/p-277.png",
+      "tmp/volume15/main-visual/p-278.png",
+      "tmp/volume15/main-visual/p-283.png",
+      "tmp/volume15/main-visual/detail-p-276.png",
+      "tmp/volume15/main-visual/detail-p-281.png",
+      "tmp/volume15/main-visual/main-contact-276-280.jpg",
+      "tmp/volume15/main-visual/main-contact-281-285.jpg",
+      "tmp/volume15/main-visual/main-contact-286-290.jpg",
+      "tmp/volume15/main-visual/detail-note194-p279-520.png",
+      "tmp/volume15/main-visual/detail-notes-p-283-520.png",
+      "tmp/volume15/main-visual/detail-notes-p-284-520.png",
+      "tmp/volume15/main-visual/detail-notes-p-286-520.png",
+      "tmp/volume15/main-visual/detail-notes-p-288-520.png",
+      "tmp/volume15/main-visual/detail-note220-p286-520.png",
+      "tmp/volume15/main-visual/table-07-source-page-p281.png"
+    ],
+    "second_reader_scope_limit": "联系表286–290中289/290仅作为相邻缩略页偶然显示，未作本轮审计。已生成的260/520全页不等于实际全图查看；范围以上列已看PNG为准。",
+    "primary": {
+      "body_contacts_pdf_pages": [
+        286,
+        300
+      ],
+      "260dpi_note_crops_pdf_pages": [
+        289,
+        300
+      ],
+      "260dpi_full_pdf_pages": [
+        289,
+        290,
+        292,
+        293,
+        299,
+        300
+      ],
+      "native_original_table7_preview": "tmp/volume15/main-visual/table-07-source-page-p281.png"
+    },
+    "no_inference_from_generation": "未实际打开的生成图片不当作已查看；全文语义未审。"
+  },
+  "shared_source_snapshot_at_report": {
+    "volume15_pages_sha256": "61cd6ae277d17a5cff42664e5d2f491dc985060f92d24446a4a5a753229c9100",
+    "correction_layer_sha256": "73abfdf49200265db20940ed94079b754ad3bee98263ed4c60a68ddd738196cb"
+  },
+  "claim_limits": [
+    "不以外部书目推算数字。",
+    "源书疑误另列而不静默改写。",
+    "修复仅在内存模拟验证，未应用。",
+    "所有中间文件在china/tmp/volume15。"
+  ]
+}

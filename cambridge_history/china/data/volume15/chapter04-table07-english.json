@@ -1,0 +1,450 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "table_number": 7,
+  "pdf_page": 281,
+  "printed_page": 359,
+  "title": "The political complexion of the Politburo after the death of Chou En-lai",
+  "description": "Names in boldface are of members of the Standing Committee; those in capitals are of full members, others are of alternate members. A name in parentheses means the person probably was politically dormant owing to age or illness.",
+  "description_note_marker": "a",
+  "style_meanings": {
+    "boldface": "members of the Standing Committee",
+    "capitals": "full members",
+    "others": "alternate members",
+    "parentheses": "probably politically dormant owing to age or illness"
+  },
+  "columns": [
+    "Radicals",
+    "Beneficiaries",
+    "Survivors"
+  ],
+  "column_entries": {
+    "Radicals": [
+      {
+        "text": "Mao Tse-tung",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "Wang Hung-wen",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "Chang Ch'un-ch'iao",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "CHIANG CH'ING",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "YAO WEN-YUAN",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      }
+    ],
+    "Beneficiaries": [
+      {
+        "text": "Hua Kuo-feng",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "LI TE-SHENG",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false,
+        "note_marker": "b"
+      },
+      {
+        "text": "CH'EN HSI-LIEN",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "CHI TENG-K'UEI",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "WANG TUNG-HSING",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "WU TE",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "CH'EN YUNG-KUEI",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "Wu Kuei-hsien",
+        "bold": false,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "Ni Chih-fu",
+        "bold": false,
+        "capitals": false,
+        "parenthesized": false
+      }
+    ],
+    "Survivors": [
+      {
+        "text": "Teng Hsiao-p'ing",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "Yeh Chien-ying",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "(Chu Te)",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": true
+      },
+      {
+        "text": "LI HSIEN-NIEN",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "(LIU PO-CH'ENG)",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": true
+      },
+      {
+        "text": "HSU SHIH-YU",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "WEI KUO-CH'ING",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "Su Chen-hua",
+        "bold": false,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "Saifudin",
+        "bold": false,
+        "capitals": false,
+        "parenthesized": false
+      }
+    ]
+  },
+  "rows": [
+    [
+      {
+        "text": "Mao Tse-tung",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "Hua Kuo-feng",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "Teng Hsiao-p'ing",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      }
+    ],
+    [
+      {
+        "text": "Wang Hung-wen",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      },
+      null,
+      {
+        "text": "Yeh Chien-ying",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      }
+    ],
+    [
+      {
+        "text": "Chang Ch'un-ch'iao",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": false
+      },
+      null,
+      {
+        "text": "(Chu Te)",
+        "bold": true,
+        "capitals": false,
+        "parenthesized": true
+      }
+    ],
+    [
+      {
+        "text": "CHIANG CH'ING",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "LI TE-SHENG",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false,
+        "note_marker": "b"
+      },
+      {
+        "text": "LI HSIEN-NIEN",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      }
+    ],
+    [
+      {
+        "text": "YAO WEN-YUAN",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "CH'EN HSI-LIEN",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "(LIU PO-CH'ENG)",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": true
+      }
+    ],
+    [
+      null,
+      {
+        "text": "CHI TENG-K'UEI",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "HSU SHIH-YU",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      }
+    ],
+    [
+      null,
+      {
+        "text": "WANG TUNG-HSING",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      {
+        "text": "WEI KUO-CH'ING",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      }
+    ],
+    [
+      null,
+      {
+        "text": "WU TE",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      null
+    ],
+    [
+      null,
+      {
+        "text": "CH'EN YUNG-KUEI",
+        "bold": false,
+        "capitals": true,
+        "parenthesized": false
+      },
+      null
+    ],
+    [
+      null,
+      {
+        "text": "Wu Kuei-hsien",
+        "bold": false,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "Su Chen-hua",
+        "bold": false,
+        "capitals": false,
+        "parenthesized": false
+      }
+    ],
+    [
+      null,
+      {
+        "text": "Ni Chih-fu",
+        "bold": false,
+        "capitals": false,
+        "parenthesized": false
+      },
+      {
+        "text": "Saifudin",
+        "bold": false,
+        "capitals": false,
+        "parenthesized": false
+      }
+    ]
+  ],
+  "row_alignment_note": "三列为彼此独立的人物分组；rows只记原图大致横向排位，空格为null，不将同排人物作额外关联。",
+  "notes": [
+    {
+      "marker": "a",
+      "text": "K'ang Sheng and Tung Pi-wu died in 1975."
+    },
+    {
+      "marker": "b",
+      "text": "For reasons that are not clear, Li Te-sheng \"asked to be relieved of\" his vice-chairmanship of the CCP and membership of the PSC when Teng Hsiao-p'ing took over the running of the country in January 1975; see Chung-kung tang-shih ta-shih nien-piao, 391. Li had been a commander in the Second Field Army led by Liu Po-ch'eng and Teng Hsiao-p'ing during the Civil War. In 1982, he wrote the preface to one of the many accounts of their military exploits: see Yang Kuo-yü, et al., eds., Liu Teng ta-chün cheng-chan chi (A record of the great military campaigns of Liu [Po-ch'eng] and Teng [Hsiao-p'ing]), 1.1–4."
+    }
+  ],
+  "counts": {
+    "Radicals": 5,
+    "Beneficiaries": 9,
+    "Survivors": 9,
+    "total": 23,
+    "boldface": 7,
+    "capitals": 12,
+    "alternate": 4,
+    "parenthesized": 2
+  },
+  "source_image": "tmp/volume15/main-visual/table-07-source-page-p281.png",
+  "source_image_sha256": "cf3b1f3890f541e7c83d83e2e9ebab6d44138b59534a1a2db22fcb199d2737a7",
+  "actual_viewed": [
+    "tmp/volume15/main-visual/detail-p-281.png",
+    "tmp/volume15/main-visual/table-07-source-page-p281.png"
+  ],
+  "review_status": "经根代理授权采用；两位技术读者已逐项核对的英文技术转录，不含中文翻译。",
+  "applied": true,
+  "primary_auditor_independent_review": {
+    "actually_viewed": "tmp/volume15/main-visual/table-07-source-page-p281.png",
+    "result": "逐项对照23个人名、三栏顺序、空格、7粗体/12大写/4其余字体、2括号和a/b全文；无差异。",
+    "counts_confirmed": {
+      "Radicals": 5,
+      "Beneficiaries": 9,
+      "Survivors": 9,
+      "total": 23,
+      "boldface": 7,
+      "capitals": 12,
+      "alternate": 4,
+      "parenthesized": 2
+    },
+    "scope": "本表字体含义依原图单独记录；不沿用表6的新进/晋升含义。"
+  },
+  "source_image_identity": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "table_number": 7,
+    "pdf_page": 281,
+    "printed_page": 359,
+    "xobject": "/Im0",
+    "filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1774,
+      2718
+    ],
+    "original_strip_bytes_equal_source": true,
+    "stream_sha256": "64797f3da5775911855312f88fb563bd5a8b6abbe45f9d6380bebcb68e290a68",
+    "stream_bytes": 44749,
+    "tiff_sha256": "0fba2b78a39e91aa122d96a3014d9239fc29a43767eb5f713e47a2ae72dc41c5",
+    "preview_sha256": "cf3b1f3890f541e7c83d83e2e9ebab6d44138b59534a1a2db22fcb199d2737a7",
+    "resampled": false,
+    "tmp_tiff": "tmp/volume15/main-visual/table-07-source-page-p281.tiff",
+    "tmp_png": "tmp/volume15/main-visual/table-07-source-page-p281.png",
+    "permanent_assets_written": false
+  },
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "table_number": 7,
+    "source_pdf_page": 281,
+    "nominal_printed_page": 359,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1774,
+      2718
+    ],
+    "full_original_page_asset": "第十五卷/assets/table-07-source-page-p281.tiff",
+    "full_asset_sha256": "0fba2b78a39e91aa122d96a3014d9239fc29a43767eb5f713e47a2ae72dc41c5",
+    "original_xobject_stream_sha256": "64797f3da5775911855312f88fb563bd5a8b6abbe45f9d6380bebcb68e290a68",
+    "original_xobject_stream_bytes": 44749,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "cropped_table_asset": "第十五卷/assets/table-07-source-p281.png",
+    "cropped_table_asset_sha256": "bcfc2c5be4c1815fc0e4a411f1486a9602ff6fbc5fe33fe0c88b7111d182de18",
+    "crop_box_native_pixels": [
+      150,
+      300,
+      1620,
+      1470
+    ],
+    "crop_dimensions": [
+      1470,
+      1170
+    ],
+    "crop_pixels_sha256": "bb8e8f756d1b720f465552ac4e75ef15c5a354b341ab1f523e564a4281282af8",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "english_transcription": "data/volume15/chapter04-table07-english.json",
+    "font_semantics": {
+      "boldface": "members of the Standing Committee",
+      "capitals": "full members",
+      "others": "alternate members",
+      "parentheses": "probably politically dormant owing to age or illness"
+    },
+    "note": "完整原始页XObject以不改CCITT压缩流的TIFF容器保留；PNG按原像素坐标裁去页眉和表外正文，完整保留表题、说明、三栏、a/b注。不重采样、不改原字形或字体；本表字体含义与表6不同。两位技术读者据原图逐格复核；主技术代理已实际查看拟采用裁片。"
+  },
+  "authorization": "301—323串行应用完成、当前724条后，根代理授权应用276—300核定候选及表7原资产入库。"
+}

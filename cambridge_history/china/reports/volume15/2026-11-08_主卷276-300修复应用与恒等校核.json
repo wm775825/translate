@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "scope": "根代理授权的276—300串行技术源修复应用；不含中文。",
+  "candidate_file": "data/volume15/chapter04-corrections-candidates-p276-300.json",
+  "candidate_file_sha256": "e3880c48c23177deebdab9747102b65827ef17a96bd49d547e6b575f9bd0d06b",
+  "candidate_count": 115,
+  "count_explanation": "123条原始标量候选的表7九条已纳入一条全表恢复，实际追加114＋1＝115。",
+  "prior_count": 724,
+  "added_count": 115,
+  "current_count": 839,
+  "validation": {
+    "prior_724_corrections_exactly_preserved": true,
+    "raw_fields_unchanged_all_946_pages": true,
+    "outside_276_300_corrected_text_and_ids_unchanged_921_pages": true,
+    "all_current_text_equals_expected_in_memory_application": true,
+    "supplement_pages_and_english_manuscript_byte_identical": true,
+    "original_pdf_sha256_unchanged": true,
+    "historical_candidate_file_byte_identical": true,
+    "unresolved_260_note114_and_293_note250_preserved": true,
+    "source_293_September_and_291_Hau_preserved": true,
+    "194_11_September_and_199_Ili_repairs_preserved": true,
+    "155_October_1969_preserved": true,
+    "chinese_progress_readme_modified_by_operation": false
+  },
+  "current_identity": {
+    "volume15_pages_sha256": "68cbd429bd9696e572d9fea76f8e04bf8bb81e623b5fbb0361b520c46ead9b45",
+    "main_correction_layer_sha256": "8441a812f3ee3d4ec7a7356c85d9f4fb925bd625c79460dc61b9170f3a94c76a",
+    "main_english_manuscript_sha256": "72ed9951745b230d82ec28861c904a38c2ed039f2fb1ae50deb314ae7c6970b7",
+    "extraction_manifest_sha256": "0f403672a4171298fed7e0c8705553d6f4974b70bdd606f347b6ac6ffce6558c"
+  },
+  "table7": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "table_number": 7,
+    "source_pdf_page": 281,
+    "nominal_printed_page": 359,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1774,
+      2718
+    ],
+    "full_original_page_asset": "第十五卷/assets/table-07-source-page-p281.tiff",
+    "full_asset_sha256": "0fba2b78a39e91aa122d96a3014d9239fc29a43767eb5f713e47a2ae72dc41c5",
+    "original_xobject_stream_sha256": "64797f3da5775911855312f88fb563bd5a8b6abbe45f9d6380bebcb68e290a68",
+    "original_xobject_stream_bytes": 44749,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "cropped_table_asset": "第十五卷/assets/table-07-source-p281.png",
+    "cropped_table_asset_sha256": "bcfc2c5be4c1815fc0e4a411f1486a9602ff6fbc5fe33fe0c88b7111d182de18",
+    "crop_box_native_pixels": [
+      150,
+      300,
+      1620,
+      1470
+    ],
+    "crop_dimensions": [
+      1470,
+      1170
+    ],
+    "crop_pixels_sha256": "bb8e8f756d1b720f465552ac4e75ef15c5a354b341ab1f523e564a4281282af8",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "english_transcription": "data/volume15/chapter04-table07-english.json",
+    "font_semantics": {
+      "boldface": "members of the Standing Committee",
+      "capitals": "full members",
+      "others": "alternate members",
+      "parentheses": "probably politically dormant owing to age or illness"
+    },
+    "note": "完整原始页XObject以不改CCITT压缩流的TIFF容器保留；PNG按原像素坐标裁去页眉和表外正文，完整保留表题、说明、三栏、a/b注。不重采样、不改原字形或字体；本表字体含义与表6不同。两位技术读者据原图逐格复核；主技术代理已实际查看拟采用裁片。"
+  },
+  "new_actual_visual_review": [
+    "tmp/volume15/main-visual/table-07-crop-proposed-p281.png"
+  ],
+  "crop_equals_viewed_proposal_byte_for_byte": true,
+  "prior_visual_report": "reports/volume15/2026-11-08_主卷原书审计_276-300_候选.json",
+  "historical_candidate_status_note": "候选JSON原有applied=false保留历史形成时身份；以本报告及共有清单为实际应用状态。",
+  "claim_limit": "仅已列技术修复；未声称正文逐句语义全审或专业精校。未提交Git。"
+}

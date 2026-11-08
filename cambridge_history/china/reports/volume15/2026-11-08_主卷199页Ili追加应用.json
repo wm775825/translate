@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-08",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page": 199,
+  "printed_page": 277,
+  "find": "1962 Hi disturbances",
+  "replace": "1962 Ili disturbances",
+  "evidence": "tmp/volume15/main-visual/p-199.png；根代理逐块翻译时实际查看源图，清楚读为1962 Ili disturbances；主技术代理本次亦实际打开130dpi原图复核。只修该短语Hi→Ili，不更改其他字形。",
+  "original_image_sha256": "39251698aaaac7b10acd6a37e7ff1e1d5662cf1bf697dfc797402142115a11b3",
+  "prior_count": 673,
+  "added_count": 1,
+  "current_count": 674,
+  "verification": {
+    "raw_fields_unchanged_all_946_pages": true,
+    "corrected_text_and_ids_unchanged_other_945_pages": true,
+    "276_300_candidates_not_applied": true,
+    "supplement_json_and_english_manuscript_byte_identical": true,
+    "chinese_progress_readme_modified_by_operation": false
+  },
+  "current_identity": {
+    "volume15_pages_sha256": "60281112fdc407972aa801c47b52a18cc24ca196a13d32a861315d54700c177b",
+    "main_correction_layer_sha256": "f91553b34a26ad5036911e78327c5cfb70fe7aa7fc36feb8174886d088f48839",
+    "main_english_manuscript_sha256": "e8e4eeb403c284511ea64a304b7d4e406770f3aaa062cb4c60ebc0585010cddc",
+    "extraction_manifest_sha256": "6b5c739e5dfc6e2db54b356c73cb64c654195165472942ab5a5bf03df92a5493"
+  },
+  "claim_limit": "仅这一短语OCR追加；未提交Git。"
+}

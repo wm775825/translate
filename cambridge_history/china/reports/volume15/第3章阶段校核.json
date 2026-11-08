@@ -1,38 +1,38 @@
 {
   "date": "2026-11-08",
-  "status": "第3章阶段译稿，原章未完成",
+  "status": "第3章内容译齐，章节PDF核验进行中",
   "markdown": "第十五卷/第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md",
-  "markdown_sha256": "c22c7e396a6dfb9379c6f46b8cbc21ec33f5dfafc9094e4e228102718e542ab8",
+  "markdown_sha256": "34115770d029ca2cd6f37ab7d3ccf929f324f66675d582eca6fa0a9ff01809f5",
   "full_pdf_pages": [
     140,
-    208
+    224
   ],
   "partial_pdf_page": null,
   "partial_page_end": null,
   "notes": {
-    "references": 215,
-    "definitions": 215,
+    "references": 253,
+    "definitions": 253,
     "display_range": [
       1,
-      215
+      253
     ],
     "missing": []
   },
   "anchors": {
-    "count": 69,
+    "count": 85,
     "range": [
       140,
-      208
+      224
     ],
     "ordered_unique": true
   },
-  "content_review": "204第二阶段至208末已逐段回看英文并通读中文。毛林因素明确为林死后指控，保留可能性；中美接近/外交三角/十大和双方军力因素全译，189—215原注齐。刘新权据职务任期与外交部资料判断对应并明注原Liu Hsin-ch’ü，余湛官方核名；原注198/203/205/210日期差异按图保留。",
-  "next": "主卷PDF209／原书287，Phase three, 1974—1975小节。",
+  "content_review": "末块218—224已逐段回看英文并通读中文。两处跨表句保持接续，三表49数据行完整译入并机械逐格比对；表注a/b/c及来源齐全，4空白保留，+0、+5、120-60等原印异常分别说明。全章85页锚、253原注、两地图及42/24地名对照齐备。本轮32项定向中文语言修订；章级PDF尚待排版核验。",
+  "next": "第3章已译齐；核对三表中文排版后继续主卷PDF227／原书305第4章。",
   "independent_professional_review": false,
   "formal_pdf": false,
   "automatic_structure_check": {
     "tool": "scripts/record_volume15_block.py",
-    "checked_at": "2026-11-08T17:45:16.189385+08:00",
+    "checked_at": "2026-11-08T17:58:14.582514+08:00",
     "local_images": [
       {
         "target": "assets/map-04-source-p180.tiff",
@@ -263,6 +263,42 @@
       "partial_page_end": "Even then, the Chinese refused to acknowledge having signed a new annual agreement, instead (as on the previous occasion) signing their name to a \"summary\" of the proceedings.",
       "content_review": "200第一阶段至204第二阶段前，已逐段回看英文、通读中文。保留作者资料来源及推断深度、边谈/改善总关系不同议程、库兹涅佐夫来回与撤军传闻的未证实状态、九个月总结及河航纪要/协定之别。164—188原注齐；183军方撤出仍可火力控制的解释全译，164原1960、179混列年及188 PR1970按图保留。",
       "next": "主卷PDF204／原书282，Phase two, 1970—1973小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c22c7e396a6dfb9379c6f46b8cbc21ec33f5dfafc9094e4e228102718e542ab8",
+      "full_pdf_pages": [
+        140,
+        208
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "204第二阶段至208末已逐段回看英文并通读中文。毛林因素明确为林死后指控，保留可能性；中美接近/外交三角/十大和双方军力因素全译，189—215原注齐。刘新权据职务任期与外交部资料判断对应并明注原Liu Hsin-ch’ü，余湛官方核名；原注198/203/205/210日期差异按图保留。",
+      "next": "主卷PDF209／原书287，Phase three, 1974—1975小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "7dc6dba8a011cc9da7d7276e7d015fc474f330e69fb04d9c1ce04c3f87cf2c6f",
+      "full_pdf_pages": [
+        140,
+        212
+      ],
+      "partial_pdf_page": 213,
+      "partial_page_end": "That was not to come for at least another decade and a half.",
+      "content_review": "209第三阶段至213附录前，已逐段回看英文并通读中文。水道三角位置、苏方四目标、中方11月提议的三种解释、莫斯科公开/私下回应差异和1975资料不确定性完整。216—240原注齐，223缺乏证据的限定、218用武力判断和232谈判推迟原因全译；219/231/233/237/239年份差异按源保留。",
+      "next": "主卷PDF213／原书291，Appendix: Chinese and Soviet force buildups, 1969—1975小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "327fff4c829e28b4227651293ad0bb5b0d98da26ff19b9da779545f52db6a9db",
+      "full_pdf_pages": [
+        140,
+        217
+      ],
+      "partial_pdf_page": 218,
+      "partial_page_end": "By possessing a second-strike nuclear retaliatory potential of sufficient size to deter Soviet preemptive attack and to threaten major cities in European Russia, including Moscow itself, China advanced from minimal deterrence to a strategy based on increasingly hardened and dispersed missiles targeted against the Soviet homeland.",
+      "content_review": "213附录至218末句前，已逐段回看英文并通读中文。区分军力数量/战备/部署/可动员力量、常规与核失衡、两方防御意图与威胁感知；地理约束/移民政策/先发核战/接班干预均保留作者论证及条件语气。241—251原注齐，243 VI、245年份、247数字61—62均据图保留，250全部文献定位已译入。",
+      "next": "主卷PDF218末／原书296，Changes in Soviet and Chinese force structures…跨219表1及正文。"
     }
   ],
   "unresolved": [
@@ -272,7 +308,10 @@
     "中文史料引文依英文回译，未核中文原典",
     "Phurissara中文汉字译名未核，保留原转写",
     "原书184页1968年9月1日与前文1967年转向日期不同，已分别保留",
-    "原注139原2 May、140拉丁文standibus、146 restriction、151的8/9日、正文six months差异已记录，未静默改原书"
+    "原注139原2 May、140拉丁文standibus、146 restriction、151的8/9日、正文six months差异已记录，未静默改原书",
+    "Melkosopochnik、Beleski、Habake、Zunun Taipov汉字名未核，保留转写",
+    "刘新权依据官方任职对应作明示推定，原书Liu Hsin-ch’ü拼法保留",
+    "章末表及正文统计冲突原样保留并说明，未据常识重算"
   ],
   "specific_source_visual_checks_by_root": [
     "tmp/volume15/main-visual/detail-notes-p-152.png",
@@ -282,7 +321,9 @@
     "tmp/volume15/main-visual/p-192.png",
     "tmp/volume15/main-visual/p-193.png",
     "tmp/volume15/main-visual/p-194.png",
-    "tmp/volume15/main-visual/p-195.png"
+    "tmp/volume15/main-visual/p-195.png",
+    "tmp/volume15/main-visual/p-205.png",
+    "tmp/volume15/main-visual/p-199.png"
   ],
   "map_translation": {
     "map4_entries": 42,
@@ -293,5 +334,33 @@
       "data/volume15/map-05-chinese-labels.json"
     ],
     "layout_check": "中文已入稿，尚未收入当前两章阶段PDF；后续须重新排版核验"
-  }
+  },
+  "tables": {
+    "numbers": [
+      1,
+      2,
+      3
+    ],
+    "source_pdf_pages": [
+      219,
+      221,
+      222
+    ],
+    "root_actually_viewed_original_pngs": [
+      "第十五卷/assets/table-01-source-p219.png",
+      "第十五卷/assets/table-02-source-p221.png",
+      "第十五卷/assets/table-03-source-p222.png"
+    ],
+    "data_rows": 49,
+    "cell_comparison": "49行全部逐格比对一致，显示转换含Change→变化、c.→约、a/c表注及驻蒙古说明；未重算任何数值",
+    "blank_cells_preserved": 4,
+    "cautions": [
+      "表1苏联边防变化+0",
+      "表2西藏变化+5",
+      "表3中国1970–71合计120-60",
+      "正文3,575 million原印逗号保留并另注算术判断"
+    ],
+    "layout": "跨页句不被三表打断，表1移完整引介句后，表2及表3移所在完整段后；来源页锚保留"
+  },
+  "language_review": "逐块回看英文并通读中文；另32项高逗号密度、主谓及指代定向整理，见data/volume15/chapter3-language-edits.json；非独立专业逐句复审"
 }
