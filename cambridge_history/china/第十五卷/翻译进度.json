@@ -384,27 +384,29 @@
       ],
       "translated_full_pdf_pages": [
         811,
-        833
+        841
       ],
-      "translated_partial_pdf_page": 834,
-      "partial_page_end": "also contain important primary source documentation.",
+      "translated_partial_pdf_page": 842,
+      "partial_page_end": "even while the resources for doing so were greater than ever before.",
       "numbered_essays_content_complete": [
         1,
         2,
         3,
-        4
+        4,
+        5,
+        6
       ],
-      "current_numbered_essay": 5,
-      "status": "前四篇全文及第五篇至834基本一手资料段已译；分块中文回读完成，全篇语言整理待后续",
-      "markdown_sha256": "6efe25e92592abcc79340608f17fc3691194604f5e7773ce63fba28a3f5e354c",
+      "current_numbered_essay": 7,
+      "status": "前六篇全文及第七篇至842研究动力段已译；分块回读完成，书目述评全篇语言整理待后续",
+      "markdown_sha256": "210dc859d2a867b6d7af50fbd863d3caeb5efd46fb7c4e47610448872d287dfd",
       "notes_in_current_range": 0,
-      "next": "主卷834／原书912，In addition, Teng Hsiao-p’ing’s speeches段，接835。"
+      "next": "主卷842／原书920，The study of Chinese education remained段，接843。"
     }
   },
   "active_work": {
     "kind": "back_matter",
     "id": "bibliographical_essays",
     "file": "书目述评（中文）.md",
-    "next": "主卷834／原书912，In addition, Teng Hsiao-p’ing’s speeches段，接835。"
+    "next": "主卷842／原书920，The study of Chinese education remained段，接843。"
   }
 }

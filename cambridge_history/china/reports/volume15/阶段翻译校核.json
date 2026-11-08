@@ -130,9 +130,9 @@
     "kind": "back_matter",
     "id": "bibliographical_essays",
     "markdown": "第十五卷/书目述评（中文）.md",
-    "markdown_sha256": "6efe25e92592abcc79340608f17fc3691194604f5e7773ce63fba28a3f5e354c",
-    "status": "前四篇全文及第五篇至834基本一手资料段已译；分块中文回读完成，全篇语言整理待后续",
-    "next": "主卷834／原书912，In addition, Teng Hsiao-p’ing’s speeches段，接835。"
+    "markdown_sha256": "210dc859d2a867b6d7af50fbd863d3caeb5efd46fb7c4e47610448872d287dfd",
+    "status": "前六篇全文及第七篇至842研究动力段已译；分块回读完成，书目述评全篇语言整理待后续",
+    "next": "主卷842／原书920，The study of Chinese education remained段，接843。"
   },
   "pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
@@ -396,6 +396,6 @@
   },
   "bibliographical_essays_review_record": {
     "path": "reports/volume15/书目述评阶段校核.json",
-    "sha256": "966398e5c814621d12dd842a3e8da20b109ca64f14e4042e9ccda09dd626adf9"
+    "sha256": "4c8f523a2a2c61a64018ecbe4cdbc4c1ad823313bb96e8de18f834bc4073dd43"
   }
 }
