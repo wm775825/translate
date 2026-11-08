@@ -3,7 +3,7 @@
   "volume": 15,
   "title": "中华人民共和国下册：1966—1982",
   "translation_order": "卷册15、14、13……；卷内按原书顺序",
-  "status": "第1章另版补译及第2—6章通过461页阶段PDF；第7—8章已译齐并完成中文整理，待阶段PDF；继续第9章，全卷未完成",
+  "status": "第1章另版补译及第2—8章已完成章节整理并通过520页阶段PDF自动与实际视觉核验；当前翻译第9章，全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -27,34 +27,34 @@
   },
   "editing_source": "各章中文Markdown；英文提取底稿和PDF均非中文编辑源",
   "current_chapter": {
-    "number": 8,
-    "file": "第08章 创作与政治（中文）.md",
-    "status": "可得正文、29注译齐并完成46项中文整理，待阶段PDF",
+    "number": 9,
+    "file": "第09章 共产主义体制下的农村（中文）.md",
+    "status": "翻译进行中",
     "translated_full_pdf_pages": [
-      516,
-      538
+      541,
+      560
     ],
-    "translated_partial_pdf_page": null,
-    "partial_page_end": null,
+    "translated_partial_pdf_page": 561,
+    "partial_page_end": "More city people came down to the villages than could be absorbed.",
     "notes_translated": [
       1,
-      29
+      37
     ],
-    "next_source": "第8章可得正文、29原注和空白页定位已译齐；46项语言整理完成，待阶段排版。继续主卷PDF541／原书619，第9章。",
-    "last_source_sentence": null,
-    "review": "全章另行通读中文段落与全部29原注，46项定向语序/标点整理落盘；Grand Guignol保留原词，所有论证和限制语气保留。原注/来源页锚全齐，538实际看原图为空白页脚；根看七个原图页，三行郭诗、原印人物/日期差异按源保留并把外部核查与正文分开。非独立专业逐句精校。",
-    "markdown_sha256": "0d2f1c1b098cd82f6b6036a3ac34377d03d91abb836f885e84d5ccb794e87010"
+    "next_source": "主卷PDF561／原书639，The sending down of urban cadres coincided…",
+    "last_source_sentence": "More city people came down to the villages than could be absorbed.",
+    "review": "555集体化标题至561城市干部涌入段逐段回看英文并通读中文。农业社承诺/风险、地租与劳动比例、役畜三种租售办法、国家弥散压力、初级至高级社、贫下中农划分和地方不同群体利益的论证及限定全部保留；原注29—37齐，跨555—556/556—557/557—558/558—559/559—560/560—561连续。Vivienne Shue姓名汉字未在此核，保留外文；所有引文依英文回译。",
+    "markdown_sha256": "ab8dccafd39238f05604c86a6752549c1ff6c4c90452140fb8564138ee78203c"
   },
   "completed_chapters": [
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8
   ],
   "pending_chapters": [
-    7,
-    8,
     9,
     10,
     11,
@@ -75,20 +75,20 @@
     "第6章图11原印1984与五特区/海南标记，以及若干统计、时序差异，均保留另注"
   ],
   "stage_pdf": {
-    "pdf": "tmp/volume15/pdfs/chapter1-6/15-阶段译稿.pdf",
-    "sha256": "941efdd5135faf7a9c6ce55d49ed2d6c57351f7c51f3398e38d60e3ff31e2388",
-    "bytes": 5331276,
-    "pages": 461,
-    "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）与第2—6章同版全文（第2章物理29—139页／原书107—217页；第3章物理140—224页／原书218—302页；第4章物理227—323页／原书305—401页；第5章物理324—394页／原书402—472页；第6章物理397—461页／原书475—539页），共1215条原注、528个来源物理页锚。第6章图7另附出版社低清网页预览，非高清恢复。全卷其余内容仍在翻译。",
-    "path_from_progress": "../tmp/volume15/pdfs/chapter1-6/15-阶段译稿.pdf",
-    "automatic_check": "通过：6451独立Markdown文字单元、6547构建单元、1215原注、528物理来源页锚及574全部源锚、2753内部/26外部链接、11图像像素；问题0",
-    "visual_check": "独立技术读者实际查看全部39张联系表及54重点页，另一技术读者7张第6章联系表及55重点页，合计90个不同放大页；当前翻译代理另实际查看387、404、405、416、418、429、431、460、461页及418图题局部。",
+    "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
+    "sha256": "5bd64fd701b94ea0c4c2a8b02b37bd5e5ce9a0a64e8a33a0fe28c7c28d91b6fd",
+    "bytes": 5639675,
+    "pages": 520,
+    "scope": "收录第1章另版补译（施拉姆专著物理105—203／书95—193）及第2—8章可得同版全文。第7章物理462—515／原书540—593，54原注、表29—31；第8章物理516—537／原书594—615及538空白定位，29原注。共1298条原注；全卷其余内容仍在翻译。第6章图7仅附出版方低清网页预览。",
+    "path_from_progress": "../tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
+    "automatic_check": "通过：6936独立Markdown单元、7127构建单元、1298原注、605物理页锚/654全部源锚、2972内部/32外部链接、11图像像素；问题0",
+    "visual_check": "前版全520页44张联系表已实际看；仅510去掉两处标记且519页全文/全部目标定位相同，故新版复查改变页所属联系表及57个代表放大页；均已实际查看并通过。",
     "formal_full_volume": false,
     "translation_current": true,
-    "note": "第1章另版补译及第2—6章可得同版全文；图7仅出版方低清预览，原书缺章及已标示局部缺文保留；第7章尚未收入。"
+    "note": "第1章另版补译与第2—8章可得同版全文；原卷缺章、原印局部缺文、图7低清限制保留，第9章仍在翻译。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF含第1章另版补译及第2—6章可得同版全文；第7章已另行译齐并完成中文整理，尚未收入。",
+  "stage_scope": "收录第1章另版补译（施拉姆专著物理105—203／书95—193）及第2—8章可得同版全文。第7章物理462—515／原书540—593，54原注、表29—31；第8章物理516—537／原书594—615及538空白定位，29原注。共1298条原注；全卷其余内容仍在翻译。第6章图7仅附出版方低清网页预览。",
   "chapters": [
     {
       "number": 1,
@@ -182,7 +182,7 @@
         462,
         515
       ],
-      "translation_status": "462—515可得正文、54原注及三表已译齐，239项语言整理、结构及三表字段复核完成；待阶段PDF",
+      "translation_status": "462—515可得正文、54原注及三表已译齐，239项语言整理、结构及三表字段复核完成；已通过520页阶段PDF自动与实际视觉核验",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -196,7 +196,7 @@
         516,
         538
       ],
-      "translation_status": "516—537正文、29原注译齐，538原图确认空白并保留定位；46项语言整理及原文疑误/核查说明完成，待阶段PDF",
+      "translation_status": "516—537正文、29原注译齐，538原图确认空白并保留定位；47项（48处）语言整理及原文疑误/核查说明完成，已通过520页阶段PDF自动与实际视觉核验",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -210,7 +210,7 @@
         541,
         603
       ],
-      "translation_status": "尚未翻译",
+      "translation_status": "已译主源541—560页及561页部分；原注1—37；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {

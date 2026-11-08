@@ -1,6 +1,6 @@
 {
   "date": "2026-11-08",
-  "status": "第7章可得正文与全部原注译齐，中文通读和定向语言整理完成；尚未阶段PDF核验",
+  "status": "第7章可得全文与原注译齐，中文通读和定向语言整理、520页阶段PDF自动及实际视觉核验完成",
   "markdown": "第十五卷/第07章 教育（中文）.md",
   "markdown_sha256": "98fad93d6de2682455c20a7a1c80ce5ce64b772bc10a0dae04c778dde522b136",
   "full_pdf_pages": [
@@ -27,7 +27,7 @@
     "ordered_unique": true
   },
   "content_review": "本章按分块完整翻译并回看英文，现已另通读161段主要中文及全部54条原注，239项定向语言/语序整理落盘。重点复核干部子女五类归属、刘邓派工作组、军队事实上成为决定力量等；原印Lin’s/刘及表29中学交叉指向、1770万至1410万与原说3million差异分明保留。三表此前与原像素及正式英文JSON逐格比对；语义与结构检查分述，不称独立专业逐句精校。",
-  "next": "第7章可得正文、54原注和三表已译齐；中文全章通读与239项定向整理完成，待技术结构复核及阶段排版；继续主卷PDF516第8章。",
+  "next": "全卷继续第9章；本章后续纳入全书术语及排版终核。",
   "independent_professional_review": false,
   "formal_pdf": false,
   "automatic_structure_check": {
@@ -208,5 +208,10 @@
     "path": "reports/volume15/2026-11-08_第7章根代理结构与三表核对.json",
     "sha256": "9adb61137473034fcec03a7ca6a8f6c912172cee318d8ef0e3081de45caaf24f",
     "bytes": 3474
+  },
+  "stage_pdf_review": {
+    "pdf_sha256": "5bd64fd701b94ea0c4c2a8b02b37bd5e5ce9a0a64e8a33a0fe28c7c28d91b6fd",
+    "report": "reports/volume15/第1—8章阶段PDF校核.json",
+    "passed": true
   }
 }

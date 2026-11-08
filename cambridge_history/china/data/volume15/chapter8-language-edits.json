@@ -2,7 +2,7 @@
   "chapter": 8,
   "date": "2026-11-08",
   "before_sha256": "ee02fa64abfea327a3a9c43a2379df33dca7c2bc21c1324bd24009915cad2aa6",
-  "after_sha256": "0d2f1c1b098cd82f6b6036a3ac34377d03d91abb836f885e84d5ccb794e87010",
+  "after_sha256": "6cab4d6cb244690d1a6ec27e1e8eaa1106e9b33ea9f0b0ea9fdc9bf310218afa",
   "scope": "全章另行中文通读及29条原注复看；非独立专业逐句精校",
   "edits": [
     {
@@ -280,6 +280,12 @@
       "new": "那不足十二部“样板戏”完全相形见绌",
       "occurrences": 1,
       "reason": "全章中文另行通读后定向理顺语序/标点；保留原论证，Grand Guignol原词补回便于追溯；核查说明更新实际状态"
+    },
+    {
+      "old": "<br/>",
+      "new": "",
+      "occurrences": 2,
+      "reason": "阶段PDF实际看页发现引诗中HTML换行标记被字面印出；维护稿已保留三条独立引用行，移除标记后重新排版核验"
     }
   ]
 }

@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-08",
+  "status": "第9章阶段译稿，原章未完成",
+  "markdown": "第十五卷/第09章 共产主义体制下的农村（中文）.md",
+  "markdown_sha256": "ab8dccafd39238f05604c86a6752549c1ff6c4c90452140fb8564138ee78203c",
+  "full_pdf_pages": [
+    541,
+    560
+  ],
+  "partial_pdf_page": 561,
+  "partial_page_end": "More city people came down to the villages than could be absorbed.",
+  "notes": {
+    "references": 37,
+    "definitions": 37,
+    "display_range": [
+      1,
+      37
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 21,
+    "range": [
+      541,
+      561
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "555集体化标题至561城市干部涌入段逐段回看英文并通读中文。农业社承诺/风险、地租与劳动比例、役畜三种租售办法、国家弥散压力、初级至高级社、贫下中农划分和地方不同群体利益的论证及限定全部保留；原注29—37齐，跨555—556/556—557/557—558/558—559/559—560/560—561连续。Vivienne Shue姓名汉字未在此核，保留外文；所有引文依英文回译。",
+  "next": "主卷PDF561／原书639，The sending down of urban cadres coincided…",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T21:27:54.656504+08:00",
+    "local_images": [],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "4a412094d5585fbc2ec755d269d2894d51a12759e4ae6434df5c9187e3b8f6d1",
+      "full_pdf_pages": [
+        541,
+        545
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "541四种权威至545农村社会结构小节末，逐段回看英文并通读中文。家庭户与宗族、市场网络及村店主长引文、感情庇护关系、区域/财富和租佃差异、社会流动及土地改革阶级假设完整；贫雇农并非自动团结、农民对阶级话语陌生等作者限定完整。原注1—10齐，毛引文依英文回译，跨541—542/542—543/544—545连续。",
+      "next": "主卷PDF546／原书624，Land reform。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "909e666e43a5eba4ae17eb0f2017a0eeaae9276d275bf9a2496fc93ccf49456f",
+      "full_pdf_pages": [
+        541,
+        549
+      ],
+      "partial_pdf_page": 550,
+      "partial_page_end": "Land, however, was not widely distributed among villages, so that a poor peasant in a rich village might thus end up with more land to farm and food to eat than a middle peasant in a poor village.",
+      "content_review": "546土地改革至550互助标题前，逐段回看英文并通读中文。老/早/晚解放区政策差异及朝鲜战争时序、或许多达80万的作者限定、工作组组成/分类反复与土地工具价值等全部具体例证、老王小李/配额与干部压力、斗争与分地过程及村际不调剂后果完整。原注11—19齐，18原印Communst未静改；跨548—549/549—550句段连续。",
+      "next": "主卷PDF550／原书628，Mutual aid。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "280175390c855b9a0cb5c8b577ccced8752e3a10f29639cdd2a78d0bf70bc948",
+      "full_pdf_pages": [
+        541,
+        554
+      ],
+      "partial_pdf_page": 555,
+      "partial_page_end": "Whether ordinary peasants realized it or not, mutual aid was only a preparation for complete collectivization.",
+      "content_review": "550互助至555重造社会标题前，逐段回看英文并通读中文。税负与收入限定、信贷枯竭及贫困多因、互助传统与两项创新、互惠/资源不均/任务估值的全部具体例证、两段农民引文、统购统销与工分争执完整。原注20—28齐，Li Chung-ying汉字未核保留原拼；552段首孤立痕迹未猜成新引文或内容，英文原层未改。跨550—551/551—552/552—553/554—555连续。",
+      "next": "主卷PDF555／原书633，REMAKING SOCIETY, 1955–1963；Collectivization。"
+    }
+  ]
+}
