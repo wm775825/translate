@@ -2,11 +2,11 @@
   "date": "2026-11-09",
   "source_pdf_pages": [
     861,
-    870
+    876
   ],
   "original_printed_pages": [
     939,
-    948
+    954
   ],
   "single_column_original_pages_actually_viewed": [
     861,
@@ -18,11 +18,17 @@
     867,
     868,
     869,
-    870
+    870,
+    871,
+    872,
+    873,
+    874,
+    875,
+    876
   ],
   "layout_strategy": "据实际原图校核单栏悬挂缩进，按原页及条目次序维护；跨页条目挂在起始源页，续页单列定位。所看样本不代表其余页已核验。",
   "translated_intro_paragraphs": 5,
-  "entry_count": 184,
+  "entry_count": 309,
   "entries": [
     {
       "id": "bib-861-01",
@@ -1495,10 +1501,1013 @@
       "page_entry_order": 20,
       "source_layout_entry": "Ch'i-shih nien-tai 七十年代 (The seventies). Monthly. Hong Kong: 1970-1983.\n  From 1984, title changed to Chiu-shih nien-tai 九十年代 (The nineties).",
       "manuscript_entry": "Ch'i-shih nien-tai 七十年代 （七十年代）. 月刊。 Hong Kong: 1970-1983. 自1984年起改名为 Chiu-shih nien-tai 九十年代 （九十年代）."
+    },
+    {
+      "id": "bib-870-21",
+      "pdf_page": 870,
+      "printed_page": 948,
+      "page_entry_order": 21,
+      "source_layout_entry": "Chiang Ch'ing 江青. \"On the revolution in Peking opera: speech made in July\n  1964 at a forum of theatrical workers participating in the Festival of Peking\n  Operas on Contemporary Themes.\" Chinese Literature, 8 (August 1967), 118—\n  24.",
+      "manuscript_entry": "Chiang Ch'ing 江青. \"On the revolution in Peking opera: speech made in July 1964 at a forum of theatrical workers participating in the Festival of Peking Operas on Contemporary Themes.\" Chinese Literature, 8 (August 1967), 118–24.",
+      "continues_on_pdf_page": 871
+    },
+    {
+      "id": "bib-871-01",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 1,
+      "source_layout_entry": "Chiang Yi-shan a—UJ. \"Military affairs of communist China, 1968.\" Tsu-kuo, 59\n  (February 1969), 20-36.",
+      "manuscript_entry": "Chiang Yi-shan 江一山. \"Military affairs of communist China, 1968.\" Tsu-kuo, 59 (February 1969), 20–36."
+    },
+    {
+      "id": "bib-871-02",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 2,
+      "source_layout_entry": "Chiao-hsueh ts'an-k'ao: ch'uan-kuo tang-hsiao bsi-t'ung Chung-kung tang-shih hsueh-shu\n  t'ao-lun-hui, shang, hsia S¥#R:£ffl!;tta6a: +&*5e¥ffi!*Safr, -k-T (Reference\n  for teaching and study: national Party school system's academic conference on\n  CCP history, vols. 1 and 2). Anhwei: December 1980. Cited as Chiao-hsueh\n  ts'an-k'ao, hsia.",
+      "manuscript_entry": "Chiao-hsueh ts'an-k'ao: ch'üan-kuo tang-hsiao hsi-t'ung Chung-kung tang-shih hsueh-shu t'ao-lun-hui, shang, hsia 教學參攷：全國黨校係統中共黨史學術討論會，上、下（教学参考：全国党校系统中共党史学术讨论会，上、下册）. Anhwei: December 1980. 引文中简称 Chiao-hsueh ts'an-k'ao, hsia。"
+    },
+    {
+      "id": "bib-871-03",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 3,
+      "source_layout_entry": "Chiao-hsueh t'ung-hsun ©SSiffl (Teaching bulletin). Various sources and editions.",
+      "manuscript_entry": "Chiao-hsueh t'ung-hsun 教學通訊（教学通讯）. 来源和版本不一。"
+    },
+    {
+      "id": "bib-871-04",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 4,
+      "source_layout_entry": "Chiao-hsueh y'u yen-chiu S¥SI0f?E (Teaching and research). Monthly. Peking:\n  •953- •",
+      "manuscript_entry": "Chiao-hsueh yü yen-chiu 教學與研究（教学与研究）. 月刊。Peking: 1953– ."
+    },
+    {
+      "id": "bib-871-05",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 5,
+      "source_layout_entry": "Chiao-shih pao SffiS (Teachers' news). Formerly Shan-hsi chiao-y'u pao Kffififi\n  (Shensi education news). Weekly. Sian: 1984- .",
+      "manuscript_entry": "Chiao-shih pao 教師報（教师报）. 原名 Shan-hsi chiao-yü pao 陝西教育報（陕西教育报）。周刊。Sian: 1984– ."
+    },
+    {
+      "id": "bib-871-06",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 6,
+      "source_layout_entry": "Chiao-y'u ko-ming'&M'&Gs (Education revolution). Monthly. Canton: Kwangtung\n  Normal College, 1972—76.",
+      "manuscript_entry": "Chiao-yü ko-ming 教育革命. 月刊。Canton: Kwangtung Normal College, 1972–76."
+    },
+    {
+      "id": "bib-871-07",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 7,
+      "source_layout_entry": "Chiao-y'u li-lun y'u shih-chien SWSttl&lfrSI (Education theory and practice).\n  Bimonthly. Taiyuan: 1981- .",
+      "manuscript_entry": "Chiao-yü li-lun yü shih-chien 教育理論與實踐（教育理论与实践）. 双月刊。Taiyuan: 1981– ."
+    },
+    {
+      "id": "bib-871-08",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 8,
+      "source_layout_entry": "Chiao-y'u shih-chienftffJlgg (Education practice). Monthly. Shanghai: 1975-76.",
+      "manuscript_entry": "Chiao-yü shih-chien 教育實踐（教育实践）. 月刊。Shanghai: 1975–76."
+    },
+    {
+      "id": "bib-871-09",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 9,
+      "source_layout_entry": "Chiao-y'u wen-chai S f i B (Education extracts). Fortnightly. Peking: 1984- .",
+      "manuscript_entry": "Chiao-yü wen-chai 教育文摘. 双周刊。Peking: 1984– ."
+    },
+    {
+      "id": "bib-871-10",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 10,
+      "source_layout_entry": "Chiao-yuyen-chiu SffiSE (Education research). Monthly. Peking: 1979- .",
+      "manuscript_entry": "Chiao-yü yen-chiu 教育研究. 月刊。Peking: 1979– ."
+    },
+    {
+      "id": "bib-871-11",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 11,
+      "source_layout_entry": "Chiao-y'u y'u chih-yeh ftfSini (Education and occupation). Bimonthly. Peking:\n  1917-1949; 1985- .",
+      "manuscript_entry": "Chiao-yü yü chih-yeh 教育與職業（教育与职业）. 双月刊。Peking: 1917–1949; 1985– ."
+    },
+    {
+      "id": "bib-871-12",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 12,
+      "source_layout_entry": "Ch'iao Huan-t'ien [Qiao Huantian] itiilffl. \"A discussion of Li Hung-chang's\n  Westernization activities.\"/Af/P, 30 March 1981, in FBIS Daily Report: China,\n  3 April 1981, K8-12.",
+      "manuscript_entry": "Ch'iao Huan-t'ien [Qiao Huantian] 喬還田. \"A discussion of Li Hung-chang's Westernization activities.\" JMJP, 30 March 1981, in FBIS Daily Report: China, 3 April 1981, K8–12."
+    },
+    {
+      "id": "bib-871-13",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 13,
+      "source_layout_entry": "Ch'iao Huan-t'ien. \"The diplomatic activities of the Westernization proponents\n  should not be cut off from the Westernization movement.\" JMJP, 7 May 1981,\n  in FBIS Daily Report: China, 15 May 1981, K4—7.",
+      "manuscript_entry": "Ch'iao Huan-t'ien. \"The diplomatic activities of the Westernization proponents should not be cut off from the Westernization movement.\" JMJP, 7 May 1981, in FBIS Daily Report: China, 15 May 1981, K4–7."
+    },
+    {
+      "id": "bib-871-14",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 14,
+      "source_layout_entry": "Chieh-fang-chimpao BSIffl (Liberation Army news).1956- .",
+      "manuscript_entry": "Chieh-fang-chün pao 解放軍報（解放军报）. 1956– ."
+    },
+    {
+      "id": "bib-871-15",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 15,
+      "source_layout_entry": "Chieh-fangjih-pao (S&HfS (Liberation daily). Yenan. 1941-46. Shanghai. 1949- .\n  Cited as CFJP.",
+      "manuscript_entry": "Chieh-fang jih-pao 解放日報（解放日报）. Yenan. 1941–46. Shanghai. 1949– . 引文中简称CFJP。"
+    },
+    {
+      "id": "bib-871-16",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 16,
+      "source_layout_entry": "Chien-chu hsueh-pao I l f g (Architectural journal). Monthly. Peking: 1954- .",
+      "manuscript_entry": "Chien-chu hsueh-pao 建築學報（建筑学报）. 月刊。Peking: 1954– ."
+    },
+    {
+      "id": "bib-871-17",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 17,
+      "source_layout_entry": "Chien-kuo i-lai... See Mao Tse-tung.",
+      "manuscript_entry": "Chien-kuo i-lai … 参见 Mao Tse-tung。"
+    },
+    {
+      "id": "bib-871-18",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 18,
+      "source_layout_entry": "Chien Yu-shen. China's fading revolution: army dissent and military divisions, 1967—68.\n  Hong Kong: Centre of Contemporary Chinese Studies, 1969.",
+      "manuscript_entry": "Chien Yu-shen. China's fading revolution: army dissent and military divisions, 1967—68. Hong Kong: Centre of Contemporary Chinese Studies, 1969."
+    },
+    {
+      "id": "bib-871-19",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 19,
+      "source_layout_entry": "Ch'ien-ko wan-ch'u hsien-kei tang ^PRUftW^Kt (A myriad of songs and poems\n  devoted to the Party). Shanghai: Jen-min, 1971.",
+      "manuscript_entry": "Ch'ien-ko wan-ch'ü hsien-kei tang 千歌萬曲獻給黨（千歌万曲献给党）. Shanghai: Jen-min, 1971."
+    },
+    {
+      "id": "bib-871-20",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 20,
+      "source_layout_entry": "Chih-shih-fen-t^u inmft? (The Chinese intellectual). New York: 1984-1988,\n   1989- .",
+      "manuscript_entry": "Chih-shih-fen-tzu 知識分子（知识分子）. New York: 1984–1988, 1989– ."
+    },
+    {
+      "id": "bib-871-21",
+      "pdf_page": 871,
+      "printed_page": 949,
+      "page_entry_order": 21,
+      "source_layout_entry": "Chin Chih-pai SJ-Sfi. \"P'i-K'ung yulu-hsien tou-cheng\"fitJLfgg8&H# (Criticism\n  of Confucius and two-line struggle). HC, 7 (1974), 23-34. Trans, in PR, 32\n  ('974), 6-10, 12, and 33 (1974), 8-12.",
+      "manuscript_entry": "Chin Chih-pai 靳志柏. \"P'i-K'ung yü lu-hsien tou-cheng\" 批孔與路線鬥爭（批孔与路线斗争）. HC, 7 (1974), 23–34. 译载PR, 32 (1974), 6–10, 12及33 (1974), 8–12."
+    },
+    {
+      "id": "bib-872-01",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 1,
+      "source_layout_entry": "Chin Ching-mai &® jg. Ou-yang Hai cbih ko KffifS^K (The song of Ouyang Hai).\n  Peking: Chieh-fang-chiih wen-i-she, 1965.",
+      "manuscript_entry": "Chin Ching-mai 金敬邁. Ou-yang Hai chih ko 歐陽海之歌（欧阳海之歌）. Peking: Chieh-fang-chün wen-i-she, 1965."
+    },
+    {
+      "id": "bib-872-02",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 2,
+      "source_layout_entry": "Chin Ch'un-ming £#sg. \"Wen-hua ta-ko-ming\" lun-hsi \"3t<b^:¥^j\"^W(An analysis\n  of the \"Great Cultural Revolution\"). Shanghai: Jen-min, 1985.",
+      "manuscript_entry": "Chin Ch'un-ming 金春明. \"Wen-hua ta-ko-ming\" lun-hsi “文化大革命”論析（“文化大革命”论析）. Shanghai: Jen-min, 1985."
+    },
+    {
+      "id": "bib-872-03",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 3,
+      "source_layout_entry": "Chin Ch'un-ming, \"'Wen-hua ta-ko-ming' ti shih-nien\" \";£fk*3£ifr\"W+$ (The\n  decade of the \"Great Cultural Revolution\"), in Chung-kung tang-shih\n  yen-chiu-hui, ed., Hsueh-bsi li-sbib cbueh-i chuan-chi, 144—69.",
+      "manuscript_entry": "Chin Ch'un-ming, \"'Wen-hua ta-ko-ming' ti shih-nien\" “文化大革命”的十年, in Chung-kung tang-shih yen-chiu-hui, ed., Hsueh-hsi li-shih chueh-i chuan-chi, 144–69."
+    },
+    {
+      "id": "bib-872-04",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 4,
+      "source_layout_entry": "Chin, Steve S. K. The thought of Mao Tse-tung: form and content. Hong Kong:\n  Centre of Chinese Studies, University of Hong Kong, 1979. [Preface to\n  Chinese edition dated 1976.]",
+      "manuscript_entry": "Chin, Steve S. K. The thought of Mao Tse-tung: form and content. Hong Kong: Centre of Chinese Studies, University of Hong Kong, 1979. 〔中文版序言署年1976。〕"
+    },
+    {
+      "id": "bib-872-05",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 5,
+      "source_layout_entry": "China (CAR). See JPRS.",
+      "manuscript_entry": "China (CAR). 参见 JPRS。"
+    },
+    {
+      "id": "bib-872-06",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 6,
+      "source_layout_entry": "China briefing. Annual. New York: China Council of the Asia Society, 1980- .",
+      "manuscript_entry": "China briefing. 年刊。New York: China Council of the Asia Society, 1980– ."
+    },
+    {
+      "id": "bib-872-07",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 7,
+      "source_layout_entry": "China Business Review, The. Bimonthly, Washington, D.C.: National Council on\n  U.S.-China Trade [name changed to U.S.-China Business Council], 1974—",
+      "manuscript_entry": "China Business Review, The. 双月刊。Washington, D.C.: National Council on U.S.-China Trade〔后更名为U.S.-China Business Council〕, 1974– ."
+    },
+    {
+      "id": "bib-872-08",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 8,
+      "source_layout_entry": "China Children's News. See Chung-kuo shao-nienpao.",
+      "manuscript_entry": "China Children's News. 参见 Chung-kuo shao-nien pao。"
+    },
+    {
+      "id": "bib-872-09",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 9,
+      "source_layout_entry": "China Daily. Peking: 1981- . [Printed and distributed in Peking, Hong Kong,\n  New York, et al.]",
+      "manuscript_entry": "China Daily. Peking: 1981– . 〔在北京、香港、纽约等地印行。〕"
+    },
+    {
+      "id": "bib-872-10",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 10,
+      "source_layout_entry": "China Education News. See Chung-kuo chiao-yu pao.",
+      "manuscript_entry": "China Education News. 参见 Chung-kuo chiao-yü pao。"
+    },
+    {
+      "id": "bib-872-11",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 11,
+      "source_layout_entry": "China Mainland Review, The. Quarterly. Hong Kong: Institute of Modern Asian\n  Studies, University of Hong Kong, 1965-1967.",
+      "manuscript_entry": "China Mainland Review, The. 季刊。Hong Kong: Institute of Modern Asian Studies, University of Hong Kong, 1965–1967."
+    },
+    {
+      "id": "bib-872-12",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 12,
+      "source_layout_entry": "China News Analysis. Fortnightly. Hong Kong: 1953—82; 1984— . [1953—82\n  published by Fr. Ladany.]",
+      "manuscript_entry": "China News Analysis. 双周刊。Hong Kong: 1953–82; 1984– . 〔1953—82年由拉达尼神父出版。〕"
+    },
+    {
+      "id": "bib-872-13",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 13,
+      "source_layout_entry": "China News Summary. Hong Kong: British Regional Information Office.",
+      "manuscript_entry": "China News Summary. Hong Kong: British Regional Information Office."
+    },
+    {
+      "id": "bib-872-14",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 14,
+      "source_layout_entry": "China Newsletter. Bimonthly: Tokyo: Japan External Trade Organization\n  (JETRO) ) i975- •",
+      "manuscript_entry": "China Newsletter. 双月刊。Tokyo: Japan External Trade Organization (JETRO), 1975– ."
+    },
+    {
+      "id": "bib-872-15",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 15,
+      "source_layout_entry": "China Quarterly, The. Quarterly. London: Congress for Cultural Freedom (Paris),\n  1960-68; Contemporary China Institute, School of Oriental and African\n  Studies, 1968- .",
+      "manuscript_entry": "China Quarterly, The. 季刊。London: Congress for Cultural Freedom (Paris), 1960–68; Contemporary China Institute, School of Oriental and African Studies, 1968– ."
+    },
+    {
+      "id": "bib-872-16",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 16,
+      "source_layout_entry": "China/Red Flag (CRF). See JPRS.",
+      "manuscript_entry": "China/Red Flag (CRF). 参见 JPRS。"
+    },
+    {
+      "id": "bib-872-17",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 17,
+      "source_layout_entry": "China Report. Quarterly since 1986 (formerly bimonthly). (Centre for the Study\n  of Developing Societies, India). Newbury Park, Calif.: Sage, 1964- .",
+      "manuscript_entry": "China Report. 1986年起为季刊（原为双月刊）。（Centre for the Study of Developing Societies, India）. Newbury Park, Calif.: Sage, 1964– ."
+    },
+    {
+      "id": "bib-872-18",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 18,
+      "source_layout_entry": "China: socialist economic development. See World Bank.",
+      "manuscript_entry": "China: socialist economic development. 参见 World Bank。"
+    },
+    {
+      "id": "bib-872-19",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 19,
+      "source_layout_entry": "China IState Council Bulletin (CSB). Cited as CSB. See JPRS.",
+      "manuscript_entry": "China/State Council Bulletin (CSB). 引文中简称CSB。参见 JPRS。"
+    },
+    {
+      "id": "bib-872-20",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 20,
+      "source_layout_entry": "China Statistical Information and Consultancy Service Center. Statisticalyearbook\n  of China. Annual.",
+      "manuscript_entry": "China Statistical Information and Consultancy Service Center. Statistical yearbook of China. 年刊。"
+    },
+    {
+      "id": "bib-872-21",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 21,
+      "source_layout_entry": "China Topics. Hong Kong: British Regional Information Office, 1964— ;\n  [London: n.p., \"Y.B\" [T.B.], 1961-Irregular.]",
+      "manuscript_entry": "China Topics. Hong Kong: British Regional Information Office, 1964– ; 〔London: n.p., \"Y.B\" [T.B.], 1961年起不定期刊行。〕"
+    },
+    {
+      "id": "bib-872-22",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 22,
+      "source_layout_entry": "China white paper. See U.S. Department of State.",
+      "manuscript_entry": "China white paper. 参见 U.S. Department of State。"
+    },
+    {
+      "id": "bib-872-23",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 23,
+      "source_layout_entry": "China Yearbook. Annual. 1957-79. Compiled by the China Yearbook Editorial\n  Board. Taipei: China Publishing Company. Continues China Handbook 1957—\n  45. New York: Macmillan. Continued by Republic of China 1983—",
+      "manuscript_entry": "China Yearbook. 年刊，1957—79年。China Yearbook Editorial Board编。Taipei: China Publishing Company. 接续 China Handbook 1937–45. New York: Macmillan。后由 Republic of China 1983– 接续。"
+    },
+    {
+      "id": "bib-872-24",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 24,
+      "source_layout_entry": "China Youth News. See Chung-kuo ch'ing-nienpao.",
+      "manuscript_entry": "China Youth News. 参见 Chung-kuo ch'ing-nien pao。"
+    },
+    {
+      "id": "bib-872-25",
+      "pdf_page": 872,
+      "printed_page": 950,
+      "page_entry_order": 25,
+      "source_layout_entry": "Chinese Agricultural Yearbook. See Chung-kuo nung-yeh nien-cbien ...",
+      "manuscript_entry": "Chinese Agricultural Yearbook. 参见 Chung-kuo nung-yeh nien-chien …"
+    },
+    {
+      "id": "bib-873-01",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 1,
+      "source_layout_entry": "Chinese Agricultural Yearbook Compilation Commission. See Chung-kuo nung-yeb\n  nien-chien.",
+      "manuscript_entry": "Chinese Agricultural Yearbook Compilation Commission. 参见 Chung-kuo nung-yeh nien-chien。"
+    },
+    {
+      "id": "bib-873-02",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 2,
+      "source_layout_entry": "Chinese Communist Affairs: a quarterly review. Quarterly. Taipei: Institute of Politi-\n  cal Research, 1964—69.",
+      "manuscript_entry": "Chinese Communist Affairs: a quarterly review. 季刊。Taipei: Institute of Political Research, 1964–69."
+    },
+    {
+      "id": "bib-873-03",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 3,
+      "source_layout_entry": "Chinese Communist internal politics and foreign policy: reviews on. Reference materials\n  concerning education. Taipei: Institute of International Relations, 1974.",
+      "manuscript_entry": "Chinese Communist internal politics and foreign policy: reviews on. 有关教育的参考资料。Taipei: Institute of International Relations, 1974."
+    },
+    {
+      "id": "bib-873-04",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 4,
+      "source_layout_entry": "Chinese Economic Studies, Armonk, N.Y.: M. E. Sharpe Quarterly, 1967- .",
+      "manuscript_entry": "Chinese Economic Studies. 季刊。Armonk, N.Y.: M. E. Sharpe, 1967– ."
+    },
+    {
+      "id": "bib-873-05",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 5,
+      "source_layout_entry": "Chinese Economic System Reform Research Institute. See Reynolds, Bruce, ed.",
+      "manuscript_entry": "Chinese Economic System Reform Research Institute. 参见 Reynolds, Bruce, ed.。"
+    },
+    {
+      "id": "bib-873-06",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 6,
+      "source_layout_entry": "Chinese economicyearbook. See Chung-kuo ching-chi nien-chien.",
+      "manuscript_entry": "Chinese economic yearbook. 参见 Chung-kuo ching-chi nien-chien。"
+    },
+    {
+      "id": "bib-873-07",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 7,
+      "source_layout_entry": "Chinese Education: a journal of translations. Quarterly. Armonk, N.Y.: M. E.\n  Sharpe, 1968- . [Before 1977 published by IASP.]",
+      "manuscript_entry": "Chinese Education: a journal of translations. 季刊。Armonk, N.Y.: M. E. Sharpe, 1968– . 〔1977年以前由IASP出版。〕"
+    },
+    {
+      "id": "bib-873-08",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 8,
+      "source_layout_entry": "Chinese Higher Education. See Chung-kuo kao-teng chiao-y'u.",
+      "manuscript_entry": "Chinese Higher Education. 参见 Chung-kuo kao-teng chiao-yü。"
+    },
+    {
+      "id": "bib-873-09",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 9,
+      "source_layout_entry": "Chinese Law and Government: a journal of translations. Quarterly. Armonk, N.Y.:\n  M. E. Sharpe, Cited as CLG. 1968- .",
+      "manuscript_entry": "Chinese Law and Government: a journal of translations. 季刊。Armonk, N.Y.: M. E. Sharpe, 1968– . 引文中简称CLG。"
+    },
+    {
+      "id": "bib-873-10",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 10,
+      "source_layout_entry": "Chinese Literature. Monthly. Peking: FLP, 1951—",
+      "manuscript_entry": "Chinese Literature. 月刊。Peking: FLP, 1951– ."
+    },
+    {
+      "id": "bib-873-11",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 11,
+      "source_layout_entry": "Chinese Sociology and Anthropology: a journal of translations. Quarterly. Armonk,\n  N.Y.:M.E. Sharpe, 1968- .",
+      "manuscript_entry": "Chinese Sociology and Anthropology: a journal of translations. 季刊。Armonk, N.Y.: M. E. Sharpe, 1968– ."
+    },
+    {
+      "id": "bib-873-12",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 12,
+      "source_layout_entry": "Chinese statistical yearbook. See Chung-kuo t'ung-chi nien-chien. Cited as TCNC.",
+      "manuscript_entry": "Chinese statistical yearbook. 参见 Chung-kuo t'ung-chi nien-chien。引文中简称TCNC。"
+    },
+    {
+      "id": "bib-873-13",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 13,
+      "source_layout_entry": "Chinese Studies in History: a journal of translations. Quarterly. Armonk, N.Y.:\n  M. E. Sharpe, 1967- . [Formerly Chinese studies in history andphilosophy.]",
+      "manuscript_entry": "Chinese Studies in History: a journal of translations. 季刊。Armonk, N.Y.: M. E. Sharpe, 1967– . 〔原名 Chinese studies in history and philosophy。〕"
+    },
+    {
+      "id": "bib-873-14",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 14,
+      "source_layout_entry": "Ching-chi kuan-li g i f t (Economic management). Monthly. Peking: 1979- .",
+      "manuscript_entry": "Ching-chi kuan-li 經濟管理（经济管理）. 月刊。Peking: 1979– ."
+    },
+    {
+      "id": "bib-873-15",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 15,
+      "source_layout_entry": "\"Ching-chung ch'iao-hsiang liao\" SMSJW7 (An alarm has been sounded).\n  Observer. JMJP, 15 January 1980, 6.",
+      "manuscript_entry": "\"Ching-chung ch'iao-hsiang liao\" 警鐘敲響了（警钟敲响了）. 观察家。JMJP, 15 January 1980, 6."
+    },
+    {
+      "id": "bib-873-16",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 16,
+      "source_layout_entry": "Chinnery, John. \"Lu Xun and contemporary Chinese literature.\" CQ, 91\n  (September 1982), 411-23.",
+      "manuscript_entry": "Chinnery, John. \"Lu Xun and contemporary Chinese literature.\" CQ, 91 (September 1982), 411-23."
+    },
+    {
+      "id": "bib-873-17",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 17,
+      "source_layout_entry": "Chiu, Hungdah j r K i i , ed. China and the question of Taiwan: documents and analysis.\n  New York: Praeger, 1973.",
+      "manuscript_entry": "Chiu, Hungdah 丘宏達, ed. China and the question of Taiwan: documents and analysis. New York: Praeger, 1973."
+    },
+    {
+      "id": "bib-873-18",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 18,
+      "source_layout_entry": "Chiu, Hungdah, ed. China and the Taiwan issue. New York: Praeger, 1979.",
+      "manuscript_entry": "Chiu, Hungdah, ed. China and the Taiwan issue. New York: Praeger, 1979."
+    },
+    {
+      "id": "bib-873-19",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 19,
+      "source_layout_entry": "Chiu, Hungdah, ed., with Leng, Shao-chuan #S?f£. China: seventy years after the\n  rpu Hsin-Hai Revolution. Charlottesville: University Press of Virginia, 1984.",
+      "manuscript_entry": "Chiu, Hungdah, ed., Leng, Shao-chuan 冷紹銓协助编辑。China: seventy years after the 1911 Hsin-Hai Revolution. Charlottesville: University Press of Virginia, 1984."
+    },
+    {
+      "id": "bib-873-20",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 20,
+      "source_layout_entry": "Chiu-shih nien-tai. See Ch'i-shihnien-tai.",
+      "manuscript_entry": "Chiu-shih nien-tai. 参见 Ch'i-shih nien-tai。"
+    },
+    {
+      "id": "bib-873-21",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 21,
+      "source_layout_entry": "Ch'iu Chih-cho S S . S . \"Teng Hsiao-p'ing tsai 1969-1972\" !B/h¥ft 1969-1972\n  (TengHsiao-p'ingin 1969—1972). Hsin-hua wen-chai, 4 (April 1988), 133—55-",
+      "manuscript_entry": "Ch'iu Chih-cho 裘之倬. \"Teng Hsiao-p'ing tsai 1969–1972\" 鄧小平在1969–1972（邓小平在1969—1972年）. Hsin-hua wen-chai, 4 (April 1988), 133–55."
+    },
+    {
+      "id": "bib-873-22",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 22,
+      "source_layout_entry": "CHOC. Cambridge history of China, The.",
+      "manuscript_entry": "CHOC. Cambridge history of China, The."
+    },
+    {
+      "id": "bib-873-23",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 23,
+      "source_layout_entry": "Chou En-lai hsuan-chi, hsia ffl,®3SSft,T (The selected works of Chou En-lai, 2).\n  Peking: Jen-min, 1984.",
+      "manuscript_entry": "Chou En-lai hsuan-chi, hsia 周恩來選集，下（周恩来选集，下卷）. Peking: Jen-min, 1984."
+    },
+    {
+      "id": "bib-873-24",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 24,
+      "source_layout_entry": "Chou En-lai shu-hsin hsuan-chi RUg^UiSMM (Chou En-lai's selected letters).\n  Peking: Chung-yang wen-hsien, 1988.",
+      "manuscript_entry": "Chou En-lai shu-hsin hsuan-chi 周恩來書信選集（周恩来书信选集）. Peking: Chung-yang wen-hsien, 1988."
+    },
+    {
+      "id": "bib-873-25",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 25,
+      "source_layout_entry": "Chou En-lai. See Chou tsung-li ... •",
+      "manuscript_entry": "Chou En-lai. 参见 Chou tsung-li …"
+    },
+    {
+      "id": "bib-873-26",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 26,
+      "source_layout_entry": "[Chou En-lai]. \"Chinese government and people strongly condemn Soviet\n  revisionist clique's armed occupation of Czechoslovakia.\" PR, supplement to\n  34 (23 August 1968), III-IV.",
+      "manuscript_entry": "[Chou En-lai]. \"Chinese government and people strongly condemn Soviet revisionist clique's armed occupation of Czechoslovakia.\" PR, 第34期增刊 (23 August 1968), III–IV."
+    },
+    {
+      "id": "bib-873-27",
+      "pdf_page": 873,
+      "printed_page": 951,
+      "page_entry_order": 27,
+      "source_layout_entry": "Chou En-lai. \"Report to the Tenth National Congress of the Communist Party\n  of China\" (delivered 24 August 1973). PR, 35 and 36 (7 September 1973), 17-\n  25-",
+      "manuscript_entry": "Chou En-lai. \"Report to the Tenth National Congress of the Communist Party of China\"（1973年8月24日作报告）. PR, 35 and 36 (7 September 1973), 17–25.",
+      "continues_on_pdf_page": 874
+    },
+    {
+      "id": "bib-874-01",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 1,
+      "source_layout_entry": "Chou En-lai. \"Internal report to the Party on the international situation,\" in\n  KingC. Chen, ed., China and the three worlds, 137-38.",
+      "manuscript_entry": "Chou En-lai. \"Internal report to the Party on the international situation,\" in King C. Chen, ed., China and the three worlds, 137–38."
+    },
+    {
+      "id": "bib-874-02",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 2,
+      "source_layout_entry": "Chou Erh-fu MtStS.. Hsin-tich'i-tien gffl-ijgS!; (A new start). Peking: Ch'iin-i, 1949.",
+      "manuscript_entry": "Chou Erh-fu 周而復. Hsin-ti ch'i-tien 新的起點（新的起点）. Peking: Ch'ün-i, 1949."
+    },
+    {
+      "id": "bib-874-03",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 3,
+      "source_layout_entry": "Chou, Eric. A man must choose. New York: Knopf, 1963.",
+      "manuscript_entry": "Chou, Eric. A man must choose. New York: Knopf, 1963."
+    },
+    {
+      "id": "bib-874-04",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 4,
+      "source_layout_entry": "Chou Ming JS93, ed. Li-shih tsai che-li ch'en-ssu: 1966-19/6 nien cbi-shih ffiiftilKiK\n  g: 1966-1976^12* (History is reflected here: a record of the years 1966-1976).\n  vols. 1-3: Peking: Hua-hsia, 1986; vols. 4-6: T'ai-yuan: Pei-yueh, 1989.",
+      "manuscript_entry": "Chou Ming 周明, ed. Li-shih tsai che-li ch'en-ssu: 1966–1976 nien chi-shih 歷史在這裏沉思：1966–1976年紀實（历史在这里沉思：1966—1976年纪实）. 第1—3卷：Peking: Hua-hsia, 1986；第4—6卷：T'ai-yuan: Pei-yueh, 1989."
+    },
+    {
+      "id": "bib-874-05",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 5,
+      "source_layout_entry": "Chou Shu-lien fflSS, and Lin Shen-mu # & * . \"T'an-t'an chu-chai wen-t'i\" g&g&ft\n  ^fSffl (Chatting on the housing problem). JMJP, 5 August 1980, 5.",
+      "manuscript_entry": "Chou Shu-lien 周叔蓮, and Lin Shen-mu 林森木. \"T'an-t'an chu-chai wen-t'i\" 談談住宅問題（谈谈住宅问题）. JMJP, 5 August 1980, 5."
+    },
+    {
+      "id": "bib-874-06",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 6,
+      "source_layout_entry": "Chou tsung-li sheng-p'ing ta-shih-chi MSRM^.¥±VK, (Major events in the life of\n  Premier Chou). Chengtu: Szechwan jen-min, 1986.",
+      "manuscript_entry": "Chou tsung-li sheng-p'ing ta-shih-chi 周總理生平大事記（周总理生平大事记）. Chengtu: Szechwan jen-min, 1986."
+    },
+    {
+      "id": "bib-874-07",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 7,
+      "source_layout_entry": "Chou Yang Jjjjg. Piao-hsien hsin-ti ch'un-chung tishih-tai Jt$giBrMS3!WB|ft (Express-\n  ing the new age of the masses). Peking: Hsin-hua shu-tien, 1949.",
+      "manuscript_entry": "Chou Yang 周揚. Piao-hsien hsin-ti ch'ün-chung ti shih-tai 表現新的羣眾的時代（表现新的群众的时代）. Peking: Hsin-hua shu-tien, 1949."
+    },
+    {
+      "id": "bib-874-08",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 8,
+      "source_layout_entry": "Chou Yang. The path of socialist literature and art in China. Peking: FLP, i960.",
+      "manuscript_entry": "Chou Yang. The path of socialist literature and art in China. Peking: FLP, 1960."
+    },
+    {
+      "id": "bib-874-09",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 9,
+      "source_layout_entry": "Chou Yang. \"Hsin ti jen-min ti wen-i\" 8?fiAgfiXI (The people's new literature\n  and art), in Chung-hua ch'uan-kuo wen-hsueh i-shu kung-tso-che tai-piao ta-hui chi-nien\n  wen-chi, 69—99.",
+      "manuscript_entry": "Chou Yang. \"Hsin ti jen-min ti wen-i\" 新的人民的文藝（新的人民的文艺）, in Chung-hua ch'üan-kuo wen-hsueh i-shu kung-tso-che tai-piao ta-hui chi-nien wen-chi, 69–99."
+    },
+    {
+      "id": "bib-874-10",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 10,
+      "source_layout_entry": "Chou Yang. \"Wen-i chan-hsien ti i-ch'ang ta pien-lun\" Xffil&SSW— *§*?9tt (A\n  great debate on the literary front). Wen-ipao, 5 (1958), 2-14.",
+      "manuscript_entry": "Chou Yang. \"Wen-i chan-hsien ti i-ch'ang ta pien-lun\" 文藝戰線的一場大辯論（文艺战线的一场大辩论）. Wen-i pao, 5 (1958), 2–14."
+    },
+    {
+      "id": "bib-874-11",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 11,
+      "source_layout_entry": "Chou Yang. \"Wo kuo she-hui chu-i wen-hsueh i-shu ti tao-lu\" S H t t # i 8 S : * ©\n  ftfrWilK}. Wen-i pao, 13-14 (i960), 15-37. Trans, as Chou Yang, The path of\n  socialist literature...",
+      "manuscript_entry": "Chou Yang. \"Wo kuo she-hui chu-i wen-hsueh i-shu ti tao-lu\" 我國社會主義文學藝術的道路. Wen-i pao, 13–14 (1960), 15–37. 英译参见 Chou Yang, The path of socialist literature …"
+    },
+    {
+      "id": "bib-874-12",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 12,
+      "source_layout_entry": "Chou Yang \"The fighting task confronting workers in philosophy and the social\n  sciences.\" (Speech at the fourth enlarged session of the Committee of the\n  Department of Philosophy and Social Science of the Chinese Academy of\n  Sciences held 26 October 1963). PR, 1 (3 January 1964), 10-27.",
+      "manuscript_entry": "Chou Yang. \"The fighting task confronting workers in philosophy and the social sciences.\"（1963年10月26日在中国科学院哲学社会科学部学部委员会第四次扩大会议上的讲话。）PR, 1 (3 January 1964), 10–27."
+    },
+    {
+      "id": "bib-874-13",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 13,
+      "source_layout_entry": "Chou Yang. \"Chi wang k'ai lai, fan-jung she-hui chu-i hsin shih-ch'i ti wen-i\"\n  IBaB83(E,»S8tt*±«*f^«SftiiX« (Inherit the past and usher in the future pros-\n  perity of the literature and art of the new socialist age). Wen-i pao, 11-12\n  (1979), 8-26.",
+      "manuscript_entry": "Chou Yang. \"Chi wang k'ai lai, fan-jung she-hui chu-i hsin shih-ch'i ti wen-i\" 繼往開來，繁榮社會主義新時期的文藝（继往开来，繁荣社会主义新时期的文艺）. Wen-i pao, 11–12 (1979), 8–26."
+    },
+    {
+      "id": "bib-874-14",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 14,
+      "source_layout_entry": "Chou Yang. \"Yeh t'an-t'an tang ho wen-i ti kuan-hsi\" teSiili*!SiXi6«Bfl«\n  (Speaking again of the relation between the Party and literature and the arts).\n  HC, 11 (1979), 26-29.",
+      "manuscript_entry": "Chou Yang. \"Yeh t'an-t'an tang ho wen-i ti kuan-hsi\" 也談談黨和文藝的關係（也谈谈党和文艺的关系）. HC, 11 (1979), 26–29."
+    },
+    {
+      "id": "bib-874-15",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 15,
+      "source_layout_entry": "[Chou Yang] [Zhou Yang]. \"Zhou Yang on reality in literature and other\n  questions.\" [Interview with Zhou Yang.] Chinese Literature, 1980.1 (January),\n  92-96.",
+      "manuscript_entry": "[Chou Yang] [Zhou Yang]. \"Zhou Yang on reality in literature and other questions.\" 〔周扬访谈。〕 Chinese Literature, 1980.1 (January), 92–96."
+    },
+    {
+      "id": "bib-874-16",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 16,
+      "source_layout_entry": "Chou Yang. \"Kuan-yii'Ma-k'o-ssu-chu-i ti chi-ko li-lun wen-t'i ti t'an-t'ao\" BSK\n  SSS±SWSi(SaSSPgSMiSW (An exploration of some theoretical questions of\n  Marxism). JMJP, 16 March 1983.",
+      "manuscript_entry": "Chou Yang. \"Kuan-yü Ma-k'o-ssu-chu-i ti chi-ko li-lun wen-t'i ti t'an-t'ao\" 關於馬克思主義的幾個理論問題的探討（关于马克思主义的几个理论问题的探讨）. JMJP, 16 March 1983."
+    },
+    {
+      "id": "bib-874-17",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 17,
+      "source_layout_entry": "Choudhury, Gfolam] W. China in world affairs: the foreign policy of the PRC since\n  1970. Boulder, Colo.: Westview Press, 1982.",
+      "manuscript_entry": "Choudhury, G[olam] W. China in world affairs: the foreign policy of the PRC since 1970. Boulder, Colo.: Westview Press, 1982."
+    },
+    {
+      "id": "bib-874-18",
+      "pdf_page": 874,
+      "printed_page": 952,
+      "page_entry_order": 18,
+      "source_layout_entry": "Christman, Henry M. See Lenin, Vladimir Il'ich.",
+      "manuscript_entry": "Christman, Henry M. 参见 Lenin, Vladimir Il'ich。"
+    },
+    {
+      "id": "bib-875-01",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 1,
+      "source_layout_entry": "Chu Ch'eng-chia *)S?, ed. Chung-kung tang-shihyen-chiu Itm-wen hsuan, hsia\n  if?EifeXS(T) (Selection of research papers on the history of the CCP, vol. 3).\n  Changsha: Hunan jen-min, 1984.",
+      "manuscript_entry": "Chu Ch'eng-chia 朱成甲, ed. Chung-kung tang-shih yen-chiu lun-wen hsuan, hsia 中共黨史研究論文選（下）（中共党史研究论文选，第3卷）. Changsha: Hunan jen-min, 1984."
+    },
+    {
+      "id": "bib-875-02",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 2,
+      "source_layout_entry": "Chu Chung-li SM+H.' Nu-huang meng: Chiang Ch'ing wai-chuan &Ji^: jlfffl-fl?\n  (Empress dream: an unofficial biography of Chiang Ch'ing). Peking:\n  Tung-fang, 1988.",
+      "manuscript_entry": "Chu Chung-li 朱仲麗. Nü-huang meng: Chiang Ch'ing wai-chuan 女皇夢：江青外傳（女皇梦：江青外传）. Peking: Tung-fang, 1988."
+    },
+    {
+      "id": "bib-875-03",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 3,
+      "source_layout_entry": "Chu-shih-pen. See Kuan-y'u chien-kuo-i-lai. . . .",
+      "manuscript_entry": "Chu-shih-pen. 参见 Kuan-yü chien-kuo-i-lai …"
+    },
+    {
+      "id": "bib-875-04",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 4,
+      "source_layout_entry": "Chu-pen*)* (Plays). Monthly. Peking: 1952- .",
+      "manuscript_entry": "Chü-pen 劇本（剧本）. 月刊。Peking: 1952– ."
+    },
+    {
+      "id": "bib-875-05",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 5,
+      "source_layout_entry": "Ch'u Pofflffi.Lin hai hsuehyuan #i§8® (Tracks in the snowy forest). Peking:\n  Tso-chia, 1957.",
+      "manuscript_entry": "Ch'ü Po 曲波. Lin hai hsueh yuan 林海雪原. Peking: Tso-chia, 1957."
+    },
+    {
+      "id": "bib-875-06",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 6,
+      "source_layout_entry": "Ch'uan-kuo Mao Tse-tung che-hsueh ssu-hsiang t'ao-lun hui lun-wen hsuan ±@%S\n  KS*©fflWift#tiS:S (Selected essays from the national conference to dis-\n  cuss Mao Tse-tung's philosophical thought). Nanning: Kwangsi jen-min,\n  1982.",
+      "manuscript_entry": "Ch'üan-kuo Mao Tse-tung che-hsueh ssu-hsiang t'ao-lun hui lun-wen hsuan 全國毛澤東哲學思想討論會論文選（全国毛泽东哲学思想讨论会论文选）. Nanning: Kwangsi jen-min, 1982."
+    },
+    {
+      "id": "bib-875-07",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 7,
+      "source_layout_entry": "Cb'uan-kuo pao-k'an so-yin ±Hfflfl)5g?| (Index to newspapers and periodicals pub-\n  lished in China). Monthly. Shanghai: Shanghai Municipal Library, 1973- •",
+      "manuscript_entry": "Ch'üan-kuo pao-k'an so-yin 全國報刊索引（全国报刊索引）. 月刊。Shanghai: Shanghai Municipal Library, 1973– ."
+    },
+    {
+      "id": "bib-875-08",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 8,
+      "source_layout_entry": "Ch'uan-kuo tang-shih tzu-liao ... See Tang-shih hui-yipao-kao-chi.",
+      "manuscript_entry": "Ch'üan-kuo tang-shih tzu-liao … 参见 Tang-shih hui-yi pao-kao-chi。"
+    },
+    {
+      "id": "bib-875-09",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 9,
+      "source_layout_entry": "Ch'un wen-hsueh &SX98 (Pure literature). Monthly. Taipei: 1967- .",
+      "manuscript_entry": "Ch'un wen-hsueh 純文學（纯文学）. 月刊。Taipei: 1967– ."
+    },
+    {
+      "id": "bib-875-10",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 10,
+      "source_layout_entry": "Chung, Chin O. Pyongyang between Peking and Moscow: North Korea's involvement in\n  the Sino-Soviet dispute, 19/8-19/;. University: University of Alabama Press,\n  1978.",
+      "manuscript_entry": "Chung, Chin O. P'yongyang between Peking and Moscow: North Korea's involvement in the Sino-Soviet dispute, 1958–1975. University: University of Alabama Press, 1978."
+    },
+    {
+      "id": "bib-875-11",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 11,
+      "source_layout_entry": "Chung-hua ch'uan-kuo wen-hsueh i-shu kung-tso-che tai-piao ta-hui chi-nien wen-chi 4> Wife\n  H3:¥ffifl5lff*#tt5J**g;:fe£Ii (Documents commemorating China's national\n  congress of literature and art workers). Peking: Hsin-hua shu-tien, 1950.",
+      "manuscript_entry": "Chung-hua ch'üan-kuo wen-hsueh i-shu kung-tso-che tai-piao ta-hui chi-nien wen-chi 中華全國文學藝術工作者代表大會紀念文集（中华全国文学艺术工作者代表大会纪念文集）. Peking: Hsin-hua shu-tien, 1950."
+    },
+    {
+      "id": "bib-875-12",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 12,
+      "source_layout_entry": "Chung-hua jen-min kung-ho-kuo chiao-yu ta-shih-chi, 1949-1982 •t'SAS^SlHSW^cW\n  ^2,1949-1982 (Education chronology of the People's Republic of China, 1949-\n  1982). Peking: Chiao-yu\"k'o-hsueh, 1983.",
+      "manuscript_entry": "Chung-hua jen-min kung-ho-kuo chiao-yü ta-shih-chi, 1949–1982 中華人民共和國教育大事記，1949–1982（中华人民共和国教育大事记，1949—1982）. Peking: Chiao-yü k'o-hsueh, 1983."
+    },
+    {
+      "id": "bib-875-13",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 13,
+      "source_layout_entry": "Chung-hua jen-min kung-ho-kuo ching-chi ho she-hui fa-chan ti-ch'i ko wu-nien chi-hua,\n  1986-1990 **AS*ffifflffl»fWtt#SSffi-t:es^»f-»J, i986-i99o(The 7th Five-\n  Year Plan for the economic and social development of the People's Republic\n  of China, 1986-1990). Peking: Jen-min, 1986.",
+      "manuscript_entry": "Chung-hua jen-min kung-ho-kuo ching-chi ho she-hui fa-chan ti-ch'i ko wu-nien chi-hua, 1986–1990 中華人民共和國經濟和社會發展第七個五年計劃，1986–1990（中华人民共和国经济和社会发展第七个五年计划，1986—1990）. Peking: Jen-min, 1986."
+    },
+    {
+      "id": "bib-875-14",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 14,
+      "source_layout_entry": "Chung-hua jen-min kung-ho-kuo kuo-wu-yuan kung-pao 4\"ISAS^SiHHSKi>ffi (Bul-\n  letin of the State Council of the People's Republic of China). Peking: State\n  Council.",
+      "manuscript_entry": "Chung-hua jen-min kung-ho-kuo kuo-wu-yuan kung-pao 中華人民共和國國務院公報（中华人民共和国国务院公报）. Peking: State Council."
+    },
+    {
+      "id": "bib-875-15",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 15,
+      "source_layout_entry": "Chung-hua jen-min kung-ho-kuo ti-wu-chieh ch'uan-kuo jen-min tai-piao ta-hui ti-san-t^'u\n  hui-i wen-chien *»Ag*«BJgSB£BAgft«:*:&tRH*#&S:5:ft (Documents of\n  the third session of the jth NPC of the PRC). Peking: Jen-min, 1980.",
+      "manuscript_entry": "Chung-hua jen-min kung-ho-kuo ti-wu-chieh ch'üan-kuo jen-min tai-piao ta-hui ti-san-tz'u hui-i wen-chien 中華人民共和國第五屆全國人民代表大會第三次會議文件（中华人民共和国第五届全国人民代表大会第三次会议文件）. Peking: Jen-min, 1980."
+    },
+    {
+      "id": "bib-875-16",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 16,
+      "source_layout_entry": "Chung-So Yongu 4\"BW?E (Sino-Soviet Affairs). Quarterly. Seoul: Institute for\n  Sino-Soviet Studies, Hanyang University, 1980- .",
+      "manuscript_entry": "Chung-So Yongu 中蘇研究（中苏研究）. 季刊。Seoul: Institute for Sino-Soviet Studies, Hanyang University, 1980– ."
+    },
+    {
+      "id": "bib-875-17",
+      "pdf_page": 875,
+      "printed_page": 953,
+      "page_entry_order": 17,
+      "source_layout_entry": "Chung-hua jen-min kung-ho-kuo tsui-kao jen-min fa-yuan t'e-pieh fa-t'ing shen-p'an Lin\n  Piao, Chiang Ch'ing fan-ko-m ing chi-t'uan an chu-fan chi-shih +*AS*aHfti9iAS\n  aKSfSOasS«#(g. a-»K¥iftJSB3K±JGffl« (A record of the trial by the Special\n  Tribunal of the PRC's Supreme People's Court of the principal criminals of\n  the Lin Piao and Chiang Ch'ing counterrevolutionary cliques). Tsui-kao\n  jen-min fa-yuan yen-chiu-shih SB5AgSScBf?Eil (Research Office, Supreme\n  People's Court), ed. Peking: Fa-lii, 1982.",
+      "manuscript_entry": "Chung-hua jen-min kung-ho-kuo tsui-kao jen-min fa-yuan t'e-pieh fa-t'ing shen-p'an Lin Piao, Chiang Ch'ing fan-ko-ming chi-t'uan an chu-fan chi-shih 中華人民共和國最高人民法院特別法庭審判林彪、江青反革命集團案主犯紀實（中华人民共和国最高人民法院特别法庭审判林彪、江青反革命集团案主犯纪实）. Tsui-kao jen-min fa-yuan yen-chiu-shih 最高人民法院研究室，编。Peking: Fa-lü, 1982.",
+      "continues_on_pdf_page": 876
+    },
+    {
+      "id": "bib-876-01",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 1,
+      "source_layout_entry": "Chung K'an (<fffil. K'ang Shengp'ing-chuan K£S¥flJ (A critical biography of K'ang\n  Sheng). Peking: Hung-ch'i, 1982.",
+      "manuscript_entry": "Chung K'an 仲侃. K'ang Sheng p'ing-chuan 康生評傳（康生评传）. Peking: Hung-ch'i, 1982."
+    },
+    {
+      "id": "bib-876-02",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 2,
+      "source_layout_entry": "Cbung-kung chung-yang tang-hsiao nien-chien, 1984 4 I f t t t I * * t t ^ S S , 1984 (CCP Central\n  Party School Yearbook, 1984). Peking: Chung-kung chung-yang tang-hsiao,\n  1985.",
+      "manuscript_entry": "Chung-kung chung-yang tang-hsiao nien-chien, 1984 中共中央黨校年鑒，1984（中共中央党校年鉴，1984）. Peking: Chung-kung chung-yang tang-hsiao, 1985."
+    },
+    {
+      "id": "bib-876-03",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 3,
+      "source_layout_entry": "Chung-kung shih-ji-chieh san-chung ch'uan-hui yi-lai chung-yang shou-yao chiang-hua chi\n  wen-chien hsuan-pien <£#H—)IH4I^#Ji(3RctJ*l'B6iiSS5cfrJSa (Compilation of\n  major central speeches and documents since the Third Plenum of the Eleventh\n  Central Committee). 2 vols. Taipei: Chung-kung yen-chiu tsa-chih-she, 198}.",
+      "manuscript_entry": "Chung-kung shih-yi-chieh san-chung ch'üan-hui yi-lai chung-yang shou-yao chiang-hua chi wen-chien hsuan-pien 中共十一屆三中全會以來中央首要講話及文件選編（中共十一届三中全会以来中央首要讲话及文件选编）. 2卷。Taipei: Chung-kung yen-chiu tsa-chih-she, 1983."
+    },
+    {
+      "id": "bib-876-04",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 4,
+      "source_layout_entry": "Chung-kung tang-shih ta-shih nien-piao <P&M£-X&it%k (A chronological table of\n  major events in the history of the Chinese Communist Party). Chung-kung\n  chung-yang tang-shih yen-chiu-shih, ed. Peking: Jen-min, 1987.",
+      "manuscript_entry": "Chung-kung tang-shih ta-shih nien-piao 中共黨史大事年報（中共党史大事年表）. Chung-kung chung-yang tang-shih yen-chiu-shih, ed. Peking: Jen-min, 1987."
+    },
+    {
+      "id": "bib-876-05",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 5,
+      "source_layout_entry": "Chung-kung tang-shih yen-chiu 4>&*t£§f3E (Research into the history of the CCP).\n  Bimonthly. Peking: Chung-kung chung-yang tang-hsiap, 1988— . Replaced\n   Tang-shihyen-chiu.",
+      "manuscript_entry": "Chung-kung tang-shih yen-chiu 中共黨史研究（中共党史研究）. 双月刊。Peking: Chung-kung chung-yang tang-hsiap, 1988– . 接续 Tang-shih yen-chiu。"
+    },
+    {
+      "id": "bib-876-06",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 6,
+      "source_layout_entry": "Chung-kung tang-shih yen-chiu-hui 4>&*£W3E# (Research Society on the His-\n  tory of the Chinese Communist Party), ed. Hsueh-hsi li-shih chueh-i chuan-chi\n  ^SEii^aSWJB (Special publication on studying the resolution on history).\n  Peking: Chung-kung chung-yang tang-hsiao, 1982.",
+      "manuscript_entry": "Chung-kung tang-shih yen-chiu-hui 中共黨史研究會（中共党史研究会）, ed. Hsueh-hsi li-shih chueh-i chuan-chi 學習歷史決議專集（学习历史决议专集）. Peking: Chung-kung chung-yang tang-hsiao, 1982."
+    },
+    {
+      "id": "bib-876-07",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 7,
+      "source_layout_entry": "Chung-kungyen-chiu •t'^WJE (Studies on Chinese communism). Monthly. Taipei:\n  1967- . Cited as CKYC.",
+      "manuscript_entry": "Chung-kung yen-chiu 中共研究. 月刊。Taipei: 1967– . 引文中简称CKYC。"
+    },
+    {
+      "id": "bib-876-08",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 8,
+      "source_layout_entry": "Chung-kuo chiao-yunien-chien, 1949-1981 ^IBftif *?$£, 1949-1981 (China education\n  yearbook, 1949-1981). Peking: Chung-kuo ta-pai-k'o ch'u'an-shu, 1984.",
+      "manuscript_entry": "Chung-kuo chiao-yü nien-chien, 1949–1981 中國教育年鑒，1949–1981（中国教育年鉴，1949—1981）. Peking: Chung-kuo ta-pai-k'o ch'üan-shu, 1984."
+    },
+    {
+      "id": "bib-876-09",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 9,
+      "source_layout_entry": "Chung-kuo chiao-yupao ^HiJWiS (China education news). 3/yr. Peking: 1983- .",
+      "manuscript_entry": "Chung-kuo chiao-yü pao 中國教育報（中国教育报）. 每年3期。Peking: 1983– ."
+    },
+    {
+      "id": "bib-876-10",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 10,
+      "source_layout_entry": "Chung-kuo ching-chi nien-chien 41 il S iff *£ IB (Almanac of China's economy). Annual.\n  Hong Kong: Hsien-tai wen-hua ch'i-yeh kung-szu, 1981- .",
+      "manuscript_entry": "Chung-kuo ching-chi nien-chien 中國經濟年鑒（中国经济年鉴）. 年刊。Hong Kong: Hsien-tai wen-hua ch'i-yeh kung-szu, 1981– ."
+    },
+    {
+      "id": "bib-876-11",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 11,
+      "source_layout_entry": "Chung-kuo ching-chi nien-chien (Almanac of China's economy). Peking: Chung-kuo\n  ching-chi nien-chien yu-hsien kung-szu, 1983- .",
+      "manuscript_entry": "Chung-kuo ching-chi nien-chien（中国经济年鉴）. Peking: Chung-kuo ching-chi nien-chien yu-hsien kung-szu, 1983– ."
+    },
+    {
+      "id": "bib-876-12",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 12,
+      "source_layout_entry": "Chung-kuo ch'ing-nien ^Hff^ (China youth). Monthly. Peking: 1949-1966,\n  1978- .",
+      "manuscript_entry": "Chung-kuo ch'ing-nien 中國青年（中国青年）. 月刊。Peking: 1949–1966, 1978– ."
+    },
+    {
+      "id": "bib-876-13",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 13,
+      "source_layout_entry": "Chung-kuo ch'ing-nienpao ^HW^fS (China youth news). Peking: 1951—",
+      "manuscript_entry": "Chung-kuo ch'ing-nien pao 中國青年報（中国青年报）. Peking: 1951– ."
+    },
+    {
+      "id": "bib-876-14",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 14,
+      "source_layout_entry": "Chung-kuo jen-k'ou nien-chien t B A O f l (Chinese population yearbook). Annual.\n  Population Research Center of the Chinese Academy of Social Sciences,\n  1985- .",
+      "manuscript_entry": "Chung-kuo jen-k'ou nien-chien 中國人口年鑒（中国人口年鉴）. 年刊。Population Research Center of the Chinese Academy of Social Sciences, 1985– ."
+    },
+    {
+      "id": "bib-876-15",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 15,
+      "source_layout_entry": "Chung-kuo jen-min chieh-fang-chun chiang-shuai ming-lu <f BAgBfftWWBli^S (The\n  names and records of marshals and generals of the Chinese People's Liberation\n  Army). Hsing-huo liao-yuan pien-chi-pu fi;Ac$!KSttg|J (A single spark can\n  start a prairie fire editorial department). Peking: Chieh-fang-chu'h, vol. 1, 1986;\n  vol. 2, 1987; vol. 3, 1987.",
+      "manuscript_entry": "Chung-kuo jen-min chieh-fang-chün chiang-shuai ming-lu 中國人民解放軍將帥名錄（中国人民解放军将帅名录）. Hsing-huo liao-yuan pien-chi-pu 星火燎原編輯部（星火燎原编辑部）. Peking: Chieh-fang-chün, 第1卷，1986；第2卷，1987；第3卷，1987。"
+    },
+    {
+      "id": "bib-876-16",
+      "pdf_page": 876,
+      "printed_page": 954,
+      "page_entry_order": 16,
+      "source_layout_entry": "Chung-kuo kao-teng chiao-yu. tHSl^ftW (Chinese higher education). Formerly\n  Kao-chiao chan-hsien £5t£KS| (Higher education battlefront). Monthly. Peking:\n  1965- .",
+      "manuscript_entry": "Chung-kuo kao-teng chiao-yü. 中國高等教育（中国高等教育）. 原名 Kao-chiao chan-hsien 高教戰線（高教战线）。月刊。Peking: 1965– ."
     }
   ],
   "markdown": "第十五卷/参考书目（中文）.md",
-  "markdown_sha256": "c256c2c04c874a168ca13d13c0ee2179df8072b32e462a054ccb957fb5a60135",
+  "markdown_sha256": "f6bbcba180ad1b2d805972c0a6db2928d90f14b63fb69130a7bedc856364a2ad",
   "independent_professional_review": false,
   "manuscript_repairs": {
     "861": [
@@ -1825,7 +2834,30 @@
   "maintenance_source": "Chinese Markdown; inventory is evidence and QA, not a source for overwriting revised Markdown",
   "translated_full_pdf_pages": [
     861,
-    869
+    876
   ],
-  "translated_partial_pdf_page": 870
+  "translated_partial_pdf_page": null,
+  "native_transcription_batches": [
+    {
+      "pages_actually_viewed": [
+        871,
+        872,
+        873,
+        874,
+        875,
+        876
+      ],
+      "new_complete_entries": 125,
+      "inventory_records_source_layout_and_verified_manuscript": true,
+      "source_image_repairs": [
+        "871页：从原图恢复江一山、喬還田、靳志柏及十三组期刊和文章题名；修复JMJP、1953、1974、间隔与断词。",
+        "872页：恢复金敬邁、金春明及题名；书目年代原图 China Handbook 1937—45，修复误识1957；更正 China/State Council Bulletin 斜线与转写断词。",
+        "873页：恢复經濟管理、警鐘敲響了、丘宏達、冷紹銓、裘之倬与周恩来两条汉字题名；核正1911、133–55、连续词与断词。",
+        "874页：恢复周而復、周明、周叔蓮、林森木、周揚及原印汉字题名；核正1966–1976、1960、周恩来报告页码17–25；将原注释性说明译为中文。",
+        "875页：恢复朱成甲、朱仲麗、曲波及本页十三组原印汉字题名；核正1958–1975和第五届。",
+        "876页：恢复仲侃与刊物、机构、图书汉字；核正1983及若干转写；保留原书 nien-piao 对 年報、tang-hsiap 和 3/yr。"
+      ],
+      "untranslated_next": "主卷877／原书955页首继续。"
+    }
+  ]
 }

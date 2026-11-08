@@ -130,9 +130,9 @@
     "kind": "back_matter",
     "id": "bibliography",
     "markdown": "第十五卷/参考书目（中文）.md",
-    "markdown_sha256": "c256c2c04c874a168ca13d13c0ee2179df8072b32e462a054ccb957fb5a60135",
-    "status": "已核对五段编者说明及184条参考文献，完整到原书第947页（源PDF第869页）；第948页余末尾跨页的一条。",
-    "next": "主卷870／原书948末行江青条，接871页续文后完成该条，再续译。"
+    "markdown_sha256": "f6bbcba180ad1b2d805972c0a6db2928d90f14b63fb69130a7bedc856364a2ad",
+    "status": "已核对五段编者说明及309条参考文献，完成原书第939—954页（源PDF第861—876页）。",
+    "next": "主卷877／原书955页首继续。"
   },
   "pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
@@ -400,6 +400,6 @@
   },
   "bibliography_review_record": {
     "path": "reports/volume15/参考书目阶段校核.json",
-    "sha256": "a1a3834c80545f7d9038b5ae8d3eedece9682a0381d8d1f0ed5954e231d17bd5"
+    "sha256": "7ff0a660bf94100853def043c062d885a92a04e45eb081daaa542d4e77a0e598"
   }
 }
