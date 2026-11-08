@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-08",
+  "url": "https://assets.cambridge.org/97805212/43377/index/9780521243377_index.pdf",
+  "provider": "Cambridge University Press",
+  "retrieval_status": "网页工具解析到书名、编辑、ISBN及84页；两次直接下载HTTP503 Back-end server is at capacity，网页截图超时；尚未取得本地PDF，不计为已恢复或已译索引。",
+  "web_header_identity": {
+    "isbn": "978-0-521-24337-7",
+    "title": "The Cambridge History of China: Volume 15: The People’s Republic, Part 2: Revolutions Within the Chinese Revolution 1966–1982",
+    "editors": [
+      "Roderick MacFarquhar",
+      "John K. Fairbank"
+    ],
+    "pages_reported": 84
+  },
+  "printed_page_range": "尚待实际文件与首末页核验；原卷目录范围1025—1108为84页",
+  "next": "章节翻译继续；后续再尝试公开出版社文件，取得后审计、提取及逐项翻译，不以搜索片段冒充全文。"
+}

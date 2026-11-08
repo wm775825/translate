@@ -1,0 +1,164 @@
+{
+  "date": "2026-11-08",
+  "chapter": 12,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    760,
+    761,
+    762,
+    763,
+    764,
+    765,
+    766,
+    767
+  ],
+  "before_pages_sha256": "544eedb953a45bce69625ebba533982c5a790cc75ac5b7c121bcec19aa588633",
+  "after_pages_sha256": "27bcecbb62c774913a077ab0f4c2f95a1f451ca51cd63405ca3d9a9b2e58cfbf",
+  "applied_count": 15,
+  "total_main_corrections": 2126,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    {
+      "pdf_page": 761,
+      "find": "Taiwan in i960",
+      "replace": "Taiwan in 1960",
+      "evidence": "tmp/volume15/chapter12-native/p-761.png",
+      "evidence_sha256": "23d2aed5ed4c1231c86276b8d7a15d3efbc3bb426df7335b21ece241309727ac",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 761,
+      "find": "K. T. Lj's",
+      "replace": "K. T. Li's",
+      "evidence": "tmp/volume15/chapter12-native/p-761.png",
+      "evidence_sha256": "23d2aed5ed4c1231c86276b8d7a15d3efbc3bb426df7335b21ece241309727ac",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 761,
+      "find": "Tbe experience",
+      "replace": "The experience",
+      "evidence": "tmp/volume15/chapter12-native/p-761.png",
+      "evidence_sha256": "23d2aed5ed4c1231c86276b8d7a15d3efbc3bb426df7335b21ece241309727ac",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 763,
+      "find": "Ch'ing Ch'iian Kang",
+      "replace": "Ch'ing Ch'üan Kang",
+      "evidence": "tmp/volume15/chapter12-native/p-763.png",
+      "evidence_sha256": "946f922875db7620c460b68aa3e46db1ddfe6d27959f0f0e3d30a54c6863a9fe",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 764,
+      "find": "F-ioo",
+      "replace": "F-100",
+      "evidence": "tmp/volume15/chapter12-native/p-764.png",
+      "evidence_sha256": "eb706579734e75759b439cbe709d5120a9edaf05361e175b7150f5470c211d11",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 764,
+      "find": "product in i960 to",
+      "replace": "product in 1960 to",
+      "evidence": "tmp/volume15/chapter12-native/p-764.png",
+      "evidence_sha256": "eb706579734e75759b439cbe709d5120a9edaf05361e175b7150f5470c211d11",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 764,
+      "find": "48 percent in i960 to",
+      "replace": "48 percent in 1960 to",
+      "evidence": "tmp/volume15/chapter12-native/p-764.png",
+      "evidence_sha256": "eb706579734e75759b439cbe709d5120a9edaf05361e175b7150f5470c211d11",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 764,
+      "find": "$461 million in i960 to",
+      "replace": "$461 million in 1960 to",
+      "evidence": "tmp/volume15/chapter12-native/p-764.png",
+      "evidence_sha256": "eb706579734e75759b439cbe709d5120a9edaf05361e175b7150f5470c211d11",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 764,
+      "find": "32 percent in i960 to",
+      "replace": "32 percent in 1960 to",
+      "evidence": "tmp/volume15/chapter12-native/p-764.png",
+      "evidence_sha256": "eb706579734e75759b439cbe709d5120a9edaf05361e175b7150f5470c211d11",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 764,
+      "find": "to 3 5 percent",
+      "replace": "to 35 percent",
+      "evidence": "tmp/volume15/chapter12-native/p-764.png",
+      "evidence_sha256": "eb706579734e75759b439cbe709d5120a9edaf05361e175b7150f5470c211d11",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 765,
+      "find": "in i960 to 2.4",
+      "replace": "in 1960 to 2.4",
+      "evidence": "tmp/volume15/chapter12-native/p-765.png",
+      "evidence_sha256": "94831583afb438b53759a584b647f3777bf033d1f39739ffe9ec6c56e3ee17dd",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 765,
+      "find": "to 5 2 percent",
+      "replace": "to 52 percent",
+      "evidence": "tmp/volume15/chapter12-native/p-765.png",
+      "evidence_sha256": "94831583afb438b53759a584b647f3777bf033d1f39739ffe9ec6c56e3ee17dd",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 766,
+      "find": "president in i960",
+      "replace": "president in 1960",
+      "evidence": "tmp/volume15/chapter12-native/p-766.png",
+      "evidence_sha256": "bf82c5801bd726d49510c9dc1649cfb5fa45d617ea90b124fdc78479c697498b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 767,
+      "find": "jail in i960",
+      "replace": "jail in 1960",
+      "evidence": "tmp/volume15/chapter12-native/p-767.png",
+      "evidence_sha256": "2090aafad2a7a6844dde1ac100f54f413d99cee0e612ed7da04560a4ddda6e5b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 767,
+      "find": "aproaching one million",
+      "replace": "approaching one million",
+      "evidence": "tmp/volume15/chapter12-native/p-767.png",
+      "evidence_sha256": "2090aafad2a7a6844dde1ac100f54f413d99cee0e612ed7da04560a4ddda6e5b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    }
+  ],
+  "scope": "全部所列原图已实际查看；仅这些唯一匹配条目进入修复层。历史事实及其他疑误不由修复程序改写。",
+  "independent_professional_review": false,
+  "original_print_observations": [
+    "764原印net demestic product，英文修复层保留demestic字样；中文依语义译国内生产净值，不改作总值。",
+    "764工业品占比的所指保留原文in that trade，不静改为出口统计。"
+  ]
+}

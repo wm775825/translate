@@ -32,18 +32,18 @@
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
       737,
-      759
+      796
     ],
     "translated_partial_pdf_page": null,
     "partial_page_end": null,
-    "last_source_sentence": null,
+    "last_source_sentence": "Should this trend be reversed for any reason, the United States, as well as the two Chinese parties, would face difficult decisions.",
     "notes_translated": [
       1,
-      16
+      37
     ],
-    "next_source": "主卷PDF760／原书838页开头。",
-    "review": "737至759阶段译文已保存；752二二八段至759逐段回看英文并通读中文，原注13各死亡估计与被杀或被监禁区别及原注14至16完整。753至759全页原图已看并作9处OCR修复。另回读749至759及全部16注，改正一处缺词、一处生硬措辞与752页锚位置，单列局部语言记录；不称整章中文通读。图12及30项对照完整，后续从760页接续。",
-    "markdown_sha256": "6bb049df120b5594bdc86f5f313ee70f8e27acc1d3150e05cfe533a0eb9c8d59"
+    "next_source": "第12章可得全文译齐，进行全章中文通读、术语及原注结构复核；随后继续主卷797／原书875尾声。",
+    "review": "791末段至796全文逐段回看英文并通读中文；新刊登记、两种杂志与美丽岛事件、外资外债/外贸、全部经济成功因素、稳定与经济互促论证、1986至1988改革及九十年代预测完整。原注37齐；792至796全页原图实际看，5处唯一匹配OCR修复单列。8/6.8%、3.29/4.66亿、12/50亿、6%、8/5/23家银行、390亿、200/1800/5000美元与760亿全核。保留作者政治评价、预测时态及章题后更新段；全章独立中文通读和结构复核尚待进行。",
+    "markdown_sha256": "2f4a36088e117a35f9e25b3e5a1f1b451639bbd500ff6c8eb177e416414d6599"
   },
   "completed_chapters": [
     2,
@@ -253,7 +253,7 @@
         737,
         796
       ],
-      "translation_status": "已译主源737—759页；原注1—16；仍在推进",
+      "translation_status": "已译主源737—796页；原注1—37；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     }
   ],

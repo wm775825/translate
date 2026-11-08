@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-08",
+  "chapter": 12,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    784,
+    785,
+    786,
+    787,
+    788,
+    789,
+    790,
+    791
+  ],
+  "before_pages_sha256": "b842eda46310c13a2603ddfdeb4ac2dfa86c233539f0c53f742bc79e39037091",
+  "after_pages_sha256": "41e2b2df43281e9e37ead13f0b20b4a1c13d63436edbe5492e14d39bce78fe02",
+  "applied_count": 7,
+  "total_main_corrections": 2153,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    {
+      "pdf_page": 786,
+      "find": "zo, September 1976, Bi.",
+      "replace": "20, September 1976, B1.",
+      "evidence": "tmp/volume15/chapter12-native/p-786.png",
+      "evidence_sha256": "7fdb549bd46cc8ecdcd5dc75e438bf4f223e1608f25b268c9169450ba2273544",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 787,
+      "find": "3 3 For the text",
+      "replace": "33 For the text",
+      "evidence": "tmp/volume15/chapter12-native/p-787.png",
+      "evidence_sha256": "2e3160fadbd756c39153bb48e587d974ade58ff785aa8e8a9a75c1e9cce9697a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 787,
+      "find": "Ofgrave concern",
+      "replace": "Of grave concern",
+      "evidence": "tmp/volume15/chapter12-native/p-787.png",
+      "evidence_sha256": "2e3160fadbd756c39153bb48e587d974ade58ff785aa8e8a9a75c1e9cce9697a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 787,
+      "find": "rfSos",
+      "replace": "1980s",
+      "evidence": "tmp/volume15/chapter12-native/p-787.png",
+      "evidence_sha256": "2e3160fadbd756c39153bb48e587d974ade58ff785aa8e8a9a75c1e9cce9697a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 787,
+      "find": "V.S. foreign policy",
+      "replace": "U.S. foreign policy",
+      "evidence": "tmp/volume15/chapter12-native/p-787.png",
+      "evidence_sha256": "2e3160fadbd756c39153bb48e587d974ade58ff785aa8e8a9a75c1e9cce9697a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 787,
+      "find": "thefirstyear",
+      "replace": "the first year",
+      "evidence": "tmp/volume15/chapter12-native/p-787.png",
+      "evidence_sha256": "2e3160fadbd756c39153bb48e587d974ade58ff785aa8e8a9a75c1e9cce9697a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 789,
+      "find": "3 5 Washington Post",
+      "replace": "35 Washington Post",
+      "evidence": "tmp/volume15/chapter12-native/p-789.png",
+      "evidence_sha256": "260eb73cdd979072c3c2f2bec14db57990bb2c5bd8ec845c3ab7c5820c8d57f8",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    }
+  ],
+  "scope": "全部所列原图已实际查看；仅这些唯一匹配条目进入修复层。历史事实及其他疑误不由修复程序改写。",
+  "independent_professional_review": false
+}
