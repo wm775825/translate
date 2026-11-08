@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-08",
+  "status": "直方图说明首词据既有原像素最近邻查看图复核为calculation",
+  "candidate_path": "data/volume15/map-07-preview-english-transcription-candidate.json",
+  "candidate_sha256_before": "b660e8c6d18ed4682ad87fe29e55f7dae481ac03d339a161addabb9af0f3d204",
+  "candidate_sha256_after": "add43a7c7bbc324fdd5ba61eb18317d2a560538d426e9b5b68b2141078281cc4",
+  "changes": [
+    {
+      "field": "/distribution_histogram/explanatory_note",
+      "from": "(The distribution of average population density is based on land area of each city or county)",
+      "to": "(The calculation of average population density is based on land area of each city or county)"
+    },
+    {
+      "field": "/distribution_histogram/explanatory_note_visible_lines/0",
+      "from": "(The distribution of average population",
+      "to": "(The calculation of average population"
+    }
+  ],
+  "unchanged_heading": "Distribution histogram",
+  "actual_evidence": {
+    "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/histogram-4x.png",
+    "sha256": "ec02b407b32f28016362f3c793ccb622ea9ebde8a41473007164b049729d4c91"
+  },
+  "earlier_report": {
+    "path": "reports/volume15/2026-11-08_图7低清预览英文标签技术转录.json",
+    "sha256": "b7f8bb7c8a95ebfe2d970c49bf71586e36134a8448c2ac94bd89d6aa3aa19045"
+  },
+  "source_preview_original_bytes_unchanged_sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+  "max_density_operator_or_histogram_bar_heights_guessed": false,
+  "network_or_AI_enhancement_used": false,
+  "chinese_shared_layer_progress_readme_pdf_modified": false,
+  "limits": "只定向纠正已识别的说明词；最高档微符号仍未决，不由语义补字，旧报告保留初读身份。"
+}

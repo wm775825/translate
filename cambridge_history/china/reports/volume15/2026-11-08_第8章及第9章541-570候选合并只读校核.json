@@ -1,0 +1,1912 @@
+{
+  "date": "2026-11-08",
+  "status": "只读候选及原书结构核定完成；等待应用通知",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "shared_pages_identity_at_validation": {
+    "path": "data/volume15/volume15-pages.json",
+    "sha256": "cc893f66133cf2881c502f069e13b350578cfea0a9825caf1ad2f57c386c016c"
+  },
+  "shared_corrections_identity_at_validation": {
+    "path": "data/volume15/volume15-extraction-corrections.json",
+    "sha256": "f331cb44c1738515f214fd37528f27c284900369f129336a2bcd824571bd022a"
+  },
+  "current_shared_correction_count": 1477,
+  "candidate_counts": {
+    "chapter08_p516_540": 83,
+    "chapter09_p541_555": 42,
+    "chapter09_p556_570": 28,
+    "chapter09_merged": 70,
+    "total_unapplied": 153
+  },
+  "historical_inputs": [
+    {
+      "path": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "sha256": "2231ed62798b4bc010329c9a25ad4179874f44164eb03a43331fd7f6a051ea15"
+    },
+    {
+      "path": "data/volume15/chapter09-corrections-candidates-p541-555.json",
+      "sha256": "d9edcfd5278b23cfb76d9cec06185a5ee8de4f162e2c183f18bf0487f96b91e0"
+    },
+    {
+      "path": "data/volume15/chapter09-corrections-candidates-p556-570.json",
+      "sha256": "f97ca1679d9ae7feacefa2ef744b893d273b141a4aad4ace69782f10e805e821"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第8章源页516-540技术审计.json",
+      "sha256": "907c84224222ee7251c8a36bc697187bf9a6e93e005632c13067457e790f6d13"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第9章源页541-555技术审计.json",
+      "sha256": "eedbb2747ea0ce076849a98ae551fafb69b37df8fcea05df2ca9378439a0c886"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第9章源页556-570技术审计.json",
+      "sha256": "a8d5b2e890b4d039592be87cfb1766a9ff077892bd57fa4d7fabe952a22dbe15"
+    }
+  ],
+  "chapter09_merged": {
+    "path": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+    "sha256": "84746251f2380f9177bbe62152aec7588d78bb6710374f42ea8b3cbe0568a68b"
+  },
+  "per_candidate_validation": [
+    {
+      "candidate_id": "chapter08-p516-540-c001",
+      "pdf_page": 516,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        927,
+        945
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c002",
+      "pdf_page": 517,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        600,
+        617
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c003",
+      "pdf_page": 517,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        733,
+        750
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c004",
+      "pdf_page": 517,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1034,
+        1052
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c005",
+      "pdf_page": 517,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1330,
+        1346
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c006",
+      "pdf_page": 517,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2764,
+        2786
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c007",
+      "pdf_page": 518,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        282,
+        306
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c008",
+      "pdf_page": 519,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        110,
+        131
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c009",
+      "pdf_page": 519,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        247,
+        263
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c010",
+      "pdf_page": 519,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2136,
+        2154
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c011",
+      "pdf_page": 519,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2407,
+        2423
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c012",
+      "pdf_page": 519,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2748,
+        2861
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c013",
+      "pdf_page": 520,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        534,
+        552
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c014",
+      "pdf_page": 520,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2550,
+        2572
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c015",
+      "pdf_page": 520,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2627,
+        2637
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c016",
+      "pdf_page": 520,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2651,
+        2673
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c017",
+      "pdf_page": 520,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2691,
+        2705
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c018",
+      "pdf_page": 520,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2774,
+        2788
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c019",
+      "pdf_page": 521,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1029,
+        1052
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c020",
+      "pdf_page": 522,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        768,
+        777
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c021",
+      "pdf_page": 522,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2166,
+        2175
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c022",
+      "pdf_page": 523,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1590,
+        1603
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c023",
+      "pdf_page": 524,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1036,
+        1056
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c024",
+      "pdf_page": 524,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2701,
+        2720
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c025",
+      "pdf_page": 525,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        339,
+        351
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c026",
+      "pdf_page": 525,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1519,
+        1538
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c027",
+      "pdf_page": 525,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2487,
+        2522
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c028",
+      "pdf_page": 525,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2867,
+        2887
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c029",
+      "pdf_page": 525,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2921,
+        2958
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c030",
+      "pdf_page": 526,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        737,
+        751
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c031",
+      "pdf_page": 526,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1342,
+        1366
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c032",
+      "pdf_page": 526,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1378,
+        1395
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c033",
+      "pdf_page": 526,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1545,
+        1562
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c034",
+      "pdf_page": 526,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1891,
+        1917
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c035",
+      "pdf_page": 526,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2007,
+        2026
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c036",
+      "pdf_page": 526,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2222,
+        2233
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c037",
+      "pdf_page": 526,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2711,
+        2719
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c038",
+      "pdf_page": 526,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2815,
+        2830
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c039",
+      "pdf_page": 526,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2931,
+        2946
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c040",
+      "pdf_page": 526,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2971,
+        2989
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c041",
+      "pdf_page": 527,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        184,
+        205
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c042",
+      "pdf_page": 527,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        231,
+        241
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c043",
+      "pdf_page": 527,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        3008,
+        3016
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c044",
+      "pdf_page": 528,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        276,
+        301
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c045",
+      "pdf_page": 528,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1055,
+        1074
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c046",
+      "pdf_page": 528,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1355,
+        1373
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c047",
+      "pdf_page": 528,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2092,
+        2103
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c048",
+      "pdf_page": 528,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2805,
+        2823
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c049",
+      "pdf_page": 529,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        178,
+        188
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c050",
+      "pdf_page": 529,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        604,
+        613
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c051",
+      "pdf_page": 529,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1485,
+        1507
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c052",
+      "pdf_page": 529,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2476,
+        2490
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c053",
+      "pdf_page": 529,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2741,
+        2781
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c054",
+      "pdf_page": 529,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2843,
+        2865
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c055",
+      "pdf_page": 529,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2883,
+        2893
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c056",
+      "pdf_page": 530,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        197,
+        204
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c057",
+      "pdf_page": 530,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2165,
+        2188
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c058",
+      "pdf_page": 530,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2387,
+        2409
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c059",
+      "pdf_page": 530,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2411,
+        2421
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c060",
+      "pdf_page": 530,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2449,
+        2468
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c061",
+      "pdf_page": 530,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2615,
+        2649
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c062",
+      "pdf_page": 530,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        3007,
+        3036
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c063",
+      "pdf_page": 530,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        3083,
+        3090
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c064",
+      "pdf_page": 531,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1703,
+        1719
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c065",
+      "pdf_page": 532,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        354,
+        384
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c066",
+      "pdf_page": 532,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        480,
+        498
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c067",
+      "pdf_page": 532,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        534,
+        549
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c068",
+      "pdf_page": 532,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        733,
+        752
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c069",
+      "pdf_page": 532,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1276,
+        1299
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c070",
+      "pdf_page": 533,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1614,
+        1626
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c071",
+      "pdf_page": 533,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2032,
+        2040
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c072",
+      "pdf_page": 534,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        73,
+        85
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c073",
+      "pdf_page": 534,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        562,
+        579
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c074",
+      "pdf_page": 534,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1341,
+        1358
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c075",
+      "pdf_page": 534,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2779,
+        2796
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c076",
+      "pdf_page": 534,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2902,
+        2908
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c077",
+      "pdf_page": 535,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        686,
+        705
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c078",
+      "pdf_page": 535,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1184,
+        1199
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c079",
+      "pdf_page": 535,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2741,
+        2756
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c080",
+      "pdf_page": 535,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2784,
+        2871
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c081",
+      "pdf_page": 535,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2961,
+        2968
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c082",
+      "pdf_page": 535,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2969,
+        2995
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter08-p516-540-c083",
+      "pdf_page": 537,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1159,
+        1176
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c001",
+      "pdf_page": 541,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1727,
+        1752
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c002",
+      "pdf_page": 541,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2064,
+        2083
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c003",
+      "pdf_page": 542,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2690,
+        2704
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c004",
+      "pdf_page": 542,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2936,
+        2954
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c005",
+      "pdf_page": 542,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2774,
+        2796
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c006",
+      "pdf_page": 542,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2882,
+        2901
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c007",
+      "pdf_page": 542,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2970,
+        2994
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c008",
+      "pdf_page": 542,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        3046,
+        3141
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c009",
+      "pdf_page": 543,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1377,
+        1387
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c010",
+      "pdf_page": 543,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2584,
+        2605
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c011",
+      "pdf_page": 543,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2606,
+        2623
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c012",
+      "pdf_page": 543,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2684,
+        2712
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c013",
+      "pdf_page": 543,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2716,
+        2723
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c014",
+      "pdf_page": 543,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2819,
+        2854
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c015",
+      "pdf_page": 544,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2787,
+        2811
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c016",
+      "pdf_page": 544,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2884,
+        2906
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c017",
+      "pdf_page": 546,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        366,
+        375
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c018",
+      "pdf_page": 546,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2566,
+        2589
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c019",
+      "pdf_page": 546,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2617,
+        2634
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c020",
+      "pdf_page": 546,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2884,
+        2906
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c021",
+      "pdf_page": 547,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2836,
+        2871
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c022",
+      "pdf_page": 548,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2866,
+        2882
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c023",
+      "pdf_page": 549,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2989,
+        3005
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c024",
+      "pdf_page": 550,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2192,
+        2207
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c025",
+      "pdf_page": 550,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2481,
+        2509
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c026",
+      "pdf_page": 550,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2687,
+        2695
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c027",
+      "pdf_page": 551,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2754,
+        2767
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c028",
+      "pdf_page": 551,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2867,
+        2881
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c029",
+      "pdf_page": 551,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2982,
+        3012
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c030",
+      "pdf_page": 552,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2809,
+        2828
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c031",
+      "pdf_page": 553,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1376,
+        1392
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c032",
+      "pdf_page": 553,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1515,
+        1533
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c033",
+      "pdf_page": 553,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1651,
+        1669
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c034",
+      "pdf_page": 553,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1737,
+        1760
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c035",
+      "pdf_page": 553,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2805,
+        2833
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c036",
+      "pdf_page": 554,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        682,
+        693
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c037",
+      "pdf_page": 554,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        756,
+        768
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c038",
+      "pdf_page": 554,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        850,
+        873
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c039",
+      "pdf_page": 554,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        885,
+        905
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c040",
+      "pdf_page": 554,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1256,
+        1268
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c041",
+      "pdf_page": 555,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1278,
+        1312
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p541-555-c042",
+      "pdf_page": 555,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1349,
+        1365
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c001",
+      "pdf_page": 556,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2861,
+        2874
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c002",
+      "pdf_page": 557,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2864,
+        2879
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c003",
+      "pdf_page": 558,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        3013,
+        3035
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c004",
+      "pdf_page": 558,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        3133,
+        3148
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c005",
+      "pdf_page": 560,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2821,
+        2826
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c006",
+      "pdf_page": 562,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2685,
+        2710
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c007",
+      "pdf_page": 562,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2778,
+        2794
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c008",
+      "pdf_page": 563,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        620,
+        632
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c009",
+      "pdf_page": 563,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2805,
+        2811
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c010",
+      "pdf_page": 563,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2919,
+        2944
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c011",
+      "pdf_page": 564,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        256,
+        267
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c012",
+      "pdf_page": 564,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        1937,
+        1954
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c013",
+      "pdf_page": 564,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2135,
+        2144
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c014",
+      "pdf_page": 564,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2317,
+        2334
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c015",
+      "pdf_page": 564,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2335,
+        2348
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c016",
+      "pdf_page": 564,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2349,
+        2358
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c017",
+      "pdf_page": 564,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2616,
+        2624
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c018",
+      "pdf_page": 565,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        3134,
+        3158
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c019",
+      "pdf_page": 566,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2409,
+        2423
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c020",
+      "pdf_page": 566,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2584,
+        2595
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c021",
+      "pdf_page": 566,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2884,
+        2903
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c022",
+      "pdf_page": 566,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2913,
+        2921
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c023",
+      "pdf_page": 566,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2975,
+        2990
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c024",
+      "pdf_page": 567,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2619,
+        2631
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c025",
+      "pdf_page": 568,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        774,
+        787
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c026",
+      "pdf_page": 568,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2722,
+        2762
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c027",
+      "pdf_page": 568,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2889,
+        2899
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter09-p556-570-c028",
+      "pdf_page": 569,
+      "raw_unique_count": 1,
+      "sequential_current_unique_count": 1,
+      "raw_span": [
+        2472,
+        2494
+      ],
+      "evidence_sha256_verified": true
+    }
+  ],
+  "all_raw_and_sequential_find_unique": true,
+  "no_duplicates_or_overlaps": true,
+  "all_source_image_hashes_verified": true,
+  "actual_source_visual_scope": {
+    "chapter08": "独立技术读者已实际看516—540全部原图及目录9；正文516—537，538空白、539分部页、540空白，具体图哈希与放大范围在原批报告。",
+    "chapter09_541_555": "本代理已实际看541—555全部260dpi原图及所列原像素裁片；本追加又看3张联系表，历史暂停报告不改。",
+    "chapter09_556_570": "独立技术读者实际看556—570全部260dpi及原像素注区，555/571仅接续边界；具体图哈希在原批报告。",
+    "new_primary_contacts_actually_viewed": [
+      {
+        "path": "tmp/volume15/main-visual/chapter09-contact-541-545.jpg",
+        "sha256": "fe0676ccbf10b4ce7b5fe5bb76d4dd83ad37dcbd5c0507f0299cce8c1cda7d2d"
+      },
+      {
+        "path": "tmp/volume15/main-visual/chapter09-contact-546-550.jpg",
+        "sha256": "1175783ad815f45f3433c1f0788d7279562345ff280112046c0b89137996d8fe"
+      },
+      {
+        "path": "tmp/volume15/main-visual/chapter09-contact-551-555.jpg",
+        "sha256": "0372dd13a9ec86a0de412c04a83b4e8ca92ee70e103f8a528ca49883f3efb722"
+      }
+    ],
+    "new_primary_toc_actually_viewed": {
+      "path": "tmp/volume15/main-visual/detail-p-9.png",
+      "sha256": "93e9f2daa94a072527bc6207f2cb385b45a716ce3a7ed3e44845c6ac26f8c539"
+    }
+  },
+  "chapter08_actual_end": {
+    "pdf_page": 537,
+    "printed_page": 615,
+    "note_count": 29,
+    "last_note_pdf_page": 536
+  },
+  "chapter09_partial_notes": {
+    "range": [
+      1,
+      58
+    ],
+    "cross_page_definitions": [],
+    "next_note59_on571_boundary_only": true
+  },
+  "table_map_asset_extraction_needed_in_this_range": false,
+  "unresolved_preserved": [
+    {
+      "pdf_page": 552,
+      "raw": ": To solve such problems",
+      "decision": "Isolated colon-like mark to the left of paragraph start is visible; retain raw pending a second literal reading, do not delete as noise."
+    }
+  ],
+  "source_cautions_preserved": [
+    {
+      "pdf_page": 522,
+      "item": "body list of persecuted painters",
+      "visible": "Ch'i Pai-shih and Lin Feng-mien",
+      "evidence": "tmp/volume15/main-visual/detail-p-522.png",
+      "decision": "Names are visibly in the source. Retain attribution; any historical verification belongs in a separate translation/editorial review, not OCR correction."
+    },
+    {
+      "pdf_page": 523,
+      "item": "opening attribution",
+      "visible": "Ho Lu-ting, composer of \"The East Is Red,\"",
+      "evidence": "tmp/volume15/main-visual/detail-p-523.png",
+      "decision": "Exact source attribution retained; no substitution from external knowledge."
+    },
+    {
+      "pdf_page": 524,
+      "find": "During the years.",
+      "evidence": "tmp/volume15/main-visual/detail-p-524.png",
+      "decision": "Raised/small point after years visibly present in original before the next-line1967–71; keep source punctuation rather than silently copyedit."
+    },
+    {
+      "pdf_page": 526,
+      "item": "note13",
+      "visible": "Ching-kang-shan, 33 (7 April 1976)",
+      "evidence": "tmp/volume15/chapter08-native/p-526-lower-2x.png",
+      "decision": "1976 is visibly printed, although nearby body says1967 and the second newspaper date is27May1967. Preserve internal date discrepancy; do not infer1967."
+    },
+    {
+      "pdf_page": 529,
+      "item": "note16 terminal punctuation",
+      "find": "341-61,",
+      "evidence": "tmp/volume15/chapter08-native/p-529-lower-2x.png",
+      "decision": "Original terminal mark reads as a comma; leave raw comma, no silent bibliographic punctuation change."
+    },
+    {
+      "pdf_page": 534,
+      "item": "body biographical statement",
+      "visible": "Wu Han ... committed suicide1967",
+      "evidence": "tmp/volume15/main-visual/detail-p-534.png",
+      "decision": "Original statement and date retained. Historical discrepancy, if checked, must be separate from source OCR."
+    },
+    {
+      "pdf_page": 537,
+      "find": "late 1983 to early 1986",
+      "evidence": "tmp/volume15/main-visual/detail-p-537.png",
+      "decision": "Original visibly says early1986. Retain printed chronological claim; no historical re-dating."
+    },
+    {
+      "pdf_page": 550,
+      "note": 18,
+      "visible": "Communst China",
+      "decision": "Original title omits i as in raw. Preserve; do not restore from known title."
+    },
+    {
+      "pdf_page": 552,
+      "visible": "proferred solution",
+      "decision": "Original prints proferred. Preserve spelling, do not silently change to proffered."
+    },
+    {
+      "pdf_page": 557,
+      "printed_page": 635,
+      "item": "note32",
+      "visible": "ancedotes",
+      "evidence": "tmp/volume15/chapter09-native/p-557-notes.png",
+      "evidence_sha256": "6f4e38b339151b091503050f1f24551ad8356ec04bc5b1625e90a839d7792fcf",
+      "decision": "原图确印ancedotes；保留源书拼写，不从常见拼写推改。"
+    },
+    {
+      "pdf_page": 564,
+      "printed_page": 642,
+      "item": "body",
+      "visible": "place or to another",
+      "evidence": "tmp/volume15/main-visual/detail-p-564.png",
+      "evidence_sha256": "334c555e9cf1105122658b20bd39c68b0246f999110a59161e734b1827f5944b",
+      "decision": "原图确有or；保留源书语法。"
+    },
+    {
+      "pdf_page": 564,
+      "printed_page": 642,
+      "item": "body",
+      "visible": "between 1959 to 1962",
+      "evidence": "tmp/volume15/chapter09-native/p-564-bottom-body.png",
+      "evidence_sha256": "3d4225a2b67849a2892c6e65af259da5f9771436fe39237957c8fa7ccfc7bd29",
+      "decision": "数字碎空格修复，但源书between...to语法保留。"
+    },
+    {
+      "pdf_page": 564,
+      "printed_page": 642,
+      "item": "note44",
+      "visible": "Ch. 8.370",
+      "evidence": "tmp/volume15/chapter09-native/p-564-notes.png",
+      "evidence_sha256": "46d95dc363d95dd4f10ba3dc93b2c8935a1f30805502a3ffbafbb2b53441d37a",
+      "decision": "原图确为此定位/标点；不按常见引用格式改成别的数字或加空格。"
+    },
+    {
+      "pdf_page": 565,
+      "printed_page": 643,
+      "item": "body",
+      "visible": "1970s and 1989s",
+      "evidence": "tmp/volume15/main-visual/detail-p-565.png",
+      "evidence_sha256": "e87e79e2674a5c8a20c9cf95fbcbbe6101b7a0f0bd26188f3bf6a79a07b55b3f",
+      "decision": "原图确印1989s；未改为1980s，不借外部知识推修。"
+    }
+  ],
+  "new_structure_and_inventory_files": [
+    {
+      "path": "data/volume15/chapter08-source-structure.json",
+      "sha256": "ae609e6ce2a64460868224715264effdcca8c01792b7408aa1ab817e825eb808"
+    },
+    {
+      "path": "data/volume15/chapter08-note-inventory.json",
+      "sha256": "65ef0796c321dde79beb76a500e52325f64416068c83631f94d4d9c539b12e6d"
+    },
+    {
+      "path": "data/volume15/chapter09-source-structure-p541-570.json",
+      "sha256": "31b225890ea8237beedf5b14bb103dbe786561c9fce9e387faa141f12a255230"
+    },
+    {
+      "path": "data/volume15/chapter09-note-inventory-p541-570.json",
+      "sha256": "5750d1f0afdc7f895b9137572966d489cdcb0b7b6a6be469850ec2bf8fb61e6f"
+    }
+  ],
+  "shared_english_pages_layer_manuscript_unchanged": true,
+  "historical_reports_candidates_unchanged": true,
+  "chinese_progress_readme_modified": false,
+  "applied": false,
+  "limits": "本轮范围为第8章全文及章间三页、第9章前30页。实际原图技术核对与语义精校不同；不宣称第9章全文审计完成。原书疑误与OCR候选分列，552左边孤立标记保留。"
+}

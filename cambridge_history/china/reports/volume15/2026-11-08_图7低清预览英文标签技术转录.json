@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-08",
+  "type": "图7既有低清预览英文标签独立技术转录",
+  "candidate_file": "data\\volume15\\map-07-preview-english-transcription-candidate.json",
+  "candidate_sha256": "b660e8c6d18ed4682ad87fe29e55f7dae481ac03d339a161addabb9af0f3d204",
+  "preview_asset": {
+    "path": "第十五卷/assets/map-07-publisher-preview.jpg",
+    "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+    "bytes": 109432,
+    "dimensions": [
+      800,
+      626
+    ],
+    "reencoded": false,
+    "resized": false,
+    "AI_or_pixel_enhancement": false
+  },
+  "actually_viewed_images": [
+    {
+      "path": "第十五卷/assets/map-07-publisher-preview.jpg",
+      "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+      "actually_viewed": true,
+      "native_original_bytes": true
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/preview-qa-nearest2x.png",
+      "sha256": "5cdff47f963aa358a770d2a35ff8dc881ce70d7bb1150771a7ed912c20c2c90a",
+      "actually_viewed": true,
+      "view_scale": 2,
+      "resampling": "nearest-neighbour"
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/legend-6x.png",
+      "sha256": "0e0af06db3527ed67b497e5ac205a4851b46e1e8a01e24cff0c161fa539d5320",
+      "source_native_pixel_crop_box": [
+        40,
+        38,
+        177,
+        128
+      ],
+      "view_scale": 6,
+      "resampling": "nearest-neighbour viewing copy",
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/million-cities-6x.png",
+      "sha256": "70f0826eed3c54c540d6b889162f86bfe600bb569c09fc02dac998b6c335c927",
+      "source_native_pixel_crop_box": [
+        665,
+        373,
+        731,
+        519
+      ],
+      "view_scale": 6,
+      "resampling": "nearest-neighbour viewing copy",
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/histogram-4x.png",
+      "sha256": "ec02b407b32f28016362f3c793ccb622ea9ebde8a41473007164b049729d4c91",
+      "source_native_pixel_crop_box": [
+        37,
+        390,
+        290,
+        570
+      ],
+      "view_scale": 4,
+      "resampling": "nearest-neighbour viewing copy",
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/scale-5x.png",
+      "sha256": "d015f724b99e217df6a56dd2c017319de48dd6e8fbbf34dc62b5fbe028a605ea",
+      "source_native_pixel_crop_box": [
+        584,
+        532,
+        758,
+        560
+      ],
+      "view_scale": 5,
+      "resampling": "nearest-neighbour viewing copy",
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/caption-footer-5x.png",
+      "sha256": "7ab41de7d5a0fe6804bd4051a3518eae567e5561985e60ffd483824bdff0351e",
+      "source_native_pixel_crop_box": [
+        299,
+        577,
+        510,
+        615
+      ],
+      "view_scale": 5,
+      "resampling": "nearest-neighbour viewing copy",
+      "actually_viewed": true
+    }
+  ],
+  "results": {
+    "right_city_list_count": 17,
+    "right_city_list": [
+      "Canton",
+      "Chengtu",
+      "Chungking",
+      "Harbin",
+      "Kaohsiung",
+      "Luta",
+      "Nanking",
+      "Pao-t'ou",
+      "Peking",
+      "Shanghai",
+      "Shenyang",
+      "Sian",
+      "Taipei",
+      "Taiyuan",
+      "Tientsin",
+      "Tsingtao",
+      "Wuhan"
+    ],
+    "density_legend_bands_readable_in_full": 4,
+    "highest_band_operator_unresolved": true,
+    "all_china_value": "105.0",
+    "histogram_axes_and_note_transcribed": true,
+    "histogram_bar_heights_estimated": false,
+    "scale_and_caption_transcribed": true
+  },
+  "unresolved_items": [
+    {
+      "item": "highest population-density legend operator",
+      "value": null,
+      "visible_fragment": "800.0 — [?]1000",
+      "evidence": {
+        "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/legend-6x.png",
+        "sha256": "0e0af06db3527ed67b497e5ac205a4851b46e1e8a01e24cff0c161fa539d5320"
+      },
+      "decision": "Retain null pending a clearer legitimate source; do not normalize the tiny mark from expectations."
+    }
+  ],
+  "no_network_search_or_AI_enhancement": true,
+  "no_Chinese_translation_or_shared_edits": true,
+  "applied": false,
+  "limits": "Only the existing800×626JPEGand nearest-neighbour views were used. Enlargements add no information. This does not certify unseen fine detail, geometric boundaries, bar-height values or a high-resolution recovery of the removed main-PDF map."
+}

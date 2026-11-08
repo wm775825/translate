@@ -2,7 +2,7 @@
   "source_key": "volume15",
   "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
   "date": "2026-11-08",
-  "scope": "只修已看图的35—515页所列OCR及已核表格提取。当前1473条保留前1412条历史，追加第7章490—515核定61条。raw与原始提取不变；未列字形仍须逐页核对。原书真实拼写/日期/数值矛盾保持原归属。260原注114、433原注33未决字形和513孤立黑块不猜修；第7章原注20跨484—485。技术审计不等于逐句语义精校。 另追加表8物理403页四格再纠错，当前1477条；保留1473条旧记录精确前缀。修正先前人工把3误为5，原书数值为30/73/73/35；不改raw或原书。revision_of记录依赖已应用旧修复并绑定该旧条目的唯一raw原行。",
+  "scope": "只应用已看原图并列明的OCR/表格技术修复，当前1774条；保留1687条精确历史前缀，追加第10章604—664核定87条。raw和原始提取不变，原书真实拼写/年代/数字矛盾保留；第10章原注29跨623—624先续完后起30。433原注33末词已据新原像素解明hsuan-tzu，旧未决报告保留历史；260/513/552/577等其余未决仍不猜修。技术核对不等于逐句语义精校。",
   "corrections": [
     {
       "pdf_page": 35,
@@ -12551,6 +12551,2679 @@
       "old_value": "55",
       "new_value": "35",
       "recheck_record": "data/volume15/table08-four-cell-recheck-2026-11-08.json"
+    },
+    {
+      "pdf_page": 516,
+      "find": "ways t o interpret",
+      "replace": "ways to interpret",
+      "evidence": "tmp/volume15/main-visual/detail-p-516.png",
+      "candidate_id": "chapter08-p516-540-c001",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 517,
+      "find": "Shao Ch'iian-lin,",
+      "replace": "Shao Ch'üan-lin,",
+      "evidence": "tmp/volume15/main-visual/detail-p-517.png",
+      "candidate_id": "chapter08-p516-540-c002",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 517,
+      "find": "Shao Ch'iian-\nlin",
+      "replace": "Shao Ch'üan-\nlin",
+      "evidence": "tmp/volume15/main-visual/detail-p-517.png",
+      "candidate_id": "chapter08-p516-540-c003",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 517,
+      "find": "{Hai Jui pa kuari)",
+      "replace": "(Hai Jui pa kuan)",
+      "evidence": "tmp/volume15/main-visual/detail-p-517.png",
+      "candidate_id": "chapter08-p516-540-c004",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 517,
+      "find": "(/ ku jeng chin)",
+      "replace": "(i ku feng chin)",
+      "evidence": "tmp/volume15/main-visual/detail-p-517.png",
+      "candidate_id": "chapter08-p516-540-c005",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 517,
+      "find": "through the past, 3 5.",
+      "replace": "through the past, 35.",
+      "evidence": "tmp/volume15/main-visual/detail-p-517.png",
+      "candidate_id": "chapter08-p516-540-c006",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 518,
+      "find": "{San chia ts'un cha-cbi)",
+      "replace": "(San chia ts'un cha-chi)",
+      "evidence": "tmp/volume15/main-visual/detail-p-518.png",
+      "candidate_id": "chapter08-p516-540-c007",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 519,
+      "find": "{kuo-Jang wen-hsueti)",
+      "replace": "(kuo-fang wen-hsueh)",
+      "evidence": "tmp/volume15/main-visual/detail-p-519.png",
+      "candidate_id": "chapter08-p516-540-c008",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 519,
+      "find": "tnin-tsu ko-ming",
+      "replace": "min-tsu ko-ming",
+      "evidence": "tmp/volume15/main-visual/detail-p-519.png",
+      "candidate_id": "chapter08-p516-540-c009",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 519,
+      "find": "Shao Ch'iian-lin's",
+      "replace": "Shao Ch'üan-lin's",
+      "evidence": "tmp/volume15/main-visual/detail-p-519.png",
+      "candidate_id": "chapter08-p516-540-c010",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 519,
+      "find": "(jen-bsing\nluri)",
+      "replace": "(jen-hsing\nlun)",
+      "evidence": "tmp/volume15/main-visual/detail-p-519.png",
+      "candidate_id": "chapter08-p516-540-c011",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 519,
+      "find": "Uteraturkritik      und politische Kritik in China: die Auseinandtrut^tmgen urn die\n  Ljteraturpolitik Zhou Yangi",
+      "replace": "Literaturkritik und politische Kritik in China: die Auseinandersetzungen um die\n  Literaturpolitik Zhou Yangs",
+      "evidence": "tmp/volume15/chapter08-native/p-519-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c012",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 520,
+      "find": "view that ''art is",
+      "replace": "view that \"art is",
+      "evidence": "tmp/volume15/main-visual/detail-p-520.png",
+      "candidate_id": "chapter08-p516-540-c013",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 520,
+      "find": "In genera] the summary",
+      "replace": "In general the summary",
+      "evidence": "tmp/volume15/main-visual/detail-p-520.png",
+      "candidate_id": "chapter08-p516-540-c014",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 520,
+      "find": "Fokkemaand",
+      "replace": "Fokkema and",
+      "evidence": "tmp/volume15/main-visual/detail-p-520.png",
+      "candidate_id": "chapter08-p516-540-c015",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 520,
+      "find": "Theories oj literature",
+      "replace": "Theories of literature",
+      "evidence": "tmp/volume15/main-visual/detail-p-520.png",
+      "candidate_id": "chapter08-p516-540-c016",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 520,
+      "find": "century, 107•.",
+      "replace": "century, 107.",
+      "evidence": "tmp/volume15/main-visual/detail-p-520.png",
+      "candidate_id": "chapter08-p516-540-c017",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 520,
+      "find": "i HC, 9 (1967)",
+      "replace": "5 HC, 9 (1967)",
+      "evidence": "tmp/volume15/main-visual/detail-p-520.png",
+      "candidate_id": "chapter08-p516-540-c018",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 521,
+      "find": "Shao Ch'uan-lin in 1962",
+      "replace": "Shao Ch'üan-lin in 1962",
+      "evidence": "tmp/volume15/main-visual/detail-p-521.png",
+      "candidate_id": "chapter08-p516-540-c019",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 522,
+      "find": "Hung-cb'i",
+      "replace": "Hung-ch'i",
+      "evidence": "tmp/volume15/main-visual/detail-p-522.png",
+      "candidate_id": "chapter08-p516-540-c020",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 522,
+      "find": "Ts'ao Yu,",
+      "replace": "Ts'ao Yü,",
+      "evidence": "tmp/volume15/main-visual/detail-p-522.png",
+      "candidate_id": "chapter08-p516-540-c021",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 523,
+      "find": "Ch'i Pen-yii,",
+      "replace": "Ch'i Pen-yü,",
+      "evidence": "tmp/volume15/main-visual/detail-p-523.png",
+      "candidate_id": "chapter08-p516-540-c022",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 524,
+      "find": "Chinese\"Literaturein",
+      "replace": "Chinese Literature in",
+      "evidence": "tmp/volume15/main-visual/detail-p-524.png",
+      "candidate_id": "chapter08-p516-540-c023",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 524,
+      "find": "Huo-cb'u t'ung-hsun",
+      "replace": "Huo-chü t'ung-hsun",
+      "evidence": "tmp/volume15/chapter08-native/p-524-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c024",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 525,
+      "find": "Li Poj'it Tu",
+      "replace": "Li Po yü Tu",
+      "evidence": "tmp/volume15/main-visual/detail-p-525.png",
+      "candidate_id": "chapter08-p516-540-c025",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 525,
+      "find": "ko-mingyang-pan-hsi",
+      "replace": "ko-ming yang-pan-hsi",
+      "evidence": "tmp/volume15/main-visual/detail-p-525.png",
+      "candidate_id": "chapter08-p516-540-c026",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 525,
+      "find": "devoted to the Party? These volumes",
+      "replace": "devoted to the Party.9 These volumes",
+      "evidence": "tmp/volume15/main-visual/detail-p-525.png",
+      "candidate_id": "chapter08-p516-540-c027",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "原图为Party.后上标原注9，raw误识为问号；恢复原编号。"
+    },
+    {
+      "pdf_page": 525,
+      "find": "(January 1972), ; 2.",
+      "replace": "(January 1972), 52.",
+      "evidence": "tmp/volume15/chapter08-native/p-525-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c028",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 525,
+      "find": "Ch 'ien-ko wan-ch 'it hsien-kei tang.",
+      "replace": "Ch'ien-ko wan-ch'ü hsien-kei tang.",
+      "evidence": "tmp/volume15/chapter08-native/p-525-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c029",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 526,
+      "find": "Yii P'ing-po's",
+      "replace": "Yü P'ing-po's",
+      "evidence": "tmp/volume15/main-visual/detail-p-526.png",
+      "candidate_id": "chapter08-p516-540-c030",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 526,
+      "find": "Kao Yii-pao in a comment",
+      "replace": "Kao Yü-pao in a comment",
+      "evidence": "tmp/volume15/main-visual/detail-p-526.png",
+      "candidate_id": "chapter08-p516-540-c031",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 526,
+      "find": "novel Kao Yu-pao,",
+      "replace": "novel Kao Yü-pao,",
+      "evidence": "tmp/volume15/main-visual/detail-p-526.png",
+      "candidate_id": "chapter08-p516-540-c032",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 526,
+      "find": "Yii-pao declared:",
+      "replace": "Yü-pao declared:",
+      "evidence": "tmp/volume15/main-visual/detail-p-526.png",
+      "candidate_id": "chapter08-p516-540-c033",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 526,
+      "find": "Li Ju-ch'ing, Kao Yii-pao,",
+      "replace": "Li Ju-ch'ing, Kao Yü-pao,",
+      "evidence": "tmp/volume15/main-visual/detail-p-526.png",
+      "candidate_id": "chapter08-p516-540-c034",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 526,
+      "find": "(Cbin-kuang ta-tao)",
+      "replace": "(Chin-kuang ta-tao)",
+      "evidence": "tmp/volume15/main-visual/detail-p-526.png",
+      "candidate_id": "chapter08-p516-540-c035",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 526,
+      "find": "since i960.",
+      "replace": "since 1960.",
+      "evidence": "tmp/volume15/main-visual/detail-p-526.png",
+      "candidate_id": "chapter08-p516-540-c036",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 526,
+      "find": "33—3 j .",
+      "replace": "33–35.",
+      "evidence": "tmp/volume15/chapter08-native/p-526-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c037",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 526,
+      "find": "12 Kao Yii-pao,",
+      "replace": "12 Kao Yü-pao,",
+      "evidence": "tmp/volume15/main-visual/detail-p-526.png",
+      "candidate_id": "chapter08-p516-540-c038",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 526,
+      "find": "Cbing-kang-shan",
+      "replace": "Ching-kang-shan",
+      "evidence": "tmp/volume15/chapter08-native/p-526-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c039",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 526,
+      "find": "Pei-ching kung-jcn",
+      "replace": "Pei-ching kung-jen",
+      "evidence": "tmp/volume15/chapter08-native/p-526-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c040",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 527,
+      "find": "{Ou-yang Hai chih ko)",
+      "replace": "(Ou-yang Hai chih ko)",
+      "evidence": "tmp/volume15/main-visual/detail-p-527.png",
+      "candidate_id": "chapter08-p516-540-c041",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 527,
+      "find": "{Shou-huo)",
+      "replace": "(Shou-huo)",
+      "evidence": "tmp/volume15/main-visual/detail-p-527.png",
+      "candidate_id": "chapter08-p516-540-c042",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 527,
+      "find": "33 j—58.",
+      "replace": "335–58.",
+      "evidence": "tmp/volume15/main-visual/detail-p-527.png",
+      "candidate_id": "chapter08-p516-540-c043",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 528,
+      "find": "various ways: (i) as open",
+      "replace": "various ways: (1) as open",
+      "evidence": "tmp/volume15/main-visual/detail-p-528.png",
+      "candidate_id": "chapter08-p516-540-c044",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 528,
+      "find": "{chieh-chi ti-jeri)",
+      "replace": "(chieh-chi ti-jen)",
+      "evidence": "tmp/volume15/main-visual/detail-p-528.png",
+      "candidate_id": "chapter08-p516-540-c045",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 528,
+      "find": "class ally {chieh-",
+      "replace": "class ally (chieh-",
+      "evidence": "tmp/volume15/main-visual/detail-p-528.png",
+      "candidate_id": "chapter08-p516-540-c046",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 528,
+      "find": "Kao Y'U-pao",
+      "replace": "Kao Yü-pao",
+      "evidence": "tmp/volume15/main-visual/detail-p-528.png",
+      "candidate_id": "chapter08-p516-540-c047",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 528,
+      "find": "clouds,\" trans, in",
+      "replace": "clouds,\" trans. in",
+      "evidence": "tmp/volume15/main-visual/detail-p-528.png",
+      "candidate_id": "chapter08-p516-540-c048",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 529,
+      "find": "(hua-ch'u)",
+      "replace": "(hua-chü)",
+      "evidence": "tmp/volume15/main-visual/detail-p-529.png",
+      "candidate_id": "chapter08-p516-540-c049",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 529,
+      "find": "(jang-ko)",
+      "replace": "(yang-ko)",
+      "evidence": "tmp/volume15/main-visual/detail-p-529.png",
+      "candidate_id": "chapter08-p516-540-c050",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 529,
+      "find": "white-boned ghost,,\"17",
+      "replace": "white-boned ghost.\"17",
+      "evidence": "tmp/volume15/main-visual/detail-p-529.png",
+      "candidate_id": "chapter08-p516-540-c051",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 529,
+      "find": "culturalfront,",
+      "replace": "cultural front,",
+      "evidence": "tmp/volume15/main-visual/detail-p-529.png",
+      "candidate_id": "chapter08-p516-540-c052",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 529,
+      "find": "Shen-hua-chii shih pu-shih hsiian-ch'uan",
+      "replace": "Shen-hua-chü shih pu-shih hsüan-ch'uan",
+      "evidence": "tmp/volume15/chapter08-native/p-529-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c053",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 529,
+      "find": "Chung-kjio ch'ing-nien",
+      "replace": "Chung-kuo ch'ing-nien",
+      "evidence": "tmp/volume15/chapter08-native/p-529-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c054",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 529,
+      "find": "1 j (1961)",
+      "replace": "15 (1961)",
+      "evidence": "tmp/volume15/chapter08-native/p-529-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c055",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 530,
+      "find": "(I937)>",
+      "replace": "(1937),",
+      "evidence": "tmp/volume15/main-visual/detail-p-530.png",
+      "candidate_id": "chapter08-p516-540-c056",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 530,
+      "find": "(Chih-ch'u Wei-hu-shan)",
+      "replace": "(Chih-ch'ü Wei-hu-shan)",
+      "evidence": "tmp/volume15/main-visual/detail-p-530.png",
+      "candidate_id": "chapter08-p516-540-c057",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 530,
+      "find": "plot had heen borrowed",
+      "replace": "plot had been borrowed",
+      "evidence": "tmp/volume15/main-visual/detail-p-530.png",
+      "candidate_id": "chapter08-p516-540-c058",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 530,
+      "find": "Ch'ii Po's",
+      "replace": "Ch'ü Po's",
+      "evidence": "tmp/volume15/main-visual/detail-p-530.png",
+      "candidate_id": "chapter08-p516-540-c059",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 530,
+      "find": "(Lin hat hsuehyuan)",
+      "replace": "(Lin hai hsueh yuan)",
+      "evidence": "tmp/volume15/chapter08-native/p-530-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c060",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 530,
+      "find": "Cbung-kuo ta-lu ti hsi-cb'u kai-ko",
+      "replace": "Chung-kuo ta-lu ti hsi-ch'ü kai-ko",
+      "evidence": "tmp/volume15/chapter08-native/p-530-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c061",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 530,
+      "find": "literature andperforming arts",
+      "replace": "literature and performing arts",
+      "evidence": "tmp/volume15/main-visual/detail-p-530.png",
+      "candidate_id": "chapter08-p516-540-c062",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 530,
+      "find": "177-96-",
+      "replace": "177–96.",
+      "evidence": "tmp/volume15/chapter08-native/p-530-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c063",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 531,
+      "find": "(lao-san-p'ieri)",
+      "replace": "(lao-san-p'ien)",
+      "evidence": "tmp/volume15/main-visual/detail-p-531.png",
+      "candidate_id": "chapter08-p516-540-c064",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 532,
+      "find": "discipline and righting spirit",
+      "replace": "discipline and fighting spirit",
+      "evidence": "tmp/volume15/main-visual/detail-p-532.png",
+      "candidate_id": "chapter08-p516-540-c065",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 532,
+      "find": "heroes is Li Yu-ho",
+      "replace": "heroes is Li Yü-ho",
+      "evidence": "tmp/volume15/main-visual/detail-p-532.png",
+      "candidate_id": "chapter08-p516-540-c066",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 532,
+      "find": "{Hung teng chi)",
+      "replace": "(Hung teng chi)",
+      "evidence": "tmp/volume15/main-visual/detail-p-532.png",
+      "candidate_id": "chapter08-p516-540-c067",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 532,
+      "find": "switchman Li Yii-ho",
+      "replace": "switchman Li Yü-ho",
+      "evidence": "tmp/volume15/main-visual/detail-p-532.png",
+      "candidate_id": "chapter08-p516-540-c068",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 532,
+      "find": "resistance of Li Yii-ho",
+      "replace": "resistance of Li Yü-ho",
+      "evidence": "tmp/volume15/main-visual/detail-p-532.png",
+      "candidate_id": "chapter08-p516-540-c069",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 533,
+      "find": "(ssa-wu yun-",
+      "replace": "(ssu-wu yun-",
+      "evidence": "tmp/volume15/main-visual/detail-p-533.png",
+      "candidate_id": "chapter08-p516-540-c070",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 533,
+      "find": "sami^dat",
+      "replace": "samizdat",
+      "evidence": "tmp/volume15/main-visual/detail-p-533.png",
+      "candidate_id": "chapter08-p516-540-c071",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 534,
+      "find": "Liu Pai-yii,",
+      "replace": "Liu Pai-yü,",
+      "evidence": "tmp/volume15/main-visual/detail-p-534.png",
+      "candidate_id": "chapter08-p516-540-c072",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 534,
+      "find": "criticized 195 5,",
+      "replace": "criticized 1955,",
+      "evidence": "tmp/volume15/main-visual/detail-p-534.png",
+      "candidate_id": "chapter08-p516-540-c073",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 534,
+      "find": "Shao Ch'iian-lin,",
+      "replace": "Shao Ch'üan-lin,",
+      "evidence": "tmp/volume15/main-visual/detail-p-534.png",
+      "candidate_id": "chapter08-p516-540-c074",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 534,
+      "find": "Jen-min aen-bsueb",
+      "replace": "Jen-min wen-hsueh",
+      "evidence": "tmp/volume15/chapter08-native/p-534-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c075",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 534,
+      "find": "15~}6.",
+      "replace": "15–36.",
+      "evidence": "tmp/volume15/chapter08-native/p-534-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c076",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 535,
+      "find": "shang-hen wen-hsueb",
+      "replace": "shang-hen wen-hsueh",
+      "evidence": "tmp/volume15/main-visual/detail-p-535.png",
+      "candidate_id": "chapter08-p516-540-c077",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 535,
+      "find": "Ju Chih-chiian,",
+      "replace": "Ju Chih-chüan,",
+      "evidence": "tmp/volume15/main-visual/detail-p-535.png",
+      "candidate_id": "chapter08-p516-540-c078",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 535,
+      "find": "16 Lu Hsin-hua,",
+      "replace": "26 Lu Hsin-hua,",
+      "evidence": "tmp/volume15/main-visual/detail-p-535.png",
+      "candidate_id": "chapter08-p516-540-c079",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 535,
+      "find": "1-cbiu-ch'i-pa nien cb'uan-kuo ju-bsiu tuan-p'ien hsiao-shuo\n   p'ingbsuan tso-p'in-cbi",
+      "replace": "I-chiu-ch'i-pa nien ch'üan-kuo yu-hsiu tuan-p'ien hsiao-shuo\n   p'ing-hsüan tso-p'in-chi",
+      "evidence": "tmp/volume15/chapter08-native/p-535-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c080",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 535,
+      "find": "244-J8.",
+      "replace": "244–58.",
+      "evidence": "tmp/volume15/chapter08-native/p-535-lower-2x.png",
+      "candidate_id": "chapter08-p516-540-c081",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 535,
+      "find": "*7 For Chou Yang's comment",
+      "replace": "27 For Chou Yang's comment",
+      "evidence": "tmp/volume15/main-visual/detail-p-535.png",
+      "candidate_id": "chapter08-p516-540-c082",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 537,
+      "find": "Ju Chih-chiian to",
+      "replace": "Ju Chih-chüan to",
+      "evidence": "tmp/volume15/main-visual/detail-p-537.png",
+      "candidate_id": "chapter08-p516-540-c083",
+      "candidate_record": "data/volume15/chapter08-corrections-candidates-p516-540.json",
+      "reason": "据已实际查看的原图明确字形修复OCR；不应用共有层。"
+    },
+    {
+      "pdf_page": 541,
+      "find": "SYSTEM, 1 9 4 9 - 1 9 5 5",
+      "replace": "SYSTEM, 1949–1955",
+      "evidence": "tmp/volume15/main-visual/detail-p-541.png",
+      "candidate_id": "chapter09-p541-555-c001",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Major heading original dates."
+    },
+    {
+      "pdf_page": 541,
+      "find": "Mao Tie-twig, 1.44.",
+      "replace": "Mao Tse-tung, 1.44.",
+      "evidence": "tmp/volume15/main-visual/detail-p-541.png",
+      "candidate_id": "chapter09-p541-555-c002",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note1 author romanization."
+    },
+    {
+      "pdf_page": 542,
+      "find": "z For analyses",
+      "replace": "2 For analyses",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "candidate_id": "chapter09-p541-555-c003",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note2 number."
+    },
+    {
+      "pdf_page": 542,
+      "find": "j See Morton Fried",
+      "replace": "3 See Morton Fried",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "candidate_id": "chapter09-p541-555-c004",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note3 number."
+    },
+    {
+      "pdf_page": 542,
+      "find": "study ofChinese famil-",
+      "replace": "study of Chinese famil-",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "candidate_id": "chapter09-p541-555-c005",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note2 word space."
+    },
+    {
+      "pdf_page": 542,
+      "find": "The bouse of Urn: a",
+      "replace": "The house of Lim: a",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "candidate_id": "chapter09-p541-555-c006",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note2 book title."
+    },
+    {
+      "pdf_page": 542,
+      "find": "Chinese society, a study",
+      "replace": "Chinese society: a study",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "candidate_id": "chapter09-p541-555-c007",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note3 subtitle delimiter."
+    },
+    {
+      "pdf_page": 542,
+      "find": "  William Skinner, \"Marketing and social structure in rural C h i n a . \" / ^ ^ , 24 (1964-65).",
+      "replace": "  William Skinner, \"Marketing and social structure in rural China,\" JAS, 24 (1964-65).",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "candidate_id": "chapter09-p541-555-c008",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note3 complete journal-title line."
+    },
+    {
+      "pdf_page": 543,
+      "find": "kan-cb'ing",
+      "replace": "kan-ch'ing",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "candidate_id": "chapter09-p541-555-c009",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Body romanization first occurrence."
+    },
+    {
+      "pdf_page": 543,
+      "find": "The bouse of Lim, 22.",
+      "replace": "The house of Lim, 22.",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "candidate_id": "chapter09-p541-555-c010",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note4 book title."
+    },
+    {
+      "pdf_page": 543,
+      "find": "j One of the most",
+      "replace": "5 One of the most",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "candidate_id": "chapter09-p541-555-c011",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note5 number."
+    },
+    {
+      "pdf_page": 543,
+      "find": "Thefabric of Chinese society",
+      "replace": "The fabric of Chinese society",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "candidate_id": "chapter09-p541-555-c012",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note5 book word space."
+    },
+    {
+      "pdf_page": 543,
+      "find": "99-'34-",
+      "replace": "99–134.",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "candidate_id": "chapter09-p541-555-c013",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note5 page range."
+    },
+    {
+      "pdf_page": 543,
+      "find": "organisation in southeastern China.",
+      "replace": "organization in southeastern China.",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "candidate_id": "chapter09-p541-555-c014",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note6 source title visibly uses z."
+    },
+    {
+      "pdf_page": 544,
+      "find": "documentary ojrevolution",
+      "replace": "documentary of revolution",
+      "evidence": "tmp/volume15/main-visual/detail-p-544.png",
+      "candidate_id": "chapter09-p541-555-c015",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note7 book title."
+    },
+    {
+      "pdf_page": 544,
+      "find": "village'. Ten Mile Inn",
+      "replace": "village: Ten Mile Inn",
+      "evidence": "tmp/volume15/main-visual/detail-p-544.png",
+      "candidate_id": "chapter09-p541-555-c016",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note7 subtitle delimiter."
+    },
+    {
+      "pdf_page": 546,
+      "find": "mid-i93os",
+      "replace": "mid-1930s",
+      "evidence": "tmp/volume15/main-visual/detail-p-546.png",
+      "candidate_id": "chapter09-p541-555-c017",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Body decade numeral."
+    },
+    {
+      "pdf_page": 546,
+      "find": "LJu Sbao-ch'i hsuan-cbi",
+      "replace": "Liu Shao-ch'i hsuan-chi",
+      "evidence": "tmp/volume15/main-visual/detail-p-546.png",
+      "candidate_id": "chapter09-p541-555-c018",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note11 book title."
+    },
+    {
+      "pdf_page": 546,
+      "find": "Fansben, 280-47J.",
+      "replace": "Fanshen, 280–475.",
+      "evidence": "tmp/volume15/main-visual/detail-p-546.png",
+      "candidate_id": "chapter09-p541-555-c019",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note12 title and page range."
+    },
+    {
+      "pdf_page": 546,
+      "find": "socialism, if 49—1916.",
+      "replace": "socialism, 1949–1956.",
+      "evidence": "tmp/volume15/main-visual/detail-p-546.png",
+      "candidate_id": "chapter09-p541-555-c020",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note14 book-title year range."
+    },
+    {
+      "pdf_page": 547,
+      "find": "agricultural mechanisation in China",
+      "replace": "agricultural mechanization in China",
+      "evidence": "tmp/volume15/main-visual/detail-p-547.png",
+      "candidate_id": "chapter09-p541-555-c021",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note15 title visibly uses z."
+    },
+    {
+      "pdf_page": 548,
+      "find": "Fansben, 280—475",
+      "replace": "Fanshen, 280—475",
+      "evidence": "tmp/volume15/main-visual/detail-p-548.png",
+      "candidate_id": "chapter09-p541-555-c022",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note16 book title."
+    },
+    {
+      "pdf_page": 549,
+      "find": "Fansben, 564—68.",
+      "replace": "Fanshen, 564—68.",
+      "evidence": "tmp/volume15/main-visual/detail-p-549.png",
+      "candidate_id": "chapter09-p541-555-c023",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note17 book title."
+    },
+    {
+      "pdf_page": 550,
+      "find": "{fa chia Mb fu)",
+      "replace": "(fa chia chih fu)",
+      "evidence": "tmp/volume15/main-visual/detail-p-550.png",
+      "candidate_id": "chapter09-p541-555-c024",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Body original romanization and parenthesis."
+    },
+    {
+      "pdf_page": 550,
+      "find": "Ideology and organisation in",
+      "replace": "Ideology and organization in",
+      "evidence": "tmp/volume15/main-visual/detail-p-550.png",
+      "candidate_id": "chapter09-p541-555-c025",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note18 book title visibly uses z; genuine Communst is retained."
+    },
+    {
+      "pdf_page": 550,
+      "find": "146-5 2;",
+      "replace": "146–52;",
+      "evidence": "tmp/volume15/main-visual/detail-p-550.png",
+      "candidate_id": "chapter09-p541-555-c026",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note19 page range."
+    },
+    {
+      "pdf_page": 551,
+      "find": "155-57. F ° r",
+      "replace": "155–57. For",
+      "evidence": "tmp/volume15/main-visual/detail-p-551.png",
+      "candidate_id": "chapter09-p541-555-c027",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note20 connective and page range."
+    },
+    {
+      "pdf_page": 551,
+      "find": "1 0 2 -\n   43-",
+      "replace": "102–\n   43.",
+      "evidence": "tmp/volume15/main-visual/detail-p-551.png",
+      "candidate_id": "chapter09-p541-555-c028",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note20 page range and terminal period."
+    },
+    {
+      "pdf_page": 551,
+      "find": "community in Mao's China, j 2.",
+      "replace": "community in Mao's China, 52.",
+      "evidence": "tmp/volume15/main-visual/detail-p-551.png",
+      "candidate_id": "chapter09-p541-555-c029",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note21 page52."
+    },
+    {
+      "pdf_page": 552,
+      "find": "transition. 153-91;",
+      "replace": "transition, 153-91;",
+      "evidence": "tmp/volume15/main-visual/detail-p-552.png",
+      "candidate_id": "chapter09-p541-555-c030",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note23 bibliographic delimiter."
+    },
+    {
+      "pdf_page": 553,
+      "find": "hisfledglingMAT:",
+      "replace": "his fledgling MAT:",
+      "evidence": "tmp/volume15/main-visual/detail-p-553.png",
+      "candidate_id": "chapter09-p541-555-c031",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Body word spaces."
+    },
+    {
+      "pdf_page": 553,
+      "find": "for another But it",
+      "replace": "for another.... But it",
+      "evidence": "tmp/volume15/main-visual/detail-p-553.png",
+      "candidate_id": "chapter09-p541-555-c032",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original Myrdal quotation has four-point ellipsis after another."
+    },
+    {
+      "pdf_page": 553,
+      "find": "to befirst.Because",
+      "replace": "to be first. Because",
+      "evidence": "tmp/volume15/main-visual/detail-p-553.png",
+      "candidate_id": "chapter09-p541-555-c033",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original quotation word spaces."
+    },
+    {
+      "pdf_page": 553,
+      "find": "seed infirst.In the end",
+      "replace": "seed in first. In the end",
+      "evidence": "tmp/volume15/main-visual/detail-p-553.png",
+      "candidate_id": "chapter09-p541-555-c034",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original quotation word spaces."
+    },
+    {
+      "pdf_page": 553,
+      "find": "Report from a Cbintu village",
+      "replace": "Report from a Chinese village",
+      "evidence": "tmp/volume15/main-visual/detail-p-553.png",
+      "candidate_id": "chapter09-p541-555-c035",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original note24 title."
+    },
+    {
+      "pdf_page": 554,
+      "find": "myfieldthan",
+      "replace": "my field than",
+      "evidence": "tmp/volume15/main-visual/detail-p-554.png",
+      "candidate_id": "chapter09-p541-555-c036",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original quotation word spaces."
+    },
+    {
+      "pdf_page": 554,
+      "find": "myfieldtoday",
+      "replace": "my field today",
+      "evidence": "tmp/volume15/main-visual/detail-p-554.png",
+      "candidate_id": "chapter09-p541-555-c037",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original quotation word spaces."
+    },
+    {
+      "pdf_page": 554,
+      "find": "all such questions But,",
+      "replace": "all such questions.... But,",
+      "evidence": "tmp/volume15/main-visual/detail-p-554.png",
+      "candidate_id": "chapter09-p541-555-c038",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original Myrdal quotation has four-point ellipsis after questions."
+    },
+    {
+      "pdf_page": 554,
+      "find": "it wasn't easy There",
+      "replace": "it wasn't easy.... There",
+      "evidence": "tmp/volume15/main-visual/detail-p-554.png",
+      "candidate_id": "chapter09-p541-555-c039",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Original Myrdal quotation has four-point ellipsis after easy."
+    },
+    {
+      "pdf_page": 554,
+      "find": "end of 195 3",
+      "replace": "end of 1953",
+      "evidence": "tmp/volume15/main-visual/detail-p-554.png",
+      "candidate_id": "chapter09-p541-555-c040",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Body year spacing."
+    },
+    {
+      "pdf_page": 555,
+      "find": "REMAKING SOCIETY, I 9 5 5 — I 96 3",
+      "replace": "REMAKING SOCIETY, 1955–1963",
+      "evidence": "tmp/volume15/main-visual/detail-p-555.png",
+      "candidate_id": "chapter09-p541-555-c041",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Major heading source dates."
+    },
+    {
+      "pdf_page": 555,
+      "find": "Collectivisation",
+      "replace": "Collectivization",
+      "evidence": "tmp/volume15/main-visual/detail-p-555.png",
+      "candidate_id": "chapter09-p541-555-c042",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "Subheading source visibly uses z."
+    },
+    {
+      "pdf_page": 556,
+      "find": "Sbenfan, 137.",
+      "replace": "Shenfan, 137.",
+      "evidence": "tmp/volume15/chapter09-native/p-556-notes.png",
+      "candidate_id": "chapter09-p556-570-c001",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注31书名，原图h明确。"
+    },
+    {
+      "pdf_page": 557,
+      "find": "Sien/an, 126-43",
+      "replace": "Shenfan, 126-43",
+      "evidence": "tmp/volume15/chapter09-native/p-557-notes.png",
+      "candidate_id": "chapter09-p556-570-c002",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注32书名；同条原印ancedotes另列保留。"
+    },
+    {
+      "pdf_page": 558,
+      "find": "Sbenfan, 144-49, f ° r",
+      "replace": "Shenfan, 144-49, for",
+      "evidence": "tmp/volume15/chapter09-native/p-558-notes.png",
+      "candidate_id": "chapter09-p556-570-c003",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注33书名与for字词。"
+    },
+    {
+      "pdf_page": 558,
+      "find": "Sbenfan, 149-51",
+      "replace": "Shenfan, 149-51",
+      "evidence": "tmp/volume15/chapter09-native/p-558-notes.png",
+      "candidate_id": "chapter09-p556-570-c004",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注33第二次书名。"
+    },
+    {
+      "pdf_page": 560,
+      "find": "i8on.",
+      "replace": "180n.",
+      "evidence": "tmp/volume15/main-visual/detail-p-560.png",
+      "candidate_id": "chapter09-p556-570-c005",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注35定位数字180n。"
+    },
+    {
+      "pdf_page": 562,
+      "find": "Ideology and organisation",
+      "replace": "Ideology and organization",
+      "evidence": "tmp/volume15/chapter09-native/p-562-notes.png",
+      "candidate_id": "chapter09-p556-570-c006",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注38书名原图为z。"
+    },
+    {
+      "pdf_page": 562,
+      "find": "Sbenfan, 169-247",
+      "replace": "Shenfan, 169-247",
+      "evidence": "tmp/volume15/chapter09-native/p-562-notes.png",
+      "candidate_id": "chapter09-p556-570-c007",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注38书名。"
+    },
+    {
+      "pdf_page": 563,
+      "find": "tofinancenew",
+      "replace": "to finance new",
+      "evidence": "tmp/volume15/main-visual/detail-p-563.png",
+      "candidate_id": "chapter09-p556-570-c008",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "正文三个英文词分界恢复，不改原词。"
+    },
+    {
+      "pdf_page": 563,
+      "find": "•975)-",
+      "replace": "1975).",
+      "evidence": "tmp/volume15/chapter09-native/p-563-notes.png",
+      "candidate_id": "chapter09-p556-570-c009",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注39期刊年份与闭括号句点。"
+    },
+    {
+      "pdf_page": 563,
+      "find": "Ideology and organisation",
+      "replace": "Ideology and organization",
+      "evidence": "tmp/volume15/chapter09-native/p-563-notes.png",
+      "candidate_id": "chapter09-p556-570-c010",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注40书名原图为z。"
+    },
+    {
+      "pdf_page": 564,
+      "find": "the Utopian",
+      "replace": "the utopian",
+      "evidence": "tmp/volume15/main-visual/detail-p-564.png",
+      "candidate_id": "chapter09-p556-570-c011",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "正文小写u，原图明确。"
+    },
+    {
+      "pdf_page": 564,
+      "find": "between 19 5 9 to",
+      "replace": "between 1959 to",
+      "evidence": "tmp/volume15/main-visual/detail-p-564.png",
+      "candidate_id": "chapter09-p556-570-c012",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "正文年份碎空格；原印between...to结构保留。"
+    },
+    {
+      "pdf_page": 564,
+      "find": "urban.44-",
+      "replace": "urban.44.",
+      "evidence": "tmp/volume15/chapter09-native/p-564-bottom-body.png",
+      "candidate_id": "chapter09-p556-570-c013",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "正文原注44呼应后原图为句点，非连字符；保留原印点号顺序。"
+    },
+    {
+      "pdf_page": 564,
+      "find": "Chen Village, 2j.",
+      "replace": "Chen Village, 25.",
+      "evidence": "tmp/volume15/chapter09-native/p-564-notes.png",
+      "candidate_id": "chapter09-p556-570-c014",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注41定位为25。"
+    },
+    {
+      "pdf_page": 564,
+      "find": "42 Ibid., 2;.",
+      "replace": "42 Ibid., 25.",
+      "evidence": "tmp/volume15/chapter09-native/p-564-notes.png",
+      "candidate_id": "chapter09-p556-570-c015",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注42定位为25。"
+    },
+    {
+      "pdf_page": 564,
+      "find": "4} Quoted",
+      "replace": "43 Quoted",
+      "evidence": "tmp/volume15/chapter09-native/p-564-notes.png",
+      "candidate_id": "chapter09-p556-570-c016",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注43的编号。"
+    },
+    {
+      "pdf_page": 564,
+      "find": "if)f-6i:",
+      "replace": "1959-61:",
+      "evidence": "tmp/volume15/chapter09-native/p-564-notes.png",
+      "candidate_id": "chapter09-p556-570-c017",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注44书名年份1959-61。"
+    },
+    {
+      "pdf_page": 565,
+      "find": "H'mton, Shen/an, 251-52.",
+      "replace": "Hinton, Shenfan, 251-52.",
+      "evidence": "tmp/volume15/chapter09-native/p-565-notes.png",
+      "candidate_id": "chapter09-p556-570-c018",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注48作者及书名。"
+    },
+    {
+      "pdf_page": 566,
+      "find": "jo The example",
+      "replace": "50 The example",
+      "evidence": "tmp/volume15/chapter09-native/p-566-notes.png",
+      "candidate_id": "chapter09-p556-570-c019",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注50的编号。"
+    },
+    {
+      "pdf_page": 566,
+      "find": "j 1 William",
+      "replace": "51 William",
+      "evidence": "tmp/volume15/chapter09-native/p-566-notes.png",
+      "candidate_id": "chapter09-p556-570-c020",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注51的编号。"
+    },
+    {
+      "pdf_page": 566,
+      "find": "3 8 (1984), 37°-7i-",
+      "replace": "38 (1984), 370-71.",
+      "evidence": "tmp/volume15/chapter09-native/p-566-notes.png",
+      "candidate_id": "chapter09-p556-570-c021",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注51卷数、页码与终止句点。"
+    },
+    {
+      "pdf_page": 566,
+      "find": ".vladsen",
+      "replace": "Madsen",
+      "evidence": "tmp/volume15/chapter09-native/p-566-notes.png",
+      "candidate_id": "chapter09-p556-570-c022",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注52作者M字形。"
+    },
+    {
+      "pdf_page": 566,
+      "find": "communism, 51$.",
+      "replace": "communism, 315.",
+      "evidence": "tmp/volume15/chapter09-native/p-566-notes.png",
+      "candidate_id": "chapter09-p556-570-c023",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注53原图页码315。"
+    },
+    {
+      "pdf_page": 567,
+      "find": "j ; Problems",
+      "replace": "55 Problems",
+      "evidence": "tmp/volume15/main-visual/detail-p-567.png",
+      "candidate_id": "chapter09-p556-570-c024",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注55的编号。"
+    },
+    {
+      "pdf_page": 568,
+      "find": "early as i960",
+      "replace": "early as 1960",
+      "evidence": "tmp/volume15/main-visual/detail-p-568.png",
+      "candidate_id": "chapter09-p556-570-c025",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "正文年份1960。"
+    },
+    {
+      "pdf_page": 568,
+      "find": "Economic organisation in Chinese society",
+      "replace": "Economic organization in Chinese society",
+      "evidence": "tmp/volume15/chapter09-native/p-568-notes.png",
+      "candidate_id": "chapter09-p556-570-c026",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注56书名原图为z。"
+    },
+    {
+      "pdf_page": 568,
+      "find": "j 13 —424.",
+      "replace": "313-424.",
+      "evidence": "tmp/volume15/chapter09-native/p-568-notes.png",
+      "candidate_id": "chapter09-p556-570-c027",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注56定位313-424，原图首数3，非5。"
+    },
+    {
+      "pdf_page": 569,
+      "find": "i7 See the description",
+      "replace": "57 See the description",
+      "evidence": "tmp/volume15/main-visual/detail-p-569.png",
+      "candidate_id": "chapter09-p556-570-c028",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p541-570-merged.json",
+      "reason": "原注57的编号。"
+    },
+    {
+      "pdf_page": 571,
+      "find": "S0-J4,",
+      "replace": "50-54,",
+      "evidence": "tmp/volume15/chapter09-native/p-571-notes-2x.png",
+      "candidate_id": "chapter09-p571-587-c001",
+      "reason": "原注59页码50–54；原生像素明确5/0/5/4，不按外部文献推算。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 571,
+      "find": "Uen-cbiang",
+      "replace": "Lien-chiang",
+      "evidence": "tmp/volume15/chapter09-native/p-571-notes-2x.png",
+      "candidate_id": "chapter09-p571-587-c002",
+      "reason": "原注59书名中地名转写；原图Lien-chiang清晰。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 572,
+      "find": "provinice",
+      "replace": "province",
+      "evidence": "tmp/volume15/chapter09-native/p-572-notes-2x-v2.png",
+      "candidate_id": "chapter09-p571-587-c003",
+      "reason": "原注60原生图为province，没有多出的i。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 573,
+      "find": "debits    There",
+      "replace": "debits... There",
+      "evidence": "tmp/volume15/chapter09-native/p-573-notes-2x.png",
+      "candidate_id": "chapter09-p571-587-c004",
+      "reason": "原注62引文debits后实际可见三个点；raw漏掉省略号。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 573,
+      "find": "6j—66",
+      "replace": "65—66",
+      "evidence": "tmp/volume15/chapter09-native/p-573-notes-2x.png",
+      "candidate_id": "chapter09-p571-587-c005",
+      "reason": "原注62引文定位65–66；数字5清晰。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 575,
+      "find": "I 9 6 3 —I 9 7 6",
+      "replace": "1963–1976",
+      "evidence": "tmp/volume15/main-visual/detail-p-575.png",
+      "candidate_id": "chapter09-p571-587-c006",
+      "reason": "大节标题年份1963–1976，修复碎空格及I/1误识。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 575,
+      "find": "Village andfamily life",
+      "replace": "Village and family life",
+      "evidence": "tmp/volume15/main-visual/detail-p-575.png",
+      "candidate_id": "chapter09-p571-587-c007",
+      "reason": "原注63书名词间空格，原图可辨and与family为两个词。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 576,
+      "find": "more than } percent",
+      "replace": "more than 3 percent",
+      "evidence": "tmp/volume15/main-visual/detail-p-576.png",
+      "candidate_id": "chapter09-p571-587-c008",
+      "reason": "正文1980s党籍比例原印3 percent。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 576,
+      "find": "Chen Villaff,",
+      "replace": "Chen Village,",
+      "evidence": "tmp/volume15/main-visual/detail-p-576.png",
+      "candidate_id": "chapter09-p571-587-c009",
+      "reason": "原注64书名，原图Village。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 576,
+      "find": "6; For a concise",
+      "replace": "65 For a concise",
+      "evidence": "tmp/volume15/chapter09-native/p-576-notes-2x-v2.png",
+      "candidate_id": "chapter09-p571-587-c010",
+      "reason": "原注65编号；正文呼应亦65。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 576,
+      "find": "i960. I have",
+      "replace": "1960. I have",
+      "evidence": "tmp/volume15/chapter09-native/p-576-notes-2x-v2.png",
+      "candidate_id": "chapter09-p571-587-c011",
+      "reason": "原注66年份1960；数字1，不改年代。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 577,
+      "find": "9J -96.",
+      "replace": "95-96.",
+      "evidence": "tmp/volume15/chapter09-native/p-577-notes-2x.png",
+      "candidate_id": "chapter09-p571-587-c012",
+      "reason": "原注67定位95–96。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 577,
+      "find": "Fanshin, 319-400.",
+      "replace": "Fanshen, 319-400.",
+      "evidence": "tmp/volume15/chapter09-native/p-577-notes-2x.png",
+      "candidate_id": "chapter09-p571-587-c013",
+      "reason": "原注68书名原图末音节shen，非shin。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 577,
+      "find": "e s p . 109, 133, a n d I J 3 .",
+      "replace": "esp. 109, 133, and 153.",
+      "evidence": "tmp/volume15/chapter09-native/p-577-notes-2x.png",
+      "candidate_id": "chapter09-p571-587-c014",
+      "reason": "原注68碎空格及末页码153，末位3与同列133字形一致。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 578,
+      "find": "1 j 5—21 j .",
+      "replace": "155—215.",
+      "evidence": "tmp/volume15/chapter09-native/p-578-notes-2x-v2.png",
+      "candidate_id": "chapter09-p571-587-c015",
+      "reason": "原注70章末定位155–215；逐字看原生像素，不外推页码。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 580,
+      "find": "52-5 3.",
+      "replace": "52-53.",
+      "evidence": "tmp/volume15/main-visual/detail-p-580.png",
+      "candidate_id": "chapter09-p571-587-c016",
+      "reason": "原注74定位52–53，去数字内误空格。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 581,
+      "find": "7j See Richard",
+      "replace": "75 See Richard",
+      "evidence": "tmp/volume15/main-visual/detail-p-581.png",
+      "candidate_id": "chapter09-p571-587-c017",
+      "reason": "原注75编号，与正文呼应75相合。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 581,
+      "find": "Cbinest socialism",
+      "replace": "Chinese socialism",
+      "evidence": "tmp/volume15/main-visual/detail-p-581.png",
+      "candidate_id": "chapter09-p571-587-c018",
+      "reason": "原注75书名原图Chinese socialism。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 582,
+      "find": "Unger,CA« Village,",
+      "replace": "Unger, Chen Village,",
+      "evidence": "tmp/volume15/chapter09-native/p-582-notes-2x-v2.png",
+      "candidate_id": "chapter09-p571-587-c019",
+      "reason": "原注76作者与书名间空格及书名Chen。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 582,
+      "find": "451-5 5 3",
+      "replace": "451-553",
+      "evidence": "tmp/volume15/chapter09-native/p-582-notes-2x-v2.png",
+      "candidate_id": "chapter09-p571-587-c020",
+      "reason": "原注77原图确为451–553，去数字内空格，保持原书数字。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 583,
+      "find": "Keligion and ritual",
+      "replace": "Religion and ritual",
+      "evidence": "tmp/volume15/main-visual/detail-p-583.png",
+      "candidate_id": "chapter09-p571-587-c021",
+      "reason": "小节标题原图Religion，首字R误为K。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 584,
+      "find": "Cbintte society",
+      "replace": "Chinese society",
+      "evidence": "tmp/volume15/chapter09-native/p-584-notes-2x-v2.png",
+      "candidate_id": "chapter09-p571-587-c022",
+      "reason": "原注78书名Chinese society清晰。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 584,
+      "find": "Maclnnis,",
+      "replace": "MacInnis,",
+      "evidence": "tmp/volume15/chapter09-native/p-584-notes-2x-v2.png",
+      "candidate_id": "chapter09-p571-587-c023",
+      "reason": "原注79姓氏内部为带上下衬线的大写I，原生像素可辨。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 586,
+      "find": "Morality andpower",
+      "replace": "Morality and power",
+      "evidence": "tmp/volume15/main-visual/detail-p-586.png",
+      "candidate_id": "chapter09-p571-587-c024",
+      "reason": "原注82书名词间空格恢复。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 588,
+      "find": "8—n, 103-11, 2 J I - 3 5",
+      "replace": "8—11, 103-11, 231-35",
+      "evidence": "tmp/volume15/chapter09-native/p-588-note-region.png",
+      "candidate_id": "chapter09-p588-603-c001",
+      "reason": "原注84三组书目定位，修复11与231-35字形/碎空格。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 588,
+      "find": "8 5 B. Michael",
+      "replace": "85 B. Michael",
+      "evidence": "tmp/volume15/chapter09-native/p-588-note-region.png",
+      "candidate_id": "chapter09-p588-603-c002",
+      "reason": "原注85编号碎空格。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 589,
+      "find": "42-J7",
+      "replace": "42-57",
+      "evidence": "tmp/volume15/chapter09-native/p-589-note-region.png",
+      "candidate_id": "chapter09-p588-603-c003",
+      "reason": "原注87末定位42-57。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 589,
+      "find": "Morality andpower",
+      "replace": "Morality and power",
+      "evidence": "tmp/volume15/chapter09-native/p-589-note-region.png",
+      "candidate_id": "chapter09-p588-603-c004",
+      "reason": "原注88书名词间空格。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 590,
+      "find": "ibid., 113-23",
+      "replace": "ibid., 213-23",
+      "evidence": "tmp/volume15/chapter09-native/p-590-note-region.png",
+      "candidate_id": "chapter09-p588-603-c005",
+      "reason": "原注90首定位为213-23，原图首位2明确。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 590,
+      "find": "15 9—97",
+      "replace": "159—97",
+      "evidence": "tmp/volume15/chapter09-native/p-590-note-region.png",
+      "candidate_id": "chapter09-p588-603-c006",
+      "reason": "原注90第二本书定位159-97，修复碎空格。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 590,
+      "find": "z^in.",
+      "replace": "252n.",
+      "evidence": "tmp/volume15/chapter09-native/p-590-note-region.png",
+      "candidate_id": "chapter09-p588-603-c007",
+      "reason": "原注91定位252n.，依原像素核定。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 591,
+      "find": "I 977 AND BEYOND",
+      "replace": "1977 AND BEYOND",
+      "evidence": "tmp/volume15/chapter09-native/p-591-heading.png",
+      "candidate_id": "chapter09-p588-603-c008",
+      "reason": "大节标题年份1977，修复I与空格。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 591,
+      "find": "Decollectiviffation",
+      "replace": "Decollectivization",
+      "evidence": "tmp/volume15/chapter09-native/p-591-heading.png",
+      "candidate_id": "chapter09-p588-603-c009",
+      "reason": "小节标题原图为Decollectivization，斜体z被误读。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 591,
+      "find": "Jiirgen Domes",
+      "replace": "Jürgen Domes",
+      "evidence": "tmp/volume15/chapter09-native/p-591-note-region.png",
+      "candidate_id": "chapter09-p588-603-c010",
+      "reason": "原注92作者ü的两点原图清楚。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 591,
+      "find": "i9i(i-i<)Si",
+      "replace": "1976-1981",
+      "evidence": "tmp/volume15/chapter09-native/p-591-note-region.png",
+      "candidate_id": "chapter09-p588-603-c011",
+      "reason": "原注92文章题名中的年份范围1976-1981，非依据外部书目推算。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 591,
+      "find": "Madscn",
+      "replace": "Madsen",
+      "evidence": "tmp/volume15/chapter09-native/p-591-note-region.png",
+      "candidate_id": "chapter09-p588-603-c012",
+      "reason": "原注93作者e字形。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 591,
+      "find": "Chen Villag, 272-73.",
+      "replace": "Chen Village, 272-73.",
+      "evidence": "tmp/volume15/chapter09-native/p-591-note-region.png",
+      "candidate_id": "chapter09-p588-603-c013",
+      "reason": "原注93书名末尾e原图可见。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 593,
+      "find": "been the ease for",
+      "replace": "been the case for",
+      "evidence": "tmp/volume15/main-visual/detail-p-593.png",
+      "candidate_id": "chapter09-p588-603-c014",
+      "reason": "正文原图为case，c被误识e。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 593,
+      "find": "hong lives",
+      "replace": "Long lives",
+      "evidence": "tmp/volume15/chapter09-native/p-593-note-region.png",
+      "candidate_id": "chapter09-p588-603-c015",
+      "reason": "原注96书名开头为大写L，不是h。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 593,
+      "find": "19JO",
+      "replace": "1950",
+      "evidence": "tmp/volume15/chapter09-native/p-593-note-region.png",
+      "candidate_id": "chapter09-p588-603-c016",
+      "reason": "原注97日期1950。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 593,
+      "find": "The Chinesefamily",
+      "replace": "The Chinese family",
+      "evidence": "tmp/volume15/chapter09-native/p-593-note-region.png",
+      "candidate_id": "chapter09-p588-603-c017",
+      "reason": "原注97书名词间空格。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 594,
+      "find": "Village andfamily",
+      "replace": "Village and family",
+      "evidence": "tmp/volume15/chapter09-native/p-594-note-region.png",
+      "candidate_id": "chapter09-p588-603-c018",
+      "reason": "原注98书名词间空格。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 594,
+      "find": "15 5-99",
+      "replace": "155-99",
+      "evidence": "tmp/volume15/chapter09-native/p-594-note-region.png",
+      "candidate_id": "chapter09-p588-603-c019",
+      "reason": "原注98页码155-99，修复碎空格。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 595,
+      "find": "far less serious than a wife's.\"",
+      "replace": "far less serious than a wife's.99",
+      "evidence": "tmp/volume15/main-visual/detail-p-595.png",
+      "candidate_id": "chapter09-p588-603-c020",
+      "reason": "正文句末上标99被OCR读作双引号；原图确为99，与同页原注99对应。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 595,
+      "find": "trans, in",
+      "replace": "trans. in",
+      "evidence": "tmp/volume15/chapter09-native/p-595-note-region.png",
+      "candidate_id": "chapter09-p588-603-c021",
+      "reason": "原注101缩写后的原图句点被误读为逗号。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 595,
+      "find": "Long/ives, 8}—95",
+      "replace": "Long lives, 85—95",
+      "evidence": "tmp/volume15/chapter09-native/p-595-note-region.png",
+      "candidate_id": "chapter09-p588-603-c022",
+      "reason": "原注102书名及定位85-95。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 596,
+      "find": "family lift",
+      "replace": "family life",
+      "evidence": "tmp/volume15/chapter09-native/p-596-note-region.png",
+      "candidate_id": "chapter09-p588-603-c023",
+      "reason": "原注103书名life末e被误读t。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 597,
+      "find": "IOJ According",
+      "replace": "105 According",
+      "evidence": "tmp/volume15/chapter09-native/p-597-note-region.png",
+      "candidate_id": "chapter09-p588-603-c024",
+      "reason": "原注105编号。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 597,
+      "find": "j 0,000",
+      "replace": "50,000",
+      "evidence": "tmp/volume15/chapter09-native/p-597-note-region.png",
+      "candidate_id": "chapter09-p588-603-c025",
+      "reason": "原注105数量50,000。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 599,
+      "find": "interests,\" trans, in",
+      "replace": "interests,\" trans. in",
+      "evidence": "tmp/volume15/chapter09-native/p-599-note-region.png",
+      "candidate_id": "chapter09-p588-603-c026",
+      "reason": "原注107第一处trans. in，原图为句点。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 599,
+      "find": "Shanghai,\" trans, in",
+      "replace": "Shanghai,\" trans. in",
+      "evidence": "tmp/volume15/chapter09-native/p-599-note-region.png",
+      "candidate_id": "chapter09-p588-603-c027",
+      "reason": "原注107第二处trans. in，原图为句点。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 599,
+      "find": "1 j 9-69",
+      "replace": "159-69",
+      "evidence": "tmp/volume15/chapter09-native/p-599-note-region.png",
+      "candidate_id": "chapter09-p588-603-c028",
+      "reason": "原注107末定位159-69。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 599,
+      "find": "3 27-8",
+      "replace": "327-8",
+      "evidence": "tmp/volume15/chapter09-native/p-599-note-region.png",
+      "candidate_id": "chapter09-p588-603-c029",
+      "reason": "原注108定位327-8，保留原书缩写范围。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 601,
+      "find": "TA< Chinese family in tbe",
+      "replace": "The Chinese family in the",
+      "evidence": "tmp/volume15/chapter09-native/p-601-note-region.png",
+      "candidate_id": "chapter09-p588-603-c030",
+      "reason": "原注109题名The与the的OCR误识。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 603,
+      "find": "68l",
+      "replace": "681",
+      "evidence": "tmp/volume15/chapter09-native/p-603-note-region.png",
+      "candidate_id": "chapter09-p588-603-c031",
+      "reason": "页眉印刷页为681，末1不是小写l。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 603,
+      "find": "Cbingfeng",
+      "replace": "Chingfeng",
+      "evidence": "tmp/volume15/chapter09-native/p-603-note-region.png",
+      "candidate_id": "chapter09-p588-603-c032",
+      "reason": "原注110刊名h原像素清楚；不补原书未给的卷期/年份。",
+      "candidate_record": "data/volume15/chapter09-corrections-candidates-p571-603-merged.json"
+    },
+    {
+      "pdf_page": 433,
+      "find": "t^ii",
+      "replace": "tzu",
+      "evidence": "tmp/volume15/chapter06-note33-recheck/last-word-6x.png",
+      "candidate_id": "chapter06-p433-note33-final-word-independent-recheck",
+      "reason": "Native-pixel enlarged reading is tzu: one italic z with descending curved foot followed by one u. No separate circumflex, two i letters, umlaut or apostrophe occurs over this suffix. Existing hsuan prefix is retained.",
+      "candidate_record": "data/volume15/chapter06-note33-glyph-recheck-candidate.json"
+    },
+    {
+      "pdf_page": 605,
+      "find": "\"lao-pai-hsing' — \"",
+      "replace": "\"lao-pai-hsing\" — \"",
+      "evidence": "tmp/volume15/chapter10-native/p-605-body.png",
+      "candidate_id": "chapter10-p604-628-c001",
+      "reason": "正文罗马字后为双引号，非单引号。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 606,
+      "find": "19)3-1959",
+      "replace": "1953-1959",
+      "evidence": "tmp/volume15/chapter10-native/p-606-notes.png",
+      "candidate_id": "chapter10-p604-628-c002",
+      "reason": "原注2书目题名首年1953。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 607,
+      "find": "5 Mark Tennien",
+      "replace": "3 Mark Tennien",
+      "evidence": "tmp/volume15/chapter10-native/p-607-notes.png",
+      "candidate_id": "chapter10-p604-628-c003",
+      "reason": "原注3定义编号。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 608,
+      "find": "performed theyang-ko",
+      "replace": "performed the yang-ko",
+      "evidence": "tmp/volume15/main-visual/detail-p-608.png",
+      "candidate_id": "chapter10-p604-628-c004",
+      "reason": "正文the与斜体yang-ko之间有词间空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 609,
+      "find": "j Various explanations",
+      "replace": "5 Various explanations",
+      "evidence": "tmp/volume15/chapter10-native/p-609-notes.png",
+      "candidate_id": "chapter10-p604-628-c005",
+      "reason": "原注5定义编号。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 610,
+      "find": "Peking diary: ayear of revolution, zj j .",
+      "replace": "Peking diary: a year of revolution, 235.",
+      "evidence": "tmp/volume15/chapter10-native/p-610-notes.png",
+      "candidate_id": "chapter10-p604-628-c006",
+      "reason": "原注6书名空格与定位235，原像素逐位核定。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 610,
+      "find": "1 stayed in China, IOO.",
+      "replace": "I stayed in China, 100.",
+      "evidence": "tmp/volume15/chapter10-native/p-610-notes.png",
+      "candidate_id": "chapter10-p604-628-c007",
+      "reason": "原注7书名首字母I及定位100。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 611,
+      "find": "Tht fall of Shanghai",
+      "replace": "The fall of Shanghai",
+      "evidence": "tmp/volume15/chapter10-native/p-611-notes.png",
+      "candidate_id": "chapter10-p604-628-c008",
+      "reason": "原注9书名The末字母e。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 612,
+      "find": "like.\"\"",
+      "replace": "like.\"12",
+      "evidence": "tmp/volume15/chapter10-native/p-612-body.png",
+      "candidate_id": "chapter10-p604-628-c009",
+      "reason": "原注12正文上标呼应被误读为第二个引号；原图双位12明确。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 612,
+      "find": "cadres {kan-pu):",
+      "replace": "cadres (kan-pu):",
+      "evidence": "tmp/volume15/chapter10-native/p-612-body.png",
+      "candidate_id": "chapter10-p604-628-c010",
+      "reason": "正文括号误识为花括号。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 612,
+      "find": "i j Lapwood",
+      "replace": "13 Lapwood",
+      "evidence": "tmp/volume15/chapter10-native/p-612-notes.png",
+      "candidate_id": "chapter10-p604-628-c011",
+      "reason": "原注13定义编号。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 612,
+      "find": "RedCbina",
+      "replace": "Red China",
+      "evidence": "tmp/volume15/chapter10-native/p-612-notes.png",
+      "candidate_id": "chapter10-p604-628-c012",
+      "reason": "原注14书名词间空格与h。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 613,
+      "find": "1 j An assessment",
+      "replace": "15 An assessment",
+      "evidence": "tmp/volume15/chapter10-native/p-613-notes.png",
+      "candidate_id": "chapter10-p604-628-c013",
+      "reason": "原注15定义编号。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 613,
+      "find": "ipfo—ifjj",
+      "replace": "1950—1953",
+      "evidence": "tmp/volume15/chapter10-native/p-613-notes.png",
+      "candidate_id": "chapter10-p604-628-c014",
+      "reason": "原注15书名年段实际1950—1953；依原像素，不按书目知识补写。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 613,
+      "find": "1949 — 5 6",
+      "replace": "1949—56",
+      "evidence": "tmp/volume15/main-visual/detail-p-613.png",
+      "candidate_id": "chapter10-p604-628-c015",
+      "reason": "页眉日期碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 614,
+      "find": "Canton in 19; i,",
+      "replace": "Canton in 1951,",
+      "evidence": "tmp/volume15/chapter10-native/p-614-notes.png",
+      "candidate_id": "chapter10-p604-628-c016",
+      "reason": "原注16年份1951。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 615,
+      "find": "EricChou",
+      "replace": "Eric Chou",
+      "evidence": "tmp/volume15/chapter10-native/p-615-notes.png",
+      "candidate_id": "chapter10-p604-628-c017",
+      "reason": "原注19人名词间空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 616,
+      "find": "The fall of Shanghai, 154;",
+      "replace": "The fall of Shanghai, 134;",
+      "evidence": "tmp/volume15/chapter10-native/p-616-notes.png",
+      "candidate_id": "chapter10-p604-628-c018",
+      "reason": "原注20书目定位实际134，中位3被OCR误为5。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 616,
+      "find": "Ch'en Yii-kuang",
+      "replace": "Ch'en Yü-kuang",
+      "evidence": "tmp/volume15/chapter10-native/p-616-notes.png",
+      "candidate_id": "chapter10-p604-628-c019",
+      "reason": "原注21作者Yü的双点字形。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 616,
+      "find": "Cbung-kuo she-bui k'o-bsueb",
+      "replace": "Chung-kuo she-hui k'o-hsueh",
+      "evidence": "tmp/volume15/chapter10-native/p-616-notes.png",
+      "candidate_id": "chapter10-p604-628-c020",
+      "reason": "原注21斜体刊名h误识b，末h亦误识。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 616,
+      "find": "China under thefour modernisations",
+      "replace": "China under the four modernizations",
+      "evidence": "tmp/volume15/chapter10-native/p-616-notes.png",
+      "candidate_id": "chapter10-p604-628-c021",
+      "reason": "原注21书名词间空格与z，原图确为modernizations。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 618,
+      "find": "if^f-19/1,32,",
+      "replace": "1949-1971, 32,",
+      "evidence": "tmp/volume15/chapter10-native/p-618-notes.png",
+      "candidate_id": "chapter10-p604-628-c022",
+      "reason": "原注24书名年段1949—1971，随后定位32。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 618,
+      "find": "195 3 to 1956",
+      "replace": "1953 to 1956",
+      "evidence": "tmp/volume15/chapter10-native/p-618-notes.png",
+      "candidate_id": "chapter10-p604-628-c023",
+      "reason": "原注24正文年份1953碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 618,
+      "find": "\" b o u r g e o i s \" children up t o",
+      "replace": "\"bourgeois\" children up to",
+      "evidence": "tmp/volume15/chapter10-native/p-618-notes.png",
+      "candidate_id": "chapter10-p604-628-c024",
+      "reason": "原注25词内碎空格，不改源书用词。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 619,
+      "find": "EARLY YEARS, I 949-5 6",
+      "replace": "EARLY YEARS, 1949-56",
+      "evidence": "tmp/volume15/main-visual/detail-p-619.png",
+      "candidate_id": "chapter10-p604-628-c025",
+      "reason": "页眉数字1误识I及碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 620,
+      "find": "units {tan-wet),",
+      "replace": "units (tan-wei),",
+      "evidence": "tmp/volume15/chapter10-native/p-620-body.png",
+      "candidate_id": "chapter10-p604-628-c026",
+      "reason": "正文tan-wei末i与圆括号原图明确。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 621,
+      "find": "kao-chi kan-pti",
+      "replace": "kao-chi kan-pu",
+      "evidence": "tmp/volume15/chapter10-native/p-621-body.png",
+      "candidate_id": "chapter10-p604-628-c027",
+      "reason": "正文罗马字末u被误识ti。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 621,
+      "find": "195 5-56",
+      "replace": "1955-56",
+      "evidence": "tmp/volume15/main-visual/detail-p-621.png",
+      "candidate_id": "chapter10-p604-628-c028",
+      "reason": "正文1955—56首年碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 621,
+      "find": "antidimactic",
+      "replace": "anticlimactic",
+      "evidence": "tmp/volume15/chapter10-native/p-621-body.png",
+      "candidate_id": "chapter10-p604-628-c029",
+      "reason": "正文cl被误识di，原图为anticlimactic。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 621,
+      "find": "the 195 5 campaign",
+      "replace": "the 1955 campaign",
+      "evidence": "tmp/volume15/main-visual/detail-p-621.png",
+      "candidate_id": "chapter10-p604-628-c030",
+      "reason": "正文第二处1955碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 622,
+      "find": "7<X>",
+      "replace": "700",
+      "evidence": "tmp/volume15/main-visual/detail-p-622.png",
+      "candidate_id": "chapter10-p604-628-c031",
+      "reason": "页眉原印页码700。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 623,
+      "find": "EARLY YEARS, I 949-5 6",
+      "replace": "EARLY YEARS, 1949-56",
+      "evidence": "tmp/volume15/main-visual/detail-p-623.png",
+      "candidate_id": "chapter10-p604-628-c032",
+      "reason": "页眉数字1误识I及碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 623,
+      "find": "53—J4",
+      "replace": "53—54",
+      "evidence": "tmp/volume15/chapter10-native/p-623-notes.png",
+      "candidate_id": "chapter10-p604-628-c033",
+      "reason": "原注28书目定位53—54。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 623,
+      "find": "1949-J2",
+      "replace": "1949-52",
+      "evidence": "tmp/volume15/chapter10-native/p-623-notes.png",
+      "candidate_id": "chapter10-p604-628-c034",
+      "reason": "原注29起段年份1949—52。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 623,
+      "find": "19J3.\n   from",
+      "replace": "1953,\n   from",
+      "evidence": "tmp/volume15/chapter10-native/p-623-notes.png",
+      "candidate_id": "chapter10-p604-628-c035",
+      "reason": "原注29年份1953及随后逗号。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 623,
+      "find": "\" O n the correct handling",
+      "replace": "\"On the correct handling",
+      "evidence": "tmp/volume15/chapter10-native/p-623-notes.png",
+      "candidate_id": "chapter10-p604-628-c036",
+      "reason": "原注29引文题名On词内碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 624,
+      "find": "genera] optimism",
+      "replace": "general optimism",
+      "evidence": "tmp/volume15/main-visual/detail-p-624.png",
+      "candidate_id": "chapter10-p604-628-c037",
+      "reason": "正文general末l误识右方括号。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 624,
+      "find": "81); j million",
+      "replace": "81); 5 million",
+      "evidence": "tmp/volume15/chapter10-native/p-624-notes.png",
+      "candidate_id": "chapter10-p604-628-c038",
+      "reason": "原注29续文的5 million；原像素数字5明确。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 624,
+      "find": "1949 -1976",
+      "replace": "1949-1976",
+      "evidence": "tmp/volume15/chapter10-native/p-624-notes.png",
+      "candidate_id": "chapter10-p604-628-c039",
+      "reason": "原注29续文书名年段碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 624,
+      "find": "up to 1 j million",
+      "replace": "up to 15 million",
+      "evidence": "tmp/volume15/chapter10-native/p-624-notes.png",
+      "candidate_id": "chapter10-p604-628-c040",
+      "reason": "原注29续文15 million。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 625,
+      "find": "MIDDLE YEARS, I 9 5 7—6 5",
+      "replace": "MIDDLE YEARS, 1957—65",
+      "evidence": "tmp/volume15/main-visual/detail-p-625.png",
+      "candidate_id": "chapter10-p604-628-c041",
+      "reason": "页眉数字1误识I及碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 625,
+      "find": "THE MIDDLE YEARS, 1 9 5 7 - 1 9 6 5",
+      "replace": "THE MIDDLE YEARS, 1957-1965",
+      "evidence": "tmp/volume15/main-visual/detail-p-625.png",
+      "candidate_id": "chapter10-p604-628-c042",
+      "reason": "大节标题年份碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 627,
+      "find": "One emigre describes",
+      "replace": "One émigré describes",
+      "evidence": "tmp/volume15/chapter10-native/p-627-body.png",
+      "candidate_id": "chapter10-p604-628-c043",
+      "reason": "正文émigré两个重音原图可见。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 627,
+      "find": "51 An Indian",
+      "replace": "31 An Indian",
+      "evidence": "tmp/volume15/chapter10-native/p-627-notes.png",
+      "candidate_id": "chapter10-p604-628-c044",
+      "reason": "原注31定义编号。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 627,
+      "find": "Viveyears",
+      "replace": "Five years",
+      "evidence": "tmp/volume15/chapter10-native/p-627-notes.png",
+      "candidate_id": "chapter10-p604-628-c045",
+      "reason": "原注31书名首字母F与词间空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 627,
+      "find": "some joo students",
+      "replace": "some 500 students",
+      "evidence": "tmp/volume15/chapter10-native/p-627-notes.png",
+      "candidate_id": "chapter10-p604-628-c046",
+      "reason": "原注31人数500。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 627,
+      "find": "the odyssej of",
+      "replace": "the odyssey of",
+      "evidence": "tmp/volume15/chapter10-native/p-627-notes.png",
+      "candidate_id": "chapter10-p604-628-c047",
+      "reason": "原注31书名odyssey末y。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 627,
+      "find": "The wilting oj the",
+      "replace": "The wilting of the",
+      "evidence": "tmp/volume15/chapter10-native/p-627-notes.png",
+      "candidate_id": "chapter10-p604-628-c048",
+      "reason": "原注32书名of的f。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 627,
+      "find": "American's 12years",
+      "replace": "American's 12 years",
+      "evidence": "tmp/volume15/chapter10-native/p-627-notes.png",
+      "candidate_id": "chapter10-p604-628-c049",
+      "reason": "原注32书名数字与years之间词间空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 628,
+      "find": "See O n o y e ,",
+      "replace": "See Onoye,",
+      "evidence": "tmp/volume15/chapter10-native/p-628-notes.png",
+      "candidate_id": "chapter10-p604-628-c050",
+      "reason": "原注34作者姓内碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 629,
+      "find": "after i960.)",
+      "replace": "after 1960.)",
+      "evidence": "tmp/volume15/main-visual/detail-p-629.png",
+      "candidate_id": "chapter10-p629-650-c001",
+      "reason": "Body year numeral.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 629,
+      "find": "3 5 Chang's article",
+      "replace": "35 Chang's article",
+      "evidence": "tmp/volume15/chapter10-native/p-629-notes.png",
+      "candidate_id": "chapter10-p629-650-c002",
+      "reason": "Original note35 number.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 629,
+      "find": "15 October 1958.",
+      "replace": "13 October 1958.",
+      "evidence": "tmp/volume15/chapter10-native/p-629-notes.png",
+      "candidate_id": "chapter10-p629-650-c003",
+      "reason": "Native source note35 day is13; old3/5 distinction, not an external dating correction.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 633,
+      "find": "plans in i960,",
+      "replace": "plans in 1960,",
+      "evidence": "tmp/volume15/main-visual/detail-p-633.png",
+      "candidate_id": "chapter10-p629-650-c004",
+      "reason": "Body year numeral.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 633,
+      "find": "Soviet scientist in KedChina",
+      "replace": "Soviet scientist in Red China",
+      "evidence": "tmp/volume15/chapter10-native/p-633-notes.png",
+      "candidate_id": "chapter10-p629-650-c005",
+      "reason": "Original note43 book title.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 634,
+      "find": "had\\>een",
+      "replace": "had been",
+      "evidence": "tmp/volume15/main-visual/detail-p-634.png",
+      "candidate_id": "chapter10-p629-650-c006",
+      "reason": "Body original word been.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 635,
+      "find": "4; Lei Feng",
+      "replace": "45 Lei Feng",
+      "evidence": "tmp/volume15/chapter10-native/p-635-notes.png",
+      "candidate_id": "chapter10-p629-650-c007",
+      "reason": "Original note45 number.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 635,
+      "find": "Recurrently after 1965",
+      "replace": "Recurrently after 1963",
+      "evidence": "tmp/volume15/chapter10-native/p-635-notes.png",
+      "candidate_id": "chapter10-p629-650-c008",
+      "reason": "Native source note45 prints1963; 3/5 OCR misreading.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 635,
+      "find": "1i-jff.",
+      "replace": "127ff.",
+      "evidence": "tmp/volume15/chapter10-native/p-635-notes.png",
+      "candidate_id": "chapter10-p629-650-c009",
+      "reason": "Native source note45 locator127ff.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 636,
+      "find": "if6o—ipto;",
+      "replace": "1960–1980;",
+      "evidence": "tmp/volume15/main-visual/detail-p-636.png",
+      "candidate_id": "chapter10-p629-650-c010",
+      "reason": "Original note47 book-title dates1960–1980.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 638,
+      "find": "1966-I 976",
+      "replace": "1966–1976",
+      "evidence": "tmp/volume15/main-visual/detail-p-638.png",
+      "candidate_id": "chapter10-p629-650-c011",
+      "reason": "Original major heading dates.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 638,
+      "find": "The politics oj the Chinese",
+      "replace": "The politics of the Chinese",
+      "evidence": "tmp/volume15/chapter10-native/p-638-notes.png",
+      "candidate_id": "chapter10-p629-650-c012",
+      "reason": "Original note49 book title.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 638,
+      "find": "Chs. t and 4",
+      "replace": "Chs. 2 and 4",
+      "evidence": "tmp/volume15/chapter10-native/p-638-notes.png",
+      "candidate_id": "chapter10-p629-650-c013",
+      "reason": "Original note49 cross-reference chapter2.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 640,
+      "find": "Jonathan linger",
+      "replace": "Jonathan Unger",
+      "evidence": "tmp/volume15/chapter10-native/p-640-notes.png",
+      "candidate_id": "chapter10-p629-650-c014",
+      "reason": "Original note50 author name.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 640,
+      "find": "The polities\n   of the Chinese",
+      "replace": "The politics\n   of the Chinese",
+      "evidence": "tmp/volume15/chapter10-native/p-640-notes.png",
+      "candidate_id": "chapter10-p629-650-c015",
+      "reason": "Original note50 book title.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 642,
+      "find": "j 2 Some Chinese",
+      "replace": "52 Some Chinese",
+      "evidence": "tmp/volume15/chapter10-native/p-642-notes.png",
+      "candidate_id": "chapter10-p629-650-c016",
+      "reason": "Original note52 number.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 643,
+      "find": "5 3 Chinese sources",
+      "replace": "53 Chinese sources",
+      "evidence": "tmp/volume15/chapter10-native/p-643-notes.png",
+      "candidate_id": "chapter10-p629-650-c017",
+      "reason": "Original note53 number.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 644,
+      "find": "peanut oil The",
+      "replace": "peanut oil.... The",
+      "evidence": "tmp/volume15/main-visual/detail-p-644.png",
+      "candidate_id": "chapter10-p629-650-c018",
+      "reason": "Original block quotation has four-point ellipsis after oil.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 644,
+      "find": "the time       Planning",
+      "replace": "the time.... Planning",
+      "evidence": "tmp/volume15/main-visual/detail-p-644.png",
+      "candidate_id": "chapter10-p629-650-c019",
+      "reason": "Original block quotation has four-point ellipsis after time.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 644,
+      "find": "j 5 Beverley",
+      "replace": "55 Beverley",
+      "evidence": "tmp/volume15/chapter10-native/p-644-notes.png",
+      "candidate_id": "chapter10-p629-650-c020",
+      "reason": "Original note55 number.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 644,
+      "find": ";6 A survey",
+      "replace": "56 A survey",
+      "evidence": "tmp/volume15/chapter10-native/p-644-notes.png",
+      "candidate_id": "chapter10-p629-650-c021",
+      "reason": "Original note56 number.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 647,
+      "find": "the 19 5 os no longer",
+      "replace": "the 1950s no longer",
+      "evidence": "tmp/volume15/main-visual/detail-p-647.png",
+      "candidate_id": "chapter10-p629-650-c022",
+      "reason": "Body decade numeral spacing.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 647,
+      "find": "in 19J2, Ralph",
+      "replace": "in 1952, Ralph",
+      "evidence": "tmp/volume15/chapter10-native/p-647-notes.png",
+      "candidate_id": "chapter10-p629-650-c023",
+      "reason": "Original note60 year numeral.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 650,
+      "find": "Comparative Urban Rtsearcb",
+      "replace": "Comparative Urban Research",
+      "evidence": "tmp/volume15/chapter10-native/p-650-notes.png",
+      "candidate_id": "chapter10-p629-650-c024",
+      "reason": "Original note61 journal title.",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 651,
+      "find": "I 9 7 7 AND BEYOND",
+      "replace": "1977 AND BEYOND",
+      "evidence": "tmp/volume15/main-visual/detail-p-651.png",
+      "candidate_id": "chapter10-p651-664-c001",
+      "reason": "大节标题1977，恢复数字和去碎空格。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 652,
+      "find": "1979, Ei.",
+      "replace": "1979, E1.",
+      "evidence": "tmp/volume15/chapter10-native/p-652-lower-2x.png",
+      "candidate_id": "chapter10-p651-664-c002",
+      "reason": "原注63定位E1，原生图末字为数字1，没有i的点。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 653,
+      "find": "6j The last figure",
+      "replace": "65 The last figure",
+      "evidence": "tmp/volume15/main-visual/detail-p-653.png",
+      "candidate_id": "chapter10-p651-664-c003",
+      "reason": "原注65编号，正文呼应亦65。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 654,
+      "find": "rfj2-i?£2, j .",
+      "replace": "1952-1982, 5.",
+      "evidence": "tmp/volume15/chapter10-native/p-654-lower-2x.png",
+      "candidate_id": "chapter10-p651-664-c004",
+      "reason": "原注66书题年份1952–1982及定位5，均据原生数字。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 654,
+      "find": "she-bui k'o-bsueb",
+      "replace": "she-hui k'o-hsueh",
+      "evidence": "tmp/volume15/chapter10-native/p-654-lower-2x.png",
+      "candidate_id": "chapter10-p651-664-c005",
+      "reason": "原注67刊名转写，两处h清晰。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 655,
+      "find": "individual              The",
+      "replace": "individual... The",
+      "evidence": "tmp/volume15/chapter10-native/p-655-lower-2x.png",
+      "candidate_id": "chapter10-p651-664-c006",
+      "reason": "正文Michael Lindsay行内引文中individual后原图有三个点，raw漏提。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 655,
+      "find": "The modernisation of China",
+      "replace": "The modernization of China",
+      "evidence": "tmp/volume15/chapter10-native/p-655-lower-2x.png",
+      "candidate_id": "chapter10-p651-664-c007",
+      "reason": "原注68书名原印z，斜体下伸字形清楚。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 655,
+      "find": ") 10.",
+      "replace": "310.",
+      "evidence": "tmp/volume15/chapter10-native/p-655-lower-2x.png",
+      "candidate_id": "chapter10-p651-664-c008",
+      "reason": "原注68定位310。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 658,
+      "find": "19)3—1959",
+      "replace": "1953—1959",
+      "evidence": "tmp/volume15/chapter10-native/p-658-lower-2x.png",
+      "candidate_id": "chapter10-p651-664-c009",
+      "reason": "原注70篇名年份1953–1959，第一年5误为右括号。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 658,
+      "find": "Cbung-kuo ti-saa-t^'u jen-k'ou p'u-cb'a ti chu-yao sbu-t^u",
+      "replace": "Chung-kuo ti-san-tz'u jen-k'ou p'u-ch'a ti chu-yao shu-tzu",
+      "evidence": "tmp/volume15/chapter10-native/p-658-lower-2x.png",
+      "candidate_id": "chapter10-p651-664-c010",
+      "reason": "原注71中文统计资料书目转写，据原图读h/n/z及撇号，不据中文原典猜题。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 658,
+      "find": "14-1).",
+      "replace": "14-15.",
+      "evidence": "tmp/volume15/chapter10-native/p-658-lower-2x.png",
+      "candidate_id": "chapter10-p651-664-c011",
+      "reason": "原注71定位14–15，末数字5。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 661,
+      "find": "24 May 198a,",
+      "replace": "24 May 1982,",
+      "evidence": "tmp/volume15/chapter10-native/p-661-lower-2x.png",
+      "candidate_id": "chapter10-p651-664-c012",
+      "reason": "原注75日期24 May 1982，末为数字2。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
+    },
+    {
+      "pdf_page": 664,
+      "find": "5 5 z.",
+      "replace": "552.",
+      "evidence": "tmp/volume15/chapter10-native/p-664-note78-2x.png",
+      "candidate_id": "chapter10-p651-664-c013",
+      "reason": "原注78定位552，原生图数字5/5/2明确。",
+      "candidate_record": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json"
     }
   ],
   "source_cautions_preserved": [
@@ -13126,6 +15799,376 @@
       "pdf_page": 513,
       "raw": "strategy, \"expunging its",
       "status": "Raised mark visible before expunging may be a quote/speck; retain raw pending second source-pixel reading."
+    },
+    {
+      "pdf_page": 522,
+      "item": "body list of persecuted painters",
+      "visible": "Ch'i Pai-shih and Lin Feng-mien",
+      "evidence": "tmp/volume15/main-visual/detail-p-522.png",
+      "decision": "Names are visibly in the source. Retain attribution; any historical verification belongs in a separate translation/editorial review, not OCR correction."
+    },
+    {
+      "pdf_page": 523,
+      "item": "opening attribution",
+      "visible": "Ho Lu-ting, composer of \"The East Is Red,\"",
+      "evidence": "tmp/volume15/main-visual/detail-p-523.png",
+      "decision": "Exact source attribution retained; no substitution from external knowledge."
+    },
+    {
+      "pdf_page": 524,
+      "find": "During the years.",
+      "evidence": "tmp/volume15/main-visual/detail-p-524.png",
+      "decision": "Raised/small point after years visibly present in original before the next-line1967–71; keep source punctuation rather than silently copyedit."
+    },
+    {
+      "pdf_page": 526,
+      "item": "note13",
+      "visible": "Ching-kang-shan, 33 (7 April 1976)",
+      "evidence": "tmp/volume15/chapter08-native/p-526-lower-2x.png",
+      "decision": "1976 is visibly printed, although nearby body says1967 and the second newspaper date is27May1967. Preserve internal date discrepancy; do not infer1967."
+    },
+    {
+      "pdf_page": 529,
+      "item": "note16 terminal punctuation",
+      "find": "341-61,",
+      "evidence": "tmp/volume15/chapter08-native/p-529-lower-2x.png",
+      "decision": "Original terminal mark reads as a comma; leave raw comma, no silent bibliographic punctuation change."
+    },
+    {
+      "pdf_page": 534,
+      "item": "body biographical statement",
+      "visible": "Wu Han ... committed suicide1967",
+      "evidence": "tmp/volume15/main-visual/detail-p-534.png",
+      "decision": "Original statement and date retained. Historical discrepancy, if checked, must be separate from source OCR."
+    },
+    {
+      "pdf_page": 537,
+      "find": "late 1983 to early 1986",
+      "evidence": "tmp/volume15/main-visual/detail-p-537.png",
+      "decision": "Original visibly says early1986. Retain printed chronological claim; no historical re-dating."
+    },
+    {
+      "pdf_page": 550,
+      "note": 18,
+      "visible": "Communst China",
+      "decision": "Original title omits i as in raw. Preserve; do not restore from known title."
+    },
+    {
+      "pdf_page": 552,
+      "visible": "proferred solution",
+      "decision": "Original prints proferred. Preserve spelling, do not silently change to proffered."
+    },
+    {
+      "pdf_page": 557,
+      "printed_page": 635,
+      "item": "note32",
+      "visible": "ancedotes",
+      "evidence": "tmp/volume15/chapter09-native/p-557-notes.png",
+      "evidence_sha256": "6f4e38b339151b091503050f1f24551ad8356ec04bc5b1625e90a839d7792fcf",
+      "decision": "原图确印ancedotes；保留源书拼写，不从常见拼写推改。"
+    },
+    {
+      "pdf_page": 564,
+      "printed_page": 642,
+      "item": "body",
+      "visible": "place or to another",
+      "evidence": "tmp/volume15/main-visual/detail-p-564.png",
+      "evidence_sha256": "334c555e9cf1105122658b20bd39c68b0246f999110a59161e734b1827f5944b",
+      "decision": "原图确有or；保留源书语法。"
+    },
+    {
+      "pdf_page": 564,
+      "printed_page": 642,
+      "item": "body",
+      "visible": "between 1959 to 1962",
+      "evidence": "tmp/volume15/chapter09-native/p-564-bottom-body.png",
+      "evidence_sha256": "3d4225a2b67849a2892c6e65af259da5f9771436fe39237957c8fa7ccfc7bd29",
+      "decision": "数字碎空格修复，但源书between...to语法保留。"
+    },
+    {
+      "pdf_page": 564,
+      "printed_page": 642,
+      "item": "note44",
+      "visible": "Ch. 8.370",
+      "evidence": "tmp/volume15/chapter09-native/p-564-notes.png",
+      "evidence_sha256": "46d95dc363d95dd4f10ba3dc93b2c8935a1f30805502a3ffbafbb2b53441d37a",
+      "decision": "原图确为此定位/标点；不按常见引用格式改成别的数字或加空格。"
+    },
+    {
+      "pdf_page": 565,
+      "printed_page": 643,
+      "item": "body",
+      "visible": "1970s and 1989s",
+      "evidence": "tmp/volume15/main-visual/detail-p-565.png",
+      "evidence_sha256": "e87e79e2674a5c8a20c9cf95fbcbbe6101b7a0f0bd26188f3bf6a79a07b55b3f",
+      "decision": "原图确印1989s；未改为1980s，不借外部知识推修。"
+    },
+    {
+      "pdf_page": 552,
+      "raw": ": To solve such problems",
+      "decision": "Isolated colon-like mark to the left of paragraph start is visible; retain raw pending a second literal reading, do not delete as noise."
+    },
+    {
+      "pdf_page": 573,
+      "printed_page": 651,
+      "item": "body",
+      "visible": "major efforts to to saturate",
+      "decision": "原图重复to to；保留源书重复词，不改为单个to。",
+      "evidence": "tmp/volume15/main-visual/detail-p-573.png",
+      "evidence_sha256": "3e27dfc69fa1b544ba2a3e1794080e21173bea5b6d74a02b485e9cd0e9aeabe0"
+    },
+    {
+      "pdf_page": 573,
+      "printed_page": 651,
+      "item": "body",
+      "visible": "progaganda",
+      "decision": "原图确印progaganda；不按常用拼写改成propaganda。",
+      "evidence": "tmp/volume15/main-visual/detail-p-573.png",
+      "evidence_sha256": "3e27dfc69fa1b544ba2a3e1794080e21173bea5b6d74a02b485e9cd0e9aeabe0"
+    },
+    {
+      "pdf_page": 573,
+      "printed_page": 651,
+      "item": "note62",
+      "visible": "a production teams’s income",
+      "decision": "原图teams后又有’s，保留源书所有格字形。",
+      "evidence": "tmp/volume15/chapter09-native/p-573-notes-2x.png",
+      "evidence_sha256": "31585b9df9b432882a76d586a3206b8913787e998018c6ef01a3e409602643a5"
+    },
+    {
+      "pdf_page": 576,
+      "printed_page": 654,
+      "item": "body",
+      "visible": "Mao Tes-tung’s plea",
+      "decision": "原图Tes-tung；保留原书转写误植，不静默改为Tse-tung。",
+      "evidence": "tmp/volume15/main-visual/detail-p-576.png",
+      "evidence_sha256": "05a5cc4e78b5cb5e6dc48d8e1f22f70dff2766a7032e928a34de4686a1fecbb0"
+    },
+    {
+      "pdf_page": 580,
+      "printed_page": 658,
+      "item": "body",
+      "visible": "the logic of arbitary class struggle",
+      "decision": "原图arbitary少r；保留源书错拼。",
+      "evidence": "tmp/volume15/main-visual/detail-p-580.png",
+      "evidence_sha256": "bf9043789a0e5f7801cf9e066be46bb1d589a02303bf163ad907e070c7e9ef98"
+    },
+    {
+      "pdf_page": 583,
+      "printed_page": 661,
+      "item": "body",
+      "visible": "Ghosts were wraithful commoners",
+      "decision": "原图为wraithful；按可见原词保留，不按词义换词。",
+      "evidence": "tmp/volume15/main-visual/detail-p-583.png",
+      "evidence_sha256": "448192bd52e5a223462f9d0dd67be61b171da4476c50afa7c2c17fbb5ae76d30"
+    },
+    {
+      "pdf_page": 584,
+      "printed_page": 662,
+      "item": "body",
+      "visible": "religious practicioners",
+      "decision": "原图确印practicioners；不静默改作practitioners。",
+      "evidence": "tmp/volume15/main-visual/detail-p-584.png",
+      "evidence_sha256": "9f3bf82824c8467f9ab6b6790a0141e163f2763b4c411683736bc9f291935a73"
+    },
+    {
+      "pdf_page": 586,
+      "printed_page": 664,
+      "item": "body dates",
+      "visible": "“One Hit Three Antis” Campaign of 1971; “Criticize Lin Piao, Criticize Confucius” campaign of 1973",
+      "decision": "两处年份确为原书1971及1973；只记录字面，不作外部年代真伪判定或改写。",
+      "evidence": "tmp/volume15/main-visual/detail-p-586.png",
+      "evidence_sha256": "b5044aed1e26bd41a9cf5b4cee5e27784ad3245797d3d5b53f4dc828d642e461"
+    },
+    {
+      "pdf_page": 591,
+      "printed_page": 669,
+      "item": "body",
+      "visible": "December 1979",
+      "evidence": "tmp/volume15/main-visual/detail-p-591.png",
+      "evidence_sha256": "89b8670938a29cb9845bbb96957ca2b8cb064d010be64ca75fb0c4c1ee65b2c6",
+      "decision": "原图明确为December1979；保留作者年代叙述，未按外部历史知识改写。"
+    },
+    {
+      "pdf_page": 593,
+      "printed_page": 671,
+      "item": "quoted text",
+      "visible": "childrens' interests",
+      "evidence": "tmp/volume15/main-visual/detail-p-593.png",
+      "evidence_sha256": "5b34e82e365c9c85b128d4ed2544abaf6d925f4b7733628db19f0de1a9f188ce",
+      "decision": "原印撇号位于s之后；保留引文源书写法，未改成children's。"
+    },
+    {
+      "pdf_page": 595,
+      "printed_page": 673,
+      "item": "note101",
+      "visible": "Fei Hsiao-tung",
+      "evidence": "tmp/volume15/chapter09-native/p-595-note-region.png",
+      "evidence_sha256": "712250c0ef6ec1a0930f7dfd25eb77e2038f8fa1e844f2d2cde849da3eb5d80a",
+      "decision": "原注作者名原图没有t后撇号；不按其他页或常见罗马化增补。"
+    },
+    {
+      "pdf_page": 599,
+      "printed_page": 677,
+      "item": "note107",
+      "visible": "Zhang Zhangru [Chang Chung-ju]",
+      "evidence": "tmp/volume15/chapter09-native/p-599-note-region.png",
+      "evidence_sha256": "8f1000524f27cf14991df3bea71978f097b916ddf7c67a4162cc00f382a44520",
+      "decision": "原图确为该双写法；不从中文姓名或地理/外部书目知识推修拼写。"
+    },
+    {
+      "pdf_page": 603,
+      "printed_page": 681,
+      "item": "note110",
+      "visible": "Chingfeng, 190-96, 217-18.",
+      "evidence": "tmp/volume15/chapter09-native/p-603-note-region.png",
+      "evidence_sha256": "fb44bbfc0d43397746412586589deaa9c2090deacec94a6ceafdd0ba551164c4",
+      "decision": "刊名OCR修复后，仍保留原书未列卷期/年份的书目形式，不补造。"
+    },
+    {
+      "pdf_page": 577,
+      "printed_page": 655,
+      "item": "body terminal mark",
+      "visible": "community* in raw; source community has an attached irregular terminal ink shape",
+      "decision": "原生图末y带贴附小墨形，未见清晰独立星号，也不足以判定源印字形或扫描瑕疵；不提交删除候选，raw保持。",
+      "evidence": "tmp/volume15/chapter09-native/p-577-community-2x.png",
+      "evidence_sha256": "b30748f68397ee8250e276a1dfc5d50f90b42a21c90cf3f0bf861e19b503aa16"
+    },
+    {
+      "pdf_page": 606,
+      "printed_page": 684,
+      "item": "note2",
+      "visible": "a \"primal\" port city",
+      "evidence": "tmp/volume15/chapter10-native/p-606-notes.png",
+      "evidence_sha256": "f6b23e0f6d5c1ac9d9c8f13fba29d332195403879432f4f302a81edbf491628c",
+      "decision": "原印为primal，未静默改为其他城市术语。"
+    },
+    {
+      "pdf_page": 611,
+      "printed_page": 689,
+      "item": "body quotation",
+      "visible": "yearned for for years",
+      "evidence": "tmp/volume15/main-visual/detail-p-611.png",
+      "evidence_sha256": "965537e7ea736dbbb74fb3053e6145869dffafbbe084c460198379808bd5af81",
+      "decision": "源书连用两个for，按原图保留。"
+    },
+    {
+      "pdf_page": 612,
+      "printed_page": 690,
+      "item": "body",
+      "visible": "inspections tours",
+      "evidence": "tmp/volume15/chapter10-native/p-612-body.png",
+      "evidence_sha256": "daa4418a8d5dc10a55c6d1d58981d59c7f7eb45a8f1743a5de6b88a31626e6fa",
+      "decision": "原印为复数inspections，未按语法改写。"
+    },
+    {
+      "pdf_page": 612,
+      "printed_page": 690,
+      "item": "romanization",
+      "visible": "(kan-pu) / kanpu",
+      "evidence": "tmp/volume15/chapter10-native/p-612-body.png",
+      "evidence_sha256": "daa4418a8d5dc10a55c6d1d58981d59c7f7eb45a8f1743a5de6b88a31626e6fa",
+      "decision": "作者括号罗马字与后引文采用不同断字符，均保留原状。"
+    },
+    {
+      "pdf_page": 620,
+      "printed_page": 698,
+      "item": "body",
+      "visible": "the Writer's Union",
+      "evidence": "tmp/volume15/chapter10-native/p-620-body.png",
+      "evidence_sha256": "6f4a5199700ddc51e0a39f07f452efe8e2fc291a6ae3886b52fa02bc8a850394",
+      "decision": "源书为Writer单数所有格，不补s或挪撇号。"
+    },
+    {
+      "pdf_page": 621,
+      "printed_page": 699,
+      "item": "body chronology",
+      "visible": "Five Antis Campaign of 1951-52",
+      "evidence": "tmp/volume15/main-visual/detail-p-621.png",
+      "evidence_sha256": "07c3d4848f116828a267db794f3dbc28bd221b451770b18fea86d90473c45324",
+      "decision": "原印年份1951—52，不从外部历史知识改写。"
+    },
+    {
+      "pdf_page": 627,
+      "printed_page": 705,
+      "item": "body quotation",
+      "visible": "situation: ‘They ... expected.”32",
+      "evidence": "tmp/volume15/chapter10-native/p-627-body.png",
+      "evidence_sha256": "6f8dcef449b89ab68ccaa79447a83dad1a904b93d3235e836214c4c64855f909",
+      "decision": "原图开引号为单引号而闭引号为双引号，保留原书不配对情况；不列为OCR修复。"
+    },
+    {
+      "pdf_page": 628,
+      "printed_page": 706,
+      "item": "body",
+      "visible": "mosquitos",
+      "evidence": "tmp/volume15/main-visual/detail-p-628.png",
+      "evidence_sha256": "82d650bbcabd10363028ed12b843a4f2bd41fd7326e088aa01cef6bbc1891ef4",
+      "decision": "原印拼写mosquitos，保留，不拼写规范化。"
+    },
+    {
+      "pdf_page": 628,
+      "printed_page": 706,
+      "item": "note34",
+      "visible": "93-127",
+      "evidence": "tmp/volume15/chapter10-native/p-628-notes.png",
+      "evidence_sha256": "59b31a96596171da94e1d1dc4901a4faf93dc31e4735824b1f839386fc2e7243",
+      "decision": "该注原图为93—127，与616原注21的92—122不同；保留各自书目定位，不互相覆盖。"
+    },
+    {
+      "pdf_page": 630,
+      "visible": "thier posts",
+      "decision": "Source visibly prints thier, retain original misspelling.",
+      "evidence": "tmp/volume15/main-visual/detail-p-630.png",
+      "evidence_sha256": "ae75b4e62b5a517368a1b2ad725d435b2e2ecc3731d039cb6d3958e7c56662fa"
+    },
+    {
+      "pdf_page": 633,
+      "note": 44,
+      "visible": "Sven Linqvist",
+      "decision": "Native source prints Linqvist without d, whereas nearby note39 has Lindqvist; preserve source form.",
+      "evidence": "tmp/volume15/main-visual/detail-p-633.png",
+      "evidence_sha256": "69f055b25a4c740a9925893383a8617348a57bb938bed99d6fffc88848ec013b"
+    },
+    {
+      "pdf_page": 634,
+      "visible": "Although life continued ... — but prospects",
+      "decision": "Original redundant although...but syntax retained, no copyediting.",
+      "evidence": "tmp/volume15/main-visual/detail-p-634.png",
+      "evidence_sha256": "d32bbbbddde5568fcc3e12c5980ae92c81bc7d8b131c22fea7004e674589588f"
+    },
+    {
+      "pdf_page": 644,
+      "note": 55,
+      "visible": "78 Hooper terms",
+      "decision": "Native source lacks a stop after78, retain original punctuation.",
+      "evidence": "tmp/volume15/main-visual/detail-p-644.png",
+      "evidence_sha256": "8a887852d8ac7387675dcef7be7d1de15d2c648072b081a82d00b12466038daf"
+    },
+    {
+      "pdf_page": 646,
+      "visible": "their childern were behaving",
+      "decision": "Source visibly prints childern, retain original misspelling.",
+      "evidence": "tmp/volume15/main-visual/detail-p-646.png",
+      "evidence_sha256": "1957a60de7a4e5b982cae0897f465625ef7f24d3f68eaa6c68d46d26ba72b125"
+    },
+    {
+      "pdf_page": 647,
+      "note": 60,
+      "visible": "China: a second Look",
+      "decision": "Source title prints capital Look, retain literal capitalization.",
+      "evidence": "tmp/volume15/main-visual/detail-p-647.png",
+      "evidence_sha256": "662021586336e2cb51c131c10a23e88d9de9e1a006b83530889b4d123feb9125"
+    },
+    {
+      "pdf_page": 656,
+      "printed_page": 734,
+      "item": "body",
+      "visible": "Cultrual Revolution",
+      "raw": "Cultrual\nRevolution",
+      "decision": "原图确印Cultrual（字母次序如此），保留源书错拼；不静默改为Cultural。",
+      "evidence": "tmp/volume15/chapter10-native/p-656-lower-2x.png",
+      "evidence_sha256": "3c480620f3b7bb6f93c3b8b184937a152fe311322f838f8c07990377434489ec"
     }
   ],
   "cross_page_notes_preserved": [
@@ -13168,6 +16211,26 @@
       "continuation_ends_before_new_note": 255,
       "handling": "原注跨页续文不另编号。",
       "evidence": "data/volume15/chapter04-note-inventory-p276-300.json"
+    },
+    {
+      "chapter": 10,
+      "note": 29,
+      "starts_pdf_page": 623,
+      "continues_pdf_page": 624,
+      "continuation_ends_before_new_note": 30,
+      "evidence_inventory": "data/volume15/chapter10-note-inventory.json",
+      "note_text_join": "On the correct handling of / contradictions among the people"
+    }
+  ],
+  "resolved_glyph_rechecks": [
+    {
+      "pdf_page": 433,
+      "original_note": 33,
+      "resolved_literal": "hsuan-tzu",
+      "candidate_record": "data/volume15/chapter06-note33-glyph-recheck-candidate.json",
+      "record_sha256": "1b9f107d04095c636e43f6770b440f03bb1f2c355b346be9a76527c88fdb9aea",
+      "report": "reports/volume15/2026-11-08_第6章原注33末词修复应用与恒等校核.json",
+      "prior_unresolved_records_preserved": true
     }
   ]
 }

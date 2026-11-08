@@ -1,0 +1,1165 @@
+{
+  "date": "2026-11-08",
+  "status": "第10章三段原文技术审计完成，87候选未应用",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_range": {
+    "pdf": [
+      604,
+      664
+    ],
+    "printed": [
+      682,
+      742
+    ]
+  },
+  "candidate_counts": [
+    50,
+    24,
+    13
+  ],
+  "candidate_total": 87,
+  "merged_candidate": {
+    "path": "data/volume15/chapter10-corrections-candidates-p604-664-merged.json",
+    "sha256": "1d98f3683f5c634e7d3661d80667bae7b29c48190b5641a54e4b3d1c681d4658"
+  },
+  "candidate_row_checks": [
+    {
+      "candidate_id": "chapter10-p604-628-c001",
+      "pdf_page": 605,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        1414,
+        1433
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c002",
+      "pdf_page": 606,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        3099,
+        3108
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c003",
+      "pdf_page": 607,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2963,
+        2977
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c004",
+      "pdf_page": 608,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2509,
+        2529
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c005",
+      "pdf_page": 609,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2830,
+        2852
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c006",
+      "pdf_page": 610,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2618,
+        2659
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c007",
+      "pdf_page": 610,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2678,
+        2701
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c008",
+      "pdf_page": 611,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2858,
+        2878
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c009",
+      "pdf_page": 612,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        851,
+        858
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c010",
+      "pdf_page": 612,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        1521,
+        1537
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c011",
+      "pdf_page": 612,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2799,
+        2810
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c012",
+      "pdf_page": 612,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2938,
+        2946
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c013",
+      "pdf_page": 613,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2839,
+        2856
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c014",
+      "pdf_page": 613,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        3002,
+        3011
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c015",
+      "pdf_page": 613,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        50,
+        60
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c016",
+      "pdf_page": 614,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2733,
+        2749
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c017",
+      "pdf_page": 615,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2908,
+        2916
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c018",
+      "pdf_page": 616,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2461,
+        2487
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c019",
+      "pdf_page": 616,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2880,
+        2895
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c020",
+      "pdf_page": 616,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2976,
+        3003
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c021",
+      "pdf_page": 616,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        3160,
+        3194
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c022",
+      "pdf_page": 618,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2716,
+        2729
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c023",
+      "pdf_page": 618,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2748,
+        2761
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c024",
+      "pdf_page": 618,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2887,
+        2924
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c025",
+      "pdf_page": 619,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        34,
+        56
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c026",
+      "pdf_page": 620,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        268,
+        284
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c027",
+      "pdf_page": 621,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        278,
+        293
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c028",
+      "pdf_page": 621,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2219,
+        2227
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c029",
+      "pdf_page": 621,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2250,
+        2262
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c030",
+      "pdf_page": 621,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2442,
+        2460
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c031",
+      "pdf_page": 622,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        0,
+        4
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c032",
+      "pdf_page": 623,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        33,
+        55
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c033",
+      "pdf_page": 623,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2640,
+        2645
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c034",
+      "pdf_page": 623,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2756,
+        2763
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c035",
+      "pdf_page": 623,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        3036,
+        3049
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c036",
+      "pdf_page": 623,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        3103,
+        3129
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c037",
+      "pdf_page": 624,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2160,
+        2176
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c038",
+      "pdf_page": 624,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2594,
+        2608
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c039",
+      "pdf_page": 624,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2671,
+        2681
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c040",
+      "pdf_page": 624,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2695,
+        2712
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c041",
+      "pdf_page": 625,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        27,
+        52
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c042",
+      "pdf_page": 625,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        1108,
+        1143
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c043",
+      "pdf_page": 627,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        395,
+        415
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c044",
+      "pdf_page": 627,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2462,
+        2474
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c045",
+      "pdf_page": 627,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2734,
+        2743
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c046",
+      "pdf_page": 627,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2788,
+        2805
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c047",
+      "pdf_page": 627,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2977,
+        2991
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c048",
+      "pdf_page": 627,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        3046,
+        3064
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c049",
+      "pdf_page": 627,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        3164,
+        3182
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p604-628-c050",
+      "pdf_page": 628,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        3148,
+        3163
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c001",
+      "pdf_page": 629,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        1232,
+        1244
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c002",
+      "pdf_page": 629,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2787,
+        2806
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c003",
+      "pdf_page": 629,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2825,
+        2841
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c004",
+      "pdf_page": 633,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        786,
+        800
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c005",
+      "pdf_page": 633,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2764,
+        2792
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c006",
+      "pdf_page": 634,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        1156,
+        1164
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c007",
+      "pdf_page": 635,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2540,
+        2551
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c008",
+      "pdf_page": 635,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2732,
+        2754
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c009",
+      "pdf_page": 635,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2989,
+        2996
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c010",
+      "pdf_page": 636,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2821,
+        2831
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c011",
+      "pdf_page": 638,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        378,
+        388
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c012",
+      "pdf_page": 638,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2662,
+        2689
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c013",
+      "pdf_page": 638,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2715,
+        2727
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c014",
+      "pdf_page": 640,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2631,
+        2646
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c015",
+      "pdf_page": 640,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2777,
+        2807
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c016",
+      "pdf_page": 642,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2475,
+        2491
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c017",
+      "pdf_page": 643,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2671,
+        2690
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c018",
+      "pdf_page": 644,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        386,
+        400
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c019",
+      "pdf_page": 644,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        593,
+        616
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c020",
+      "pdf_page": 644,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2381,
+        2393
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c021",
+      "pdf_page": 644,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2522,
+        2533
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c022",
+      "pdf_page": 647,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        153,
+        174
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c023",
+      "pdf_page": 647,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2781,
+        2795
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p629-650-c024",
+      "pdf_page": 650,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2754,
+        2780
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c001",
+      "pdf_page": 651,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        399,
+        417
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c002",
+      "pdf_page": 652,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2837,
+        2846
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c003",
+      "pdf_page": 653,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        3045,
+        3063
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c004",
+      "pdf_page": 654,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2555,
+        2569
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c005",
+      "pdf_page": 654,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        3164,
+        3181
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c006",
+      "pdf_page": 655,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2380,
+        2407
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c007",
+      "pdf_page": 655,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2806,
+        2832
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c008",
+      "pdf_page": 655,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2834,
+        2839
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c009",
+      "pdf_page": 658,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2608,
+        2617
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c010",
+      "pdf_page": 658,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2999,
+        3057
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c011",
+      "pdf_page": 658,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        3114,
+        3120
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c012",
+      "pdf_page": 661,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2732,
+        2744
+      ],
+      "evidence_sha256_verified": true
+    },
+    {
+      "candidate_id": "chapter10-p651-664-c013",
+      "pdf_page": 664,
+      "raw_unique": 1,
+      "sequential_current_unique": 1,
+      "raw_span": [
+        2143,
+        2149
+      ],
+      "evidence_sha256_verified": true
+    }
+  ],
+  "source_reports": [
+    {
+      "path": "reports/volume15/2026-11-08_第10章源页604-628技术审计.json",
+      "sha256": "b5b59f5e5b787827bf2e5e4a0a93de9b5bed1eab20b5ec33610814c3fd87b726"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第10章源页629-650技术审计.json",
+      "sha256": "864e9b0e38d26ce5b4cb629f7ffde8d7db6c52d84262a68a0011c15221a94f6d"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第10章源页651-664技术审计.json",
+      "sha256": "5cd0bec17613e586d0ed9591b84f54eb5e9b33306f3c9414e775de82ec3969a5"
+    }
+  ],
+  "full_source_structure": {
+    "path": "data/volume15/chapter10-source-structure.json",
+    "sha256": "568991e97826e0ac024689540166115c01eed5e6b193b2bcab25ab8a27c39031"
+  },
+  "full_note_inventory": {
+    "path": "data/volume15/chapter10-note-inventory.json",
+    "sha256": "482d4557b1a9870b7f8f78ad6ffc2c7b42ef334ca7d2d63c196f18025e15f631"
+  },
+  "all_raw_and_current_sequential_find_unique": true,
+  "no_duplicates_or_overlaps": true,
+  "all_source_image_hashes_verified": true,
+  "original_notes": 78,
+  "cross_page_notes": [
+    29
+  ],
+  "cross_page_note29_from623_to624_before_note30": true,
+  "source_cautions_preserved": [
+    {
+      "pdf_page": 606,
+      "printed_page": 684,
+      "item": "note2",
+      "visible": "a \"primal\" port city",
+      "evidence": "tmp/volume15/chapter10-native/p-606-notes.png",
+      "evidence_sha256": "f6b23e0f6d5c1ac9d9c8f13fba29d332195403879432f4f302a81edbf491628c",
+      "decision": "原印为primal，未静默改为其他城市术语。"
+    },
+    {
+      "pdf_page": 611,
+      "printed_page": 689,
+      "item": "body quotation",
+      "visible": "yearned for for years",
+      "evidence": "tmp/volume15/main-visual/detail-p-611.png",
+      "evidence_sha256": "965537e7ea736dbbb74fb3053e6145869dffafbbe084c460198379808bd5af81",
+      "decision": "源书连用两个for，按原图保留。"
+    },
+    {
+      "pdf_page": 612,
+      "printed_page": 690,
+      "item": "body",
+      "visible": "inspections tours",
+      "evidence": "tmp/volume15/chapter10-native/p-612-body.png",
+      "evidence_sha256": "daa4418a8d5dc10a55c6d1d58981d59c7f7eb45a8f1743a5de6b88a31626e6fa",
+      "decision": "原印为复数inspections，未按语法改写。"
+    },
+    {
+      "pdf_page": 612,
+      "printed_page": 690,
+      "item": "romanization",
+      "visible": "(kan-pu) / kanpu",
+      "evidence": "tmp/volume15/chapter10-native/p-612-body.png",
+      "evidence_sha256": "daa4418a8d5dc10a55c6d1d58981d59c7f7eb45a8f1743a5de6b88a31626e6fa",
+      "decision": "作者括号罗马字与后引文采用不同断字符，均保留原状。"
+    },
+    {
+      "pdf_page": 620,
+      "printed_page": 698,
+      "item": "body",
+      "visible": "the Writer's Union",
+      "evidence": "tmp/volume15/chapter10-native/p-620-body.png",
+      "evidence_sha256": "6f4a5199700ddc51e0a39f07f452efe8e2fc291a6ae3886b52fa02bc8a850394",
+      "decision": "源书为Writer单数所有格，不补s或挪撇号。"
+    },
+    {
+      "pdf_page": 621,
+      "printed_page": 699,
+      "item": "body chronology",
+      "visible": "Five Antis Campaign of 1951-52",
+      "evidence": "tmp/volume15/main-visual/detail-p-621.png",
+      "evidence_sha256": "07c3d4848f116828a267db794f3dbc28bd221b451770b18fea86d90473c45324",
+      "decision": "原印年份1951—52，不从外部历史知识改写。"
+    },
+    {
+      "pdf_page": 627,
+      "printed_page": 705,
+      "item": "body quotation",
+      "visible": "situation: ‘They ... expected.”32",
+      "evidence": "tmp/volume15/chapter10-native/p-627-body.png",
+      "evidence_sha256": "6f8dcef449b89ab68ccaa79447a83dad1a904b93d3235e836214c4c64855f909",
+      "decision": "原图开引号为单引号而闭引号为双引号，保留原书不配对情况；不列为OCR修复。"
+    },
+    {
+      "pdf_page": 628,
+      "printed_page": 706,
+      "item": "body",
+      "visible": "mosquitos",
+      "evidence": "tmp/volume15/main-visual/detail-p-628.png",
+      "evidence_sha256": "82d650bbcabd10363028ed12b843a4f2bd41fd7326e088aa01cef6bbc1891ef4",
+      "decision": "原印拼写mosquitos，保留，不拼写规范化。"
+    },
+    {
+      "pdf_page": 628,
+      "printed_page": 706,
+      "item": "note34",
+      "visible": "93-127",
+      "evidence": "tmp/volume15/chapter10-native/p-628-notes.png",
+      "evidence_sha256": "59b31a96596171da94e1d1dc4901a4faf93dc31e4735824b1f839386fc2e7243",
+      "decision": "该注原图为93—127，与616原注21的92—122不同；保留各自书目定位，不互相覆盖。"
+    },
+    {
+      "pdf_page": 630,
+      "visible": "thier posts",
+      "decision": "Source visibly prints thier, retain original misspelling.",
+      "evidence": "tmp/volume15/main-visual/detail-p-630.png",
+      "evidence_sha256": "ae75b4e62b5a517368a1b2ad725d435b2e2ecc3731d039cb6d3958e7c56662fa"
+    },
+    {
+      "pdf_page": 633,
+      "note": 44,
+      "visible": "Sven Linqvist",
+      "decision": "Native source prints Linqvist without d, whereas nearby note39 has Lindqvist; preserve source form.",
+      "evidence": "tmp/volume15/main-visual/detail-p-633.png",
+      "evidence_sha256": "69f055b25a4c740a9925893383a8617348a57bb938bed99d6fffc88848ec013b"
+    },
+    {
+      "pdf_page": 634,
+      "visible": "Although life continued ... — but prospects",
+      "decision": "Original redundant although...but syntax retained, no copyediting.",
+      "evidence": "tmp/volume15/main-visual/detail-p-634.png",
+      "evidence_sha256": "d32bbbbddde5568fcc3e12c5980ae92c81bc7d8b131c22fea7004e674589588f"
+    },
+    {
+      "pdf_page": 644,
+      "note": 55,
+      "visible": "78 Hooper terms",
+      "decision": "Native source lacks a stop after78, retain original punctuation.",
+      "evidence": "tmp/volume15/main-visual/detail-p-644.png",
+      "evidence_sha256": "8a887852d8ac7387675dcef7be7d1de15d2c648072b081a82d00b12466038daf"
+    },
+    {
+      "pdf_page": 646,
+      "visible": "their childern were behaving",
+      "decision": "Source visibly prints childern, retain original misspelling.",
+      "evidence": "tmp/volume15/main-visual/detail-p-646.png",
+      "evidence_sha256": "1957a60de7a4e5b982cae0897f465625ef7f24d3f68eaa6c68d46d26ba72b125"
+    },
+    {
+      "pdf_page": 647,
+      "note": 60,
+      "visible": "China: a second Look",
+      "decision": "Source title prints capital Look, retain literal capitalization.",
+      "evidence": "tmp/volume15/main-visual/detail-p-647.png",
+      "evidence_sha256": "662021586336e2cb51c131c10a23e88d9de9e1a006b83530889b4d123feb9125"
+    },
+    {
+      "pdf_page": 656,
+      "printed_page": 734,
+      "item": "body",
+      "visible": "Cultrual Revolution",
+      "raw": "Cultrual\nRevolution",
+      "decision": "原图确印Cultrual（字母次序如此），保留源书错拼；不静默改为Cultural。",
+      "evidence": "tmp/volume15/chapter10-native/p-656-lower-2x.png",
+      "evidence_sha256": "3c480620f3b7bb6f93c3b8b184937a152fe311322f838f8c07990377434489ec"
+    }
+  ],
+  "remaining_unresolved": [],
+  "actual_visual_scope": "两个技术读者及本代理分段实际看604—664全61页260dpi；各批原像素裁片、目录及章间边界看图均在绑定原报告列明。不把生成未看的图片当已查看。",
+  "shared_identity_at_validation": {
+    "data/volume15/volume15-pages.json": "26ce4f0e4e7ad994406e63e4e3621553d7385b23f6b58d9a1a7fb6e2853c3692",
+    "data/volume15/volume15-extraction-corrections.json": "3b0aec46afa5b3e1492b1390ca4eb932dacf4a142952c05c140dabd1e3d5e9ad",
+    "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md": "54aac82a32ecdc193a6fb01216642362a4a6c804665bddbc2f310680eafb1595"
+  },
+  "current_shared_correction_count": 1687,
+  "shared_english_layer_and_manuscript_unchanged": true,
+  "all_three_historical_batches_unchanged": true,
+  "chinese_progress_readme_pdf_modified": false,
+  "applied": false,
+  "limits": "原图技术核对与完整翻译、逐句语义精校不同。当前87条均仅候选，需根代理串行通知后才应用；不改原书真实拼写/年代或中文。"
+}

@@ -1,0 +1,176 @@
+{
+  "date": "2026-11-08",
+  "chapter": 9,
+  "title": "The countryside under communism",
+  "author": "Richard Madsen",
+  "historical_affiliation": "Professor of Sociology, The University of California, San Diego",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    541,
+    603
+  ],
+  "printed_page_range": [
+    619,
+    681
+  ],
+  "byline_on_opening_page": false,
+  "author_evidence": {
+    "path": "tmp/volume15/main-visual/detail-p-9.png",
+    "sha256": "93e9f2daa94a072527bc6207f2cb385b45a716ce3a7ed3e44845c6ac26f8c539"
+  },
+  "headings": [
+    {
+      "pdf_page": 541,
+      "text": "THE COUNTRYSIDE UNDER COMMUNISM",
+      "style": "chapter title"
+    },
+    {
+      "pdf_page": 541,
+      "text": "ESTABLISHING A NEW ECONOMIC AND POLITICAL SYSTEM,1949–1955",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 541,
+      "text": "The fabric of rural Chinese society",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 546,
+      "text": "Land reform",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 550,
+      "text": "Mutual aid",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 555,
+      "text": "REMAKING SOCIETY,1955–1963",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 555,
+      "text": "Collectivization",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 568,
+      "printed_page": 646,
+      "subheading": "Retrenchment",
+      "scope": "within assigned range"
+    },
+    {
+      "pdf_page": 575,
+      "printed_page": 653,
+      "heading": "CREATING A “NEW SOCIALIST PERSON,” 1963–1976",
+      "style": "major centered",
+      "subheading": "Struggles over leadership",
+      "subheading_style": "centered italic"
+    },
+    {
+      "pdf_page": 582,
+      "printed_page": 660,
+      "heading": "The Cultural Revolution",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 583,
+      "printed_page": 661,
+      "heading": "Religion and ritual",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 587,
+      "printed_page": 665,
+      "heading": "Beleaguered villages",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 591,
+      "printed_page": 669,
+      "text": "UNDOING THE NEW, 1977 AND BEYOND",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 591,
+      "printed_page": 669,
+      "text": "Decollectivization",
+      "style": "italic subsection"
+    },
+    {
+      "pdf_page": 593,
+      "printed_page": 671,
+      "text": "Marriage and family",
+      "style": "italic subsection"
+    },
+    {
+      "pdf_page": 597,
+      "printed_page": 675,
+      "text": "CONCLUSIONS",
+      "style": "major centered within page"
+    }
+  ],
+  "tables": [],
+  "maps": [],
+  "other_illustrations": [],
+  "complex_columns": false,
+  "note_inventory": {
+    "path": "data/volume15/chapter09-note-inventory.json",
+    "sha256": "815ce0e515f7e139216a194ad6bfa54cf55c94f2857d9ba3f2c383a076bc16fd"
+  },
+  "actual_end": {
+    "last_pdf_page": 603,
+    "last_printed_page": 681,
+    "last_body_opening": "ilies. Although shamans and fortune-tellers have been suppressed,",
+    "preceding_pdf_page_word_end": "fam-",
+    "last_body_tail": "seem, though outlawed, to be still alive.",
+    "last_original_note_number": 110,
+    "note110_complete_on603": true,
+    "large_blank_area_below_final_note_visible": true,
+    "no_continuing_chapter9_sentence_or_footnote_into604": true,
+    "next_page_actual_title": {
+      "pdf_page": 604,
+      "printed_page": 682,
+      "chapter_number": 10,
+      "title": "URBAN LIFE IN THE PEOPLE'S REPUBLIC"
+    },
+    "subsequent_boundary_views": {
+      "pdf605": "URBAN LIFE; printed683; originalnote1",
+      "pdf606": "URBAN LIFE; printed684; originalnote2; THE EARLY YEARS,1949-1956"
+    },
+    "boundary_determined_from_final_paragraph_and_note_plus_actual_next_chapter_heading": true,
+    "not_inferred_only_from_next_chapter_page_number": true
+  },
+  "next_chapter": {
+    "pdf_page": 604,
+    "printed_page": 682,
+    "visible_heading": "CHAPTER10 / URBAN LIFE IN THE PEOPLE'S REPUBLIC",
+    "scope": "仅章间边界，不计第10章审计完成"
+  },
+  "primary_additional_boundary_images_actually_viewed": [
+    {
+      "path": "tmp/volume15/main-visual/detail-p-602.png",
+      "sha256": "82568502d2b0df1b88b6a5acf937b08fb5f4ed25927e795fe5a071bb88491e87"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-603.png",
+      "sha256": "aac401036cc0ca4dbc4d43f268aea96960fc514977dbec477bec823d41eb2d18"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-604.png",
+      "sha256": "a1ff7d7a49781dc857b1508fcb4a71630e4cba2536c32e9e1cbae97acfba1e00"
+    }
+  ],
+  "source_reports": [
+    {
+      "path": "reports/volume15/2026-11-08_第9章源页571-587技术审计.json",
+      "sha256": "07a2e326f7907fa6c69d9bebc3dfeb10b31270ad1aeb0c24c9181a1a6ddafe50"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第9章源页588-603技术审计.json",
+      "sha256": "9c3874176dd03e9bfcc88106691c18e00a3912c63109cee26f000c40c9751a0b"
+    }
+  ],
+  "limits": "章末根据603末段/注110和留白及604实际新章标题核定，不只按目录反推。"
+}

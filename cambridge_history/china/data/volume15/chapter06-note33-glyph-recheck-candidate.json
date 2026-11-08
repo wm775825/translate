@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 6,
+  "pdf_page": 433,
+  "printed_page": 511,
+  "original_note_number": 33,
+  "status": "Independent appended glyph recheck, clearly resolved from native-pixel evidence; candidate only, unapplied.",
+  "input_pages_file_sha256": "2d9caa2bf130e63eaa45a1e0d0eff11561da5433f2910871f517219966b0f907",
+  "raw_page_text_sha256": "d533f988d6d48befdee04180ac440f8d1734451acd796f01ba42a1afa28de4fe",
+  "current_page_text_sha256": "295b776b25b313769f245789730b4dc12be61e726a5a5cef62ff704cc40c75c4",
+  "original_raw_word": "bsuan-t^ii",
+  "current_word_at_review": "hsuan-t^ii",
+  "visible_literal_reading": "hsuan-tzu",
+  "visible_suffix": "tzu",
+  "corrections": [
+    {
+      "candidate_id": "chapter06-p433-note33-final-word-independent-recheck",
+      "pdf_page": 433,
+      "find": "t^ii",
+      "replace": "tzu",
+      "raw_unique_match_count": 1,
+      "current_unique_match_count": 1,
+      "sequential_in_memory_unique_match_count": 1,
+      "evidence": "tmp/volume15/chapter06-note33-recheck/last-word-6x.png",
+      "evidence_sha256": "0c84a231e618d2e4b3a66cf46b91c26fbeed01aa09a4adce7d079346c5a9098a",
+      "applied": false,
+      "reason": "Native-pixel enlarged reading is tzu: one italic z with descending curved foot followed by one u. No separate circumflex, two i letters, umlaut or apostrophe occurs over this suffix. Existing hsuan prefix is retained."
+    }
+  ],
+  "glyph_observations": [
+    {
+      "item": "t",
+      "visible_evidence": "The t stroke in the suffix matches the italic t in preceding ti and t'iao on the same line; t'iao has its own visibly separate raised apostrophe."
+    },
+    {
+      "item": "z",
+      "visible_evidence": "The middle glyph has a short upper stroke, connecting sloping middle and curved descending foot, a single italic z. There is no separate raised caret at this position. No independent same-font second z is available in the immediately adjacent italic title; no claim of such a comparator is made."
+    },
+    {
+      "item": "u",
+      "visible_evidence": "The final vowel is one italic u with two connected strokes and a baseline return, matching the u form in immediately preceding hsuan; it is not two dotted i characters."
+    },
+    {
+      "item": "umlaut",
+      "visible_evidence": "The adjacent yü visibly has two separate dots above the vowel. No analogous pair of dots is visible above the final u of tzu."
+    },
+    {
+      "item": "apostrophe",
+      "visible_evidence": "The raised apostrophe in t'iao is visible and spatially separate; no corresponding raised apostrophe follows the t of tzu."
+    }
+  ],
+  "crop_generation": {
+    "source_native_dimensions": [
+      1770,
+      2754
+    ],
+    "line_crop_native_pixel_box": [
+      190,
+      2340,
+      1520,
+      2420
+    ],
+    "line_view_scale": 3,
+    "target_crop_native_pixel_box": [
+      690,
+      2350,
+      885,
+      2420
+    ],
+    "target_view_scale": 6,
+    "resampling": "nearest-neighbour viewing copies only; native PNG unchanged"
+  },
+  "actually_viewed_evidence": [
+    {
+      "path": "tmp/volume15/chapter06-native/p-433.png",
+      "sha256": "eb91b5e2841adcc48c3e0073e7839f745638ee5b0651d7ceb9845695fdc40d72",
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/chapter06-note33-qa.png",
+      "sha256": "e6bece1778ec6aa1bc0b995a2b188f0ce3a349f707ad306c2bfc792210b5645f",
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/chapter06-note33-recheck/note33-line-3x.png",
+      "sha256": "e35307c3b59e08086a5b2677e3da496e46604a786791fe1cc5b3475c071fbb8f",
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/chapter06-note33-recheck/last-word-6x.png",
+      "sha256": "0c84a231e618d2e4b3a66cf46b91c26fbeed01aa09a4adce7d079346c5a9098a",
+      "actually_viewed": true
+    }
+  ],
+  "earlier_unresolved_records_preserved": [
+    {
+      "path": "data/volume15/chapter06-corrections-candidates-p426-443.json",
+      "sha256": "e725a59fb34e6e7cf729245bf672b91b31c7b4f5951f6e1194eb6b7088616a95"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第6章源页426-443技术审计.json",
+      "sha256": "2227f71972b67ae8b43d85f23b81f15f142fc37eeb6f2f148000bed89c88a7b8"
+    }
+  ],
+  "external_bibliography_or_Chinese_title_used": false,
+  "source_or_shared_layer_or_chinese_modified": false,
+  "applied": false,
+  "limits": "Only this note33 suffix is rechecked. Earlier unresolved reports retain their original historical conclusions; this appended evidence does not rewrite them."
+}

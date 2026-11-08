@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-08",
+  "chapter": 8,
+  "title": "Creativity and politics",
+  "author": "Douwe Fokkema",
+  "historical_affiliation": "Professor of Comparative Literature, University of Utrecht",
+  "title_evidence": "tmp/volume15/main-visual/detail-p-516.png",
+  "author_evidence": "tmp/volume15/main-visual/detail-p-9.png",
+  "author_evidence_printed_page": "ix",
+  "byline_on_opening_page": false,
+  "actual_body_pdf_page_range": [
+    516,
+    537
+  ],
+  "actual_body_printed_page_range": [
+    594,
+    615
+  ],
+  "basis": "Actual chapter title, actual complete final paragraph on537, and independently viewed blank/part-title pages538–540; not inferred solely from chapter9 start.",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "headings": [
+    {
+      "pdf_page": 517,
+      "printed_page": 595,
+      "text": "LAUNCHING THE CULTURAL REVOLUTION: IDEOLOGICAL ATTACKS ON WRITERS, DISORGANIZATION OF THE CULTURAL BUREAUCRACY"
+    },
+    {
+      "pdf_page": 522,
+      "printed_page": 600,
+      "text": "CHANGES IN THE LITERARY SYSTEM"
+    },
+    {
+      "pdf_page": 529,
+      "printed_page": 607,
+      "text": "THE MODEL PEKING OPERAS ON CONTEMPORARY REVOLUTIONARY THEMES"
+    },
+    {
+      "pdf_page": 533,
+      "printed_page": 611,
+      "text": "1976 AND THE EMERGENCE OF “SCAR LITERATURE”"
+    }
+  ],
+  "chapter_boundary_pages": [
+    {
+      "pdf_page": 538,
+      "nominal_printed_slot": 616,
+      "visible_printed_page_number": null,
+      "kind": "blank after chapter8",
+      "visible_content": "Cambridge Histories Online copyright footer only",
+      "evidence": "tmp/volume15/main-visual/detail-p-538.png"
+    },
+    {
+      "pdf_page": 539,
+      "nominal_printed_slot": 617,
+      "visible_printed_page_number": null,
+      "kind": "part title",
+      "visible_content": "PART IV / LIFE AND LETTERS / UNDER COMMUNISM, plus copyright footer",
+      "evidence": "tmp/volume15/main-visual/detail-p-539.png"
+    },
+    {
+      "pdf_page": 540,
+      "nominal_printed_slot": 618,
+      "visible_printed_page_number": null,
+      "kind": "blank verso of part title",
+      "visible_content": "Cambridge Histories Online copyright footer only",
+      "evidence": "tmp/volume15/main-visual/detail-p-540.png"
+    }
+  ],
+  "tables": [],
+  "maps": [],
+  "other_illustrations": [],
+  "poems": [
+    {
+      "pdf_page": 525,
+      "printed_page": 603,
+      "type": "indented verse",
+      "line_count": 3,
+      "stanza_count": 1,
+      "lines": [
+        "Sheets of cloud serve as paper for poems,",
+        "The deep water in the lake our ink,",
+        "The pointed trees just so many brushes."
+      ],
+      "note_call": 8,
+      "lead_in_on_previous_pdf_page": 524,
+      "evidence": "tmp/volume15/main-visual/detail-p-525.png"
+    }
+  ],
+  "block_quotations": [
+    {
+      "pdf_page": 529,
+      "printed_page": 607,
+      "type": "smaller-type block prose quotation",
+      "paragraph_count": 1,
+      "printed_line_count": 5,
+      "not_a_poem": true,
+      "text": "We should take up historical operas only on the condition that the carrying out of the main task (that of portraying contemporary life and creating images of workers, peasants and soldiers) is not impeded. Except for those about ghosts and those extolling capitulation and betrayal, good traditional operas can all be staged.",
+      "note_call": 18,
+      "evidence": "tmp/volume15/main-visual/detail-p-529.png"
+    }
+  ],
+  "audit_report": {
+    "path": "reports/volume15/2026-11-08_第8章源页516-540技术审计.json",
+    "sha256": "907c84224222ee7251c8a36bc697187bf9a6e93e005632c13067457e790f6d13"
+  },
+  "limits": "仅原书结构及已列技术核对，不证明翻译语义精校。"
+}

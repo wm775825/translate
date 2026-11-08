@@ -1,0 +1,350 @@
+{
+  "date": "2026-11-08",
+  "map_number": 7,
+  "source_kind": "Separate publisher low-resolution preview, not a recovered main-PDF map",
+  "preview_asset": {
+    "path": "第十五卷/assets/map-07-publisher-preview.jpg",
+    "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+    "bytes": 109432,
+    "dimensions": [
+      800,
+      626
+    ],
+    "reencoded": false,
+    "resized": false,
+    "AI_or_pixel_enhancement": false
+  },
+  "source_identity_record": {
+    "path": "data/volume15/map-07-publisher-recovery-2026-11-08.json",
+    "sha256": "a635ea7f88f0c92395d5b66f24ca376d58ff91b68dcd80c8686807fbbca7bb41"
+  },
+  "status": "Independent English transcription candidate of legible preview text only; unapplied.",
+  "caption": {
+    "text": "MAP 7. Population",
+    "evidence": {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/caption-footer-5x.png",
+      "sha256": "7ab41de7d5a0fe6804bd4051a3518eae567e5561985e60ffd483824bdff0351e"
+    }
+  },
+  "population_density_legend": {
+    "heading": "Population per km²",
+    "evidence": {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/legend-6x.png",
+      "sha256": "0e0af06db3527ed67b497e5ac205a4851b46e1e8a01e24cff0c161fa539d5320"
+    },
+    "bands_top_to_bottom": [
+      {
+        "position": 1,
+        "text": null,
+        "visible_fragment": "800.0 — [?]1000",
+        "lower_numeric_text": "800.0",
+        "terminal_numeric_text": "1000",
+        "operator_before_1000": null,
+        "uncertainty": "The tiny mark immediately before1000 cannot be certified as >or≥from the available JPEG pixels. Do not silently choose an operator."
+      },
+      {
+        "position": 2,
+        "text": "400.0–799.9"
+      },
+      {
+        "position": 3,
+        "text": "100.0–399.9"
+      },
+      {
+        "position": 4,
+        "text": "1.0–99.9"
+      },
+      {
+        "position": 5,
+        "text": "<1.0"
+      }
+    ],
+    "summary_label": "(All China 105.0)",
+    "summary_numeric_text": "105.0"
+  },
+  "million_cities_box": {
+    "heading": "The million cities",
+    "visible_count": 17,
+    "labels_in_printed_top_to_bottom_order": [
+      {
+        "position": 1,
+        "english": "Canton",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 2,
+        "english": "Chengtu",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 3,
+        "english": "Chungking",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 4,
+        "english": "Harbin",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 5,
+        "english": "Kaohsiung",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 6,
+        "english": "Luta",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 7,
+        "english": "Nanking",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 8,
+        "english": "Pao-t'ou",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 9,
+        "english": "Peking",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 10,
+        "english": "Shanghai",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 11,
+        "english": "Shenyang",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 12,
+        "english": "Sian",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 13,
+        "english": "Taipei",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 14,
+        "english": "Taiyuan",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 15,
+        "english": "Tientsin",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 16,
+        "english": "Tsingtao",
+        "confidence": "readable literal text"
+      },
+      {
+        "position": 17,
+        "english": "Wuhan",
+        "confidence": "readable literal text"
+      }
+    ],
+    "evidence": {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/million-cities-6x.png",
+      "sha256": "70f0826eed3c54c540d6b889162f86bfe600bb569c09fc02dac998b6c335c927"
+    },
+    "note": "Source spellings and the apostrophe in Pao-t'ou retained; no modern place-name substitutions or Chinese translations."
+  },
+  "distribution_histogram": {
+    "heading": "Distribution histogram",
+    "heading_visible_lines": [
+      "Distribution",
+      "histogram"
+    ],
+    "explanatory_note": "(The calculation of average population density is based on land area of each city or county)",
+    "explanatory_note_visible_lines": [
+      "(The calculation of average population",
+      "density is based on land area of each",
+      "city or county)"
+    ],
+    "y_axis_label": "Percentage of county units",
+    "y_axis_tick_texts": [
+      "0",
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "x_axis_label": "Population density (persons per km²)",
+    "x_axis_tick_texts": [
+      "0",
+      "200",
+      "400",
+      "600",
+      "800",
+      "1000",
+      "1200",
+      "1400",
+      "1600"
+    ],
+    "bar_height_values": null,
+    "bar_height_values_note": "Bars have no printed numerical values. No values have been estimated from pixel height or inferred from the axis.",
+    "evidence": {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/histogram-4x.png",
+      "sha256": "ec02b407b32f28016362f3c793ccb622ea9ebde8a41473007164b049729d4c91"
+    }
+  },
+  "scale": {
+    "upper_labelled_tick_texts": [
+      "0",
+      "500",
+      "1000km"
+    ],
+    "lower_labelled_tick_texts": [
+      "0",
+      "500miles"
+    ],
+    "evidence": {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/scale-5x.png",
+      "sha256": "d015f724b99e217df6a56dd2c017319de48dd6e8fbbf34dc62b5fbe028a605ea"
+    },
+    "note": "Unlabelled intermediate ticks have not been assigned inferred numbers."
+  },
+  "copyright_footer": {
+    "text": "Cambridge Histories Online © Cambridge University Press, 2008",
+    "evidence": {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/caption-footer-5x.png",
+      "sha256": "7ab41de7d5a0fe6804bd4051a3518eae567e5561985e60ffd483824bdff0351e"
+    },
+    "role": "Publisher footer outside the map frame, not a geographical map label."
+  },
+  "other_geographical_text_in_map_body": [],
+  "other_geographical_text_note": "No separately printed place names are legible inside the map body itself; the readable city names occur in the right-hand list. No names have been assigned to unlabelled shapes.",
+  "unresolved_items": [
+    {
+      "item": "highest population-density legend operator",
+      "value": null,
+      "visible_fragment": "800.0 — [?]1000",
+      "evidence": {
+        "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/legend-6x.png",
+        "sha256": "0e0af06db3527ed67b497e5ac205a4851b46e1e8a01e24cff0c161fa539d5320"
+      },
+      "decision": "Retain null pending a clearer legitimate source; do not normalize the tiny mark from expectations."
+    }
+  ],
+  "actually_viewed_images": [
+    {
+      "path": "第十五卷/assets/map-07-publisher-preview.jpg",
+      "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+      "actually_viewed": true,
+      "native_original_bytes": true
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/preview-qa-nearest2x.png",
+      "sha256": "5cdff47f963aa358a770d2a35ff8dc881ce70d7bb1150771a7ed912c20c2c90a",
+      "actually_viewed": true,
+      "view_scale": 2,
+      "resampling": "nearest-neighbour"
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/legend-6x.png",
+      "sha256": "0e0af06db3527ed67b497e5ac205a4851b46e1e8a01e24cff0c161fa539d5320",
+      "source_native_pixel_crop_box": [
+        40,
+        38,
+        177,
+        128
+      ],
+      "view_scale": 6,
+      "resampling": "nearest-neighbour viewing copy",
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/million-cities-6x.png",
+      "sha256": "70f0826eed3c54c540d6b889162f86bfe600bb569c09fc02dac998b6c335c927",
+      "source_native_pixel_crop_box": [
+        665,
+        373,
+        731,
+        519
+      ],
+      "view_scale": 6,
+      "resampling": "nearest-neighbour viewing copy",
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/histogram-4x.png",
+      "sha256": "ec02b407b32f28016362f3c793ccb622ea9ebde8a41473007164b049729d4c91",
+      "source_native_pixel_crop_box": [
+        37,
+        390,
+        290,
+        570
+      ],
+      "view_scale": 4,
+      "resampling": "nearest-neighbour viewing copy",
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/scale-5x.png",
+      "sha256": "d015f724b99e217df6a56dd2c017319de48dd6e8fbbf34dc62b5fbe028a605ea",
+      "source_native_pixel_crop_box": [
+        584,
+        532,
+        758,
+        560
+      ],
+      "view_scale": 5,
+      "resampling": "nearest-neighbour viewing copy",
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/english-transcription-review/caption-footer-5x.png",
+      "sha256": "7ab41de7d5a0fe6804bd4051a3518eae567e5561985e60ffd483824bdff0351e",
+      "source_native_pixel_crop_box": [
+        299,
+        577,
+        510,
+        615
+      ],
+      "view_scale": 5,
+      "resampling": "nearest-neighbour viewing copy",
+      "actually_viewed": true
+    }
+  ],
+  "applied": false,
+  "source_preview_and_older_records_modified": false,
+  "shared_English_or_Chinese_or_readme_progress_modified": false,
+  "network_requests_in_this_task": false,
+  "AI_enhancement_performed": false,
+  "limits": "Only the existing800×626JPEGand nearest-neighbour views were used. Enlargements add no information. This does not certify unseen fine detail, geometric boundaries, bar-height values or a high-resolution recovery of the removed main-PDF map.",
+  "transcription_rechecks": [
+    {
+      "date": "2026-11-08",
+      "changes": [
+        {
+          "field": "/distribution_histogram/explanatory_note",
+          "from": "(The distribution of average population density is based on land area of each city or county)",
+          "to": "(The calculation of average population density is based on land area of each city or county)"
+        },
+        {
+          "field": "/distribution_histogram/explanatory_note_visible_lines/0",
+          "from": "(The distribution of average population",
+          "to": "(The calculation of average population"
+        }
+      ],
+      "evidence": "tmp/volume15/map7-publisher-recovery/english-transcription-review/histogram-4x.png",
+      "evidence_sha256": "ec02b407b32f28016362f3c793ccb622ea9ebde8a41473007164b049729d4c91",
+      "report": "reports/volume15/2026-11-08_图7直方图说明首词复核.json",
+      "note": "根代理与主技术读者实际复看同读calculation；图题Distribution histogram不变。旧技术报告保留形成时身份。"
+    }
+  ]
+}

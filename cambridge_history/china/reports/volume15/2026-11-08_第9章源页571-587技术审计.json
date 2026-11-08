@@ -1,0 +1,833 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 9,
+  "pdf_page_range": [
+    571,
+    587
+  ],
+  "printed_page_range": [
+    649,
+    665
+  ],
+  "source_pages_file": "data/volume15/volume15-pages.json",
+  "raw_pages_input_sha256": "511a98a3281248f5bb1f27662ad2b4f5336beb422ce18584885f789f26570350",
+  "raw_audit_range_sha256": "359b220b22a891d170e033f8c621ac28280648db0ffe84b20d398985b9f3fa33",
+  "raw_audit_range_sha256_method": "UTF-8 SHA256 of compact ensure_ascii=False JSON [[pdf_page,raw_layout_text,layout_text_without_repeated_copyright_footer],...] for571..587",
+  "input_recorded_corrections_count": 1630,
+  "input_correction_layer_sha256": "3b6fec7528fd5d7523918e1e51f39013a2bebd0db5069d1c90b2f14e4ad4245c",
+  "applied": false,
+  "status": "只读技术原图审计候选；未应用共有源层/底稿/中文/README/进度，非翻译或逐句语义复核。",
+  "candidate_count": 24,
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "current_unique_match_every_row": true,
+    "sequential_in_memory_unique_match_every_row": true,
+    "same_page_find_ranges_nonoverlapping": true,
+    "raw_equals_current_in_assigned_range": true,
+    "shared_source_files_modified_by_this_agent": false,
+    "applied_to_shared_layer": false
+  },
+  "source_preserved": [
+    {
+      "pdf_page": 573,
+      "printed_page": 651,
+      "item": "body",
+      "visible": "major efforts to to saturate",
+      "decision": "原图重复to to；保留源书重复词，不改为单个to。",
+      "evidence": "tmp/volume15/main-visual/detail-p-573.png",
+      "evidence_sha256": "3e27dfc69fa1b544ba2a3e1794080e21173bea5b6d74a02b485e9cd0e9aeabe0"
+    },
+    {
+      "pdf_page": 573,
+      "printed_page": 651,
+      "item": "body",
+      "visible": "progaganda",
+      "decision": "原图确印progaganda；不按常用拼写改成propaganda。",
+      "evidence": "tmp/volume15/main-visual/detail-p-573.png",
+      "evidence_sha256": "3e27dfc69fa1b544ba2a3e1794080e21173bea5b6d74a02b485e9cd0e9aeabe0"
+    },
+    {
+      "pdf_page": 573,
+      "printed_page": 651,
+      "item": "note62",
+      "visible": "a production teams’s income",
+      "decision": "原图teams后又有’s，保留源书所有格字形。",
+      "evidence": "tmp/volume15/chapter09-native/p-573-notes-2x.png",
+      "evidence_sha256": "31585b9df9b432882a76d586a3206b8913787e998018c6ef01a3e409602643a5"
+    },
+    {
+      "pdf_page": 576,
+      "printed_page": 654,
+      "item": "body",
+      "visible": "Mao Tes-tung’s plea",
+      "decision": "原图Tes-tung；保留原书转写误植，不静默改为Tse-tung。",
+      "evidence": "tmp/volume15/main-visual/detail-p-576.png",
+      "evidence_sha256": "05a5cc4e78b5cb5e6dc48d8e1f22f70dff2766a7032e928a34de4686a1fecbb0"
+    },
+    {
+      "pdf_page": 580,
+      "printed_page": 658,
+      "item": "body",
+      "visible": "the logic of arbitary class struggle",
+      "decision": "原图arbitary少r；保留源书错拼。",
+      "evidence": "tmp/volume15/main-visual/detail-p-580.png",
+      "evidence_sha256": "bf9043789a0e5f7801cf9e066be46bb1d589a02303bf163ad907e070c7e9ef98"
+    },
+    {
+      "pdf_page": 583,
+      "printed_page": 661,
+      "item": "body",
+      "visible": "Ghosts were wraithful commoners",
+      "decision": "原图为wraithful；按可见原词保留，不按词义换词。",
+      "evidence": "tmp/volume15/main-visual/detail-p-583.png",
+      "evidence_sha256": "448192bd52e5a223462f9d0dd67be61b171da4476c50afa7c2c17fbb5ae76d30"
+    },
+    {
+      "pdf_page": 584,
+      "printed_page": 662,
+      "item": "body",
+      "visible": "religious practicioners",
+      "decision": "原图确印practicioners；不静默改作practitioners。",
+      "evidence": "tmp/volume15/main-visual/detail-p-584.png",
+      "evidence_sha256": "9f3bf82824c8467f9ab6b6790a0141e163f2763b4c411683736bc9f291935a73"
+    },
+    {
+      "pdf_page": 586,
+      "printed_page": 664,
+      "item": "body dates",
+      "visible": "“One Hit Three Antis” Campaign of 1971; “Criticize Lin Piao, Criticize Confucius” campaign of 1973",
+      "decision": "两处年份确为原书1971及1973；只记录字面，不作外部年代真伪判定或改写。",
+      "evidence": "tmp/volume15/main-visual/detail-p-586.png",
+      "evidence_sha256": "b5044aed1e26bd41a9cf5b4cee5e27784ad3245797d3d5b53f4dc828d642e461"
+    }
+  ],
+  "unresolved": [
+    {
+      "pdf_page": 577,
+      "printed_page": 655,
+      "item": "body terminal mark",
+      "visible": "community* in raw; source community has an attached irregular terminal ink shape",
+      "decision": "原生图末y带贴附小墨形，未见清晰独立星号，也不足以判定源印字形或扫描瑕疵；不提交删除候选，raw保持。",
+      "evidence": "tmp/volume15/chapter09-native/p-577-community-2x.png",
+      "evidence_sha256": "b30748f68397ee8250e276a1dfc5d50f90b42a21c90cf3f0bf861e19b503aa16"
+    }
+  ],
+  "technical_audit_scope": "实际查看物理571—587全部17页260dpi，570/588只作边界；核标题、页码、正文/原注顺序、明确OCR、数字书目及跨页接续。另实际查看9张有效原生像素2倍最近邻裁片和584原生整页；不表示全章或全卷逐句语义审计。",
+  "chapter_identity_from_prior_audit": {
+    "title": "The countryside under communism",
+    "author": "Richard Madsen",
+    "historical_affiliation": "Professor of Sociology, The University of California, San Diego",
+    "evidence": "data/volume15/chapter09-source-structure-p541-570.json",
+    "evidence_sha256": "31b225890ea8237beedf5b14bb103dbe786561c9fce9e387faa141f12a255230",
+    "opening_pdf_page": 541,
+    "byline_on_opening_page": false,
+    "toc_not_newly_viewed_for_this_batch": true
+  },
+  "prior_audit_records_read": [
+    {
+      "path": "README.md",
+      "sha256": "208900189e3e5fda5ebbb6c9ecb233ffbd4ef730302e4342598c71f8d6d76024"
+    },
+    {
+      "path": "data\\volume15\\chapter09-source-structure-p541-570.json",
+      "sha256": "31b225890ea8237beedf5b14bb103dbe786561c9fce9e387faa141f12a255230"
+    },
+    {
+      "path": "data\\volume15\\chapter09-note-inventory-p541-570.json",
+      "sha256": "5750d1f0afdc7f895b9137572966d489cdcb0b7b6a6be469850ec2bf8fb61e6f"
+    },
+    {
+      "path": "data\\volume15\\chapter09-corrections-candidates-p556-570.json",
+      "sha256": "f97ca1679d9ae7feacefa2ef744b893d273b141a4aad4ace69782f10e805e821"
+    },
+    {
+      "path": "reports\\volume15\\2026-11-08_第9章源页556-570技术审计.json",
+      "sha256": "a8d5b2e890b4d039592be87cfb1766a9ff077892bd57fa4d7fabe952a22dbe15"
+    }
+  ],
+  "actual_viewed_pages": [
+    {
+      "pdf_page": 571,
+      "printed_page": 649,
+      "image": "tmp/volume15/main-visual/detail-p-571.png",
+      "image_sha256": "97d479c9aab58d4b694a161a25624062e63e1e80060af838985a7c6d865393b1",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        59
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c001",
+        "chapter09-p571-587-c002"
+      ]
+    },
+    {
+      "pdf_page": 572,
+      "printed_page": 650,
+      "image": "tmp/volume15/main-visual/detail-p-572.png",
+      "image_sha256": "a12776f8fa5c296a646f319a59408904264fa1a20ae74fe1842db13021ac887d",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        60
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c003"
+      ]
+    },
+    {
+      "pdf_page": 573,
+      "printed_page": 651,
+      "image": "tmp/volume15/main-visual/detail-p-573.png",
+      "image_sha256": "3e27dfc69fa1b544ba2a3e1794080e21173bea5b6d74a02b485e9cd0e9aeabe0",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        61,
+        62
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c004",
+        "chapter09-p571-587-c005"
+      ]
+    },
+    {
+      "pdf_page": 574,
+      "printed_page": 652,
+      "image": "tmp/volume15/main-visual/detail-p-574.png",
+      "image_sha256": "c262e7f247c44861108ad385c60317a82fcdcfc22755f5265cd72df840996338",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": []
+    },
+    {
+      "pdf_page": 575,
+      "printed_page": 653,
+      "image": "tmp/volume15/main-visual/detail-p-575.png",
+      "image_sha256": "1db6fb2e8a5966898ab6f7ad297bc994e0bfd956b7aa16e5469f7d6c4d60123b",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        63
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c006",
+        "chapter09-p571-587-c007"
+      ]
+    },
+    {
+      "pdf_page": 576,
+      "printed_page": 654,
+      "image": "tmp/volume15/main-visual/detail-p-576.png",
+      "image_sha256": "05a5cc4e78b5cb5e6dc48d8e1f22f70dff2766a7032e928a34de4686a1fecbb0",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        64,
+        65,
+        66
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c008",
+        "chapter09-p571-587-c009",
+        "chapter09-p571-587-c010",
+        "chapter09-p571-587-c011"
+      ]
+    },
+    {
+      "pdf_page": 577,
+      "printed_page": 655,
+      "image": "tmp/volume15/main-visual/detail-p-577.png",
+      "image_sha256": "157d9247b22029ffe88cf48bb305b5d764bb8a7d5fe12fb7eb53225f7e614cd0",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        67,
+        68
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c012",
+        "chapter09-p571-587-c013",
+        "chapter09-p571-587-c014"
+      ]
+    },
+    {
+      "pdf_page": 578,
+      "printed_page": 656,
+      "image": "tmp/volume15/main-visual/detail-p-578.png",
+      "image_sha256": "0479f6e1c1a84733a3f25359c90dc2e10488d6966836a74220794021d865d6b0",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        69,
+        70
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c015"
+      ]
+    },
+    {
+      "pdf_page": 579,
+      "printed_page": 657,
+      "image": "tmp/volume15/main-visual/detail-p-579.png",
+      "image_sha256": "9cdca9c0df9cfbb69c1c99910ff47f8226fd13580d0f72148ac0959b86fd7745",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        71,
+        72
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": []
+    },
+    {
+      "pdf_page": 580,
+      "printed_page": 658,
+      "image": "tmp/volume15/main-visual/detail-p-580.png",
+      "image_sha256": "bf9043789a0e5f7801cf9e066be46bb1d589a02303bf163ad907e070c7e9ef98",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        73,
+        74
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c016"
+      ]
+    },
+    {
+      "pdf_page": 581,
+      "printed_page": 659,
+      "image": "tmp/volume15/main-visual/detail-p-581.png",
+      "image_sha256": "5724054a0ac9312c25770cba7f8689935945396d7cc2921daee3f40be932321f",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        75
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c017",
+        "chapter09-p571-587-c018"
+      ]
+    },
+    {
+      "pdf_page": 582,
+      "printed_page": 660,
+      "image": "tmp/volume15/main-visual/detail-p-582.png",
+      "image_sha256": "fecf53d2422eb65421618a6daef00a4ee72edc9e047331d2343221564922d490",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        76,
+        77
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c019",
+        "chapter09-p571-587-c020"
+      ]
+    },
+    {
+      "pdf_page": 583,
+      "printed_page": 661,
+      "image": "tmp/volume15/main-visual/detail-p-583.png",
+      "image_sha256": "448192bd52e5a223462f9d0dd67be61b171da4476c50afa7c2c17fbb5ae76d30",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c021"
+      ]
+    },
+    {
+      "pdf_page": 584,
+      "printed_page": 662,
+      "image": "tmp/volume15/main-visual/detail-p-584.png",
+      "image_sha256": "9f3bf82824c8467f9ab6b6790a0141e163f2763b4c411683736bc9f291935a73",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        78,
+        79
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c022",
+        "chapter09-p571-587-c023"
+      ]
+    },
+    {
+      "pdf_page": 585,
+      "printed_page": 663,
+      "image": "tmp/volume15/main-visual/detail-p-585.png",
+      "image_sha256": "977098d27f236b8df0e365b5ca00ffe1f08d3bfdfdae2f69057fc26bfa469ab9",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        80,
+        81
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": []
+    },
+    {
+      "pdf_page": 586,
+      "printed_page": 664,
+      "image": "tmp/volume15/main-visual/detail-p-586.png",
+      "image_sha256": "b5044aed1e26bd41a9cf5b4cee5e27784ad3245797d3d5b53f4dc828d642e461",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        82
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": [
+        "chapter09-p571-587-c024"
+      ]
+    },
+    {
+      "pdf_page": 587,
+      "printed_page": 665,
+      "image": "tmp/volume15/main-visual/detail-p-587.png",
+      "image_sha256": "f30df18013ffec409a68ebf03bf1f10d5f9a466bbfc388d277750649634612a5",
+      "dpi": 260,
+      "actually_viewed": true,
+      "body_layout": "single_column",
+      "original_note_numbers": [
+        83
+      ],
+      "footnote_definitions_complete_on_page": true,
+      "figure_or_table_present": false,
+      "technical_findings_candidate_ids": []
+    }
+  ],
+  "actual_viewed_neighbor_pages": [
+    {
+      "pdf_page": 570,
+      "printed_page": 648,
+      "image": "tmp/volume15/main-visual/detail-p-570.png",
+      "image_sha256": "93ab033b004d0d0a4eb863d22ab516c06061bc4e4204134650ece51a4b37d499",
+      "scope": "仅相邻边界，非本批完成页"
+    },
+    {
+      "pdf_page": 588,
+      "printed_page": 666,
+      "image": "tmp/volume15/main-visual/detail-p-588.png",
+      "image_sha256": "f0e25b648588e9449faf4abebb75473a6170a28426618cb6819b1ea2a0aedece",
+      "scope": "仅相邻边界，非本批完成页"
+    }
+  ],
+  "native_pixel_details": {
+    "full_native_previews_created": [
+      571,
+      572,
+      573,
+      576,
+      577,
+      578,
+      582,
+      584
+    ],
+    "original_CCITT_streams_preserved_in_TIFF_and_strip_identity_asserted": true,
+    "full_native_previews_not_claimed_viewed_except": [
+      584
+    ],
+    "actually_viewed_helpful_images": [
+      {
+        "path": "tmp/volume15/chapter09-native/p-571-notes-2x.png",
+        "sha256": "53fadf17246d2c1aea771d017a772815c7a0bd87cb8f5bb41d2e7b9211dce5c8"
+      },
+      {
+        "path": "tmp/volume15/chapter09-native/p-572-notes-2x-v2.png",
+        "sha256": "9e6c84a70226cec2439c9a0d48ae89d02d5e72fc4e6a91ac0c46d7c38cb130ff"
+      },
+      {
+        "path": "tmp/volume15/chapter09-native/p-573-notes-2x.png",
+        "sha256": "31585b9df9b432882a76d586a3206b8913787e998018c6ef01a3e409602643a5"
+      },
+      {
+        "path": "tmp/volume15/chapter09-native/p-576-notes-2x-v2.png",
+        "sha256": "0c019ba9f1b9bb9c6102f812213f3239bd1675e3f35b00b21f039a5fafb7aa87"
+      },
+      {
+        "path": "tmp/volume15/chapter09-native/p-577-notes-2x.png",
+        "sha256": "5e76d8f1f2beb9e2d00eeb0433d4b815592499b8d3c2024009fe858584423204"
+      },
+      {
+        "path": "tmp/volume15/chapter09-native/p-577-community-2x.png",
+        "sha256": "b30748f68397ee8250e276a1dfc5d50f90b42a21c90cf3f0bf861e19b503aa16"
+      },
+      {
+        "path": "tmp/volume15/chapter09-native/p-578-notes-2x-v2.png",
+        "sha256": "93b8bd55f0c91c47ca1fd3f30fe61aca3407b8dd2608ddf74b2ff243728ac663"
+      },
+      {
+        "path": "tmp/volume15/chapter09-native/p-582-notes-2x-v2.png",
+        "sha256": "c0668a151567214ca9d4e359d085d61347be3a3a2a792c468b2ff0587eaf4f52"
+      },
+      {
+        "path": "tmp/volume15/chapter09-native/p-584-notes-2x-v2.png",
+        "sha256": "c56707f02f01b5ae7735d83af836b87180de8d0c12615386acbb727072ae9d44"
+      },
+      {
+        "path": "tmp/volume15/chapter09-native/p-584.png",
+        "sha256": "a2348f77c90405c1c382655ed760da2303c3478e92e87f96fa9a02fdd6be93c6"
+      }
+    ],
+    "actually_viewed_initial_crops_not_used_for_evidence": [
+      "p-572-notes-2x.png",
+      "p-576-notes-2x.png",
+      "p-578-notes-2x.png",
+      "p-582-notes-2x.png",
+      "p-584-notes-2x.png"
+    ],
+    "initial_crop_note": "这些初次裁片落在下方空白或只见邻接末行，实际查看后另按文字位置生成v2；不把空白裁片当作脚注核验依据。",
+    "resampling": "Native previews/crops preserve source pixels; 2x viewing copies use nearest-neighbour only."
+  },
+  "section_boundaries": [
+    {
+      "pdf_page": 575,
+      "printed_page": 653,
+      "heading": "CREATING A “NEW SOCIALIST PERSON,” 1963–1976",
+      "style": "major centered",
+      "subheading": "Struggles over leadership",
+      "subheading_style": "centered italic"
+    },
+    {
+      "pdf_page": 582,
+      "printed_page": 660,
+      "heading": "The Cultural Revolution",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 583,
+      "printed_page": 661,
+      "heading": "Religion and ritual",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 587,
+      "printed_page": 665,
+      "heading": "Beleaguered villages",
+      "style": "centered italic"
+    }
+  ],
+  "footnote_check": {
+    "display_range": [
+      59,
+      83
+    ],
+    "total": 25,
+    "by_pdf_page": {
+      "571": [
+        59
+      ],
+      "572": [
+        60
+      ],
+      "573": [
+        61,
+        62
+      ],
+      "574": [],
+      "575": [
+        63
+      ],
+      "576": [
+        64,
+        65,
+        66
+      ],
+      "577": [
+        67,
+        68
+      ],
+      "578": [
+        69,
+        70
+      ],
+      "579": [
+        71,
+        72
+      ],
+      "580": [
+        73,
+        74
+      ],
+      "581": [
+        75
+      ],
+      "582": [
+        76,
+        77
+      ],
+      "583": [],
+      "584": [
+        78,
+        79
+      ],
+      "585": [
+        80,
+        81
+      ],
+      "586": [
+        82
+      ],
+      "587": [
+        83
+      ]
+    },
+    "definition_numbers_in_order": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
+    ],
+    "all_visible_body_calls_agree_with_definitions": true,
+    "cross_page_footnotes": [],
+    "definition_free_pages": [
+      574,
+      583
+    ],
+    "neighbor_notes": {
+      "570": [],
+      "588": [
+        84,
+        85,
+        86
+      ]
+    },
+    "complex_note": {
+      "pdf_page": 573,
+      "number": 62,
+      "paragraph_count": 1,
+      "note": "本页完整长注含实质性内嵌引文、三个点的省略号及65–66定位；无跨页，不能当正文或删去。"
+    }
+  },
+  "main_text_page_joins": [
+    {
+      "from_pdf_page": 570,
+      "to_pdf_page": 571,
+      "visible_join": "their / quotas.",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 571,
+      "to_pdf_page": 572,
+      "visible_join": "its commune / was considerably higher",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 572,
+      "to_pdf_page": 573,
+      "visible_join": "instru- / ments",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 573,
+      "to_pdf_page": 574,
+      "visible_join": "In / time-rate systems",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 574,
+      "to_pdf_page": 575,
+      "visible_join": "Ta-chai had / evolved",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 575,
+      "to_pdf_page": 576,
+      "visible_join": "Socialist Edu- / cation Campaign",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 576,
+      "to_pdf_page": 577,
+      "visible_join": "more re- / spected figures",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 577,
+      "to_pdf_page": 578,
+      "visible_join": "private property — / errors",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 578,
+      "to_pdf_page": 579,
+      "visible_join": "the CCP / launched",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 579,
+      "to_pdf_page": 580,
+      "visible_join": "had gone / wrong",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 580,
+      "to_pdf_page": 581,
+      "visible_join": "positions and for / all kinds",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 581,
+      "to_pdf_page": 582,
+      "visible_join": "more fully / into practice",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 582,
+      "to_pdf_page": 583,
+      "visible_join": "some young villagers / formed",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 583,
+      "to_pdf_page": 584,
+      "visible_join": "ancestors. / Regularly",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 584,
+      "to_pdf_page": 585,
+      "visible_join": "as / long as",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 585,
+      "to_pdf_page": 586,
+      "visible_join": "In the / name of Mao",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 586,
+      "to_pdf_page": 587,
+      "visible_join": "the public good, / whatever",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    },
+    {
+      "from_pdf_page": 587,
+      "to_pdf_page": 588,
+      "visible_join": "inferior to that of city people. / To bridge the gap",
+      "result": "连续，未见缺页或正文截断；保留源页锚及断词。"
+    }
+  ],
+  "figures_tables": {
+    "present": false,
+    "asset_extraction_required": false,
+    "complex_columns_present": false,
+    "poem_present": false
+  },
+  "rendered_pages": {
+    "260dpi_available": [
+      570,
+      571,
+      572,
+      573,
+      574,
+      575,
+      576,
+      577,
+      578,
+      579,
+      580,
+      581,
+      582,
+      583,
+      584,
+      585,
+      586,
+      587,
+      588
+    ],
+    "existing_outputs_not_overwritten": true,
+    "new_130dpi_or_contacts_not_required": true
+  },
+  "candidate_file": "data/volume15/chapter09-corrections-candidates-p571-587.json",
+  "independent_semantic_review_completed": false,
+  "external_sources_used": false,
+  "shared_files_untouched_by_this_audit": [
+    "volume15-pages.json",
+    "volume15-extraction-corrections.json",
+    "英文底稿",
+    "中文译稿",
+    "README",
+    "翻译进度",
+    "PDF及PDF记录"
+  ],
+  "limitations": [
+    "技术原图审计范围仅571—587，570/588仅边界；不宣称本章全文或全卷完成。",
+    "原书错拼/重复词/年代按图保留，与OCR候选分列；577贴附墨形未决，不猜修。",
+    "所有候选applied=false；未运行extract、未提交Git。"
+  ],
+  "candidate_file_sha256": "97e7b88ea9c7938f5f09529a89bdb7f7daeaee8b42c442d71e70fb2d9b85a04c"
+}

@@ -3,7 +3,7 @@
   "volume": 15,
   "title": "中华人民共和国下册：1966—1982",
   "translation_order": "卷册15、14、13……；卷内按原书顺序",
-  "status": "第1章另版补译及第2—5章可得同版全文译齐并通过384页阶段PDF核验；第6章翻译进行中，全卷未完成",
+  "status": "第1章另版补译及第2—5章通过384页阶段PDF；第6章可得正文译齐并完成语言整理，待新阶段PDF；第7章翻译进行中，全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -27,23 +27,23 @@
   },
   "editing_source": "各章中文Markdown；英文提取底稿和PDF均非中文编辑源",
   "current_chapter": {
-    "number": 6,
-    "file": "第06章 中国经济政策及其成效（中文）.md",
+    "number": 7,
+    "file": "第07章 教育（中文）.md",
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
-      397,
-      441
+      462,
+      470
     ],
-    "translated_partial_pdf_page": 442,
-    "partial_page_end": "For that period the residual is at least positive, meaning that there is some part of the rise in crop output left over to be explained by factors other than the increase in modern inputs or the direct application of more labor and machinery to crops.",
-    "last_source_sentence": "For that period the residual is at least positive, meaning that there is some part of the rise in crop output left over to be explained by factors other than the increase in modern inputs or the direct application of more labor and machinery to crops.",
+    "translated_partial_pdf_page": 471,
+    "partial_page_end": "A popular practice at mass criticism meetings was “jet-planing” or forcing the accused to stand bowed during the proceedings with arms stretched out behind them.",
+    "last_source_sentence": "A popular practice at mass criticism meetings was “jet-planing” or forcing the accused to stand bowed during the proceedings with arms stretched out behind them.",
     "notes_translated": [
       1,
-      42
+      6
     ],
-    "next_source": "主卷PDF442／原书520，Slightly different assumptions would lead to somewhat different results…；表25及五长表注已译齐。正文插在地图地名对照前。",
-    "review": "436农村战略至442增长核算首段，逐段回看英文并通读中文。自力更生两特征、产权/工分激励、动员成效与现代投入归因的替代解释和局限完整；根实看表23—25原像素PNG，19行96格同英文资源，表24全部单元/行标a—d与表25五长注完整译出。根实看441原注41公式裁图，依原印F/t等记法而非猜偏导；原注37—42齐，跨页句/段连续。",
-    "markdown_sha256": "cae24be5acd4c2050ca7b41913a409e0b37e54767cd31994f3a2a13397bcdcb8"
+    "next_source": "主卷PDF471／原书549，Power seizure小节。",
+    "review": "466工作组至471夺权小节前逐段回看英文并通读中文。党组织上下渠道/地方行动、红黑五类与派别非绝对界线、教师与非党对象、暴力及十月造反派支持转移的作者归属完整；1300万等数字与June10–July31五十天原说保留。原注4—6全，跨466—467/467—468/468—469/469—470/470—471连续。",
+    "markdown_sha256": "ccd5a82d3ba52f3a393c5e139aa1998d97c4229ef337ba8466bf6342d9c74496"
   },
   "completed_chapters": [
     2,
@@ -52,7 +52,6 @@
     5
   ],
   "pending_chapters": [
-    6,
     7,
     8,
     9,
@@ -70,7 +69,9 @@
     "Shou-shih生产队名称汉字尚未核定，保留原书转写",
     "原书相邻段落1952/1951年文本修订日期差异，已据图保留并说明",
     "图1少数细字尚未完全辨明；103项地名或可辨主词已附中文对照，其余仍保留原图",
-    "图7人口地图已由出版方从现存主源398页移出，仅余说明，尚未取得原图"
+    "图7主源移除；已附出版方800×626低清预览，可辨说明/17城已译；未取得高清图，最高密度档1000前细符号未辨",
+    "第6章地图Tukung、Tukou两地汉字未核，保留原拼",
+    "第6章图11原印1984与五特区/海南标记，以及若干统计、时序差异，均保留另注"
   ],
   "stage_pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-5/15-阶段译稿.pdf",
@@ -86,7 +87,7 @@
     "note": "第1章另版补译及第2—5章可得同版全文；第5章380页原印缺文照录，当前第6章未收入。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF含第1章另版补译及第2—5章可得同版全文；当前维护稿已另行推进至第6章主卷PDF442页部分。",
+  "stage_scope": "阶段PDF含第1章另版补译及第2—5章可得同版全文；第6章已另行译齐，当前维护稿已另行推进至第7章主卷PDF471页部分。",
   "chapters": [
     {
       "number": 1,
@@ -166,7 +167,7 @@
         397,
         461
       ],
-      "translation_status": "已译主源397—441页及442页部分；原注1—42；仍在推进",
+      "translation_status": "397—461可得正文、66注与21表译齐；201项语言整理完成；图8—11原图及253地理文字、图7低清补源17城可辨说明已译，一处细符号未辨；待阶段PDF核验",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -180,7 +181,7 @@
         462,
         515
       ],
-      "translation_status": "尚未翻译",
+      "translation_status": "已译主源462—470页及471页部分；原注1—6；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -259,7 +260,8 @@
     2,
     3,
     4,
-    5
+    5,
+    6
   ],
   "completed_supplements": [
     {

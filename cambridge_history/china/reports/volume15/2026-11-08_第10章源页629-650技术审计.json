@@ -1,0 +1,467 @@
+{
+  "date": "2026-11-08",
+  "chapter": 10,
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    629,
+    650
+  ],
+  "printed_page_range": [
+    707,
+    728
+  ],
+  "scope": "全部22页原始layout读取并实际看260dpi图；11张原生像素脚注裁片及引文裁片实际查看。英文OCR/原注/版面技术核对，不翻译中文。",
+  "candidate_file": {
+    "path": "data/volume15/chapter10-corrections-candidates-p629-650.json",
+    "sha256": "7108785e065e0eb47ce27357f51e69c9de9063ca05258d1fb83383ed2e9f4ec0"
+  },
+  "candidate_count": 24,
+  "applied": false,
+  "headings": [
+    {
+      "pdf_page": 638,
+      "printed_page": 716,
+      "text": "THE CULTURAL REVOLUTION DECADE, 1966–1976",
+      "style": "major centered"
+    }
+  ],
+  "original_notes": {
+    "range": [
+      35,
+      62
+    ],
+    "count": 28,
+    "by_pdf_page": {
+      "629": [
+        35
+      ],
+      "630": [
+        36,
+        37
+      ],
+      "631": [
+        38,
+        39,
+        40
+      ],
+      "632": [
+        41,
+        42
+      ],
+      "633": [
+        43,
+        44
+      ],
+      "634": [],
+      "635": [
+        45,
+        46
+      ],
+      "636": [
+        47,
+        48
+      ],
+      "637": [],
+      "638": [
+        49
+      ],
+      "639": [],
+      "640": [
+        50,
+        51
+      ],
+      "641": [],
+      "642": [
+        52
+      ],
+      "643": [
+        53
+      ],
+      "644": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "645": [
+        58
+      ],
+      "646": [],
+      "647": [
+        59,
+        60
+      ],
+      "648": [],
+      "649": [],
+      "650": [
+        61,
+        62
+      ]
+    },
+    "cross_page_definitions": [],
+    "source_calls_and_definitions_agree": true,
+    "note35_day": "13 October1958",
+    "note45_year_locator": "1963;127ff."
+  },
+  "block_quotations": [
+    {
+      "pdf_page": 644,
+      "note": 54,
+      "paragraph_count": 1,
+      "typeset_lines": 8,
+      "four_point_ellipses_after": [
+        "oil",
+        "achieve",
+        "time"
+      ],
+      "layout": "原文小字号一段独立引文；不是诗。raw保留achieve后四点，oil与time两处漏点候选恢复。"
+    }
+  ],
+  "cross_page_block_quotations": [
+    {
+      "from_pdf_page": 632,
+      "to_pdf_page": 633,
+      "note": 43,
+      "layout": "smaller block quote3lines on632+2lines on633, definition on633; not cross-page footnote"
+    }
+  ],
+  "source_preserved": [
+    {
+      "pdf_page": 630,
+      "visible": "thier posts",
+      "decision": "Source visibly prints thier, retain original misspelling.",
+      "evidence": "tmp/volume15/main-visual/detail-p-630.png",
+      "evidence_sha256": "ae75b4e62b5a517368a1b2ad725d435b2e2ecc3731d039cb6d3958e7c56662fa"
+    },
+    {
+      "pdf_page": 633,
+      "note": 44,
+      "visible": "Sven Linqvist",
+      "decision": "Native source prints Linqvist without d, whereas nearby note39 has Lindqvist; preserve source form.",
+      "evidence": "tmp/volume15/main-visual/detail-p-633.png",
+      "evidence_sha256": "69f055b25a4c740a9925893383a8617348a57bb938bed99d6fffc88848ec013b"
+    },
+    {
+      "pdf_page": 634,
+      "visible": "Although life continued ... — but prospects",
+      "decision": "Original redundant although...but syntax retained, no copyediting.",
+      "evidence": "tmp/volume15/main-visual/detail-p-634.png",
+      "evidence_sha256": "d32bbbbddde5568fcc3e12c5980ae92c81bc7d8b131c22fea7004e674589588f"
+    },
+    {
+      "pdf_page": 644,
+      "note": 55,
+      "visible": "78 Hooper terms",
+      "decision": "Native source lacks a stop after78, retain original punctuation.",
+      "evidence": "tmp/volume15/main-visual/detail-p-644.png",
+      "evidence_sha256": "8a887852d8ac7387675dcef7be7d1de15d2c648072b081a82d00b12466038daf"
+    },
+    {
+      "pdf_page": 646,
+      "visible": "their childern were behaving",
+      "decision": "Source visibly prints childern, retain original misspelling.",
+      "evidence": "tmp/volume15/main-visual/detail-p-646.png",
+      "evidence_sha256": "1957a60de7a4e5b982cae0897f465625ef7f24d3f68eaa6c68d46d26ba72b125"
+    },
+    {
+      "pdf_page": 647,
+      "note": 60,
+      "visible": "China: a second Look",
+      "decision": "Source title prints capital Look, retain literal capitalization.",
+      "evidence": "tmp/volume15/main-visual/detail-p-647.png",
+      "evidence_sha256": "662021586336e2cb51c131c10a23e88d9de9e1a006b83530889b4d123feb9125"
+    }
+  ],
+  "unresolved": [],
+  "actually_viewed_full_pages_260dpi": [
+    {
+      "pdf_page": 629,
+      "printed_page": 707,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-629.png",
+        "sha256": "f7378db1b87d1904ad3640b254c7c6dbbfec9e0831c39f73acc26688c4f03e49"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 630,
+      "printed_page": 708,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-630.png",
+        "sha256": "ae75b4e62b5a517368a1b2ad725d435b2e2ecc3731d039cb6d3958e7c56662fa"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 631,
+      "printed_page": 709,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-631.png",
+        "sha256": "cd9e2642261a22e06b83f0cf9a4726cb07449f246f0388773e327f7de6c62f40"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 632,
+      "printed_page": 710,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-632.png",
+        "sha256": "2d1c061f18d5647895ca1d07fdeb60f7fb28ceb24a4b69b163accd7dd5f73fa3"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 633,
+      "printed_page": 711,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-633.png",
+        "sha256": "69f055b25a4c740a9925893383a8617348a57bb938bed99d6fffc88848ec013b"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 634,
+      "printed_page": 712,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-634.png",
+        "sha256": "d32bbbbddde5568fcc3e12c5980ae92c81bc7d8b131c22fea7004e674589588f"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 635,
+      "printed_page": 713,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-635.png",
+        "sha256": "4795af13ca065013f12cba62c232e6905770f788b008fac9818373e7aece1dfc"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 636,
+      "printed_page": 714,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-636.png",
+        "sha256": "a11ec9bde5b8b1e5b8012f6c8b45ae6b8482a0334ad9564a73d34aaaadea5deb"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 637,
+      "printed_page": 715,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-637.png",
+        "sha256": "84fd9b8c6ba42e1305baca705897bf1f029bca32944fb66f2a8cabe026243653"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 638,
+      "printed_page": 716,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-638.png",
+        "sha256": "b75c26fd5d7669e9b088cbdcdfb8a09cb8e4a9f26115693097cdda6a1b04d3a9"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 639,
+      "printed_page": 717,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-639.png",
+        "sha256": "6468d8b5199f633b1714f0e0da6898eeab5a45c8bd8c88abb137d746a582eb76"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 640,
+      "printed_page": 718,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-640.png",
+        "sha256": "c087dd1bbe3fe2b73f28bd9e102a0ae9a16a1f354b6e2cdd2c587ff1cf197212"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 641,
+      "printed_page": 719,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-641.png",
+        "sha256": "3d7ff53ac29481099ea16eed8ccca46aa487cfa72c55bbb4ae6b77c2a61500b2"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 642,
+      "printed_page": 720,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-642.png",
+        "sha256": "dd129dc8a4ac9f19d5d5f3ffbc69080ba196b02c8f12f1b713e4dcc6b5704490"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 643,
+      "printed_page": 721,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-643.png",
+        "sha256": "e522cec65848deda069ee186dd582e158537fcc90c9b739a403e365646662590"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 644,
+      "printed_page": 722,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-644.png",
+        "sha256": "8a887852d8ac7387675dcef7be7d1de15d2c648072b081a82d00b12466038daf"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 645,
+      "printed_page": 723,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-645.png",
+        "sha256": "24c6bbf183159c37ebddc192914bca498144f24310510b93efaaa247dac0460b"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 646,
+      "printed_page": 724,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-646.png",
+        "sha256": "1957a60de7a4e5b982cae0897f465625ef7f24d3f68eaa6c68d46d26ba72b125"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 647,
+      "printed_page": 725,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-647.png",
+        "sha256": "662021586336e2cb51c131c10a23e88d9de9e1a006b83530889b4d123feb9125"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 648,
+      "printed_page": 726,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-648.png",
+        "sha256": "1a61e46b4b79805bad8c8de44113d9773a341c24029fcfa934f36a1483cda126"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 649,
+      "printed_page": 727,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-649.png",
+        "sha256": "ee06641441444abed461f90f63748c242c5c3d59e2f4c706f5fa76bfb45ed0d6"
+      },
+      "dpi": 260
+    },
+    {
+      "pdf_page": 650,
+      "printed_page": 728,
+      "image": {
+        "path": "tmp/volume15/main-visual/detail-p-650.png",
+        "sha256": "462da61bd7a80f6fa7e9f317b2d82069a1cd821c3b069e5e22b89e9859f15cfe"
+      },
+      "dpi": 260
+    }
+  ],
+  "actually_viewed_native_crops": [
+    {
+      "path": "tmp/volume15/chapter10-native/p-629-notes.png",
+      "sha256": "e5cd935e2872871590631a49be30c1c8a1877eb7bdfe442b8ee930cbec78e1f7"
+    },
+    {
+      "path": "tmp/volume15/chapter10-native/p-633-notes.png",
+      "sha256": "4f45ed75b78a837932244c691135b4369415164e043eaa03ab26c7e99f5c8777"
+    },
+    {
+      "path": "tmp/volume15/chapter10-native/p-635-notes.png",
+      "sha256": "48e11db0b1ba59b53583acbc3d6c888a3b13be355d80974852aa995a9c86818c"
+    },
+    {
+      "path": "tmp/volume15/chapter10-native/p-636-notes.png",
+      "sha256": "f185a008c3ed4c95db94432fcb637b75e415a1a6c0ebe0407ca14dd9d7b699e6"
+    },
+    {
+      "path": "tmp/volume15/chapter10-native/p-638-notes.png",
+      "sha256": "696556ec749c99184176825ce90bd6fb6d55160ee2328f02e489b62cf49444af"
+    },
+    {
+      "path": "tmp/volume15/chapter10-native/p-640-notes.png",
+      "sha256": "0a5ddb157a38c183d6a5ec7f114617afff58e66f294e75ac34f504fd69d7b516"
+    },
+    {
+      "path": "tmp/volume15/chapter10-native/p-642-notes.png",
+      "sha256": "2ded39d71bbd6d24853a0f44c1328bd16c5037a0f5793256ac89431a61ca5e7b"
+    },
+    {
+      "path": "tmp/volume15/chapter10-native/p-643-notes.png",
+      "sha256": "82cb63ed92db194375bcf3608371aca9c1f5e834fa9fc9fd428ed5c89b7760e8"
+    },
+    {
+      "path": "tmp/volume15/chapter10-native/p-644-notes.png",
+      "sha256": "1922b3b0f36e50ee302d244ea0d75044559c76eae212c8e8b1992991e5b5cac5"
+    },
+    {
+      "path": "tmp/volume15/chapter10-native/p-647-notes.png",
+      "sha256": "316a24522eab968be419e440f055afe8d584357ba7d84dac2117fbb54c53f380"
+    },
+    {
+      "path": "tmp/volume15/chapter10-native/p-650-notes.png",
+      "sha256": "214bd87b46416f8dd3a84014ed3f4b81898341cafda5cf3dd02452709dc1e625"
+    },
+    {
+      "path": "tmp/volume15/chapter10-native/p-644-quote.png",
+      "box_native_pixels": [
+        110,
+        300,
+        1670,
+        1100
+      ],
+      "sha256": "3469bebfa53243f0563a0cca35e2ba60ab03c4efa4198c38e0d35765e77e1bc9",
+      "resampled": false
+    }
+  ],
+  "actual_boundary_only_views": [
+    {
+      "path": "tmp/volume15/main-visual/detail-p-628.png",
+      "sha256": "82d650bbcabd10363028ed12b843a4f2bd41fd7326e088aa01cef6bbc1891ef4"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-651.png",
+      "sha256": "e32fe431408714b47ee93dbde4c10a157c491b47bd350f762b3c297cb02f2da6"
+    }
+  ],
+  "additional_chapter_boundary_views": [
+    {
+      "path": "tmp/volume15/main-visual/detail-p-664.png",
+      "sha256": "10089b7b681c7b3b9a4e4ba474cc97e8f5b97eafa4932b42f523a62805cc2156"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-665.png",
+      "sha256": "548045e93232b3d25d9c0cc0740cf9ef5b0cda41a0e4c1bfa9282d6a7381dc1c"
+    }
+  ],
+  "independent_selected_glyphs_and_ellipsis": {
+    "path": "tmp/volume15/chapter10-native/independent-selected-glyphs-and-ellipsis.json",
+    "sha256": "8fceaf6d45532da7b7ccae9dacab04028ba79b5256912a17a068acd0821f6cd3"
+  },
+  "tables_maps_columns": {
+    "tables": [],
+    "maps": [],
+    "other_illustrations": [],
+    "complex_columns": false
+  },
+  "source_page_joins": "628末other work units接629 and walks of life；632—633同一小字号引文；650末strikes接651protests，未见漏页或脚注割断。",
+  "shared_english_chinese_readme_progress_pdf_written": false,
+  "limits": "整段实际看图是技术核对，非逐句语义或独立专业翻译复审；引用原书字形和数字，不据常识静默改原书。"
+}

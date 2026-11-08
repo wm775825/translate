@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-08",
+  "status": "read-only English field and source-category comparison completed",
+  "independent_English_candidate_created_before_reading_Chinese_JSON": true,
+  "english_candidate": {
+    "path": "data\\volume15\\map10-11-all-geographical-labels-candidate.json",
+    "sha256": "270601971ff1b2fd5b13be75b8d3f9d122440c99fb03f7ffb0d7535d5931d061"
+  },
+  "chinese_labels_JSON": {
+    "path": "data\\volume15\\map10-11-chinese-labels.json",
+    "sha256_at_review": "c25861da1cfabecac18dfb3d0374b554d976bad3425e3792b23b1b2d0c2f44cd"
+  },
+  "geographical_labels_checked_total": 110,
+  "missing_labels_total": 0,
+  "extra_or_duplicate_labels_total": 0,
+  "lexical_spelling_differences_total": 0,
+  "source_category_errors_total": 0,
+  "punctuation_or_line_separator_form_differences_total": 2,
+  "form_difference_decisions": [
+    {
+      "current": "Macao / Port.",
+      "independent_source_lines": [
+        "Macao",
+        "Port."
+      ],
+      "decision": "Same one geographical entry. Slash in the Chinese JSON is a visible line-separator convention, not a missing or extra place name; merging is acceptable. No need to expand the abbreviation in this technical check."
+    },
+    {
+      "current": "Lungchow",
+      "independent_source": "Lungchow.",
+      "decision": "Same lexical place name. Source has a terminal dot; optional literal-field punctuation preservation candidate only, not an altered spelling or omitted city."
+    }
+  ],
+  "applied": false,
+  "chinese_or_shared_data_modified": false,
+  "limits": "Only English literal labels, coverage and the explicit source-category field were checked. Chinese translation choices were not adjudicated or changed; no external place-name lookup.",
+  "maps": [
+    {
+      "map_number": 10,
+      "checked_entries": 67,
+      "missing_labels": [],
+      "extra_labels": [],
+      "duplicates": [],
+      "lexical_spelling_differences": [],
+      "punctuation_or_line_separator_form_differences": [
+        {
+          "json_pointer": "/map10/47/english",
+          "current_english": "Macao / Port.",
+          "independent_literal_reading": "Macao Port.",
+          "exact_literal_equal": false,
+          "same_geographical_label": true,
+          "source_evidence": "tmp\\volume15\\map10-11-label-review\\map-10-south-coast-2x.png",
+          "source_evidence_sha256": "cee5cd79d5b96a9428ba0c6092133558f66b0fed670254e02bd9d1102e7041ea"
+        },
+        {
+          "json_pointer": "/map10/54/english",
+          "current_english": "Lungchow",
+          "independent_literal_reading": "Lungchow.",
+          "exact_literal_equal": false,
+          "same_geographical_label": true,
+          "source_evidence": "tmp\\volume15\\map10-11-label-review\\map-10-south-coast-2x.png",
+          "source_evidence_sha256": "cee5cd79d5b96a9428ba0c6092133558f66b0fed670254e02bd9d1102e7041ea"
+        }
+      ],
+      "classification_errors": [],
+      "classification_scope": "No map10 category field in the Chinese label JSON; English identity/coverage only."
+    },
+    {
+      "map_number": 11,
+      "checked_entries": 43,
+      "missing_labels": [],
+      "extra_labels": [],
+      "duplicates": [],
+      "lexical_spelling_differences": [],
+      "punctuation_or_line_separator_form_differences": [],
+      "classification_errors": [],
+      "classification_scope": "Map11 all43 source categories checked (5zones+14cities+24other); map10 has no category field to compare."
+    }
+  ],
+  "full_comparison": {
+    "path": "tmp\\volume15\\map10-11-label-review\\chinese-english-fields-independent-comparison.json",
+    "sha256": "f9af8edfe9635acf436705fb3c849cd9c3189e78d7993d36a2ae9a6fe5df709d"
+  }
+}

@@ -1,0 +1,2730 @@
+{
+  "date": "2026-11-08",
+  "created_at_utc": "2026-11-08T12:27:02.252702+00:00",
+  "chapter": 6,
+  "status": "中文结构与资源只读技术核对通过；版本绑定，不冻结译稿，不宣称翻译语义或专业精校完成。",
+  "manuscript": {
+    "path": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
+    "sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c",
+    "bytes": 160642,
+    "lines": 1374
+  },
+  "source": {
+    "file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "physical_pages": 946,
+    "chapter_pdf_pages": [
+      397,
+      461
+    ],
+    "chapter_printed_pages": [
+      475,
+      539
+    ]
+  },
+  "observed_parallel_edit_versions": [
+    {
+      "sha256": "e3977173d6d3f12535ae4e158a03b8cedce40573840e1511392f5a1fff91b047",
+      "bytes": 158939,
+      "role": "最初读取；其后根代理并行语言修改，未用作当前核验结论"
+    },
+    {
+      "sha256": "46b1859eedd3a70e501bb3a502689e624fbc6ae042c27bf55845269a34ab092d",
+      "role": "中间观察，确认并行变化"
+    },
+    {
+      "sha256": "d78fdf421e146ff3791b4d6b55587660604c0ea41b3f07fd94b3c9ed40330f93",
+      "bytes": 158501,
+      "role": "中间完整解析，后续若变已重新读取"
+    }
+  ],
+  "concurrency_handling": {
+    "current_full_read_rechecked": true,
+    "manuscript_sha_equal_precheck_and_report_save": true,
+    "manuscript_frozen": false,
+    "root_language_editing_may_continue": true,
+    "instruction": "本报告只适用于manuscript.sha256；根代理后续若改变结构/资源，应复跑受影响检查。"
+  },
+  "scope": {
+    "whole_file_machine_structure": [
+      397,
+      461
+    ],
+    "manual_text_review": "全部页锚/来源注释、全部66原注定义及呼应ID归属、全部4图253地名表行和图9另20编号地区、图例/比例尺/图7状态说明、全部含英文行的分类；未逐句核译文。",
+    "tables": "只核表8—28的21个标题/锚及表25a—e，数值940格由另一技术读者另核，本报告不重复声称逐格核验。",
+    "source_visual_scope": [
+      {
+        "path": "tmp/volume15/main-visual/detail-p-9.png",
+        "sha256": "93e9f2daa94a072527bc6207f2cb385b45a716ce3a7ed3e44845c6ac26f8c539",
+        "bytes": 112308,
+        "role": "目录作者/历史职衔与章内标题结构"
+      },
+      {
+        "path": "tmp/volume15/main-visual/detail-p-397.png",
+        "sha256": "1150fd8f1d684c0d4f826d12df6712c91e278a2655c8492fea474ddfff3cd892",
+        "bytes": 141785,
+        "role": "实际章首无作者重复署名、无章首未编号作者注"
+      },
+      {
+        "path": "tmp/volume15/main-visual/detail-p-422.png",
+        "sha256": "e2be58942efc457e74733d2cc188a35bcd5b54d7f9cbf97b4fba211eefa0e838",
+        "bytes": 162772,
+        "role": "原注22在同页两行完整，不是跨页定义"
+      },
+      {
+        "path": "tmp/volume15/chapter06-native/table-25-crop-preview.png",
+        "sha256": "1c4c20e9020f1afd7f73e19a08bb6bff0179bc4d7b322e525fb05e83542d7a4f",
+        "bytes": 59042,
+        "role": "表25a—e界限、d作者第一人称说明；不重做940格统计数据"
+      },
+      {
+        "path": "第十五卷/assets/map-08-source-p406.png",
+        "sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+        "bytes": 71016,
+        "role": "本轮实际整图重看，标签与图例/比例尺"
+      },
+      {
+        "path": "第十五卷/assets/map-09-source-p407.png",
+        "sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+        "bytes": 67915,
+        "role": "本轮实际整图重看，标签/20编号地区/图例/比例尺"
+      },
+      {
+        "path": "第十五卷/assets/map-10-source-p426.png",
+        "sha256": "c3a7a89b877a3614b5562398cce2d19a351244200832abaf9de6dd0639a561cd",
+        "bytes": 57482,
+        "role": "本轮实际整图查看，全部标签与既知原拼展示差异"
+      },
+      {
+        "path": "第十五卷/assets/map-11-source-p427.png",
+        "sha256": "b71e0582e7369b81cc0f8a2b483f84dfe4c1088610fcf87f06e7412fe64c9b9a",
+        "bytes": 49585,
+        "role": "本轮实际整图查看，5特区/14沿海城市及其他标签"
+      },
+      {
+        "path": "第十五卷/assets/map-07-publisher-preview.jpg",
+        "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+        "bytes": 109432,
+        "role": "实际查看低清独立预览及画质限制"
+      }
+    ],
+    "not_repeated": "没有把既有C6源审计的397—461全页视觉范围冒作本轮重新实际查看范围。"
+  },
+  "structure": {
+    "page_anchors": {
+      "count": 65,
+      "sequence": [
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461
+      ],
+      "unique_increasing_complete": true,
+      "duplicate_ids": {}
+    },
+    "source_page_comments": {
+      "count": 65,
+      "all_pdf_and_printed_pairs_match": true,
+      "mapping": "物理397—461对应印475—539，地图无可见印页处保留nominal定位，399保留空白说明。"
+    },
+    "tables": {
+      "heading_numbers": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "anchor_numbers": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "count": 21,
+      "cell_audit_performed_here": false
+    },
+    "author": {
+      "visible_chinese": "德怀特·H.帕金斯",
+      "latin": "Dwight H. Perkins",
+      "attribution": "中文HTML注释明确归属于目录9/ix，实际397/475章首未重复署名。"
+    },
+    "unnumbered_author_statement": "本章既有源审计/原注清单、当前文本和本轮章首图未发现独立未编号作者致谢或说明；未从别章套入。本轮不是65页重新逐句语义审计。表25作者第一人称属于原表注d，另列并保留。"
+  },
+  "notes": {
+    "expected_range": [
+      1,
+      66
+    ],
+    "definition_count": 66,
+    "reference_count": 66,
+    "definition_and_reference_id_sets_equal": true,
+    "each_reference_count": {
+      "c06-1": 1,
+      "c06-2": 1,
+      "c06-3": 1,
+      "c06-4": 1,
+      "c06-5": 1,
+      "c06-6": 1,
+      "c06-7": 1,
+      "c06-8": 1,
+      "c06-9": 1,
+      "c06-10": 1,
+      "c06-11": 1,
+      "c06-12": 1,
+      "c06-13": 1,
+      "c06-14": 1,
+      "c06-15": 1,
+      "c06-16": 1,
+      "c06-17": 1,
+      "c06-18": 1,
+      "c06-19": 1,
+      "c06-20": 1,
+      "c06-21": 1,
+      "c06-22": 1,
+      "c06-23": 1,
+      "c06-24": 1,
+      "c06-25": 1,
+      "c06-26": 1,
+      "c06-27": 1,
+      "c06-28": 1,
+      "c06-29": 1,
+      "c06-30": 1,
+      "c06-31": 1,
+      "c06-32": 1,
+      "c06-33": 1,
+      "c06-34": 1,
+      "c06-35": 1,
+      "c06-36": 1,
+      "c06-37": 1,
+      "c06-38": 1,
+      "c06-39": 1,
+      "c06-40": 1,
+      "c06-41": 1,
+      "c06-42": 1,
+      "c06-43": 1,
+      "c06-44": 1,
+      "c06-45": 1,
+      "c06-46": 1,
+      "c06-47": 1,
+      "c06-48": 1,
+      "c06-49": 1,
+      "c06-50": 1,
+      "c06-51": 1,
+      "c06-52": 1,
+      "c06-53": 1,
+      "c06-54": 1,
+      "c06-55": 1,
+      "c06-56": 1,
+      "c06-57": 1,
+      "c06-58": 1,
+      "c06-59": 1,
+      "c06-60": 1,
+      "c06-61": 1,
+      "c06-62": 1,
+      "c06-63": 1,
+      "c06-64": 1,
+      "c06-65": 1,
+      "c06-66": 1
+    },
+    "each_definition_count": {
+      "c06-1": 1,
+      "c06-2": 1,
+      "c06-3": 1,
+      "c06-4": 1,
+      "c06-5": 1,
+      "c06-6": 1,
+      "c06-7": 1,
+      "c06-8": 1,
+      "c06-9": 1,
+      "c06-10": 1,
+      "c06-11": 1,
+      "c06-12": 1,
+      "c06-13": 1,
+      "c06-14": 1,
+      "c06-15": 1,
+      "c06-16": 1,
+      "c06-17": 1,
+      "c06-18": 1,
+      "c06-19": 1,
+      "c06-20": 1,
+      "c06-21": 1,
+      "c06-22": 1,
+      "c06-23": 1,
+      "c06-24": 1,
+      "c06-25": 1,
+      "c06-26": 1,
+      "c06-27": 1,
+      "c06-28": 1,
+      "c06-29": 1,
+      "c06-30": 1,
+      "c06-31": 1,
+      "c06-32": 1,
+      "c06-33": 1,
+      "c06-34": 1,
+      "c06-35": 1,
+      "c06-36": 1,
+      "c06-37": 1,
+      "c06-38": 1,
+      "c06-39": 1,
+      "c06-40": 1,
+      "c06-41": 1,
+      "c06-42": 1,
+      "c06-43": 1,
+      "c06-44": 1,
+      "c06-45": 1,
+      "c06-46": 1,
+      "c06-47": 1,
+      "c06-48": 1,
+      "c06-49": 1,
+      "c06-50": 1,
+      "c06-51": 1,
+      "c06-52": 1,
+      "c06-53": 1,
+      "c06-54": 1,
+      "c06-55": 1,
+      "c06-56": 1,
+      "c06-57": 1,
+      "c06-58": 1,
+      "c06-59": 1,
+      "c06-60": 1,
+      "c06-61": 1,
+      "c06-62": 1,
+      "c06-63": 1,
+      "c06-64": 1,
+      "c06-65": 1,
+      "c06-66": 1
+    },
+    "undefined": [],
+    "unreferenced": [],
+    "duplicate_definitions": [],
+    "call_source_page_matches_inventory_every_note": true,
+    "call_page_inventory": [
+      {
+        "id": "c06-1",
+        "line": 52,
+        "pdf_page": 400,
+        "source_definition_page": 400
+      },
+      {
+        "id": "c06-2",
+        "line": 70,
+        "pdf_page": 402,
+        "source_definition_page": 402
+      },
+      {
+        "id": "c06-3",
+        "line": 139,
+        "pdf_page": 405,
+        "source_definition_page": 405
+      },
+      {
+        "id": "c06-4",
+        "line": 141,
+        "pdf_page": 405,
+        "source_definition_page": 405
+      },
+      {
+        "id": "c06-5",
+        "line": 143,
+        "pdf_page": 405,
+        "source_definition_page": 405
+      },
+      {
+        "id": "c06-6",
+        "line": 224,
+        "pdf_page": 410,
+        "source_definition_page": 410
+      },
+      {
+        "id": "c06-7",
+        "line": 233,
+        "pdf_page": 411,
+        "source_definition_page": 411
+      },
+      {
+        "id": "c06-8",
+        "line": 233,
+        "pdf_page": 411,
+        "source_definition_page": 411
+      },
+      {
+        "id": "c06-9",
+        "line": 235,
+        "pdf_page": 411,
+        "source_definition_page": 411
+      },
+      {
+        "id": "c06-10",
+        "line": 260,
+        "pdf_page": 412,
+        "source_definition_page": 412
+      },
+      {
+        "id": "c06-11",
+        "line": 345,
+        "pdf_page": 415,
+        "source_definition_page": 415
+      },
+      {
+        "id": "c06-12",
+        "line": 374,
+        "pdf_page": 417,
+        "source_definition_page": 417
+      },
+      {
+        "id": "c06-13",
+        "line": 380,
+        "pdf_page": 417,
+        "source_definition_page": 417
+      },
+      {
+        "id": "c06-14",
+        "line": 382,
+        "pdf_page": 418,
+        "source_definition_page": 418
+      },
+      {
+        "id": "c06-15",
+        "line": 384,
+        "pdf_page": 418,
+        "source_definition_page": 418
+      },
+      {
+        "id": "c06-16",
+        "line": 396,
+        "pdf_page": 419,
+        "source_definition_page": 419
+      },
+      {
+        "id": "c06-17",
+        "line": 396,
+        "pdf_page": 420,
+        "source_definition_page": 420
+      },
+      {
+        "id": "c06-18",
+        "line": 398,
+        "pdf_page": 420,
+        "source_definition_page": 420
+      },
+      {
+        "id": "c06-19",
+        "line": 402,
+        "pdf_page": 420,
+        "source_definition_page": 420
+      },
+      {
+        "id": "c06-20",
+        "line": 402,
+        "pdf_page": 420,
+        "source_definition_page": 420
+      },
+      {
+        "id": "c06-21",
+        "line": 402,
+        "pdf_page": 421,
+        "source_definition_page": 421
+      },
+      {
+        "id": "c06-22",
+        "line": 434,
+        "pdf_page": 422,
+        "source_definition_page": 422
+      },
+      {
+        "id": "c06-23",
+        "line": 506,
+        "pdf_page": 425,
+        "source_definition_page": 425
+      },
+      {
+        "id": "c06-24",
+        "line": 510,
+        "pdf_page": 428,
+        "source_definition_page": 428
+      },
+      {
+        "id": "c06-25",
+        "line": 536,
+        "pdf_page": 428,
+        "source_definition_page": 428
+      },
+      {
+        "id": "c06-26",
+        "line": 536,
+        "pdf_page": 428,
+        "source_definition_page": 428
+      },
+      {
+        "id": "c06-27",
+        "line": 596,
+        "pdf_page": 430,
+        "source_definition_page": 430
+      },
+      {
+        "id": "c06-28",
+        "line": 596,
+        "pdf_page": 430,
+        "source_definition_page": 430
+      },
+      {
+        "id": "c06-29",
+        "line": 596,
+        "pdf_page": 431,
+        "source_definition_page": 431
+      },
+      {
+        "id": "c06-30",
+        "line": 608,
+        "pdf_page": 432,
+        "source_definition_page": 432
+      },
+      {
+        "id": "c06-31",
+        "line": 610,
+        "pdf_page": 432,
+        "source_definition_page": 432
+      },
+      {
+        "id": "c06-32",
+        "line": 612,
+        "pdf_page": 432,
+        "source_definition_page": 432
+      },
+      {
+        "id": "c06-33",
+        "line": 623,
+        "pdf_page": 433,
+        "source_definition_page": 433
+      },
+      {
+        "id": "c06-34",
+        "line": 625,
+        "pdf_page": 433,
+        "source_definition_page": 433
+      },
+      {
+        "id": "c06-35",
+        "line": 627,
+        "pdf_page": 433,
+        "source_definition_page": 433
+      },
+      {
+        "id": "c06-36",
+        "line": 646,
+        "pdf_page": 436,
+        "source_definition_page": 436
+      },
+      {
+        "id": "c06-37",
+        "line": 650,
+        "pdf_page": 436,
+        "source_definition_page": 436
+      },
+      {
+        "id": "c06-38",
+        "line": 668,
+        "pdf_page": 438,
+        "source_definition_page": 438
+      },
+      {
+        "id": "c06-39",
+        "line": 691,
+        "pdf_page": 440,
+        "source_definition_page": 440
+      },
+      {
+        "id": "c06-40",
+        "line": 721,
+        "pdf_page": 441,
+        "source_definition_page": 441
+      },
+      {
+        "id": "c06-41",
+        "line": 723,
+        "pdf_page": 441,
+        "source_definition_page": 441
+      },
+      {
+        "id": "c06-42",
+        "line": 723,
+        "pdf_page": 441,
+        "source_definition_page": 441
+      },
+      {
+        "id": "c06-43",
+        "line": 749,
+        "pdf_page": 443,
+        "source_definition_page": 443
+      },
+      {
+        "id": "c06-44",
+        "line": 753,
+        "pdf_page": 444,
+        "source_definition_page": 444
+      },
+      {
+        "id": "c06-45",
+        "line": 757,
+        "pdf_page": 444,
+        "source_definition_page": 444
+      },
+      {
+        "id": "c06-46",
+        "line": 786,
+        "pdf_page": 445,
+        "source_definition_page": 445
+      },
+      {
+        "id": "c06-47",
+        "line": 788,
+        "pdf_page": 446,
+        "source_definition_page": 446
+      },
+      {
+        "id": "c06-48",
+        "line": 790,
+        "pdf_page": 446,
+        "source_definition_page": 446
+      },
+      {
+        "id": "c06-49",
+        "line": 798,
+        "pdf_page": 447,
+        "source_definition_page": 447
+      },
+      {
+        "id": "c06-50",
+        "line": 798,
+        "pdf_page": 447,
+        "source_definition_page": 447
+      },
+      {
+        "id": "c06-51",
+        "line": 800,
+        "pdf_page": 447,
+        "source_definition_page": 447
+      },
+      {
+        "id": "c06-52",
+        "line": 800,
+        "pdf_page": 447,
+        "source_definition_page": 447
+      },
+      {
+        "id": "c06-53",
+        "line": 802,
+        "pdf_page": 448,
+        "source_definition_page": 448
+      },
+      {
+        "id": "c06-54",
+        "line": 804,
+        "pdf_page": 448,
+        "source_definition_page": 448
+      },
+      {
+        "id": "c06-55",
+        "line": 806,
+        "pdf_page": 448,
+        "source_definition_page": 448
+      },
+      {
+        "id": "c06-56",
+        "line": 812,
+        "pdf_page": 449,
+        "source_definition_page": 449
+      },
+      {
+        "id": "c06-57",
+        "line": 840,
+        "pdf_page": 452,
+        "source_definition_page": 452
+      },
+      {
+        "id": "c06-58",
+        "line": 840,
+        "pdf_page": 452,
+        "source_definition_page": 452
+      },
+      {
+        "id": "c06-59",
+        "line": 840,
+        "pdf_page": 452,
+        "source_definition_page": 452
+      },
+      {
+        "id": "c06-60",
+        "line": 842,
+        "pdf_page": 452,
+        "source_definition_page": 452
+      },
+      {
+        "id": "c06-61",
+        "line": 849,
+        "pdf_page": 453,
+        "source_definition_page": 453
+      },
+      {
+        "id": "c06-62",
+        "line": 853,
+        "pdf_page": 453,
+        "source_definition_page": 453
+      },
+      {
+        "id": "c06-63",
+        "line": 857,
+        "pdf_page": 454,
+        "source_definition_page": 454
+      },
+      {
+        "id": "c06-64",
+        "line": 861,
+        "pdf_page": 455,
+        "source_definition_page": 455
+      },
+      {
+        "id": "c06-65",
+        "line": 861,
+        "pdf_page": 455,
+        "source_definition_page": 455
+      },
+      {
+        "id": "c06-66",
+        "line": 869,
+        "pdf_page": 456,
+        "source_definition_page": 456
+      }
+    ],
+    "source_cross_page_definitions": [],
+    "note22": {
+      "source_pdf_page": 422,
+      "source_printed_page": 500,
+      "source_end": "(1981–1985), 23.",
+      "chinese_line": 1286,
+      "complete_same_page": true,
+      "decision": "已恢复的第二行进入当前中文书目，非跨页注，不另拆或重号。"
+    },
+    "table25_letter_notes": {
+      "markers": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "not_counted_in_chapter_66_notes": true,
+      "author_first_person_d": "我采用1.35，把1957年数据换算为1970年价格",
+      "preserved": true
+    }
+  },
+  "maps": [
+    {
+      "map_number": 8,
+      "source_pdf_page": 406,
+      "source_metadata": {
+        "path": "data/volume15/map-08-source.json",
+        "sha256": "2e38b2ded5be9af24cdfbc5c110821bef37cdc126ed1145056a374e80fa44df2"
+      },
+      "manuscript_rows": 81,
+      "chinese_dataset_rows": 81,
+      "english_candidate_rows": 81,
+      "english_missing_from_manuscript": [],
+      "english_extra_in_manuscript": [],
+      "pair_missing_from_manuscript": [],
+      "pair_extra_in_manuscript": [],
+      "rows": [
+        {
+          "english": "USSR",
+          "chinese": "苏联"
+        },
+        {
+          "english": "MONGOLIA",
+          "chinese": "蒙古"
+        },
+        {
+          "english": "NORTH KOREA",
+          "chinese": "朝鲜"
+        },
+        {
+          "english": "SOUTH KOREA",
+          "chinese": "韩国"
+        },
+        {
+          "english": "TAIWAN",
+          "chinese": "台湾"
+        },
+        {
+          "english": "UlanBator",
+          "chinese": "乌兰巴托"
+        },
+        {
+          "english": "Manchouli",
+          "chinese": "满洲里"
+        },
+        {
+          "english": "Tsitsihar",
+          "chinese": "齐齐哈尔"
+        },
+        {
+          "english": "Harbin",
+          "chinese": "哈尔滨"
+        },
+        {
+          "english": "Vladivostok",
+          "chinese": "符拉迪沃斯托克（海参崴）"
+        },
+        {
+          "english": "Changchun",
+          "chinese": "长春"
+        },
+        {
+          "english": "Kirin",
+          "chinese": "吉林"
+        },
+        {
+          "english": "Yenki",
+          "chinese": "延吉"
+        },
+        {
+          "english": "Shenyang",
+          "chinese": "沈阳"
+        },
+        {
+          "english": "Chihfeng",
+          "chinese": "赤峰"
+        },
+        {
+          "english": "Chinchow",
+          "chinese": "锦州"
+        },
+        {
+          "english": "Erhlien",
+          "chinese": "二连"
+        },
+        {
+          "english": "to Urumchi",
+          "chinese": "往乌鲁木齐"
+        },
+        {
+          "english": "Ansi",
+          "chinese": "安西"
+        },
+        {
+          "english": "Tsining",
+          "chinese": "集宁"
+        },
+        {
+          "english": "Huhehot",
+          "chinese": "呼和浩特"
+        },
+        {
+          "english": "Paot'ou",
+          "chinese": "包头"
+        },
+        {
+          "english": "Kalgan",
+          "chinese": "张家口"
+        },
+        {
+          "english": "Peking",
+          "chinese": "北京"
+        },
+        {
+          "english": "Tatung",
+          "chinese": "大同"
+        },
+        {
+          "english": "Tientsin",
+          "chinese": "天津"
+        },
+        {
+          "english": "Luta",
+          "chinese": "旅大"
+        },
+        {
+          "english": "Yentai",
+          "chinese": "烟台"
+        },
+        {
+          "english": "Yumen",
+          "chinese": "玉门"
+        },
+        {
+          "english": "Yinchuan",
+          "chinese": "银川"
+        },
+        {
+          "english": "Shihchiachuang",
+          "chinese": "石家庄"
+        },
+        {
+          "english": "Taiyuan",
+          "chinese": "太原"
+        },
+        {
+          "english": "Tehchow",
+          "chinese": "德州"
+        },
+        {
+          "english": "Tsinan",
+          "chinese": "济南"
+        },
+        {
+          "english": "Tsingtao",
+          "chinese": "青岛"
+        },
+        {
+          "english": "Golmud",
+          "chinese": "格尔木"
+        },
+        {
+          "english": "Hsining",
+          "chinese": "西宁"
+        },
+        {
+          "english": "Lanchow",
+          "chinese": "兰州"
+        },
+        {
+          "english": "Tienshui",
+          "chinese": "天水"
+        },
+        {
+          "english": "Paoki",
+          "chinese": "宝鸡"
+        },
+        {
+          "english": "Tungkwan",
+          "chinese": "潼关"
+        },
+        {
+          "english": "Sian",
+          "chinese": "西安"
+        },
+        {
+          "english": "Loyang",
+          "chinese": "洛阳"
+        },
+        {
+          "english": "Chengchow",
+          "chinese": "郑州"
+        },
+        {
+          "english": "Kaifeng",
+          "chinese": "开封"
+        },
+        {
+          "english": "Lienyunkang",
+          "chinese": "连云港"
+        },
+        {
+          "english": "Suchow",
+          "chinese": "徐州"
+        },
+        {
+          "english": "Nanking",
+          "chinese": "南京"
+        },
+        {
+          "english": "Hofei",
+          "chinese": "合肥"
+        },
+        {
+          "english": "Shanghai",
+          "chinese": "上海"
+        },
+        {
+          "english": "Wuhu",
+          "chinese": "芜湖"
+        },
+        {
+          "english": "Siangfan",
+          "chinese": "襄樊"
+        },
+        {
+          "english": "Chengtu",
+          "chinese": "成都"
+        },
+        {
+          "english": "Wuhan",
+          "chinese": "武汉"
+        },
+        {
+          "english": "Hangchow",
+          "chinese": "杭州"
+        },
+        {
+          "english": "Ningpo",
+          "chinese": "宁波"
+        },
+        {
+          "english": "Kiukiang",
+          "chinese": "九江"
+        },
+        {
+          "english": "Chungking",
+          "chinese": "重庆"
+        },
+        {
+          "english": "Ipin",
+          "chinese": "宜宾"
+        },
+        {
+          "english": "Hsichang",
+          "chinese": "西昌"
+        },
+        {
+          "english": "Nanchang",
+          "chinese": "南昌"
+        },
+        {
+          "english": "Changsha",
+          "chinese": "长沙"
+        },
+        {
+          "english": "Wenchow",
+          "chinese": "温州"
+        },
+        {
+          "english": "Kweiyang",
+          "chinese": "贵阳"
+        },
+        {
+          "english": "Hengyang",
+          "chinese": "衡阳"
+        },
+        {
+          "english": "Foochow",
+          "chinese": "福州"
+        },
+        {
+          "english": "Kunming",
+          "chinese": "昆明"
+        },
+        {
+          "english": "Kweilin",
+          "chinese": "桂林"
+        },
+        {
+          "english": "Amoy",
+          "chinese": "厦门"
+        },
+        {
+          "english": "Taipei",
+          "chinese": "台北"
+        },
+        {
+          "english": "Liuchow",
+          "chinese": "柳州"
+        },
+        {
+          "english": "Canton",
+          "chinese": "广州"
+        },
+        {
+          "english": "Tainan",
+          "chinese": "台南"
+        },
+        {
+          "english": "Kaohsiung",
+          "chinese": "高雄"
+        },
+        {
+          "english": "Kowloon",
+          "chinese": "九龙"
+        },
+        {
+          "english": "Nanning",
+          "chinese": "南宁"
+        },
+        {
+          "english": "Hokow",
+          "chinese": "河口"
+        },
+        {
+          "english": "Chankiang",
+          "chinese": "湛江"
+        },
+        {
+          "english": "Hwang-ho",
+          "chinese": "黄河"
+        },
+        {
+          "english": "Yangtze",
+          "chinese": "长江"
+        },
+        {
+          "english": "Si",
+          "chinese": "西江"
+        }
+      ],
+      "assets": [
+        {
+          "path": "第十五卷/assets/map-08-source-p406.tiff",
+          "sha256": "d78f256a65f7595d465ce8d0db930c7548e464ec5efa8a88316aae95bc5b8d67",
+          "metadata_sha256": "d78f256a65f7595d465ce8d0db930c7548e464ec5efa8a88316aae95bc5b8d67",
+          "sha_matches": true,
+          "pixel_dimensions": [
+            1965,
+            2533
+          ],
+          "metadata_dimensions": [
+            1965,
+            2533
+          ],
+          "pixel_sha256": "5f0c8002185787ead6af74272af6997f404ae766cb6476cab57609a5614c3e74",
+          "metadata_pixel_sha256": "5f0c8002185787ead6af74272af6997f404ae766cb6476cab57609a5614c3e74",
+          "pixels_match": true
+        },
+        {
+          "path": "第十五卷/assets/map-08-source-p406.png",
+          "sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "metadata_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+          "sha_matches": true,
+          "pixel_dimensions": [
+            1965,
+            2533
+          ],
+          "metadata_dimensions": [
+            1965,
+            2533
+          ],
+          "pixel_sha256": "5f0c8002185787ead6af74272af6997f404ae766cb6476cab57609a5614c3e74",
+          "metadata_pixel_sha256": "5f0c8002185787ead6af74272af6997f404ae766cb6476cab57609a5614c3e74",
+          "pixels_match": true
+        }
+      ]
+    },
+    {
+      "map_number": 9,
+      "source_pdf_page": 407,
+      "source_metadata": {
+        "path": "data/volume15/map-09-source.json",
+        "sha256": "e8ee580a7429e69321b5c365b9e7f4bc18efe1d79218e16f66d9829b393aa282"
+      },
+      "manuscript_rows": 62,
+      "chinese_dataset_rows": 62,
+      "english_candidate_rows": 62,
+      "english_missing_from_manuscript": [],
+      "english_extra_in_manuscript": [],
+      "pair_missing_from_manuscript": [],
+      "pair_extra_in_manuscript": [],
+      "rows": [
+        {
+          "english": "USSR",
+          "chinese": "苏联"
+        },
+        {
+          "english": "MONGOLIA",
+          "chinese": "蒙古"
+        },
+        {
+          "english": "NORTH KOREA",
+          "chinese": "朝鲜"
+        },
+        {
+          "english": "SOUTH KOREA",
+          "chinese": "韩国"
+        },
+        {
+          "english": "TAIWAN",
+          "chinese": "台湾"
+        },
+        {
+          "english": "Yakoshih",
+          "chinese": "牙克石"
+        },
+        {
+          "english": "Hailar",
+          "chinese": "海拉尔"
+        },
+        {
+          "english": "Ichun",
+          "chinese": "伊春"
+        },
+        {
+          "english": "Hokang",
+          "chinese": "鹤岗"
+        },
+        {
+          "english": "Tsitsihar",
+          "chinese": "齐齐哈尔"
+        },
+        {
+          "english": "Taching",
+          "chinese": "大庆"
+        },
+        {
+          "english": "Harbin",
+          "chinese": "哈尔滨"
+        },
+        {
+          "english": "Chihsi",
+          "chinese": "鸡西"
+        },
+        {
+          "english": "Changchun",
+          "chinese": "长春"
+        },
+        {
+          "english": "Shenyang",
+          "chinese": "沈阳"
+        },
+        {
+          "english": "Anshan",
+          "chinese": "鞍山"
+        },
+        {
+          "english": "Huhehot",
+          "chinese": "呼和浩特"
+        },
+        {
+          "english": "Paot'ou",
+          "chinese": "包头"
+        },
+        {
+          "english": "Peking",
+          "chinese": "北京"
+        },
+        {
+          "english": "Tatung",
+          "chinese": "大同"
+        },
+        {
+          "english": "Tientsin",
+          "chinese": "天津"
+        },
+        {
+          "english": "Luta",
+          "chinese": "旅大"
+        },
+        {
+          "english": "Yinchuan",
+          "chinese": "银川"
+        },
+        {
+          "english": "Shihchiachuang",
+          "chinese": "石家庄"
+        },
+        {
+          "english": "Taiyuan",
+          "chinese": "太原"
+        },
+        {
+          "english": "Tsinan",
+          "chinese": "济南"
+        },
+        {
+          "english": "Tsingtao",
+          "chinese": "青岛"
+        },
+        {
+          "english": "Hsining",
+          "chinese": "西宁"
+        },
+        {
+          "english": "Linfen",
+          "chinese": "临汾"
+        },
+        {
+          "english": "Anyang",
+          "chinese": "安阳"
+        },
+        {
+          "english": "Lanchow",
+          "chinese": "兰州"
+        },
+        {
+          "english": "Loyang",
+          "chinese": "洛阳"
+        },
+        {
+          "english": "Chengchow",
+          "chinese": "郑州"
+        },
+        {
+          "english": "Huaipei",
+          "chinese": "淮北"
+        },
+        {
+          "english": "Pengpu",
+          "chinese": "蚌埠"
+        },
+        {
+          "english": "Sian",
+          "chinese": "西安"
+        },
+        {
+          "english": "Pingtingshan",
+          "chinese": "平顶山"
+        },
+        {
+          "english": "Shihyen",
+          "chinese": "十堰"
+        },
+        {
+          "english": "Hsiangfan",
+          "chinese": "襄樊"
+        },
+        {
+          "english": "Hofei",
+          "chinese": "合肥"
+        },
+        {
+          "english": "Nanking",
+          "chinese": "南京"
+        },
+        {
+          "english": "Maanshan",
+          "chinese": "马鞍山"
+        },
+        {
+          "english": "Shanghai",
+          "chinese": "上海"
+        },
+        {
+          "english": "Wuhan",
+          "chinese": "武汉"
+        },
+        {
+          "english": "Tungling",
+          "chinese": "铜陵"
+        },
+        {
+          "english": "Huangshi",
+          "chinese": "黄石"
+        },
+        {
+          "english": "Hangchow",
+          "chinese": "杭州"
+        },
+        {
+          "english": "Ichang",
+          "chinese": "宜昌"
+        },
+        {
+          "english": "Chengtu",
+          "chinese": "成都"
+        },
+        {
+          "english": "Neikiang",
+          "chinese": "内江"
+        },
+        {
+          "english": "Tukung",
+          "chinese": "汉字未核，保留Tukung"
+        },
+        {
+          "english": "Chungking",
+          "chinese": "重庆"
+        },
+        {
+          "english": "Changsha",
+          "chinese": "长沙"
+        },
+        {
+          "english": "Lupanshui",
+          "chinese": "六盘水〔按原拼与图位对应〕"
+        },
+        {
+          "english": "Tukou",
+          "chinese": "汉字未核，保留Tukou"
+        },
+        {
+          "english": "Kweiyang",
+          "chinese": "贵阳"
+        },
+        {
+          "english": "Kunming",
+          "chinese": "昆明"
+        },
+        {
+          "english": "Canton",
+          "chinese": "广州"
+        },
+        {
+          "english": "Hwang-ho",
+          "chinese": "黄河"
+        },
+        {
+          "english": "Yangtze",
+          "chinese": "长江"
+        },
+        {
+          "english": "Si",
+          "chinese": "西江"
+        },
+        {
+          "english": "Liukia Gorge",
+          "chinese": "刘家峡"
+        }
+      ],
+      "assets": [
+        {
+          "path": "第十五卷/assets/map-09-source-p407.tiff",
+          "sha256": "05a49203a5e273b226fff009b2c4a1fe260d50df83218c9897029adc7b29c681",
+          "metadata_sha256": "05a49203a5e273b226fff009b2c4a1fe260d50df83218c9897029adc7b29c681",
+          "sha_matches": true,
+          "pixel_dimensions": [
+            1906,
+            2533
+          ],
+          "metadata_dimensions": [
+            1906,
+            2533
+          ],
+          "pixel_sha256": "ae72e7aed2f0051a9ced8703e8f2d98d072413846aa262a429e14f4f726a9faa",
+          "metadata_pixel_sha256": "ae72e7aed2f0051a9ced8703e8f2d98d072413846aa262a429e14f4f726a9faa",
+          "pixels_match": true
+        },
+        {
+          "path": "第十五卷/assets/map-09-source-p407.png",
+          "sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "metadata_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+          "sha_matches": true,
+          "pixel_dimensions": [
+            1906,
+            2533
+          ],
+          "metadata_dimensions": [
+            1906,
+            2533
+          ],
+          "pixel_sha256": "ae72e7aed2f0051a9ced8703e8f2d98d072413846aa262a429e14f4f726a9faa",
+          "metadata_pixel_sha256": "ae72e7aed2f0051a9ced8703e8f2d98d072413846aa262a429e14f4f726a9faa",
+          "pixels_match": true
+        }
+      ]
+    },
+    {
+      "map_number": 10,
+      "source_pdf_page": 426,
+      "source_metadata": {
+        "path": "data/volume15/map-10-source.json",
+        "sha256": "81c071e3ac6a05e14e12f7750fbdf233deab8b2ef592ce33989f73fbefc61631"
+      },
+      "manuscript_rows": 67,
+      "chinese_dataset_rows": 67,
+      "english_candidate_rows": 67,
+      "english_missing_from_manuscript": [
+        "Lungchow.",
+        "Macao Port."
+      ],
+      "english_extra_in_manuscript": [
+        "Macao / Port.",
+        "Lungchow"
+      ],
+      "pair_missing_from_manuscript": [],
+      "pair_extra_in_manuscript": [],
+      "rows": [
+        {
+          "english": "RUSSIAN EMPIRE",
+          "chinese": "俄罗斯帝国"
+        },
+        {
+          "english": "MANCHURIA",
+          "chinese": "满洲"
+        },
+        {
+          "english": "MONGOLIA",
+          "chinese": "蒙古"
+        },
+        {
+          "english": "CHINA",
+          "chinese": "中国"
+        },
+        {
+          "english": "KOREA",
+          "chinese": "朝鲜"
+        },
+        {
+          "english": "JAPAN",
+          "chinese": "日本"
+        },
+        {
+          "english": "BURMA",
+          "chinese": "缅甸"
+        },
+        {
+          "english": "SIAM",
+          "chinese": "暹罗"
+        },
+        {
+          "english": "FRENCH INDO-CHINA",
+          "chinese": "法属印度支那"
+        },
+        {
+          "english": "Yellow Sea",
+          "chinese": "黄海"
+        },
+        {
+          "english": "East China Sea",
+          "chinese": "东海"
+        },
+        {
+          "english": "South China Sea",
+          "chinese": "南海"
+        },
+        {
+          "english": "Amur",
+          "chinese": "黑龙江"
+        },
+        {
+          "english": "Hwang-ho",
+          "chinese": "黄河"
+        },
+        {
+          "english": "Yangtze",
+          "chinese": "长江"
+        },
+        {
+          "english": "Si",
+          "chinese": "西江"
+        },
+        {
+          "english": "Aigun",
+          "chinese": "瑷珲"
+        },
+        {
+          "english": "Harbin",
+          "chinese": "哈尔滨"
+        },
+        {
+          "english": "Changchun",
+          "chinese": "长春"
+        },
+        {
+          "english": "Suifen",
+          "chinese": "绥芬河"
+        },
+        {
+          "english": "Hunchun",
+          "chinese": "珲春"
+        },
+        {
+          "english": "Mukden",
+          "chinese": "奉天"
+        },
+        {
+          "english": "Newchwang",
+          "chinese": "牛庄"
+        },
+        {
+          "english": "Chinwangtao",
+          "chinese": "秦皇岛"
+        },
+        {
+          "english": "Antung",
+          "chinese": "安东"
+        },
+        {
+          "english": "Dairen",
+          "chinese": "大连"
+        },
+        {
+          "english": "Port Arthur (1)",
+          "chinese": "旅顺（1）"
+        },
+        {
+          "english": "Tientsin",
+          "chinese": "天津"
+        },
+        {
+          "english": "Chefoo",
+          "chinese": "芝罘"
+        },
+        {
+          "english": "Weihaiwei (2)",
+          "chinese": "威海卫（2）"
+        },
+        {
+          "english": "Kiaochow (3)",
+          "chinese": "胶州（3）"
+        },
+        {
+          "english": "Tsingtao",
+          "chinese": "青岛"
+        },
+        {
+          "english": "Chinkiang",
+          "chinese": "镇江"
+        },
+        {
+          "english": "Nanking",
+          "chinese": "南京"
+        },
+        {
+          "english": "Soochow",
+          "chinese": "苏州"
+        },
+        {
+          "english": "Wuhu",
+          "chinese": "芜湖"
+        },
+        {
+          "english": "Shanghai",
+          "chinese": "上海"
+        },
+        {
+          "english": "Hangchow",
+          "chinese": "杭州"
+        },
+        {
+          "english": "Ningpo",
+          "chinese": "宁波"
+        },
+        {
+          "english": "Wenchow",
+          "chinese": "温州"
+        },
+        {
+          "english": "Santuao",
+          "chinese": "三都澳"
+        },
+        {
+          "english": "Foochow",
+          "chinese": "福州"
+        },
+        {
+          "english": "Amoy",
+          "chinese": "厦门"
+        },
+        {
+          "english": "Swatow",
+          "chinese": "汕头"
+        },
+        {
+          "english": "Canton",
+          "chinese": "广州"
+        },
+        {
+          "english": "Samshui",
+          "chinese": "三水"
+        },
+        {
+          "english": "Kongmoon",
+          "chinese": "江门"
+        },
+        {
+          "english": "Macao / Port.",
+          "chinese": "澳门／葡萄牙"
+        },
+        {
+          "english": "Kowloon (4)",
+          "chinese": "九龙（4）"
+        },
+        {
+          "english": "Hongkong",
+          "chinese": "香港"
+        },
+        {
+          "english": "Kiungchow",
+          "chinese": "琼州"
+        },
+        {
+          "english": "Kwangchowwan (5)",
+          "chinese": "广州湾（5）"
+        },
+        {
+          "english": "Pakhoi",
+          "chinese": "北海"
+        },
+        {
+          "english": "Nanning",
+          "chinese": "南宁"
+        },
+        {
+          "english": "Lungchow",
+          "chinese": "龙州"
+        },
+        {
+          "english": "Wuchow",
+          "chinese": "梧州"
+        },
+        {
+          "english": "Mengtsz",
+          "chinese": "蒙自"
+        },
+        {
+          "english": "Szemao",
+          "chinese": "思茅"
+        },
+        {
+          "english": "Tengyueh",
+          "chinese": "腾越"
+        },
+        {
+          "english": "Chungking",
+          "chinese": "重庆"
+        },
+        {
+          "english": "Wanhsien",
+          "chinese": "万县"
+        },
+        {
+          "english": "Ichang",
+          "chinese": "宜昌"
+        },
+        {
+          "english": "Shasi",
+          "chinese": "沙市"
+        },
+        {
+          "english": "Yochow",
+          "chinese": "岳州"
+        },
+        {
+          "english": "Changsha",
+          "chinese": "长沙"
+        },
+        {
+          "english": "Hankow",
+          "chinese": "汉口"
+        },
+        {
+          "english": "Kiukiang",
+          "chinese": "九江"
+        }
+      ],
+      "assets": [
+        {
+          "path": "第十五卷/assets/map-10-source-p426.tiff",
+          "sha256": "765b17832aba228208013da3d093a3da0f0246e952fd691c25adbe26fc0896e1",
+          "metadata_sha256": "765b17832aba228208013da3d093a3da0f0246e952fd691c25adbe26fc0896e1",
+          "sha_matches": true,
+          "pixel_dimensions": [
+            1941,
+            2603
+          ],
+          "metadata_dimensions": [
+            1941,
+            2603
+          ],
+          "pixel_sha256": "360730012c255b3b0b56c382d8d5f3d33156e90fd33053d1a44798678eb83413",
+          "metadata_pixel_sha256": "360730012c255b3b0b56c382d8d5f3d33156e90fd33053d1a44798678eb83413",
+          "pixels_match": true
+        },
+        {
+          "path": "第十五卷/assets/map-10-source-p426.png",
+          "sha256": "c3a7a89b877a3614b5562398cce2d19a351244200832abaf9de6dd0639a561cd",
+          "metadata_sha256": "c3a7a89b877a3614b5562398cce2d19a351244200832abaf9de6dd0639a561cd",
+          "sha_matches": true,
+          "pixel_dimensions": [
+            1941,
+            2603
+          ],
+          "metadata_dimensions": [
+            1941,
+            2603
+          ],
+          "pixel_sha256": "360730012c255b3b0b56c382d8d5f3d33156e90fd33053d1a44798678eb83413",
+          "metadata_pixel_sha256": "360730012c255b3b0b56c382d8d5f3d33156e90fd33053d1a44798678eb83413",
+          "pixels_match": true
+        }
+      ]
+    },
+    {
+      "map_number": 11,
+      "source_pdf_page": 427,
+      "source_metadata": {
+        "path": "data/volume15/map-11-source.json",
+        "sha256": "de8d1f760d34879938a39494ce1a05c9cd03b37c69cb9ccf5b6ed36356f184a5"
+      },
+      "manuscript_rows": 43,
+      "chinese_dataset_rows": 43,
+      "english_candidate_rows": 43,
+      "english_missing_from_manuscript": [],
+      "english_extra_in_manuscript": [],
+      "pair_missing_from_manuscript": [],
+      "pair_extra_in_manuscript": [],
+      "rows": [
+        {
+          "english": "Hsiamen (Amoy)",
+          "chinese": "厦门",
+          "category": "经济特区"
+        },
+        {
+          "english": "Swatow",
+          "chinese": "汕头",
+          "category": "经济特区"
+        },
+        {
+          "english": "Shenchen",
+          "chinese": "深圳",
+          "category": "经济特区"
+        },
+        {
+          "english": "Chuhai",
+          "chinese": "珠海",
+          "category": "经济特区"
+        },
+        {
+          "english": "Hainan Island",
+          "chinese": "海南岛",
+          "category": "经济特区"
+        },
+        {
+          "english": "Chinwangtao",
+          "chinese": "秦皇岛",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Tientsin",
+          "chinese": "天津",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Luta",
+          "chinese": "旅大",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Yentai",
+          "chinese": "烟台",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Chingtao",
+          "chinese": "青岛",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Lienyunkang",
+          "chinese": "连云港",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Nantung",
+          "chinese": "南通",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Shanghai",
+          "chinese": "上海",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Ningpo",
+          "chinese": "宁波",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Wenchow",
+          "chinese": "温州",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Foochow",
+          "chinese": "福州",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Canton",
+          "chinese": "广州",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Peihai (Pakhoi)",
+          "chinese": "北海",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Chankiang",
+          "chinese": "湛江",
+          "category": "沿海城市"
+        },
+        {
+          "english": "Peking",
+          "chinese": "北京",
+          "category": "其他标记"
+        },
+        {
+          "english": "LIAONING",
+          "chinese": "辽宁",
+          "category": "其他标记"
+        },
+        {
+          "english": "HOPEH",
+          "chinese": "河北",
+          "category": "其他标记"
+        },
+        {
+          "english": "SHANTUNG",
+          "chinese": "山东",
+          "category": "其他标记"
+        },
+        {
+          "english": "KIANGSU",
+          "chinese": "江苏",
+          "category": "其他标记"
+        },
+        {
+          "english": "CHEKIANG",
+          "chinese": "浙江",
+          "category": "其他标记"
+        },
+        {
+          "english": "FUKIEN",
+          "chinese": "福建",
+          "category": "其他标记"
+        },
+        {
+          "english": "KWANGSI CHUANG AR",
+          "chinese": "广西壮族自治区",
+          "category": "其他标记"
+        },
+        {
+          "english": "KWANGTUNG",
+          "chinese": "广东",
+          "category": "其他标记"
+        },
+        {
+          "english": "TAIWAN",
+          "chinese": "台湾",
+          "category": "其他标记"
+        },
+        {
+          "english": "CHINA",
+          "chinese": "中国",
+          "category": "其他标记"
+        },
+        {
+          "english": "U S S R",
+          "chinese": "苏联",
+          "category": "其他标记"
+        },
+        {
+          "english": "MONGOLIA",
+          "chinese": "蒙古",
+          "category": "其他标记"
+        },
+        {
+          "english": "NORTH KOREA",
+          "chinese": "朝鲜",
+          "category": "其他标记"
+        },
+        {
+          "english": "SOUTH KOREA",
+          "chinese": "韩国",
+          "category": "其他标记"
+        },
+        {
+          "english": "JAPAN",
+          "chinese": "日本",
+          "category": "其他标记"
+        },
+        {
+          "english": "BURMA",
+          "chinese": "缅甸",
+          "category": "其他标记"
+        },
+        {
+          "english": "VIETNAM",
+          "chinese": "越南",
+          "category": "其他标记"
+        },
+        {
+          "english": "LAOS",
+          "chinese": "老挝",
+          "category": "其他标记"
+        },
+        {
+          "english": "THAILAND",
+          "chinese": "泰国",
+          "category": "其他标记"
+        },
+        {
+          "english": "Hwang-ho",
+          "chinese": "黄河",
+          "category": "其他标记"
+        },
+        {
+          "english": "Yangtze",
+          "chinese": "长江",
+          "category": "其他标记"
+        },
+        {
+          "english": "East China Sea",
+          "chinese": "东海",
+          "category": "其他标记"
+        },
+        {
+          "english": "South China Sea",
+          "chinese": "南海",
+          "category": "其他标记"
+        }
+      ],
+      "assets": [
+        {
+          "path": "第十五卷/assets/map-11-source-p427.tiff",
+          "sha256": "58245b430ca8cae1950c121c1c6bf3e79f618349905a7fed1e5bcd6f7a3540a6",
+          "metadata_sha256": "58245b430ca8cae1950c121c1c6bf3e79f618349905a7fed1e5bcd6f7a3540a6",
+          "sha_matches": true,
+          "pixel_dimensions": [
+            1925,
+            2610
+          ],
+          "metadata_dimensions": [
+            1925,
+            2610
+          ],
+          "pixel_sha256": "52b03588d68902248e74a08bc65f55b921fd59c5e30ae7b44f2f3ffa8fae7305",
+          "metadata_pixel_sha256": "52b03588d68902248e74a08bc65f55b921fd59c5e30ae7b44f2f3ffa8fae7305",
+          "pixels_match": true
+        },
+        {
+          "path": "第十五卷/assets/map-11-source-p427.png",
+          "sha256": "b71e0582e7369b81cc0f8a2b483f84dfe4c1088610fcf87f06e7412fe64c9b9a",
+          "metadata_sha256": "b71e0582e7369b81cc0f8a2b483f84dfe4c1088610fcf87f06e7412fe64c9b9a",
+          "sha_matches": true,
+          "pixel_dimensions": [
+            1925,
+            2610
+          ],
+          "metadata_dimensions": [
+            1925,
+            2610
+          ],
+          "pixel_sha256": "52b03588d68902248e74a08bc65f55b921fd59c5e30ae7b44f2f3ffa8fae7305",
+          "metadata_pixel_sha256": "52b03588d68902248e74a08bc65f55b921fd59c5e30ae7b44f2f3ffa8fae7305",
+          "pixels_match": true
+        }
+      ]
+    }
+  ],
+  "map_total_geographical_body_rows": 253,
+  "map9_numbered_regions": {
+    "count": 20,
+    "english_numbers_and_text_match_source_json": true,
+    "chinese_values_nonempty": true,
+    "rows": [
+      {
+        "number": 1,
+        "english": "Eastern Heilungkiang",
+        "chinese": "黑龙江东部"
+      },
+      {
+        "number": 2,
+        "english": "Western Heilungkiang and Eastern Inner Mongolia",
+        "chinese": "黑龙江西部与内蒙古东部"
+      },
+      {
+        "number": 3,
+        "english": "Along the Tatung-T'ungkuan railway",
+        "chinese": "大同—潼关铁路沿线"
+      },
+      {
+        "number": 4,
+        "english": "Szechwan-Kweichow-Yunnan",
+        "chinese": "四川—贵州—云南"
+      },
+      {
+        "number": 5,
+        "english": "Central Anhwei",
+        "chinese": "安徽中部"
+      },
+      {
+        "number": 6,
+        "english": "Yangtze delta",
+        "chinese": "长江三角洲"
+      },
+      {
+        "number": 7,
+        "english": "Chu delta",
+        "chinese": "珠江三角洲"
+      },
+      {
+        "number": 8,
+        "english": "Central Heilungkiang and Kirin",
+        "chinese": "黑龙江中部与吉林"
+      },
+      {
+        "number": 9,
+        "english": "Chengtu-Chungking",
+        "chinese": "成都—重庆"
+      },
+      {
+        "number": 10,
+        "english": "Western Hupei",
+        "chinese": "湖北西部"
+      },
+      {
+        "number": 11,
+        "english": "Kwanchung",
+        "chinese": "关中"
+      },
+      {
+        "number": 12,
+        "english": "Central and Southern Liaoning",
+        "chinese": "辽宁中南部"
+      },
+      {
+        "number": 13,
+        "english": "Peking-Tientsin-T'angshan",
+        "chinese": "北京—天津—唐山"
+      },
+      {
+        "number": 14,
+        "english": "Along the Chinan-Tsingtao railway",
+        "chinese": "济南—青岛铁路沿线"
+      },
+      {
+        "number": 15,
+        "english": "Lanchow, Tienshui, Yinchuan, Hsining",
+        "chinese": "兰州、天水、银川、西宁"
+      },
+      {
+        "number": 16,
+        "english": "Wuhan-Tayeh",
+        "chinese": "武汉—大冶"
+      },
+      {
+        "number": 17,
+        "english": "Central Hunan",
+        "chinese": "湖南中部"
+      },
+      {
+        "number": 18,
+        "english": "Southern Hopei and Northern Honan",
+        "chinese": "河北南部与河南北部"
+      },
+      {
+        "number": 19,
+        "english": "Western Honan",
+        "chinese": "河南西部"
+      },
+      {
+        "number": 20,
+        "english": "Huhehot-Paot'ou",
+        "chinese": "呼和浩特—包头"
+      }
+    ]
+  },
+  "map_source_stream_checks": [
+    {
+      "map_number": 8,
+      "pdf_page": 406,
+      "source_stream_sha256": "810efbb174bb747f402c292d2fa6f5940c2cf78245f3cafc056368a9e847c4f2",
+      "tiff_strips_equal_original_pdf_stream": true
+    },
+    {
+      "map_number": 9,
+      "pdf_page": 407,
+      "source_stream_sha256": "7bf9826d021c94204829feac7948656116d548c79a6fa1bcc3086ab673d28d17",
+      "tiff_strips_equal_original_pdf_stream": true
+    },
+    {
+      "map_number": 10,
+      "pdf_page": 426,
+      "source_stream_sha256": "7050dfe719b84215fd2ad536c10e27685c52cc7f17d635e26c1c39958e480a6b",
+      "tiff_strips_equal_original_pdf_stream": true
+    },
+    {
+      "map_number": 11,
+      "pdf_page": 427,
+      "source_stream_sha256": "03e9c773194ce356bf1ad599003b4d019e5a418f650578422bd39b5ff53f3576",
+      "tiff_strips_equal_original_pdf_stream": true
+    }
+  ],
+  "map_display_variants_known_not_missing": [
+    {
+      "map_number": 10,
+      "source_literal": "Lungchow.",
+      "manuscript_display": "Lungchow",
+      "decision": "既有独立技术清单已保留末点，中文维护表省略末点；为同一标签的展示差异，不重复计作地名漏项，本轮不改中文。"
+    },
+    {
+      "map_number": 10,
+      "source_literal_two_lines": [
+        "Macao",
+        "Port."
+      ],
+      "english_candidate_join": "Macao Port.",
+      "manuscript_display": "Macao / Port.",
+      "decision": "中文以斜线分隔源图两行，并另说明Port.为缩写；同一项已覆盖，不算漏地名。"
+    }
+  ],
+  "false_positive_withdrawal": {
+    "item": "图8Si误报",
+    "initial_cause": "先前rg筛选为至少4字母，二字母Si未显示；错误把截取输出当完整清单。",
+    "complete_parsed_recheck": "图8英文候选第81项、中文第81行已含Si，253完整字段集合回查无缺项。",
+    "manuscript_row": {
+      "english": "Si",
+      "chinese": "西江"
+    },
+    "additional_candidate_created": false,
+    "historical_candidates_or_counts_modified": false
+  },
+  "map7": {
+    "pdf_status": "主源物理398/印476只有出版社移图说明，399为版权页脚以外空白；主源缺图状态保留。",
+    "separate_public_preview": {
+      "path": "第十五卷/assets/map-07-publisher-preview.jpg",
+      "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+      "bytes": 109432,
+      "role": "独立出版社低清预览；不是原PDF图恢复",
+      "pixel_dimensions": [
+        800,
+        626
+      ],
+      "reencoded_or_upsampled_by_this_reader": false
+    },
+    "quality_limit": "800×626独立网页预览，不能称同版高清恢复；细字小，本轮未作全部细字转录或中文翻译。",
+    "preview_link_present_in_bound_manuscript": true,
+    "initial_legacy_wording_still_present_in_bound_intro": false,
+    "maintenance_state": "最终重读时旧续译/原图尚未取得措辞均已消失，已明确区分主源398页移图与网页800×626低清独立补源；细符号未辨及非高清恢复限制保留。根代理已结束语言整理；本读者只确认此SHA的结构资源状态，不自行冻结。",
+    "bound_intro": "> 【译校说明】本章依据现存第15卷同版原书翻译，原章范围为源PDF物理397—461页／原书475—539页。可得正文、66条原注和表8—28已译齐，并作中文通读及定向语言整理；排版核验状态见翻译进度。图7在主源398页被出版方移除，现另附出版方网页800×626低清预览，尚未取得高清图，最高密度档的一处细符号未辨。其他四图保留原图，图例与可辨地理文字均附中文对照。中文史料引文未另行注明已核原典者，均依所见英文回译；原作者的判断、统计和时间指称保持写作时语境。"
+  },
+  "links": [
+    {
+      "line": 27,
+      "label": "图7 人口：出版方网页800×626低清预览",
+      "target": "assets/map-07-publisher-preview.jpg",
+      "image": true,
+      "kind": "local",
+      "path": "第十五卷/assets/map-07-publisher-preview.jpg",
+      "target_exists": true,
+      "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57"
+    },
+    {
+      "line": 29,
+      "label": "出版社图7页面",
+      "target": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/map-7-population/13FD0DFA170D0DC7928AEB44A2C24D74",
+      "image": false,
+      "kind": "external",
+      "validation": "URL存在于文本；不作外部链接有效性检查。"
+    },
+    {
+      "line": 45,
+      "label": "图7地名对照",
+      "target": "#map7-place-key",
+      "image": false,
+      "kind": "internal",
+      "target_exists": true
+    },
+    {
+      "line": 150,
+      "label": "图8 铁路",
+      "target": "assets/map-08-source-p406.tiff",
+      "image": true,
+      "kind": "local",
+      "path": "第十五卷/assets/map-08-source-p406.tiff",
+      "target_exists": true,
+      "sha256": "d78f256a65f7595d465ce8d0db930c7548e464ec5efa8a88316aae95bc5b8d67"
+    },
+    {
+      "line": 152,
+      "label": "图8地名对照",
+      "target": "#map8-place-key",
+      "image": false,
+      "kind": "internal",
+      "target_exists": true
+    },
+    {
+      "line": 157,
+      "label": "图9 中华人民共和国：经济",
+      "target": "assets/map-09-source-p407.tiff",
+      "image": true,
+      "kind": "local",
+      "path": "第十五卷/assets/map-09-source-p407.tiff",
+      "target_exists": true,
+      "sha256": "05a49203a5e273b226fff009b2c4a1fe260d50df83218c9897029adc7b29c681"
+    },
+    {
+      "line": 159,
+      "label": "图9地名对照",
+      "target": "#map9-place-key",
+      "image": false,
+      "kind": "internal",
+      "target_exists": true
+    },
+    {
+      "line": 514,
+      "label": "图10 截至1911年不平等条约下的通商口岸",
+      "target": "assets/map-10-source-p426.tiff",
+      "image": true,
+      "kind": "local",
+      "path": "第十五卷/assets/map-10-source-p426.tiff",
+      "target_exists": true,
+      "sha256": "765b17832aba228208013da3d093a3da0f0246e952fd691c25adbe26fc0896e1"
+    },
+    {
+      "line": 526,
+      "label": "图10地名对照",
+      "target": "#map10-place-key",
+      "image": false,
+      "kind": "internal",
+      "target_exists": true
+    },
+    {
+      "line": 530,
+      "label": "图11 向外国投资开放的沿海地区，1984年",
+      "target": "assets/map-11-source-p427.tiff",
+      "image": true,
+      "kind": "local",
+      "path": "第十五卷/assets/map-11-source-p427.tiff",
+      "target_exists": true,
+      "sha256": "58245b430ca8cae1950c121c1c6bf3e79f618349905a7fed1e5bcd6f7a3540a6"
+    },
+    {
+      "line": 532,
+      "label": "图11地名对照",
+      "target": "#map11-place-key",
+      "image": false,
+      "kind": "internal",
+      "target_exists": true
+    },
+    {
+      "line": 931,
+      "label": "六盘水统计年鉴封面",
+      "target": "https://tjj.gzlps.gov.cn/bmxxgk/zfxxgk/fdzdgknr/zdly/tjnj_5712553/202106/P020210615688566297673.pdf",
+      "image": false,
+      "kind": "external",
+      "validation": "URL存在于文本；不作外部链接有效性检查。"
+    }
+  ],
+  "all_local_resources_and_internal_targets_exist": true,
+  "english_residuals": {
+    "all_lines_with_latin_word_sequences": 392,
+    "categories": {
+      "需人工核读正文或说明中的英文": 21,
+      "图片路径（渲染时不作正文）": 5,
+      "表格来源书目": 20,
+      "表格单位/缩写/保留原值": 20,
+      "表25字母表注中的文献/符号": 3,
+      "地图英文标签与中文对照/原拼说明": 271,
+      "原注书目/罗马字/公式及译校原拼说明": 52
+    },
+    "manual_body_and_explanation_review": [
+      {
+        "line": 3,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "德怀特·H.帕金斯（Dwight H. Perkins）",
+        "manual_classification": "作者英文名保留"
+      },
+      {
+        "line": 6,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "> 【译校说明】本章依据现存第15卷同版原书翻译，原章范围为源PDF物理397—461页／原书475—539页。可得正文、66条原注和表8—28已译齐，并作中文通读及定向语言整理；排版核验状态见翻译进度。图7在主源398页被出版方移除，现另附出版方网页800×626低清预览，尚未取得高清图，最高密度档的一处细符号未辨。其他四图保留原图，图例与可辨地理文字均附中文对照。中文史料引文未另行注明已核原典者，均依所见英文回译；原作者的判断、统计和时间指称保持写作时语境。",
+        "manual_classification": "来源/缺图与维护状态说明，PDF为文件格式名；并行更新单独记录"
+      },
+      {
+        "line": 21,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "〔图7《人口》移除说明，位于原书476页〕出版方说明：“纸本版在此处所载的地图，为便于使用已从本页移除，现作为附加资源，置于本章概览页面。”〔译校：现存PDF仅有这段说明，未含地图；次页即主源399页除在线版权页脚外为空白。跨397—400页的正文句已连续译出，说明和补源预览置于完整段落之后。〕",
+        "manual_classification": "来源/缺图与维护状态说明，PDF为文件格式名；并行更新单独记录"
+      },
+      {
+        "line": 29,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "〔补源说明〕上图取自[出版社图7页面](https://www.cambridge.org/core/books/abs/cambridge-history-of-china/map-7-population/13FD0DFA170D0DC7928AEB44A2C24D74)的公开预览，保留其原始800×626像素文件；并非从现存主卷PDF恢复的高清原图。可辨图题、图例、说明和地名译列如下，无法辨明的细符号明确留缺。预览没有给出可辨的人口统计年份；在线版权页脚的2008年不作为统计年份。",
+        "manual_classification": "已译说明中明示保留的原表措辞、缩写、书目拼写差异或原文疑误，未发现独立未译说明段"
+      },
+      {
+        "line": 45,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "右侧框题为“百万人口城市”，17个城市按原顺序列于[图7地名对照](#map7-place-key)。比例尺：上方标0、500、1000公里，下方标0、500英里；未标数值的中间刻线不另补数。图外页脚为“剑桥历史在线，©剑桥大学出版社，2008”。",
+        "manual_classification": "Markdown内部链接目标，阅读正文不显示该目标英文"
+      },
+      {
+        "line": 135,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "〔译校：前两项单位，原表印作billion ton/km，故保留斜线形式为“十亿吨／公里”，不静默改成乘积单位。〕",
+        "manual_classification": "已译说明中明示保留的原表措辞、缩写、书目拼写差异或原文疑误，未发现独立未译说明段"
+      },
+      {
+        "line": 152,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "图8 铁路。粗实线表示1960年以前修建的铁路，带横短线的线条表示1960年以后修建的铁路；图例措辞依原书，未另改年份界线。比例尺0—500公里、0—300英里。原图保留，81项地图文字见[图8地名对照](#map8-place-key)。",
+        "manual_classification": "Markdown内部链接目标，阅读正文不显示该目标英文"
+      },
+      {
+        "line": 159,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "图9 中华人民共和国：经济。空心方块表示工业中心。粗实线圈表示以电力、燃料和原材料工业为主要组成的工业区；虚线圈表示以制造业为主要组成的工业区；点线圈表示原材料工业与加工业均较发达的工业区。比例尺0—500公里、0—300英里。图中没有文字的方块，不据地图位置另加城市名称；62项有字地图标签见[图9地名对照](#map9-place-key)。原图编号地区译列如下：",
+        "manual_classification": "Markdown内部链接目标，阅读正文不显示该目标英文"
+      },
+      {
+        "line": 243,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "（第1—3栏单位：十亿元人民币，按当年价格计算；原表缩写为JMP。第4—5栏为比率。）",
+        "manual_classification": "已译说明中明示保留的原表措辞、缩写、书目拼写差异或原文疑误，未发现独立未译说明段"
+      },
+      {
+        "line": 321,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "〔译校：煤炭组在原表中只有“投资”和“产量增加（百万吨）”两行；后者印作.011、0.0、.026、.063、.192。这里照录其行名和数字，不另造缺少的产量或比率行。交通运输的单位原印billion tons/km，保留斜线；注（2）的前期年份原印1953–5，亦保留。〕",
+        "manual_classification": "已译说明中明示保留的原表措辞、缩写、书目拼写差异或原文疑误，未发现独立未译说明段"
+      },
+      {
+        "line": 461,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "〔译校：n.a.表示未提供数据，以下同。末项书名原表印作mai-i，表19则印作mao-yi，分别保留。正文葛洲坝的原书转写为Ko-chou。〕",
+        "manual_classification": "已译说明中明示保留的原表措辞、缩写、书目拼写差异或原文疑误，未发现独立未译说明段"
+      },
+      {
+        "line": 492,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "（所有金额单位：百万美元。原表在年份栏下标注“年平均”，average per year。）",
+        "manual_classification": "已译说明中明示保留的原表措辞、缩写、书目拼写差异或原文疑误，未发现独立未译说明段"
+      },
+      {
+        "line": 526,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "比例尺：0—1000公里；0—500英里。[图10地名对照](#map10-place-key)附于本章末，原图及其中的历史名称保留。",
+        "manual_classification": "Markdown内部链接目标，阅读正文不显示该目标英文"
+      },
+      {
+        "line": 532,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "图例：实心圆为五个经济特区；实心方块为十四个沿海城市。比例尺：0—1000公里；0—500英里。特区和沿海城市的原图分类、地名及其他地理标记，见[图11地名对照](#map11-place-key)。",
+        "manual_classification": "Markdown内部链接目标，阅读正文不显示该目标英文"
+      },
+      {
+        "line": 568,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "注：“农村集体工业”和“工业总计”的数字，包括“村办工业企业产出”。中国的数据通常把村办工业产出计入农业总产值。〔译校：末栏表头原为All industry，表注称Total industry；中文分别译为“全部工业”和“工业总计”。〕",
+        "manual_classification": "已译说明中明示保留的原表措辞、缩写、书目拼写差异或原文疑误，未发现独立未译说明段"
+      },
+      {
+        "line": 749,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "两种解释都不能使人得出这样的结论：为农村建设动员劳动，已被证明是实现中国农业产出迅速增加的成功办法。它充其量，只是一项辅助性贡献。影响之所以没有更大，部分是由于公社结构所带来的管理与激励问题，而公社结构，正是劳动动员战略不可缺少的组成部分。另一方面，这类农村建设工程，也不是给中国缺乏灌溉系统的地区，提供改良灌溉的适当技术。华南一千年前，就开始建设这类系统；虽然还可以改进，改进所得收益却有限。华北急需更可靠的水源，但只有少数地区，例如大寨和林县所在的太行山边缘，才可能单凭劳动动员，大幅扩大灌溉面积。〔译校：原文在此并称Ta-chai and Lin counties；前文称大寨为大队，这里的行政称谓差异照录说明。〕其他地方，必须更多利用黄河水，这就首先要清除其中大量泥沙；只有在黄河上游，实施大规模筑坝和草地建设计划，才做得到。[^c06-43]或者，像不时有人考虑的那样，必须设法把长江水引向北方；无论如何，这都绝非轻而易举，更肯定不是几百万农民各自拿着镐和铁锹，就能完成的工作。",
+        "manual_classification": "已译说明中明示保留的原表措辞、缩写、书目拼写差异或原文疑误，未发现独立未译说明段"
+      },
+      {
+        "line": 784,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "〔译校：原表把1972年一行，列在1971—1975年时期行之前，依原顺序保留。此处文献题名industrialization用z，原注45用industrialisation的s，两处分别照录。〕",
+        "manual_classification": "已译说明中明示保留的原表措辞、缩写、书目拼写差异或原文疑误，未发现独立未译说明段"
+      },
+      {
+        "line": 804,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "到1983年末，甚至这些集体农业的残留形式，也已大体从中国农村消失。几乎全部农业生产都以家庭为单位，因此，再把收入分成集体与私人来源，已没有意义。甚至“公社”和“生产大队”这些名称，也被较早的“乡”（hsiang）和“村”（ts’un）取代。经过四分之一个世纪的集体实验，农业又一次以家庭作为主要生产单位。[^c06-54]",
+        "manual_classification": "已给中文对应的原词/姓名"
+      },
+      {
+        "line": 838,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "这一长期问题，在八十年代初，被1980年作物产出下降之后的连年丰收掩盖。丰收的原因多种多样。好天气起了一定作用。放手让农民自行决定在自家土地上生产什么，使投入重新配置，转向经济作物，提高了农业的总体生产率。但1982—1984年，粮食产量也跃升，表明放松对农民激励的管制，其积极影响，不只限于从粮食转向经济作物。化肥、农机和电力等关键投入，在八十年代也继续增加。本章不打算尝试测算这些组成部分各自对产出增长的精确贡献。毫无疑问，每一部分的作用，都加强了其他部分的影响。不过，如果没有在责任制下引入家庭农业生产，农业产出增长，几乎肯定会显著低于八十年代初实际达到的水平。〔译校：此句末原文为early 1980，未印s；这里根据本段讨论范围，按“八十年代初”理解，并明示这一解释。〕",
+        "manual_classification": "已译说明中明示保留的原表措辞、缩写、书目拼写差异或原文疑误，未发现独立未译说明段"
+      },
+      {
+        "line": 853,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "1966—1976年间，农业组织方式对生产有何利弊，姑且不论；人们广泛相信，这套制度至少缩小了农村内部以及城乡居民之间的不平等。人们担心，1978年以后政策改变，会使不平等加剧。八十年代初公布的数据对这两个假说都提出了疑问。正如罗尔（Roll）的估计所示，四十年代末和五十年代初的土地改革，使农村人口中最贫困的20%收入大幅增加；代价主要由地主承担，他们的大部分财产，在没有补偿的情况下被剥夺。[^c06-62]1953—1955年仍存在的不平等，是同一地区内富农与贫农之间，以及富裕地区与贫困地区之间的不平等。1955—1956年建立农业生产合作社，消除了占有土地数量的差异。在合作社以及后来的生产队内部，剩下的不平等，来自各家庭中健康成年劳动力与非劳动扶养人口（儿童、年迈父母和病人）的人数比例不同。虽然这些差异可能很大，但与土地占有量不同造成的不平等，相差甚远。",
+        "manual_classification": "已给中文对应的原词/姓名"
+      },
+      {
+        "line": 905,
+        "kind": "需人工核读正文或说明中的英文",
+        "text": "改革时期最初阶段的一些特征，没有持续多久。为“调整”经济结构，而试图放缓总体增长率的努力，没有延续到1981年以后；就在这一年，工业和农业的增长率，便猛然上升。〔译校：此处原文以when，把增长率猛升与1981年相接；本章前文原书500—501页，称1981年为增长放缓的一年，1982年恢复增长。这里保留结论段的时序表述，不据前文静默改年。〕降低重工业重要性的做法，也被证明只是暂时的。1982—1986年，重工业与轻工业增长率之比，回到了与文化大革命期间相近的水平。能源供应停滞，让位于这一关键部门恢复增长，使得再次推动耗能的重工业部门，成为可能。",
+        "manual_classification": "已译说明中明示保留的原表措辞、缩写、书目拼写差异或原文疑误，未发现独立未译说明段"
+      }
+    ],
+    "result": "现有英文为书目、原图标签与对照、原词/作者名、公式符号、单位缩写以及明确标示的原拼或疑误说明；未发现独立未译的实质说明段。此为残留类型检查，不等于全文语义无漏译证明。",
+    "replacement_character_count": 0,
+    "cid_placeholders": []
+  },
+  "findings": [],
+  "necessary_new_data_candidates": [],
+  "inputs": [
+    {
+      "path": "scripts/volume15_io.py",
+      "sha256": "4c06308da095d5e891555baecca5e924ee360c715314ce2b04399cdda1033ef6",
+      "bytes": 7591,
+      "role": "只读检查过入口与写入条件；未调用登记/发布/构建流程"
+    },
+    {
+      "path": "scripts/check_volume15.py",
+      "sha256": "3b364016e1f1411b733ccc5eecd98cff9e50007be1b665755275a3bc8f90f3b2",
+      "bytes": 28991,
+      "role": "只读检查过入口与写入条件；未调用登记/发布/构建流程"
+    },
+    {
+      "path": "scripts/record_volume15_block.py",
+      "sha256": "df0d7921fadcb57662ba3974e4a0deeed86797548971fa87f8dd4d69fe144293",
+      "bytes": 20434,
+      "role": "只读检查过入口与写入条件；未调用登记/发布/构建流程"
+    },
+    {
+      "path": "scripts/build_volume15_stage.py",
+      "sha256": "af492b651ac82907a1de61af8468d1ecec555e5a6a92dd2842a0f45d7b2e85de",
+      "bytes": 31775,
+      "role": "只读检查过入口与写入条件；未调用登记/发布/构建流程"
+    },
+    {
+      "path": "data/volume15/chapter06-note-inventory.json",
+      "sha256": "924138178ce468ea466c48b4d8c2ed600e0d6f6f5e44c4e46ef72e924e82ea68",
+      "bytes": 2592,
+      "role": "结构/身份与英文技术记录参照"
+    },
+    {
+      "path": "data/volume15/chapter06-source-identity.json",
+      "sha256": "8e99860a64416112175891f349e571205902bf901111ddba932ef5e8477bd592",
+      "bytes": 1013,
+      "role": "结构/身份与英文技术记录参照"
+    },
+    {
+      "path": "data/volume15/chapter06-end-boundary.json",
+      "sha256": "206ae666ff5a76a442b5906c1d4afb570be24454ac38a0f91ea79d838a334e2e",
+      "bytes": 1045,
+      "role": "结构/身份与英文技术记录参照"
+    },
+    {
+      "path": "data/volume15/map08-09-chinese-labels.json",
+      "sha256": "77e0a2766c52a1f4cf4947a19615a4fa850dadf480f4ca4595b6be8e0d0da640",
+      "bytes": 39381,
+      "role": "结构/身份与英文技术记录参照"
+    },
+    {
+      "path": "data/volume15/map10-11-chinese-labels.json",
+      "sha256": "c25861da1cfabecac18dfb3d0374b554d976bad3425e3792b23b1b2d0c2f44cd",
+      "bytes": 10715,
+      "role": "结构/身份与英文技术记录参照"
+    },
+    {
+      "path": "data/volume15/map08-09-all-geographical-labels-candidate.json",
+      "sha256": "e4ee8a7aef6bbb41351c78f19346fec1e3739b21eec4d4a34ddaacc91d5b61fc",
+      "bytes": 141940,
+      "role": "结构/身份与英文技术记录参照"
+    },
+    {
+      "path": "data/volume15/map10-11-all-geographical-labels-candidate.json",
+      "sha256": "270601971ff1b2fd5b13be75b8d3f9d122440c99fb03f7ffb0d7535d5931d061",
+      "bytes": 83449,
+      "role": "结构/身份与英文技术记录参照"
+    },
+    {
+      "path": "data/volume15/map-09-english-labels.json",
+      "sha256": "54a8af8c9f9c4cb8ca91a37d96ecf0e43a33b9f8317111ac9a7bf9671452c0eb",
+      "bytes": 5540,
+      "role": "结构/身份与英文技术记录参照"
+    },
+    {
+      "path": "data/volume15/chapter06-table25-english.json",
+      "sha256": "c803da0fcf5b5ed7cde5eff8803883539345bd0ed23bb158e0a411caf0c54cb7",
+      "bytes": 6963,
+      "role": "结构/身份与英文技术记录参照"
+    },
+    {
+      "path": "data/volume15/map-07-source-status.json",
+      "sha256": "a92894c843f1079b8208de79eda0e5ccb031678347ad41aa62dd88080b44e32c",
+      "bytes": 2563,
+      "role": "结构/身份与英文技术记录参照"
+    },
+    {
+      "path": "data/volume15/map-07-publisher-recovery-2026-11-08.json",
+      "sha256": "a635ea7f88f0c92395d5b66f24ca376d58ff91b68dcd80c8686807fbbca7bb41",
+      "bytes": 8094,
+      "role": "结构/身份与英文技术记录参照"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第6章源页397-411技术审计.json",
+      "sha256": "df313bac495f45491805a4cf42595a258d4071d9a1c799ae4cf196c79612b284",
+      "bytes": 13685,
+      "role": "既有源审计参考；本轮不冒称重新逐页/逐格审计"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第6章源页426-443技术审计.json",
+      "sha256": "2227f71972b67ae8b43d85f23b81f15f142fc37eeb6f2f148000bed89c88a7b8",
+      "bytes": 10363,
+      "role": "既有源审计参考；本轮不冒称重新逐页/逐格审计"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第6章源页444-461技术审计.json",
+      "sha256": "00a67e66b75357ae577de49a1fd5316f26ee450095e4d614c76f54ba4e91b148",
+      "bytes": 8980,
+      "role": "既有源审计参考；本轮不冒称重新逐页/逐格审计"
+    },
+    {
+      "path": "data/volume15/volume15-pages.json",
+      "sha256": "422b78c16d7fb36438a8097a8c15f020db7452712a8358c68bb187960443292a",
+      "bytes": 9033540,
+      "role": "当前共有英文，只读核注22、章边界及无编号作者说明线索"
+    },
+    {
+      "path": "tmp/volume15/ch06-map-resource-identity-check.json",
+      "sha256": "a6ae8df1a731e80356056cff444a51f0651c397677ad2068b87c1deeb0cbb36f",
+      "bytes": 819,
+      "role": "本轮四图原CCITT流与TIFF条带恒等结果"
+    },
+    {
+      "path": "第十五卷/assets/map-07-publisher-preview.jpg",
+      "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+      "bytes": 109432,
+      "role": "独立出版社低清预览；不是原PDF图恢复"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-9.png",
+      "sha256": "93e9f2daa94a072527bc6207f2cb385b45a716ce3a7ed3e44845c6ac26f8c539",
+      "bytes": 112308,
+      "role": "目录作者/历史职衔与章内标题结构"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-397.png",
+      "sha256": "1150fd8f1d684c0d4f826d12df6712c91e278a2655c8492fea474ddfff3cd892",
+      "bytes": 141785,
+      "role": "实际章首无作者重复署名、无章首未编号作者注"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-422.png",
+      "sha256": "e2be58942efc457e74733d2cc188a35bcd5b54d7f9cbf97b4fba211eefa0e838",
+      "bytes": 162772,
+      "role": "原注22在同页两行完整，不是跨页定义"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/table-25-crop-preview.png",
+      "sha256": "1c4c20e9020f1afd7f73e19a08bb6bff0179bc4d7b322e525fb05e83542d7a4f",
+      "bytes": 59042,
+      "role": "表25a—e界限、d作者第一人称说明；不重做940格统计数据"
+    },
+    {
+      "path": "第十五卷/assets/map-08-source-p406.png",
+      "sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+      "bytes": 71016,
+      "role": "本轮实际整图重看，标签与图例/比例尺"
+    },
+    {
+      "path": "第十五卷/assets/map-09-source-p407.png",
+      "sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+      "bytes": 67915,
+      "role": "本轮实际整图重看，标签/20编号地区/图例/比例尺"
+    },
+    {
+      "path": "第十五卷/assets/map-10-source-p426.png",
+      "sha256": "c3a7a89b877a3614b5562398cce2d19a351244200832abaf9de6dd0639a561cd",
+      "bytes": 57482,
+      "role": "本轮实际整图查看，全部标签与既知原拼展示差异"
+    },
+    {
+      "path": "第十五卷/assets/map-11-source-p427.png",
+      "sha256": "b71e0582e7369b81cc0f8a2b483f84dfe4c1088610fcf87f06e7412fe64c9b9a",
+      "bytes": 49585,
+      "role": "本轮实际整图查看，5特区/14沿海城市及其他标签"
+    },
+    {
+      "path": "第十五卷/assets/map-07-publisher-preview.jpg",
+      "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+      "bytes": 109432,
+      "role": "实际查看低清独立预览及画质限制"
+    }
+  ],
+  "readonly_guarantee": {
+    "chinese_or_shared_layer_modified_by_this_reader": false,
+    "readme_progress_pdf_modified_by_this_reader": false,
+    "commit_made": false,
+    "only_new_formal_file": "reports/volume15/2026-11-08_第6章中文结构与资源技术只读核对.json"
+  },
+  "limits": [
+    "不是语言通读、翻译或独立逐句语义精校。",
+    "不将锚点/原注/标签数量正确写成译文语义完整证明。",
+    "没有检查新PDF；本章尚未由本读者冻结或授权进入PDF。",
+    "源图7被移除与另得低清网页预览是不同状态，均保留。"
+  ],
+  "final_manuscript_re_read": {
+    "at_utc": "2026-11-08T12:27:48.322572+00:00",
+    "sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c",
+    "bytes": 160642,
+    "matches_parent_final_candidate_sha": true,
+    "old_in_progress_and_no_image_wording_removed": true,
+    "low_resolution_separate_publisher_preview_explicit": true,
+    "same_bytes_before_and_after_write": true
+  }
+}

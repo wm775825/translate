@@ -1,0 +1,1089 @@
+{
+  "date": "2026-11-08",
+  "chapter": 10,
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    604,
+    628
+  ],
+  "printed_page_range": [
+    682,
+    706
+  ],
+  "candidate_count": 50,
+  "applied": false,
+  "status": "只读原书技术候选；不译中文，不应用共有页数据/修复层/英文底稿/中文/README/进度/PDF记录。非逐句语义或专业精校。",
+  "initial_shared_pages_sha256": "2d9caa2bf130e63eaa45a1e0d0eff11561da5433f2910871f517219966b0f907",
+  "initial_shared_correction_count": 1686,
+  "audit_input_snapshot": "tmp/volume15/chapter10-native/audit-input-p604-628.json",
+  "audit_input_snapshot_sha256": "22d0f5a87621792c644f5946e3e13c35d30a7db1cd0a6eeab3171fe8891670be",
+  "current_shared_pages_sha256_at_validation": "26ce4f0e4e7ad994406e63e4e3621553d7385b23f6b58d9a1a7fb6e2853c3692",
+  "current_shared_correction_count_at_validation": 1687,
+  "raw_audit_range_sha256": "3941ddc6029d1bca94937b54618cd95d9c6b5efd5f5c13c6676e4ec3e19786c8",
+  "raw_audit_range_sha256_method": "UTF-8 SHA256 of compact ensure_ascii=False JSON [[pdf_page,raw_layout_text,layout_text_without_repeated_copyright_footer],...] for 604..628",
+  "validation": {
+    "raw_layout_text_and_footer_stripped_raw_unique_match_every_row": true,
+    "raw_unique_match_every_row": true,
+    "sequential_in_memory_current_unique_match_every_row": true,
+    "same_page_find_ranges_nonoverlapping": true,
+    "assigned_page_records_equal_original_snapshot_at_final_validation": true,
+    "shared_source_files_modified_by_this_agent": false,
+    "applied_to_shared_layer": false
+  },
+  "source_preserved": [
+    {
+      "pdf_page": 606,
+      "printed_page": 684,
+      "item": "note2",
+      "visible": "a \"primal\" port city",
+      "evidence": "tmp/volume15/chapter10-native/p-606-notes.png",
+      "evidence_sha256": "f6b23e0f6d5c1ac9d9c8f13fba29d332195403879432f4f302a81edbf491628c",
+      "decision": "原印为primal，未静默改为其他城市术语。"
+    },
+    {
+      "pdf_page": 611,
+      "printed_page": 689,
+      "item": "body quotation",
+      "visible": "yearned for for years",
+      "evidence": "tmp/volume15/main-visual/detail-p-611.png",
+      "evidence_sha256": "965537e7ea736dbbb74fb3053e6145869dffafbbe084c460198379808bd5af81",
+      "decision": "源书连用两个for，按原图保留。"
+    },
+    {
+      "pdf_page": 612,
+      "printed_page": 690,
+      "item": "body",
+      "visible": "inspections tours",
+      "evidence": "tmp/volume15/chapter10-native/p-612-body.png",
+      "evidence_sha256": "daa4418a8d5dc10a55c6d1d58981d59c7f7eb45a8f1743a5de6b88a31626e6fa",
+      "decision": "原印为复数inspections，未按语法改写。"
+    },
+    {
+      "pdf_page": 612,
+      "printed_page": 690,
+      "item": "romanization",
+      "visible": "(kan-pu) / kanpu",
+      "evidence": "tmp/volume15/chapter10-native/p-612-body.png",
+      "evidence_sha256": "daa4418a8d5dc10a55c6d1d58981d59c7f7eb45a8f1743a5de6b88a31626e6fa",
+      "decision": "作者括号罗马字与后引文采用不同断字符，均保留原状。"
+    },
+    {
+      "pdf_page": 620,
+      "printed_page": 698,
+      "item": "body",
+      "visible": "the Writer's Union",
+      "evidence": "tmp/volume15/chapter10-native/p-620-body.png",
+      "evidence_sha256": "6f4a5199700ddc51e0a39f07f452efe8e2fc291a6ae3886b52fa02bc8a850394",
+      "decision": "源书为Writer单数所有格，不补s或挪撇号。"
+    },
+    {
+      "pdf_page": 621,
+      "printed_page": 699,
+      "item": "body chronology",
+      "visible": "Five Antis Campaign of 1951-52",
+      "evidence": "tmp/volume15/main-visual/detail-p-621.png",
+      "evidence_sha256": "07c3d4848f116828a267db794f3dbc28bd221b451770b18fea86d90473c45324",
+      "decision": "原印年份1951—52，不从外部历史知识改写。"
+    },
+    {
+      "pdf_page": 627,
+      "printed_page": 705,
+      "item": "body quotation",
+      "visible": "situation: ‘They ... expected.”32",
+      "evidence": "tmp/volume15/chapter10-native/p-627-body.png",
+      "evidence_sha256": "6f8dcef449b89ab68ccaa79447a83dad1a904b93d3235e836214c4c64855f909",
+      "decision": "原图开引号为单引号而闭引号为双引号，保留原书不配对情况；不列为OCR修复。"
+    },
+    {
+      "pdf_page": 628,
+      "printed_page": 706,
+      "item": "body",
+      "visible": "mosquitos",
+      "evidence": "tmp/volume15/main-visual/detail-p-628.png",
+      "evidence_sha256": "82d650bbcabd10363028ed12b843a4f2bd41fd7326e088aa01cef6bbc1891ef4",
+      "decision": "原印拼写mosquitos，保留，不拼写规范化。"
+    },
+    {
+      "pdf_page": 628,
+      "printed_page": 706,
+      "item": "note34",
+      "visible": "93-127",
+      "evidence": "tmp/volume15/chapter10-native/p-628-notes.png",
+      "evidence_sha256": "59b31a96596171da94e1d1dc4901a4faf93dc31e4735824b1f839386fc2e7243",
+      "decision": "该注原图为93—127，与616原注21的92—122不同；保留各自书目定位，不互相覆盖。"
+    }
+  ],
+  "unresolved": [],
+  "scope": "604—628全部25页260 dpi原图实际查看，逐页对照全部原始/当前英文提取，技术核OCR、标题、原注数字、书目与接续；非翻译、非逐句语义复审，不能据此声称整章审计完成。",
+  "generated_fullpage_images": {
+    "dpi": [
+      130,
+      260
+    ],
+    "pdf_pages": [
+      10,
+      604,
+      605,
+      606,
+      607,
+      608,
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      618,
+      619,
+      620,
+      621,
+      622,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      629
+    ],
+    "count": 54,
+    "note": "已生成不等于全部实际查看；130 dpi图未作为本次完成范围证据。"
+  },
+  "actual_fullpage_views": [
+    {
+      "pdf_page": 604,
+      "printed_page": 682,
+      "path": "tmp/volume15/main-visual/detail-p-604.png",
+      "sha256": "a1ff7d7a49781dc857b1508fcb4a71630e4cba2536c32e9e1cbae97acfba1e00",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 605,
+      "printed_page": 683,
+      "path": "tmp/volume15/main-visual/detail-p-605.png",
+      "sha256": "ef1cfea6f0028187e66af626c25be911735f02ca7806e315338ce8188f134578",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 606,
+      "printed_page": 684,
+      "path": "tmp/volume15/main-visual/detail-p-606.png",
+      "sha256": "f19630acdba0309c4413b52f804d7506a35e4bfe535c65232b3c09280f3df88c",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 607,
+      "printed_page": 685,
+      "path": "tmp/volume15/main-visual/detail-p-607.png",
+      "sha256": "6d6cc2f74f4a1edaf5720a2a647ff3f99755e0eef39ac93cb1caed998dbe9b8a",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 608,
+      "printed_page": 686,
+      "path": "tmp/volume15/main-visual/detail-p-608.png",
+      "sha256": "7accc7ccfc76dd78de2128e45d0149becc570b817fe7b24ea49bcb6f410cc84c",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 609,
+      "printed_page": 687,
+      "path": "tmp/volume15/main-visual/detail-p-609.png",
+      "sha256": "81d96d601e9da8a5dbedcdbd1b6881910d22aead5226af54f04aa675a545ea0c",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 610,
+      "printed_page": 688,
+      "path": "tmp/volume15/main-visual/detail-p-610.png",
+      "sha256": "cc3a1158873bb10343fe3699262f23adc64a1ae54a35a18374168688837b91cc",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 611,
+      "printed_page": 689,
+      "path": "tmp/volume15/main-visual/detail-p-611.png",
+      "sha256": "965537e7ea736dbbb74fb3053e6145869dffafbbe084c460198379808bd5af81",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 612,
+      "printed_page": 690,
+      "path": "tmp/volume15/main-visual/detail-p-612.png",
+      "sha256": "3325e5527b2ae07675875612d5d9cdb9c09a1ca2c97a9e9a51c76a977af47f51",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 613,
+      "printed_page": 691,
+      "path": "tmp/volume15/main-visual/detail-p-613.png",
+      "sha256": "eca33fd6a6354c6d600fadac8a5261c5942fe52668382c15dc62a0f95f67756a",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 614,
+      "printed_page": 692,
+      "path": "tmp/volume15/main-visual/detail-p-614.png",
+      "sha256": "51a656d100c1f53aaa4446456b31fd4dc6d16d9506461c86130d577ba5bdf982",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 615,
+      "printed_page": 693,
+      "path": "tmp/volume15/main-visual/detail-p-615.png",
+      "sha256": "86c4f0c288e68e986ea747d8658fa44bd66006a69df3b94149b8617d293d8429",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 616,
+      "printed_page": 694,
+      "path": "tmp/volume15/main-visual/detail-p-616.png",
+      "sha256": "56100dad6779bff627c2da9202ce79d46e03a44bb6e1cd2a72024252cd9e72af",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 617,
+      "printed_page": 695,
+      "path": "tmp/volume15/main-visual/detail-p-617.png",
+      "sha256": "1ed3c5aac1358f6dc18bd8621f5aa00c3f992df3f22f3affd28cf0d271312571",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 618,
+      "printed_page": 696,
+      "path": "tmp/volume15/main-visual/detail-p-618.png",
+      "sha256": "d4e9c5e275d6c4889d2d16a21421613a4ba43e74125c2b65953d4022748668d4",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 619,
+      "printed_page": 697,
+      "path": "tmp/volume15/main-visual/detail-p-619.png",
+      "sha256": "69e5060fc1e831ed43490caa8f9a1be6649baab8b39608adba4f5695d705bc75",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 620,
+      "printed_page": 698,
+      "path": "tmp/volume15/main-visual/detail-p-620.png",
+      "sha256": "6f47e68d8b6ed58767a28b6588b0f7e5cdaf5604fcae35d258612f22888825d5",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 621,
+      "printed_page": 699,
+      "path": "tmp/volume15/main-visual/detail-p-621.png",
+      "sha256": "07c3d4848f116828a267db794f3dbc28bd221b451770b18fea86d90473c45324",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 622,
+      "printed_page": 700,
+      "path": "tmp/volume15/main-visual/detail-p-622.png",
+      "sha256": "86a099851b36ce6b779121576446067214641cea14b10f27f9eec767f88837b9",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 623,
+      "printed_page": 701,
+      "path": "tmp/volume15/main-visual/detail-p-623.png",
+      "sha256": "d15516d3fbcb72836b2bb5f140237d062c2d2430a3070b32676fef5757dd528b",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 624,
+      "printed_page": 702,
+      "path": "tmp/volume15/main-visual/detail-p-624.png",
+      "sha256": "9904176c35165290b6c33d84c3ab7d0366e4e250f4536b3ea5e568e96299d7e4",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 625,
+      "printed_page": 703,
+      "path": "tmp/volume15/main-visual/detail-p-625.png",
+      "sha256": "57bfee9af90c79629b2d97e78f245481eac863279d204ce36ade177af39ce54b",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 626,
+      "printed_page": 704,
+      "path": "tmp/volume15/main-visual/detail-p-626.png",
+      "sha256": "a8f348cf870e951f68785962f127bed0c4bbbc962620f2b3a80db67555b4ba4a",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 627,
+      "printed_page": 705,
+      "path": "tmp/volume15/main-visual/detail-p-627.png",
+      "sha256": "62568b02a138506a51fddc33660bd2412f70b6c399eee00bfefcb0e0b1ce8982",
+      "dpi": 260
+    },
+    {
+      "pdf_page": 628,
+      "printed_page": 706,
+      "path": "tmp/volume15/main-visual/detail-p-628.png",
+      "sha256": "82d650bbcabd10363028ed12b843a4f2bd41fd7326e088aa01cef6bbc1891ef4",
+      "dpi": 260
+    }
+  ],
+  "actual_context_views": [
+    {
+      "pdf_page": 10,
+      "printed_page": "x",
+      "path": "tmp/volume15/main-visual/detail-p-10.png",
+      "sha256": "1721fea5e67a466d51a2a1c244389e406de0db38589e4534294de7596cf7fe28",
+      "dpi": 260,
+      "purpose": "目录章名/作者与单位"
+    },
+    {
+      "pdf_page": 629,
+      "printed_page": 707,
+      "path": "tmp/volume15/main-visual/detail-p-629.png",
+      "sha256": "f7378db1b87d1904ad3640b254c7c6dbbfec9e0831c39f73acc26688c4f03e49",
+      "dpi": 260,
+      "purpose": "628→629接续与原注35边界；不计629全面审计完成"
+    }
+  ],
+  "native_crop_manifest": {
+    "path": "tmp/volume15/chapter10-native/crop-manifest-p604-628.json",
+    "sha256": "1a7d8cd38dfca4f4b23d17436fe161ce8e6b0185738563394775e1bbf035d9ff",
+    "generated_crop_count": 23,
+    "actual_viewed_crop_count": 20,
+    "method": "PDF Im0 CCITT原字节包装TIFF；验证TIFF条带与原流恒等，PNG和裁片不重采样。"
+  },
+  "actual_native_crop_views": [
+    {
+      "pdf_page": 605,
+      "name": "body",
+      "source_size": [
+        1772,
+        2693
+      ],
+      "bbox_xyxy": [
+        50,
+        100,
+        1722,
+        1943
+      ],
+      "path": "tmp/volume15/chapter10-native/p-605-body.png",
+      "sha256": "b8386e4b001f0d6b219ec5e05974d4e6a836dbe9856d2be1851a9b336bd0d437",
+      "resampled": false,
+      "stream_sha256": "862ef64d3ba5c2a3596b901f03e889a8faf2ce261a968ddebc2fa5e37c10ac21"
+    },
+    {
+      "pdf_page": 606,
+      "name": "notes",
+      "source_size": [
+        1783,
+        2973
+      ],
+      "bbox_xyxy": [
+        50,
+        2173,
+        1733,
+        2933
+      ],
+      "path": "tmp/volume15/chapter10-native/p-606-notes.png",
+      "sha256": "f6b23e0f6d5c1ac9d9c8f13fba29d332195403879432f4f302a81edbf491628c",
+      "resampled": false,
+      "stream_sha256": "33ce6a0dc757495929ad11e94c80df9c206b8adddada6dcd8473d68aeb5917de"
+    },
+    {
+      "pdf_page": 607,
+      "name": "notes",
+      "source_size": [
+        1771,
+        2758
+      ],
+      "bbox_xyxy": [
+        50,
+        1958,
+        1721,
+        2718
+      ],
+      "path": "tmp/volume15/chapter10-native/p-607-notes.png",
+      "sha256": "2bb4ef9ca0ed8af3540fa306d384c1410993deaa35374efee8beee223a66a98c",
+      "resampled": false,
+      "stream_sha256": "129177b223661d569ac5a83c8becc32fd883b2bbbd0de1f03560d0bfcb0af62a"
+    },
+    {
+      "pdf_page": 609,
+      "name": "notes",
+      "source_size": [
+        1776,
+        2709
+      ],
+      "bbox_xyxy": [
+        50,
+        1909,
+        1726,
+        2669
+      ],
+      "path": "tmp/volume15/chapter10-native/p-609-notes.png",
+      "sha256": "c8cf48b852433416439c005e796171b78017f003d4ec55d19957dfc92d1ebfe0",
+      "resampled": false,
+      "stream_sha256": "dcebaff6fd119fd1d040aa78e00bfac48b9b620e0022e46a4895012151299528"
+    },
+    {
+      "pdf_page": 610,
+      "name": "notes",
+      "source_size": [
+        1788,
+        2967
+      ],
+      "bbox_xyxy": [
+        50,
+        2167,
+        1738,
+        2927
+      ],
+      "path": "tmp/volume15/chapter10-native/p-610-notes.png",
+      "sha256": "2b0da71a2a22d4c5d0c2811fc956dd01af3f8cfe2bf384d8f12f377772552de4",
+      "resampled": false,
+      "stream_sha256": "a6e48ce1fc4a72a1cd4ffdddf7dd0d8d904c173ee246e9c8c6abc046e5521b06"
+    },
+    {
+      "pdf_page": 611,
+      "name": "notes",
+      "source_size": [
+        1768,
+        2701
+      ],
+      "bbox_xyxy": [
+        50,
+        1901,
+        1718,
+        2661
+      ],
+      "path": "tmp/volume15/chapter10-native/p-611-notes.png",
+      "sha256": "8c105f917a45ab247cb0e65e69c88e2e04119c3de7d5366fcb37b48a983792d3",
+      "resampled": false,
+      "stream_sha256": "17900a437090de3f4a3d4f7ca5d38e1d01910779a793c4079297f75a71ac3bc8"
+    },
+    {
+      "pdf_page": 612,
+      "name": "notes",
+      "source_size": [
+        1780,
+        2972
+      ],
+      "bbox_xyxy": [
+        50,
+        2172,
+        1730,
+        2932
+      ],
+      "path": "tmp/volume15/chapter10-native/p-612-notes.png",
+      "sha256": "46deb36719b20a3b57fc2e40131bf0b728781a2520de3b5d8f0fc5d2adf97d7b",
+      "resampled": false,
+      "stream_sha256": "e98ba5123b2ef3c7f274c3a54f146ed85e866536ad3939096625c19cf1031b37"
+    },
+    {
+      "pdf_page": 612,
+      "name": "body",
+      "source_size": [
+        1780,
+        2972
+      ],
+      "bbox_xyxy": [
+        50,
+        100,
+        1730,
+        2222
+      ],
+      "path": "tmp/volume15/chapter10-native/p-612-body.png",
+      "sha256": "daa4418a8d5dc10a55c6d1d58981d59c7f7eb45a8f1743a5de6b88a31626e6fa",
+      "resampled": false,
+      "stream_sha256": "e98ba5123b2ef3c7f274c3a54f146ed85e866536ad3939096625c19cf1031b37"
+    },
+    {
+      "pdf_page": 613,
+      "name": "notes",
+      "source_size": [
+        1770,
+        2706
+      ],
+      "bbox_xyxy": [
+        50,
+        1906,
+        1720,
+        2666
+      ],
+      "path": "tmp/volume15/chapter10-native/p-613-notes.png",
+      "sha256": "0ae3efdeeaef9c27e4121f0b31591f140a6cfa09190064b2f7db4db183a8426e",
+      "resampled": false,
+      "stream_sha256": "1fe69460b30012129ba222f11aead9d557c9fd16d0a2b35643f2b1e00da50ef7"
+    },
+    {
+      "pdf_page": 614,
+      "name": "notes",
+      "source_size": [
+        1781,
+        2963
+      ],
+      "bbox_xyxy": [
+        50,
+        2163,
+        1731,
+        2923
+      ],
+      "path": "tmp/volume15/chapter10-native/p-614-notes.png",
+      "sha256": "487fdf212caf21a19cfa56028a988927893ddb1ed028a3d33786967fb38f8492",
+      "resampled": false,
+      "stream_sha256": "8e8eecb2921e71f1d8f42ebb8a0c586659c6d069470ea78917f9a1686e0f7c4d"
+    },
+    {
+      "pdf_page": 615,
+      "name": "notes",
+      "source_size": [
+        1776,
+        2757
+      ],
+      "bbox_xyxy": [
+        50,
+        1957,
+        1726,
+        2717
+      ],
+      "path": "tmp/volume15/chapter10-native/p-615-notes.png",
+      "sha256": "64913ddd34dd26b085b41debc1ab70d7a4f70705338cc36aaab5173eca528d33",
+      "resampled": false,
+      "stream_sha256": "da385e6d14fab8dfa8d6279435460988df737c3151066465ba3963174db55272"
+    },
+    {
+      "pdf_page": 616,
+      "name": "notes",
+      "source_size": [
+        1791,
+        2712
+      ],
+      "bbox_xyxy": [
+        50,
+        1912,
+        1741,
+        2672
+      ],
+      "path": "tmp/volume15/chapter10-native/p-616-notes.png",
+      "sha256": "e03887543090c1b49c95f8bbbce76f894962b09539b800644c31db358806daea",
+      "resampled": false,
+      "stream_sha256": "661b1ca47435850556f10519a31a758ad320cf0834566a127a90c052cb981464"
+    },
+    {
+      "pdf_page": 618,
+      "name": "notes",
+      "source_size": [
+        1779,
+        2966
+      ],
+      "bbox_xyxy": [
+        50,
+        2166,
+        1729,
+        2926
+      ],
+      "path": "tmp/volume15/chapter10-native/p-618-notes.png",
+      "sha256": "31d8c7c96655eb5e33468b4308bdae7d4f13de341d28cacc5b09734ba3cb1dcf",
+      "resampled": false,
+      "stream_sha256": "ad8e115f3eac695128ab45049d5a49ebacced73e95403c1427ef715071476f32"
+    },
+    {
+      "pdf_page": 620,
+      "name": "body",
+      "source_size": [
+        1780,
+        2964
+      ],
+      "bbox_xyxy": [
+        50,
+        100,
+        1730,
+        2214
+      ],
+      "path": "tmp/volume15/chapter10-native/p-620-body.png",
+      "sha256": "6f4a5199700ddc51e0a39f07f452efe8e2fc291a6ae3886b52fa02bc8a850394",
+      "resampled": false,
+      "stream_sha256": "c7ee3da4fb7b55a9c7ce4751ac759194a87922432eb83c93bc5425644f29bae4"
+    },
+    {
+      "pdf_page": 621,
+      "name": "body",
+      "source_size": [
+        1768,
+        2718
+      ],
+      "bbox_xyxy": [
+        50,
+        100,
+        1718,
+        1968
+      ],
+      "path": "tmp/volume15/chapter10-native/p-621-body.png",
+      "sha256": "b0a4383f6eaa625163d35f1aab24bb85e63e24a00ba725eb3334a5d9119d5453",
+      "resampled": false,
+      "stream_sha256": "f31ffc1163dd7a99e368d54d7644bd0671a5bd3af0f9aa1c0f8496fb6df3819c"
+    },
+    {
+      "pdf_page": 623,
+      "name": "notes",
+      "source_size": [
+        1766,
+        2709
+      ],
+      "bbox_xyxy": [
+        50,
+        1909,
+        1716,
+        2669
+      ],
+      "path": "tmp/volume15/chapter10-native/p-623-notes.png",
+      "sha256": "a9377bec99a72aa4cf611cfb13061418a27c73328aa402a6fe6a61fa2fb2d2f8",
+      "resampled": false,
+      "stream_sha256": "a459309bea99b553131b304c959d84e5701615477ef4c87eedb0097032b7aaab"
+    },
+    {
+      "pdf_page": 624,
+      "name": "notes",
+      "source_size": [
+        1778,
+        2965
+      ],
+      "bbox_xyxy": [
+        50,
+        2165,
+        1728,
+        2925
+      ],
+      "path": "tmp/volume15/chapter10-native/p-624-notes.png",
+      "sha256": "d773d05cfab76781c4c5cc6b320452fd80660d3be91faeaa46e191ca08bde073",
+      "resampled": false,
+      "stream_sha256": "fe7591f814f9bdae3904b8b871742f6a75ac9822f5990853558c991a0a89e480"
+    },
+    {
+      "pdf_page": 627,
+      "name": "notes",
+      "source_size": [
+        1770,
+        2703
+      ],
+      "bbox_xyxy": [
+        50,
+        1903,
+        1720,
+        2663
+      ],
+      "path": "tmp/volume15/chapter10-native/p-627-notes.png",
+      "sha256": "d700c086dadb8537594736656be4375071024e67d148b8ce6f4a0fcbf73590ab",
+      "resampled": false,
+      "stream_sha256": "8fb0ce396cdcdf3273157105c12b615bbd68be80bd3a605838397460f30a20b0"
+    },
+    {
+      "pdf_page": 627,
+      "name": "body",
+      "source_size": [
+        1770,
+        2703
+      ],
+      "bbox_xyxy": [
+        50,
+        100,
+        1720,
+        1953
+      ],
+      "path": "tmp/volume15/chapter10-native/p-627-body.png",
+      "sha256": "6f8dcef449b89ab68ccaa79447a83dad1a904b93d3235e836214c4c64855f909",
+      "resampled": false,
+      "stream_sha256": "8fb0ce396cdcdf3273157105c12b615bbd68be80bd3a605838397460f30a20b0"
+    },
+    {
+      "pdf_page": 628,
+      "name": "notes",
+      "source_size": [
+        1781,
+        2971
+      ],
+      "bbox_xyxy": [
+        50,
+        2171,
+        1731,
+        2931
+      ],
+      "path": "tmp/volume15/chapter10-native/p-628-notes.png",
+      "sha256": "59b31a96596171da94e1d1dc4901a4faf93dc31e4735824b1f839386fc2e7243",
+      "resampled": false,
+      "stream_sha256": "a1edf4ca030672be08a4e8c7afdd10855c3d804022043696041163007f839493"
+    }
+  ],
+  "author_attribution": {
+    "source_pdf_page": 10,
+    "source_printed_page": "x",
+    "visible": "by Martin King Whyte, Professor of Sociology, The University of Michigan, Ann Arbor",
+    "chapter_start_pdf_page": 604,
+    "chapter_start_printed_page": 682,
+    "chapter_start_visible": "CHAPTER 10 / URBAN LIFE IN / THE PEOPLE'S REPUBLIC",
+    "byline_at_chapter_start": false,
+    "decision": "作者与单位只能归属于目录证据；章首未重复作者署名。"
+  },
+  "headings": [
+    {
+      "pdf_page": 604,
+      "printed_page": 682,
+      "visible": "CHAPTER 10 / URBAN LIFE IN / THE PEOPLE'S REPUBLIC"
+    },
+    {
+      "pdf_page": 606,
+      "printed_page": 684,
+      "visible": "THE EARLY YEARS, 1949–1956"
+    },
+    {
+      "pdf_page": 625,
+      "printed_page": 703,
+      "visible": "THE MIDDLE YEARS, 1957–1965"
+    }
+  ],
+  "notes": {
+    "first": 1,
+    "last": 34,
+    "definition_start_count": 34,
+    "body_call_range_checked": [
+      1,
+      34
+    ],
+    "inventory": [
+      {
+        "pdf_page": 604,
+        "printed_page": 682,
+        "definition_starts": [],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 605,
+        "printed_page": 683,
+        "definition_starts": [
+          1
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 606,
+        "printed_page": 684,
+        "definition_starts": [
+          2
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 607,
+        "printed_page": 685,
+        "definition_starts": [
+          3
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 608,
+        "printed_page": 686,
+        "definition_starts": [
+          4
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 609,
+        "printed_page": 687,
+        "definition_starts": [
+          5
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 610,
+        "printed_page": 688,
+        "definition_starts": [
+          6,
+          7,
+          8
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 611,
+        "printed_page": 689,
+        "definition_starts": [
+          9,
+          10,
+          11
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 612,
+        "printed_page": 690,
+        "definition_starts": [
+          12,
+          13,
+          14
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 613,
+        "printed_page": 691,
+        "definition_starts": [
+          15
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 614,
+        "printed_page": 692,
+        "definition_starts": [
+          16,
+          17
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 615,
+        "printed_page": 693,
+        "definition_starts": [
+          18,
+          19
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 616,
+        "printed_page": 694,
+        "definition_starts": [
+          20,
+          21
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 617,
+        "printed_page": 695,
+        "definition_starts": [
+          22,
+          23
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 618,
+        "printed_page": 696,
+        "definition_starts": [
+          24,
+          25
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 619,
+        "printed_page": 697,
+        "definition_starts": [
+          26
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 620,
+        "printed_page": 698,
+        "definition_starts": [],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 621,
+        "printed_page": 699,
+        "definition_starts": [
+          27
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 622,
+        "printed_page": 700,
+        "definition_starts": [],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 623,
+        "printed_page": 701,
+        "definition_starts": [
+          28,
+          29
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 624,
+        "printed_page": 702,
+        "definition_starts": [
+          30
+        ],
+        "continued_definition": [
+          29
+        ]
+      },
+      {
+        "pdf_page": 625,
+        "printed_page": 703,
+        "definition_starts": [],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 626,
+        "printed_page": 704,
+        "definition_starts": [],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 627,
+        "printed_page": 705,
+        "definition_starts": [
+          31,
+          32
+        ],
+        "continued_definition": []
+      },
+      {
+        "pdf_page": 628,
+        "printed_page": 706,
+        "definition_starts": [
+          33,
+          34
+        ],
+        "continued_definition": []
+      }
+    ],
+    "cross_page_notes": [
+      {
+        "note": 29,
+        "from_pdf_page": 623,
+        "to_pdf_page": 624,
+        "from_printed_page": 701,
+        "to_printed_page": 702,
+        "split_text": "On the correct handling of / contradictions among the people",
+        "status": "623页起，624页先续完注29后起注30，既有提取保留原页归属。"
+      }
+    ],
+    "numbering_candidate_pages": [
+      607,
+      609,
+      612,
+      613,
+      627
+    ],
+    "lost_body_call_candidates": [
+      {
+        "pdf_page": 612,
+        "note": 12
+      }
+    ],
+    "boundary": "628页注33/34完整，无延到629的注；629页另起35，仅作接续确认。"
+  },
+  "page_continuity": {
+    "all_adjacent_pairs_in_assigned_range_checked": true,
+    "examples": [
+      {
+        "from": 604,
+        "to": 605,
+        "join": "the / matter of the diversity"
+      },
+      {
+        "from": 610,
+        "to": 611,
+        "join": "en- / gaging"
+      },
+      {
+        "from": 613,
+        "to": 614,
+        "join": "In political study meetings and / published self-criticisms"
+      },
+      {
+        "from": 616,
+        "to": 617,
+        "join": "wage increases introduced in / 1956"
+      },
+      {
+        "from": 619,
+        "to": 620,
+        "join": "or- / ganizing"
+      },
+      {
+        "from": 623,
+        "to": 624,
+        "join": "cam- / paign"
+      },
+      {
+        "from": 624,
+        "to": 625,
+        "join": "For many / the suitable explanation"
+      },
+      {
+        "from": 625,
+        "to": 626,
+        "join": "the call / for open criticism"
+      },
+      {
+        "from": 626,
+        "to": 627,
+        "join": "from / other organizations"
+      },
+      {
+        "from": 627,
+        "to": 628,
+        "join": "public response to the / Great Leap Forward"
+      },
+      {
+        "from": 628,
+        "to": 629,
+        "join": "from other work units / and walks of life",
+        "boundary_only": true
+      }
+    ],
+    "unresolved_joins": []
+  },
+  "layout": {
+    "single_column_body": true,
+    "footnotes_at_page_bottom": true,
+    "table_count": 0,
+    "figure_count": 0,
+    "map_count": 0,
+    "multicolumn_count": 0,
+    "complex_quotations": "多处正文直接引语及脚注书目；核612丢失上标12、627源书引号不配对；不改引文内容或源书特殊拼写。"
+  },
+  "numbers_and_bibliography_spot_evidence": [
+    "610注6为235，注7为100",
+    "613注15年段为1950—1953",
+    "616注20为134，注21为92—122/18.5 million/1.279",
+    "618注24为1949—1971、32；正文说明1953—1956、15 percent",
+    "623注29为1949—52、800,000及1953；624续注为2/5/15 million、NYT 13 June 1957 p.8",
+    "627注31为500 students和100 faculty；628注34为93—127"
+  ],
+  "chapter_boundary_limit": "本段从实际章首604/682起，止628/706章内正文；629/707继续本章，不涉及第10章实际章末边界，不按目录或下一章位置冒称本段已证明章末。",
+  "candidate_file": {
+    "path": "data/volume15/chapter10-corrections-candidates-p604-628.json",
+    "sha256": "76abac83a37bbe30f49e04f63e88b13cf695decd7a5301f2d52bef61cc9f04c4",
+    "count": 50
+  },
+  "prior_context_read": [
+    {
+      "path": "data/volume15/chapter09-corrections-candidates-p588-603.json",
+      "sha256": "c52d6782e3a6cf8d1a556caa26796a416c73ab95031a989bf0bb04f0264d6413"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第9章源页588-603技术审计.json",
+      "sha256": "9c3874176dd03e9bfcc88106691c18e00a3912c63109cee26f000c40c9751a0b"
+    }
+  ],
+  "limitations": [
+    "仅分配604—628全面技术审计；10/x与629/707是额外目录/接续证据。",
+    "没有使用外部知识改原书日期、数字、术语或引文；没有做译文语义或专业精校。",
+    "未把生成但未实际查看的130 dpi图或3个未查看原像素裁片列为完成证据。"
+  ]
+}

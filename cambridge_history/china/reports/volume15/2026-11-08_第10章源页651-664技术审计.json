@@ -1,0 +1,694 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 10,
+  "pdf_page_range": [
+    651,
+    664
+  ],
+  "printed_page_range": [
+    729,
+    742
+  ],
+  "source_pages_file": "data/volume15/volume15-pages.json",
+  "raw_pages_input_sha256": "26ce4f0e4e7ad994406e63e4e3621553d7385b23f6b58d9a1a7fb6e2853c3692",
+  "raw_audit_range_sha256": "6b69780f22121653ea29107ca18b9d462837824d99cd5cc506d2afbaf7d6570f",
+  "raw_audit_range_sha256_method": "UTF-8 SHA256 of compact ensure_ascii=False JSON [[pdf_page,raw_layout_text,layout_text_without_repeated_copyright_footer],...] for651..664",
+  "input_recorded_corrections_count": 1687,
+  "input_correction_layer_sha256": "3b0aec46afa5b3e1492b1390ca4eb932dacf4a142952c05c140dabd1e3d5e9ad",
+  "candidate_count": 13,
+  "status": "独立只读技术原图审计候选，未应用共有源层/英文底稿/中文/进度/README/PDF记录。",
+  "applied": false,
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "current_unique_match_every_row": true,
+    "sequential_in_memory_unique_match_every_row": true,
+    "same_page_find_ranges_nonoverlapping": true,
+    "raw_equals_current_in_assigned_range": true,
+    "shared_files_modified_by_this_audit": false
+  },
+  "source_preserved": [
+    {
+      "pdf_page": 656,
+      "printed_page": 734,
+      "item": "body",
+      "visible": "Cultrual Revolution",
+      "raw": "Cultrual\nRevolution",
+      "decision": "原图确印Cultrual（字母次序如此），保留源书错拼；不静默改为Cultural。",
+      "evidence": "tmp/volume15/chapter10-native/p-656-lower-2x.png",
+      "evidence_sha256": "3c480620f3b7bb6f93c3b8b184937a152fe311322f838f8c07990377434489ec"
+    }
+  ],
+  "unresolved": [],
+  "technical_audit_scope": "实际查看651—664全部14页260dpi，650/665/666仅边界；另实际看TOC10/x及章首604/682确认章题、作者与历史职衔。逐页核正文/脚注次序、可见数字/书目OCR、标题、长引文和页间接续；非逐句语义校订或翻译。",
+  "chapter_identity": {
+    "title": "Urban life in the People’s Republic",
+    "author": "Martin King Whyte",
+    "historical_affiliation": "Professor of Sociology, The University of Michigan, Ann Arbor",
+    "author_source": "TOC physical10/printedx",
+    "opening_pdf_page": 604,
+    "opening_printed_page": 682,
+    "opening_page_has_repeated_byline": false,
+    "actually_viewed_identity_images": [
+      {
+        "pdf_page": 10,
+        "printed_page": "x",
+        "image": "tmp/volume15/main-visual/detail-p-10.png",
+        "image_sha256": "1721fea5e67a466d51a2a1c244389e406de0db38589e4534294de7596cf7fe28",
+        "dpi": 260,
+        "actually_viewed": true,
+        "scope": "TOC identity only"
+      },
+      {
+        "pdf_page": 604,
+        "printed_page": 682,
+        "image": "tmp/volume15/main-visual/detail-p-604.png",
+        "image_sha256": "a1ff7d7a49781dc857b1508fcb4a71630e4cba2536c32e9e1cbae97acfba1e00",
+        "dpi": 260,
+        "actually_viewed": true,
+        "scope": "chapter opening identity only"
+      }
+    ]
+  },
+  "actual_viewed_pages": [
+    {
+      "pdf_page": 651,
+      "printed_page": 729,
+      "image": "tmp/volume15/main-visual/detail-p-651.png",
+      "image_sha256": "e32fe431408714b47ee93dbde4c10a157c491b47bd350f762b3c297cb02f2da6",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": [
+        "chapter10-p651-664-c001"
+      ]
+    },
+    {
+      "pdf_page": 652,
+      "printed_page": 730,
+      "image": "tmp/volume15/main-visual/detail-p-652.png",
+      "image_sha256": "801e9cb3abbe8a328bea222d07f605a0be89e396e3bffbe295b6472a1c628a80",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [
+        63
+      ],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": [
+        "chapter10-p651-664-c002"
+      ]
+    },
+    {
+      "pdf_page": 653,
+      "printed_page": 731,
+      "image": "tmp/volume15/main-visual/detail-p-653.png",
+      "image_sha256": "4e917d5b2f09c6307f899754b29d51531a725ad541973060cce64a6f006da14f",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [
+        64,
+        65
+      ],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": [
+        "chapter10-p651-664-c003"
+      ]
+    },
+    {
+      "pdf_page": 654,
+      "printed_page": 732,
+      "image": "tmp/volume15/main-visual/detail-p-654.png",
+      "image_sha256": "f77580945befc7b233fad61c39a4cf60209868e63454fb15ccfdc1d7e8269a7d",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [
+        66,
+        67
+      ],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": [
+        "chapter10-p651-664-c004",
+        "chapter10-p651-664-c005"
+      ]
+    },
+    {
+      "pdf_page": 655,
+      "printed_page": 733,
+      "image": "tmp/volume15/main-visual/detail-p-655.png",
+      "image_sha256": "b4fe1b4bb2a946748d163c81b72265cd85481a8e2666b0dc38c2003ce2587dbb",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [
+        68,
+        69
+      ],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": [
+        "chapter10-p651-664-c006",
+        "chapter10-p651-664-c007",
+        "chapter10-p651-664-c008"
+      ]
+    },
+    {
+      "pdf_page": 656,
+      "printed_page": 734,
+      "image": "tmp/volume15/main-visual/detail-p-656.png",
+      "image_sha256": "92afd6f6cddde7f12a5e243b6db4a5c8accca623a803145f2f119cd762748f3e",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": []
+    },
+    {
+      "pdf_page": 657,
+      "printed_page": 735,
+      "image": "tmp/volume15/main-visual/detail-p-657.png",
+      "image_sha256": "26dd0af7e75aa88d3c1b100b511f33268d4e23b0980ab15648dbe3c9ef3606a8",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": []
+    },
+    {
+      "pdf_page": 658,
+      "printed_page": 736,
+      "image": "tmp/volume15/main-visual/detail-p-658.png",
+      "image_sha256": "6852f049b5aa752c5b80811120a92335dc5a756e195efad073d2414af8c9c545",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [
+        70,
+        71
+      ],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": [
+        "chapter10-p651-664-c009",
+        "chapter10-p651-664-c010",
+        "chapter10-p651-664-c011"
+      ]
+    },
+    {
+      "pdf_page": 659,
+      "printed_page": 737,
+      "image": "tmp/volume15/main-visual/detail-p-659.png",
+      "image_sha256": "d36a4d638b813bf3445c43cc898fd087a28ce1f8fed9851c94813ce43b99f61d",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [
+        72,
+        73
+      ],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": []
+    },
+    {
+      "pdf_page": 660,
+      "printed_page": 738,
+      "image": "tmp/volume15/main-visual/detail-p-660.png",
+      "image_sha256": "889ec3c59e9fd84ffa5c916ea11652b8237940bd300389d0bbffce67ea097a3d",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [
+        74
+      ],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": []
+    },
+    {
+      "pdf_page": 661,
+      "printed_page": 739,
+      "image": "tmp/volume15/main-visual/detail-p-661.png",
+      "image_sha256": "072f0f05a1befb09e13b23750c05a51f10c1fafb162f73dd7ce6b92868f40401",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [
+        75,
+        76,
+        77
+      ],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": [
+        "chapter10-p651-664-c012"
+      ]
+    },
+    {
+      "pdf_page": 662,
+      "printed_page": 740,
+      "image": "tmp/volume15/main-visual/detail-p-662.png",
+      "image_sha256": "f303c9df2512693f1feca96c3b9a6e36eca559f2c093c665bc2686757cd5bf05",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": []
+    },
+    {
+      "pdf_page": 663,
+      "printed_page": 741,
+      "image": "tmp/volume15/main-visual/detail-p-663.png",
+      "image_sha256": "b1e25f2cc99d55069f5570bd9107460766208cf4022b0e38397c0cab421cc13d",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": []
+    },
+    {
+      "pdf_page": 664,
+      "printed_page": 742,
+      "image": "tmp/volume15/main-visual/detail-p-664.png",
+      "image_sha256": "10089b7b681c7b3b9a4e4ba474cc97e8f5b97eafa4932b42f523a62805cc2156",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "assigned range",
+      "original_note_numbers": [
+        78
+      ],
+      "single_column": true,
+      "complete_notes_on_same_page": true,
+      "figure_table_or_poem": false,
+      "candidate_ids": [
+        "chapter10-p651-664-c013"
+      ]
+    }
+  ],
+  "actual_viewed_neighbor_pages": [
+    {
+      "pdf_page": 650,
+      "printed_page": 728,
+      "image": "tmp/volume15/main-visual/detail-p-650.png",
+      "image_sha256": "462da61bd7a80f6fa7e9f317b2d82069a1cd821c3b069e5e22b89e9859f15cfe",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "neighbor boundary only"
+    },
+    {
+      "pdf_page": 665,
+      "printed_page": 743,
+      "image": "tmp/volume15/main-visual/detail-p-665.png",
+      "image_sha256": "548045e93232b3d25d9c0cc0740cf9ef5b0cda41a0e4c1bfa9282d6a7381dc1c",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "neighbor boundary only"
+    },
+    {
+      "pdf_page": 666,
+      "printed_page": 744,
+      "image": "tmp/volume15/main-visual/detail-p-666.png",
+      "image_sha256": "aa179b09fb53049e86665777f15fa044dcac665782a419ca9346703ed7c53359",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "neighbor boundary only"
+    }
+  ],
+  "native_previews": {
+    "generated_full_pages": [
+      652,
+      654,
+      655,
+      656,
+      658,
+      661,
+      664
+    ],
+    "full_native_previews_not_claimed_viewed": true,
+    "original_CCITT_streams_preserved_in_TIFF_and_strip_identity_asserted": true,
+    "actually_viewed_detail_crops": [
+      {
+        "path": "tmp/volume15/chapter10-native/p-652-lower-2x.png",
+        "sha256": "e50dfd0d51f26a7d8fb81d5948d4e4712fc0446957a69f61f31fb468b2fc715b"
+      },
+      {
+        "path": "tmp/volume15/chapter10-native/p-654-lower-2x.png",
+        "sha256": "8a52d3e3bddd3e51180657ce55480d1b105bcc50f04700d8cdbbf123f53e1432"
+      },
+      {
+        "path": "tmp/volume15/chapter10-native/p-655-lower-2x.png",
+        "sha256": "7fd325913264fafa98ec3f224b8fad268265ef9e44a18f159a18f3e5825c3d2b"
+      },
+      {
+        "path": "tmp/volume15/chapter10-native/p-656-lower-2x.png",
+        "sha256": "3c480620f3b7bb6f93c3b8b184937a152fe311322f838f8c07990377434489ec"
+      },
+      {
+        "path": "tmp/volume15/chapter10-native/p-658-lower-2x.png",
+        "sha256": "ef5cea5990fa6796e6526907bc23b70c8c805ff37c29b36504d73f739a6667cf"
+      },
+      {
+        "path": "tmp/volume15/chapter10-native/p-661-lower-2x.png",
+        "sha256": "021c3db6f20a1f9f4f8982ac4452519a7275a2cd4cf3a6030d6c4a317c9782a9"
+      },
+      {
+        "path": "tmp/volume15/chapter10-native/p-664-note78-2x.png",
+        "sha256": "90affa2f7d7cf90cf1d9aef2dde2e1b80f57b0df851e1acaf481306865dca3b7"
+      }
+    ],
+    "initial_actually_viewed_non_evidence_crop": "tmp/volume15/chapter10-native/p-664-lower-2x.png",
+    "initial_crop_note": "664初次按全页下部裁片落于空白，实际看后改以1250—2100原像素位置生成note78专片；不把空白裁片当作注78依据。",
+    "view_copy_resampling": "2x nearest-neighbour only; native PNG unmodified"
+  },
+  "headings": [
+    {
+      "pdf_page": 651,
+      "printed_page": 729,
+      "text": "POST-MAO CHINA, 1977 AND BEYOND",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 659,
+      "printed_page": 737,
+      "text": "CONCLUSIONS",
+      "style": "major centered"
+    }
+  ],
+  "footnote_check": {
+    "display_range": [
+      63,
+      78
+    ],
+    "total": 16,
+    "by_pdf_page": {
+      "651": [],
+      "652": [
+        63
+      ],
+      "653": [
+        64,
+        65
+      ],
+      "654": [
+        66,
+        67
+      ],
+      "655": [
+        68,
+        69
+      ],
+      "656": [],
+      "657": [],
+      "658": [
+        70,
+        71
+      ],
+      "659": [
+        72,
+        73
+      ],
+      "660": [
+        74
+      ],
+      "661": [
+        75,
+        76,
+        77
+      ],
+      "662": [],
+      "663": [],
+      "664": [
+        78
+      ]
+    },
+    "display_numbers_in_order": [
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+    ],
+    "visible_body_calls_agree_with_definitions": true,
+    "cross_page_footnotes": [],
+    "definition_free_pages": [
+      651,
+      656,
+      657,
+      662,
+      663
+    ],
+    "previous_page650_display_numbers": [
+      61,
+      62
+    ],
+    "long_note_pages": [
+      654,
+      658,
+      664
+    ],
+    "last_original_note": 78
+  },
+  "main_text_page_joins": [
+    {
+      "from_pdf_page": 650,
+      "to_pdf_page": 651,
+      "visible_join": "a number of strikes, / protests by veterans’ groups",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 651,
+      "to_pdf_page": 652,
+      "visible_join": "newly gradu- / ating urban youth",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 652,
+      "to_pdf_page": 653,
+      "visible_join": "upper intellectuals were / benefiting more",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 653,
+      "to_pdf_page": 654,
+      "visible_join": "a son / or daughter.",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 654,
+      "to_pdf_page": 655,
+      "visible_join": "politi- / cally important",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 655,
+      "to_pdf_page": 656,
+      "visible_join": "by / eliminating",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 656,
+      "to_pdf_page": 657,
+      "visible_join": "the actual / crime rate.",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 657,
+      "to_pdf_page": 658,
+      "visible_join": "In part / this involved",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 658,
+      "to_pdf_page": 659,
+      "visible_join": "the anger and / heartbreak",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 659,
+      "to_pdf_page": 660,
+      "visible_join": "paragraph end / For those over60",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 660,
+      "to_pdf_page": 661,
+      "visible_join": "skeptical of re- / cent trends",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 661,
+      "to_pdf_page": 662,
+      "visible_join": "reestablishing predict- / able rules",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 662,
+      "to_pdf_page": 663,
+      "visible_join": "China’s post-Mao leaders / enjoyed",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    },
+    {
+      "from_pdf_page": 663,
+      "to_pdf_page": 664,
+      "visible_join": "border war / with Vietnam",
+      "result": "连续，保留源页锚、断词及段落边界。"
+    }
+  ],
+  "complex_quotations": [
+    {
+      "pdf_page": 655,
+      "type": "inline prose quotations",
+      "items": [
+        "R. H. Tawney, quoted at original note68",
+        "Michael Lindsay, quoted at original note69"
+      ],
+      "note": "两处皆行内引文而非诗；Tawney引文raw原有省略号保留，Lindsay individual后的三点由候选恢复。"
+    },
+    {
+      "pdf_page": 660,
+      "type": "small-type block prose quotation",
+      "paragraph_count": 1,
+      "printed_line_count": 6,
+      "start": "The older people could compare the present with the past",
+      "end": "as if they had lost one of their own parents.",
+      "body_call": 74,
+      "note": "一段六行独立小字号实质性引文；Socialism的原大写S保留；原注74在页脚，不能并入引文本体或删去。"
+    },
+    {
+      "pdf_page": 661,
+      "type": "inline prose quotation",
+      "attribution": "1974 Li I-che wall poster",
+      "body_call": 76,
+      "note": "内嵌引文，非诗；原署名I-che与年份1974按图保留。"
+    }
+  ],
+  "chapter_end": {
+    "actual_last_pdf_page": 664,
+    "actual_last_printed_page": 742,
+    "body_final_sentence": "The effort to do so will challenge the skills of China’s elite in the 1990s and beyond.",
+    "last_original_note": 78,
+    "last_note_complete_on_page": true,
+    "last_note_final_words": "were seen as substandard.",
+    "empty_area_after_last_note": true,
+    "blank_interchapter_leaf_present": false,
+    "next_page": {
+      "pdf_page": 665,
+      "printed_page": 743,
+      "chapter": 11,
+      "title": "LITERATURE UNDER COMMUNISM",
+      "original_note_numbers": [
+        1
+      ]
+    },
+    "following_page": {
+      "pdf_page": 666,
+      "printed_page": 744,
+      "chapter": 11,
+      "original_note_numbers": [
+        2
+      ]
+    },
+    "finding_basis": "664/665/666三张完整260dpi图均实际查看，非仅以目录或下一章页码反推。",
+    "full_chapter_boundary": [
+      604,
+      664
+    ],
+    "full_chapter_boundary_printed": [
+      682,
+      742
+    ],
+    "this_batch_does_not_claim_full_chapter_content_audit": true
+  },
+  "figures_tables": {
+    "present": false,
+    "asset_extraction_required": false,
+    "poem_present": false,
+    "multiple_columns_present": false
+  },
+  "rendered_pages": {
+    "260dpi_available": [
+      650,
+      651,
+      652,
+      653,
+      654,
+      655,
+      656,
+      657,
+      658,
+      659,
+      660,
+      661,
+      662,
+      663,
+      664,
+      665,
+      666
+    ],
+    "identity_pages_260dpi": [
+      10,
+      604
+    ],
+    "existing_outputs_not_overwritten": true,
+    "new_contact_sheets_not_required": true
+  },
+  "candidate_file": "data\\volume15\\chapter10-corrections-candidates-p651-664.json",
+  "independent_semantic_review_completed": false,
+  "external_sources_used": false,
+  "chinese_translation_performed": false,
+  "shared_files_untouched_by_this_audit": [
+    "volume15-pages.json",
+    "volume15-extraction-corrections.json",
+    "英文底稿",
+    "中文稿",
+    "README",
+    "翻译进度",
+    "PDF记录"
+  ],
+  "limitations": [
+    "仅651—664技术审计，章首页/目录身份与相邻页仅有限边界用途，不以本报告声称604—664逐句语义审计。",
+    "所有候选只读且applied=false；原书Cultrual保留，不运行extract、不提交Git。"
+  ],
+  "candidate_file_sha256": "ed569c5f9b580ba2bc777066ae8cc7a1d2344c194b7603f784ddadeaf89fd587"
+}

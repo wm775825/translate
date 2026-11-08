@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-08",
+  "status": "第7章阶段译稿，原章未完成",
+  "markdown": "第十五卷/第07章 教育（中文）.md",
+  "markdown_sha256": "ccd5a82d3ba52f3a393c5e139aa1998d97c4229ef337ba8466bf6342d9c74496",
+  "full_pdf_pages": [
+    462,
+    470
+  ],
+  "partial_pdf_page": 471,
+  "partial_page_end": "A popular practice at mass criticism meetings was “jet-planing” or forcing the accused to stand bowed during the proceedings with arms stretched out behind them.",
+  "notes": {
+    "references": 6,
+    "definitions": 6,
+    "display_range": [
+      1,
+      6
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 10,
+    "range": [
+      462,
+      471
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "466工作组至471夺权小节前逐段回看英文并通读中文。党组织上下渠道/地方行动、红黑五类与派别非绝对界线、教师与非党对象、暴力及十月造反派支持转移的作者归属完整；1300万等数字与June10–July31五十天原说保留。原注4—6全，跨466—467/467—468/468—469/469—470/470—471连续。",
+  "next": "主卷PDF471／原书549，Power seizure小节。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T20:30:13.603358+08:00",
+    "local_images": [],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "ca1d639660f09cab6d052cff72b6971e9ab08cae0071c743a97a23a2ece3e4a2",
+      "full_pdf_pages": [
+        462,
+        465
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "462—465逐段回看原文及通读中文。学校双重角色/动员和巩固两阶段、毛路线与权力斗争的作者解释、聂大字报与停止高考时序完整；《通知》/社论等长引文依英文回译，原注1—3齐，跨462—463/463—464/464—465句段连续。署名据目录9/ix，胡素珊核名见规范。",
+      "next": "主卷PDF466／原书544，接Targets and participants后续。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "0a74dcf642ac5cb2a662ba969e2f216cafc5e9ee81cf07af6531b5f0fa675044",
+      "full_pdf_pages": [
+        462,
+        465
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "462—465逐段回看原文及通读中文，重核socialist transformation of the economy为对经济进行社会主义改造。学校双重角色/两阶段、毛路线与权力斗争作者解释及聂大字报/停止高考时序完整，长引文依英文回译，原注1—3全。",
+      "next": "主卷PDF466／原书544，接Targets and participants后续。"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "date": "2026-11-08",
+  "type": "独立只读地图英文标签技术审计",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "maps": [
+    {
+      "map_number": 10,
+      "pdf_page": 426,
+      "nominal_printed_page": 504,
+      "full_native_source": {
+        "source_pdf_page": 426,
+        "nominal_printed_page": 504,
+        "asset_png": "第十五卷\\assets\\map-10-source-p426.png",
+        "asset_png_sha256": "c3a7a89b877a3614b5562398cce2d19a351244200832abaf9de6dd0639a561cd",
+        "asset_tiff": "第十五卷\\assets\\map-10-source-p426.tiff",
+        "asset_tiff_sha256": "765b17832aba228208013da3d093a3da0f0246e952fd691c25adbe26fc0896e1",
+        "pixel_dimensions": [
+          1941,
+          2603
+        ],
+        "decoded_1bit_pixels_sha256": "360730012c255b3b0b56c382d8d5f3d33156e90fd33053d1a44798678eb83413",
+        "original_xobject_stream_sha256": "7050dfe719b84215fd2ad536c10e27685c52cc7f17d635e26c1c39958e480a6b",
+        "TIFF_strip_bytes_equal_original_XObject_stream": true,
+        "PNG_pixels_equal_full_TIFF_pixels": true,
+        "resampled": false,
+        "cropped": false,
+        "actually_viewed_full_native_png": true
+      },
+      "body_geographical_label_count": 67,
+      "kind_counts": {
+        "country_or_geographical_region": 9,
+        "river": 4,
+        "sea": 3,
+        "settlement_or_port": 51
+      },
+      "source_form_cautions": [
+        "Macao and Port. are two printed lines; Port. is not expanded.",
+        "Lungchow. retains its visible terminal dot.",
+        "French Indo-China retains the printed hyphen across the INDO-/CHINA line break.",
+        "Taiwan-shaped island has no visible geographical label in this map; no name has been added."
+      ],
+      "unresolved": []
+    },
+    {
+      "map_number": 11,
+      "pdf_page": 427,
+      "nominal_printed_page": 505,
+      "full_native_source": {
+        "source_pdf_page": 427,
+        "nominal_printed_page": 505,
+        "asset_png": "第十五卷\\assets\\map-11-source-p427.png",
+        "asset_png_sha256": "b71e0582e7369b81cc0f8a2b483f84dfe4c1088610fcf87f06e7412fe64c9b9a",
+        "asset_tiff": "第十五卷\\assets\\map-11-source-p427.tiff",
+        "asset_tiff_sha256": "58245b430ca8cae1950c121c1c6bf3e79f618349905a7fed1e5bcd6f7a3540a6",
+        "pixel_dimensions": [
+          1925,
+          2610
+        ],
+        "decoded_1bit_pixels_sha256": "52b03588d68902248e74a08bc65f55b921fd59c5e30ae7b44f2f3ffa8fae7305",
+        "original_xobject_stream_sha256": "03e9c773194ce356bf1ad599003b4d019e5a418f650578422bd39b5ff53f3576",
+        "TIFF_strip_bytes_equal_original_XObject_stream": true,
+        "PNG_pixels_equal_full_TIFF_pixels": true,
+        "resampled": false,
+        "cropped": false,
+        "actually_viewed_full_native_png": true
+      },
+      "body_geographical_label_count": 43,
+      "kind_counts": {
+        "coastal_city": 14,
+        "country_or_geographical_region": 10,
+        "other_settlement": 1,
+        "province_or_region": 9,
+        "river": 2,
+        "sea": 2,
+        "special_economic_zone_city": 4,
+        "special_economic_zone_island": 1
+      },
+      "source_form_cautions": [
+        "Caption year is 1984; legend says five Special Economic Zones, and the fifth circular marker is Hainan Island. These source labels remain literal and are not chronologically corrected.",
+        "Shenchen and Chankiang retain the original map spelling.",
+        "Peihai (Pakhoi) and Hsiamen (Amoy) retain their original parenthesized alternatives.",
+        "The dots marking province boundaries have no textual legend; no legend wording has been invented."
+      ],
+      "unresolved": []
+    }
+  ],
+  "candidate_file": "data\\volume15\\map10-11-all-geographical-labels-candidate.json",
+  "candidate_file_sha256": "270601971ff1b2fd5b13be75b8d3f9d122440c99fb03f7ffb0d7535d5931d061",
+  "actually_viewed": {
+    "full_native_images": [
+      "第十五卷\\assets\\map-10-source-p426.png",
+      "第十五卷\\assets\\map-11-source-p427.png"
+    ],
+    "all_review_crops": [
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-10-NW.png",
+        "sha256": "0a964ce9ab3dd4b37db366d95ed7ec176295d2428dbe8188786fc043f3a84f54",
+        "native_pixel_box": [
+          200,
+          200,
+          1050,
+          1350
+        ],
+        "scale": 1
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-10-NE.png",
+        "sha256": "9004fc1a0afc1400a1e5811bb2ed21d3d3932ad45a179550eae64c83591db6f0",
+        "native_pixel_box": [
+          850,
+          200,
+          1740,
+          1350
+        ],
+        "scale": 1
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-10-SW.png",
+        "sha256": "bdc37a04fc1cddef1e0d62ea7a48e27214f6f269668b36196897b694abc71335",
+        "native_pixel_box": [
+          200,
+          1270,
+          1080,
+          2310
+        ],
+        "scale": 1
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-10-SE.png",
+        "sha256": "07a7a749979e1f700b8c0c4791aee1afd9e75f9cb15b0eabead0cb8ae8635349",
+        "native_pixel_box": [
+          970,
+          1270,
+          1740,
+          2310
+        ],
+        "scale": 1
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-10-caption.png",
+        "sha256": "42f8846490fa0c6d86a6c106ed080942ba5b0ba04e01f88ddceab749f4128bd4",
+        "native_pixel_box": [
+          350,
+          2310,
+          1600,
+          2460
+        ],
+        "scale": 1
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-10-south-coast-2x.png",
+        "sha256": "cee5cd79d5b96a9428ba0c6092133558f66b0fed670254e02bd9d1102e7041ea",
+        "native_pixel_box": [
+          400,
+          1840,
+          1260,
+          2160
+        ],
+        "scale": 2
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-10-middle-2x.png",
+        "sha256": "87727821097deaaa2e555863dd3bcd9bed5aebfad98dded713f9eef4529a93bf",
+        "native_pixel_box": [
+          510,
+          1360,
+          1535,
+          1775
+        ],
+        "scale": 2
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-10-legend-2x.png",
+        "sha256": "22b58d20dbb8010f70b83cc9f25de72c73e7d1235cb9e3b0d3d6a88c5aad26d6",
+        "native_pixel_box": [
+          220,
+          220,
+          880,
+          745
+        ],
+        "scale": 2
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-11-NW.png",
+        "sha256": "dd405f1472605f92913c1d2f176757459ca5aef1eb3439cd09b8f3e3370404c1",
+        "native_pixel_box": [
+          200,
+          200,
+          1050,
+          1350
+        ],
+        "scale": 1
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-11-NE.png",
+        "sha256": "1151385ac7adbff56d17451a532768461576bdfc11b428f0344067dbccc4b8d0",
+        "native_pixel_box": [
+          850,
+          200,
+          1740,
+          1350
+        ],
+        "scale": 1
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-11-SW.png",
+        "sha256": "d11f2102613775c23acecfb36a4477c4faaaa2cc5b30736e016c2a648d193a80",
+        "native_pixel_box": [
+          200,
+          1270,
+          1080,
+          2310
+        ],
+        "scale": 1
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-11-SE.png",
+        "sha256": "8801ab6c75e74c11b40e28aba35ef629ad1ec0394daec72ce489bd02cc8dab65",
+        "native_pixel_box": [
+          970,
+          1270,
+          1740,
+          2310
+        ],
+        "scale": 1
+      },
+      {
+        "path": "tmp\\volume15\\map10-11-label-review\\map-11-caption.png",
+        "sha256": "d8a8510c0f42e6442eb4779fac4418bc722104b62ec5ee6e222a354d61ee2e73",
+        "native_pixel_box": [
+          350,
+          2310,
+          1600,
+          2460
+        ],
+        "scale": 1
+      }
+    ],
+    "crop_manifest": {
+      "path": "tmp/volume15/map10-11-label-review/crop-manifest.json",
+      "sha256": "fa8cca76b59e679aa203631dd3c3d1392364273697dea61d555985a4f952f5dd"
+    },
+    "scope": "Both complete original-pixel PNG assets, all four overlapping quadrant crops for each map, both caption crops, and map10 middle/south-coast/legend nearest-neighbour2x copies were actually viewed. Labels were transcribed from the images, not inferred from geography or external names."
+  },
+  "prior_records_preserved": [
+    {
+      "path": "data/volume15/map-10-english-labels.json",
+      "sha256": "e666d70b09d6d48b96e81113bde4f7485073373ac8f8fae3c312b83430fd8f0c"
+    },
+    {
+      "path": "data/volume15/map-11-english-labels.json",
+      "sha256": "8425474dc466bfbff6368c6bcbbe76d92c574cc1f9fb5d76cc405d00fcf88f94"
+    },
+    {
+      "path": "data/volume15/chapter06-map10-11-english-legends-candidate.json",
+      "sha256": "3083cefe2da53f829c99aa0084dee93cfee0966b59aa278e29ce7e205f89e929"
+    }
+  ],
+  "findings": [
+    "图10完整列67个图内地理标签（51个口岸/聚落、9个国家/地理区域、4条河流及3处海域），另保留全部图例、5项租借地说明、比例尺和图题。",
+    "图11完整列43个图内地理标签，包括5个圆点特区、14个方点沿海城市；与既有43项字面一致，无新增漏项或字面差异。",
+    "全部文字均据原图读取；无未决残字，无按地图常识补造标签。原书拼写差异、图例年代及Macao/Port.等源印形式独立保留。",
+    "正式PNG与整页TIFF逐像素相同，TIFF strip与源PDF原始XObject压缩流逐字节相同；没有重新采样或改动正式资产。"
+  ],
+  "applied": false,
+  "shared_data_chinese_readme_progress_pdf_records_modified": false,
+  "external_sources_used": false,
+  "chinese_translation_performed": false,
+  "committed": false,
+  "limitations": [
+    "本报告核源图字面与标签可读性，不核地理或年代真伪。",
+    "本报告不修改旧图例JSON或共有英文层；仅新增候选供根代理采用。"
+  ]
+}
