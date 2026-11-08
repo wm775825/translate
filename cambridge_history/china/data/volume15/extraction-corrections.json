@@ -1,0 +1,50 @@
+{
+  "source_key": "schram",
+  "source_sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+  "date": "2026-11-08",
+  "scope": "仅列本轮根据原图确认的提取错误；保留raw_layout_text不变，不表示其他文字已逐字校净",
+  "corrections": [
+    {
+      "pdf_page": 110,
+      "find": "Mao, .5^4.417-22.",
+      "replace": "Mao, SW 4.417-22.",
+      "evidence": "tmp/volume15/schram-visual/p-110.png，原注10"
+    },
+    {
+      "pdf_page": 115,
+      "find": "'decentral-\nization F,",
+      "replace": "'decentral-\nization I',",
+      "evidence": "tmp/volume15/schram-visual/p-115.png，正文第一类分权"
+    },
+    {
+      "pdf_page": 115,
+      "find": "'decentralization IF,",
+      "replace": "'decentralization II',",
+      "evidence": "tmp/volume15/schram-visual/p-115.png，正文第二类分权"
+    },
+    {
+      "pdf_page": 120,
+      "find": "M a o , ^HF 4 . 3 6 3 .",
+      "replace": "Mao, SW 4.363.",
+      "evidence": "tmp/volume15/schram-visual/p-120.png，原注34（已查看联系表4）"
+    },
+    {
+      "pdf_page": 121,
+      "find": "Mao, J1F 4.418-19.",
+      "replace": "Mao, SW 4.418-19.",
+      "evidence": "tmp/volume15/schram-visual/p-121.png，原注35（已查看联系表4）"
+    },
+    {
+      "pdf_page": 125,
+      "find": "CHOC 14. 110-17, l&l~9->",
+      "replace": "CHOC 14. 110-17, 167-9,",
+      "evidence": "tmp/volume15/schram-visual/p-125.png，原注49，已放大查看"
+    },
+    {
+      "pdf_page": 125,
+      "find": "Contradictions\n   among the people ipjS—iyjy",
+      "replace": "Contradictions\n   among the people 1956–1957",
+      "evidence": "tmp/volume15/schram-visual/p-125.png，原注50，已放大查看"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "date": "2026-11-08",
+  "status": "阶段译稿；第1章和全卷均未完成",
+  "editing_source": "第十五卷/第01章 毛泽东思想：1949—1976（补译·中文）.md",
+  "markdown_sha256": "d38729069083942d62bbb016da0f7c144e00d527cfff30ce7fe0e6e7766dca30",
+  "source": {
+    "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "pages": 946,
+    "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "paper_year": 1991
+  },
+  "supplement": {
+    "file": "../补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+    "sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+    "paper_year": 1989,
+    "pdf_pages": [
+      105,
+      203
+    ],
+    "printed_pages": [
+      95,
+      193
+    ],
+    "authorization": "2026-11-08用户明确采用对应部分，单独标注补译",
+    "edition_status": "作者称作过少量编辑修改；未取得原卷同版原章逐句核对"
+  },
+  "scope": "第1章补译开头、统治模式、发展模式；补充源物理105—125页及126页首段／书内95—115页及116页首段；原注1—50",
+  "translated_full_supplement_pdf_pages": [
+    105,
+    125
+  ],
+  "translated_partial_supplement_pdf_page": 126,
+  "partial_page_end": "首段最后一句：Because of the importance which class struggle was to assume from 1957 to 1976, this theme merits detailed discussion in a separate section.",
+  "next_start": "PDF126／书内116，People, classes and contradictions（人民、阶级与矛盾）标题处",
+  "completed_chapters": 0,
+  "completed_subsections": [
+    "开头导论",
+    "统治模式",
+    "发展模式"
+  ],
+  "content_review": {
+    "scope": "以上当前译文全文，按完整段落回看英文；保留条件、比较、引文和50条原注的解释文字",
+    "reviewer": "当前翻译代理；没有使用其他翻译代理或外部翻译服务",
+    "independent_professional_review": false,
+    "chinese_original_quotations_verified": false,
+    "quote_policy": "据英文回译，章首已说明；不冒充恢复中文原典"
+  },
+  "chinese_language_review": {
+    "scope": "当前已译中文全部通读；重点处理长句、指代、否定、比较和跨页接续",
+    "corrections": [
+      "将1951年12月语境中的previous spring明确为同年春天",
+      "将政策动议的语义从不自然的“政策动力”修订为“政策动议”",
+      "保留“被认为”的限定；对1949年的强调重心不夸大为完全放弃直接选举"
+    ]
+  },
+  "structure": {
+    "anchors": 22,
+    "anchor_range": [
+      105,
+      126
+    ],
+    "anchor_prefix": "schram-pdf-",
+    "notes": 50,
+    "note_references": 50,
+    "missing_definitions": [],
+    "unreferenced_definitions": [],
+    "duplicate_ids": [],
+    "full_page_126_claimed_complete": false
+  },
+  "source_visual": {
+    "actually_viewed_contact_sheets": [
+      "tmp/volume15/schram-visual/schram-contact-1.jpg",
+      "tmp/volume15/schram-visual/schram-contact-2.jpg",
+      "tmp/volume15/schram-visual/schram-contact-3.jpg",
+      "tmp/volume15/schram-visual/schram-contact-4.jpg",
+      "tmp/volume15/schram-visual/schram-contact-5.jpg"
+    ],
+    "contact_sheet_page_scope": [
+      105,
+      126
+    ],
+    "actually_viewed_enlarged_pdf_pages": [
+      108,
+      110,
+      111,
+      114,
+      115,
+      116,
+      125
+    ],
+    "raw_extraction_preserved": true,
+    "known_ocr_corrections": "data/volume15/extraction-corrections.json"
+  },
+  "pdf": {
+    "pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
+    "sha256": "4df7d1d913abca1bf35df870a4230253bd2c05bd71f5ee0f8b4bb100000930c2",
+    "bytes": 493879,
+    "pages": 21,
+    "scope": "第1章补译开头、统治模式、发展模式；补充源物理105—125页及126页首段／书内95—115页及116页首段；原注1—50"
+  },
+  "automatic_pdf_check": {
+    "schema": 1,
+    "pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
+    "sha256": "4df7d1d913abca1bf35df870a4230253bd2c05bd71f5ee0f8b4bb100000930c2",
+    "bytes": 493879,
+    "pages": 21,
+    "manifest": "tmp/volume15/pdfs/15-阶段译稿.build.json",
+    "manifest_sha256": "42c2ac3ba68bf4d98f8512e0b79c2d8a74e31323af84f441b3d88702d5455af1",
+    "scope": "第1章补译开头、统治模式、发展模式；补充源物理105—125页及126页首段／书内95—115页及116页首段；原注1—50",
+    "passed": true,
+    "issues": [],
+    "text_units_checked": 162,
+    "text_units_not_found": 0,
+    "source_markdown_units_checked": 150,
+    "source_markdown_units_not_found": 0,
+    "source_anchors": 22,
+    "named_destinations": 128,
+    "notes": 50,
+    "note_references": 50,
+    "links": {
+      "total": 110,
+      "internal": 110,
+      "external": 0
+    },
+    "font_resources": {
+      "/Helvetica": {
+        "embedded": false,
+        "to_unicode": false,
+        "subtype": "/Type1"
+      },
+      "/AAAAAA+SimHei": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
+      "/AAAAAA+TimesNewRomanPSMT": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
+      "/AAAAAA+SimSun-0": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
+      "/AAAAAB+SimSun-0": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
+      "/AAAAAC+SimSun-0": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
+      "/AAAAAD+SimSun-0": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
+      "/AAAAAE+SimSun-0": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
+      "/AAAAAA+TimesNewRomanPS-BoldMT": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
+      "/AAAAAA+TimesNewRomanPS-ItalicMT": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      },
+      "/AAAAAA+KaiTi": {
+        "embedded": true,
+        "to_unicode": true,
+        "subtype": "/TrueType"
+      }
+    },
+    "metadata": {
+      "title": "剑桥中国史 第15卷（阶段译稿）",
+      "author": "Roderick MacFarquhar; John K. Fairbank (eds.)"
+    },
+    "visual_review_completed": false,
+    "limitations": "结构、文本进入PDF和几何边界检查，不证明语义准确、完整翻译或视觉排版已通过；须另记实际看页范围。"
+  },
+  "visual_pdf_check": {
+    "pdf_sha256": "4df7d1d913abca1bf35df870a4230253bd2c05bd71f5ee0f8b4bb100000930c2",
+    "all_pages_rendered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "actually_viewed_contact_sheets": [
+      "tmp/volume15/pdfs/contact-1.jpg",
+      "tmp/volume15/pdfs/contact-2.jpg"
+    ],
+    "actually_viewed_enlarged_pages": [
+      1,
+      2,
+      3,
+      8,
+      9,
+      14,
+      18,
+      19,
+      20,
+      21
+    ],
+    "findings": [
+      "已查看完整21页联系表；所看范围无明显重叠、裁切、缺字或异常空白",
+      "八行口诀原先跨8—9页；已改为整块排于第9页，并重建、重做自动与视觉检查",
+      "目录页码与书签层级已核对；注18保留两段，50条注释均保留"
+    ],
+    "passed_for_recorded_scope": true
+  },
+  "limitations": [
+    "原卷同版第1章及词汇索引仍缺失",
+    "未完成第1章其余内容和第2—12章、卷首卷末",
+    "未核中文史料原典",
+    "未进行独立专业逐句复审",
+    "自动检查的visual_review_completed为false表示自动脚本不作视觉判断；实际视觉范围单列于本报告"
+  ],
+  "publication": "仅tmp内阶段PDF，尚无output/pdf内正式全卷中文成品"
+}

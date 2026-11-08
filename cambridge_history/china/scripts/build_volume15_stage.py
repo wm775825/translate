@@ -1,0 +1,547 @@
+"""Build a clearly labelled, reviewable stage PDF from volume 15 Chinese Markdown.
+
+Run with the bundled Python. Inputs are never modified; output is restricted to
+china/tmp/volume15. This script does not publish a formal reading edition.
+Run the PDF skill's artifact-start marker before the first authoring invocation.
+
+Example (from cambridge_history/china):
+  python -X utf8 scripts/build_volume15_stage.py --input 第十五卷/第02章（中文）.md \
+    --scope "第2章原书107至112页" --date 2026-11-08
+  python -X utf8 scripts/qa_volume15_stage.py tmp/volume15/pdfs/15-阶段译稿.build.json
+"""
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+from datetime import date
+import hashlib
+import html
+import json
+import os
+from pathlib import Path
+import re
+import textwrap
+import unicodedata
+
+from PIL import Image as PILImage
+from pypdf import PdfReader
+from reportlab.lib import colors
+from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.lib.units import mm
+from reportlab.pdfbase import pdfdoc, pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfgen.canvas import Canvas
+from reportlab.platypus import (
+    BaseDocTemplate, Flowable, Frame, Image, KeepTogether, PageBreak, PageTemplate,
+    Paragraph, Spacer, Table, TableStyle,
+)
+from reportlab.platypus.tableofcontents import TableOfContents
+
+import volume15_typography  # noqa: F401; install the project's CJK line breaker
+
+ROOT = Path(__file__).resolve().parents[1]
+STAGE_ROOT = ROOT / "tmp/volume15"
+W, H, M = 176 * mm, 250 * mm, 19 * mm
+BODY_BOTTOM = M + 2 * mm
+BODY_TOP = H - M - 3 * mm
+BODY_WIDTH = W - 2 * M
+INK = colors.HexColor("#263847")
+MUTED = colors.HexColor("#64727b")
+RULE = colors.HexColor("#d9dfe2")
+LINK = "#405d72"
+ANCHOR_RE = re.compile(r'<a\s+id="([^"]+)"\s*></a>')
+COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
+TOKEN_RE = re.compile(
+    r'(<a\s+id="[^"]+"\s*></a>|<!--.*?-->|\[\^[^\]]+\]|'
+    r'\*\*[^\n]+?\*\*|\*[^\n*]+?\*|`[^`]+`|'
+    r'\[[^\]]+\]\((?:<[^>]+>|[^)]+)\))', re.S
+)
+
+
+def digest(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def relative(path: Path) -> str:
+    return path.resolve().relative_to(ROOT).as_posix()
+
+
+def project_path(value: str | Path) -> Path:
+    path = Path(value)
+    return (path if path.is_absolute() else ROOT / path).resolve()
+
+
+def stage_output(value: str | Path) -> Path:
+    path = project_path(value)
+    if not path.is_relative_to(STAGE_ROOT.resolve()):
+        raise ValueError("阶段输出必须保存在本书 tmp/volume15 内，不能写入正式 output/pdf")
+    return path
+
+
+def plain(text: str) -> str:
+    text = COMMENT_RE.sub("", ANCHOR_RE.sub("", text))
+    text = re.sub(r"\[\^([^\]]+)\]", lambda m: m[1].rsplit("-", 1)[-1], text)
+    text = re.sub(r"!?\[([^\]]+)\]\((?:<[^>]+>|[^)]+)\)", r"\1", text)
+    text = re.sub(r"\*\*([^\n]+?)\*\*", r"\1", text)
+    text = re.sub(r"\*([^\n*]+?)\*", r"\1", text)
+    return re.sub(r"`([^`]+)`", r"\1", text)
+
+
+def strip_meta(text: str) -> str:
+    return COMMENT_RE.sub("", ANCHOR_RE.sub("", text)).strip()
+
+
+def markdown_blocks(text: str):
+    """Keep indented, blank-separated footnote paragraphs with their definition.
+
+    Do not strip indentation before recognizing continuation blocks. A note's
+    continued paragraph must not become a new body paragraph merely because
+    Markdown separates it with a blank line.
+    """
+    blocks = re.split(r"\n[ \t]*\n", text)
+    index = 0
+    while index < len(blocks):
+        block = blocks[index]
+        index += 1
+        if re.match(r"\[\^[^\]]+\]:", strip_meta(block)):
+            continuations = []
+            while index < len(blocks):
+                candidate = blocks[index]
+                nonblank = [line for line in candidate.splitlines() if line.strip()]
+                if not nonblank:
+                    index += 1
+                    continue
+                if not all(line.startswith(("    ", "\t")) for line in nonblank):
+                    break
+                continuations.append(textwrap.dedent(candidate).strip())
+                index += 1
+            if continuations:
+                block += "\n\n" + "\n\n".join(continuations)
+        yield block
+
+
+def style(name: str, **kwargs) -> ParagraphStyle:
+    args = dict(
+        fontName="Song", fontSize=10.5, leading=17.5, textColor=INK,
+        spaceAfter=6, wordWrap="CJK", allowWidows=0, allowOrphans=0,
+        splitLongWords=1, alignment=TA_JUSTIFY,
+    )
+    args.update(kwargs)
+    return ParagraphStyle(name, **args)
+
+
+class Anchor(Flowable):
+    def __init__(self, names):
+        super().__init__()
+        self.names = names
+        self.width = self.height = 0
+
+    def draw(self):
+        for name in self.names:
+            self.canv.bookmarkHorizontal(name, 0, 0)
+
+
+class Heading(Paragraph):
+    def __init__(self, xml, text, key, level, styles):
+        self.title_text, self.key, self.level = text, key, level
+        super().__init__(xml, styles[f"h{min(level + 1, 3)}"])
+
+
+class NamedCanvas(Canvas):
+    def save(self):
+        pairs = []
+        for name, destination in sorted(self._destinations.items()):
+            pairs.extend([pdfdoc.PDFString(name), destination])
+        self._doc.Catalog.Names = pdfdoc.PDFDictionary({
+            "Dests": pdfdoc.PDFDictionary({"Names": pdfdoc.PDFArray(pairs)})
+        })
+        super().save()
+
+
+class StageBook(BaseDocTemplate):
+    def __init__(self, output, title):
+        super().__init__(
+            str(output), pagesize=(W, H), leftMargin=M, rightMargin=M,
+            topMargin=M + 3 * mm, bottomMargin=BODY_BOTTOM,
+            title=title, author="Roderick MacFarquhar; John K. Fairbank (eds.)",
+            subject="阶段译稿；范围及缺失状态见封面和阅读说明", pageCompression=1,
+        )
+        frame = Frame(
+            M, BODY_BOTTOM, BODY_WIDTH, BODY_TOP - BODY_BOTTOM, id="body",
+            leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0,
+        )
+        self.addPageTemplates(PageTemplate("body", [frame], onPageEnd=self.furniture))
+        self.pass_no = 0
+
+    def beforeDocument(self):
+        self.current = "剑桥中国史 第15卷 · 阶段译稿"
+        self.headings = []
+        self.outline_level = 0
+        self.pass_no += 1
+
+    def furniture(self, canvas, doc):
+        if doc.page == 1:
+            return
+        canvas.saveState()
+        canvas.setStrokeColor(RULE)
+        canvas.setLineWidth(.35)
+        canvas.line(M, H - M + 3 * mm, W - M, H - M + 3 * mm)
+        canvas.setFillColor(MUTED)
+        canvas.setFont("Song", 7.7)
+        title = self.current
+        while pdfmetrics.stringWidth(title, "Song", 7.7) > BODY_WIDTH:
+            title = title[:-2] + "…"
+        canvas.drawString(M, H - M + 7 * mm, title)
+        canvas.setFont("Latin", 9)
+        canvas.drawCentredString(W / 2, M - 7 * mm, str(doc.page))
+        canvas.restoreState()
+
+    def afterFlowable(self, flowable):
+        if not isinstance(flowable, Heading):
+            return
+        self.canv.bookmarkHorizontalAbsolute(flowable.key, self.frame._y + flowable.height)
+        level = min(flowable.level, self.outline_level + 1)
+        self.canv.addOutlineEntry(flowable.title_text, flowable.key, level=level, closed=level > 0)
+        self.outline_level = level
+        self.headings.append({
+            "title": flowable.title_text, "key": flowable.key,
+            "level": level, "page": self.page,
+        })
+        if flowable.level == 0:
+            self.current = flowable.title_text
+        self.notify("TOCEntry", (min(flowable.level, 1), flowable.getPlainText(), self.page, flowable.key))
+
+
+class Renderer:
+    def __init__(self):
+        fonts = {
+            "Song": "simsun.ttc", "Hei": "simhei.ttf", "Kai": "simkai.ttf",
+            "Latin": "times.ttf", "LatinB": "timesbd.ttf", "LatinI": "timesi.ttf",
+            "LatinBI": "timesbi.ttf", "Symbols": "seguisym.ttf", "Arial": "arial.ttf",
+        }
+        font_dir = Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts"
+        for name, filename in fonts.items():
+            path = font_dir / filename
+            if not path.is_file():
+                raise FileNotFoundError(f"排版字体不存在：{path}")
+            pdfmetrics.registerFont(TTFont(name, str(path)))
+        self.fonts = {name: {"path": str(font_dir / filename), "sha256": digest(font_dir / filename)} for name, filename in fonts.items()}
+        self.coverage = {name: set(pdfmetrics.getFont(name).face.charToGlyph) for name in fonts}
+        self.missing = Counter()
+        self.anchors = Counter()
+        self.refs = Counter()
+        self.defs = Counter()
+        self.units = []
+        self.images = []
+        self.heading_no = 0
+        self.styles = {
+            "body": style("body"),
+            "quote": style("quote", fontSize=10.2, leading=17, leftIndent=15, rightIndent=12, spaceBefore=3, spaceAfter=9, alignment=TA_LEFT),
+            "editorial": style("editorial", fontSize=9, leading=14, textColor=MUTED, leftIndent=12, rightIndent=8, spaceBefore=4, spaceAfter=8, alignment=TA_LEFT),
+            "note": style("note", fontSize=8.8, leading=13.3, leftIndent=19, firstLineIndent=-19, spaceAfter=6, alignment=TA_LEFT),
+            "note_cont": style("note_cont", fontSize=8.8, leading=13.3, leftIndent=19, firstLineIndent=0, spaceAfter=6, alignment=TA_LEFT),
+            "meta": style("meta", fontSize=8.5, leading=13, textColor=MUTED, alignment=TA_LEFT),
+            "h1": style("h1", fontName="Hei", fontSize=21, leading=30, spaceBefore=10, spaceAfter=17, alignment=TA_LEFT, keepWithNext=True),
+            "h2": style("h2", fontName="Hei", fontSize=14, leading=21, spaceBefore=16, spaceAfter=9, alignment=TA_LEFT, keepWithNext=True),
+            "h3": style("h3", fontName="Hei", fontSize=11.5, leading=18, spaceBefore=12, spaceAfter=7, alignment=TA_LEFT, keepWithNext=True),
+            "cover": style("cover", fontName="Hei", fontSize=28, leading=41, spaceAfter=20, alignment=TA_LEFT),
+            "coverSmall": style("coverSmall", fontSize=12, leading=21, spaceAfter=15, alignment=TA_LEFT),
+            "table": style("table", fontSize=8.5, leading=12.8, spaceAfter=0, alignment=TA_LEFT),
+        }
+
+    def font_for(self, ch, bold=False, italic=False, base="Song"):
+        if ord(ch) < 0x2E80 and ch not in "，。；：！？、（）《》【】“”‘’—…":
+            font = "LatinBI" if bold and italic else "LatinB" if bold else "LatinI" if italic else "Latin"
+        else:
+            font = "Hei" if bold else "Kai" if italic else base
+        if ord(ch) in self.coverage[font]:
+            return font
+        for fallback in [base, "Song", "Latin", "Arial", "Symbols"]:
+            if ord(ch) in self.coverage[fallback]:
+                return fallback
+        self.missing[ch] += 1
+        return "Song"
+
+    def runs(self, text, bold=False, italic=False, base="Song"):
+        result, buffer, last = [], [], None
+        for ch in unicodedata.normalize("NFC", re.sub(r"[\n\r\t]", " ", text)):
+            font = self.font_for(ch, bold, italic, base)
+            if font != last and buffer:
+                result.append(f'<font name="{last}">{html.escape("".join(buffer))}</font>')
+                buffer = []
+            last = font
+            buffer.append(ch)
+        if buffer:
+            result.append(f'<font name="{last}">{html.escape("".join(buffer))}</font>')
+        return "".join(result)
+
+    def inline(self, text, bold=False, italic=False, base="Song"):
+        output, pos = [], 0
+        for match in TOKEN_RE.finditer(text):
+            output.append(self.runs(text[pos:match.start()], bold, italic, base))
+            token = match[0]
+            if token.startswith("<!--"):
+                pass
+            elif token.startswith("<a"):
+                key = ANCHOR_RE.fullmatch(token)[1]
+                self.anchors[key] += 1
+                output.append(f'<a name="{html.escape(key, quote=True)}"/>')
+            elif token.startswith("[^"):
+                nid = token[2:-1]
+                self.refs[nid] += 1
+                key = f"ref-{nid}-{self.refs[nid]}"
+                output.append(f'<a name="{key}"/><super><link href="#note-{nid}" color="{LINK}">{self.runs(nid.rsplit("-", 1)[-1])}</link></super>')
+            elif token.startswith("**"):
+                output.append(self.inline(token[2:-2], True, italic, base))
+            elif token.startswith("*"):
+                output.append(self.inline(token[1:-1], bold, True, base))
+            elif token.startswith("`"):
+                output.append(self.runs(token[1:-1], bold, italic, base))
+            else:
+                label = re.match(r"\[([^\]]+)\]", token)[1]
+                target = token[token.index("](") + 2:-1].strip("<>")
+                fragment = self.inline(label, bold, italic, base)
+                if target.startswith(("https://", "http://", "#")):
+                    fragment = f'<link href="{html.escape(target, quote=True)}" color="{LINK}">{fragment}</link>'
+                output.append(fragment)
+            pos = match.end()
+        output.append(self.runs(text[pos:], bold, italic, base))
+        return "".join(output)
+
+    def paragraph(self, text, which="body", bold=False):
+        self.units.append(plain(text))
+        selected = self.styles[which]
+        return Paragraph(self.inline(text, bold=bold, base=selected.fontName), selected)
+
+    def anchor_block(self, block):
+        names = ANCHOR_RE.findall(block)
+        self.anchors.update(names)
+        return [Anchor(names)] if names else []
+
+    def heading(self, title, level):
+        self.heading_no += 1
+        self.units.append(plain(title))
+        return Heading(self.inline(title, bold=True, base="Hei"), plain(title), f"heading-{self.heading_no:03d}", level, self.styles)
+
+    def table(self, block):
+        lines = [line.strip() for line in strip_meta(block).splitlines() if line.strip()]
+        data = [[cell.strip() for cell in line.strip("|").split("|")] for line in lines]
+        if len(data) > 1 and all(re.fullmatch(r":?-{3,}:?", cell.replace(" ", "")) for cell in data[1]):
+            data.pop(1)
+        ncol = max(map(len, data))
+        data = [row + [""] * (ncol - len(row)) for row in data]
+        rows = [[self.paragraph(cell, "table", bold=i == 0) for cell in row] for i, row in enumerate(data)]
+        result = Table(rows, colWidths=[BODY_WIDTH / ncol] * ncol, repeatRows=1, hAlign="LEFT")
+        result.setStyle(TableStyle([
+            ("VALIGN", (0, 0), (-1, -1), "TOP"),
+            ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#edf1f4")),
+            ("LINEBELOW", (0, 0), (-1, 0), .5, RULE),
+            ("LINEBELOW", (0, 1), (-1, -1), .25, RULE),
+            ("LEFTPADDING", (0, 0), (-1, -1), 5),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 5),
+            ("TOPPADDING", (0, 0), (-1, -1), 5),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
+        ]))
+        return result
+
+    def markdown(self, text, input_path):
+        story = []
+        first_heading = True
+        for raw in markdown_blocks(text):
+            block = raw.strip()
+            visible = strip_meta(block)
+            if not block:
+                continue
+            if not visible:
+                story.extend(self.anchor_block(block))
+                continue
+            heading = re.fullmatch(r"(#{1,4}) ([^\n]+)", visible)
+            if heading:
+                story.extend(self.anchor_block(block))
+                level, title = len(heading[1]) - 1, heading[2]
+                if level == 0 and not first_heading:
+                    story.append(PageBreak())
+                story.append(self.heading(title, level))
+                first_heading = False
+                continue
+            note = re.fullmatch(r"\[\^([^\]]+)\]:\s*(.*)", visible, re.S)
+            if note:
+                nid, content = note.groups()
+                self.defs[nid] += 1
+                story.extend(self.anchor_block(block))
+                label = nid.rsplit("-", 1)[-1]
+                for paragraph_index, paragraph in enumerate(re.split(r"\n[ \t]*\n", content)):
+                    if not paragraph.strip():
+                        continue
+                    if paragraph_index == 0:
+                        xml = f'<a name="note-{nid}"/><link href="#ref-{nid}-1" color="{LINK}">{self.runs(label)}</link>{self.runs(". ")}{self.inline(paragraph)}'
+                        self.units.append(label + ". " + plain(paragraph))
+                        story.append(Paragraph(xml, self.styles["note"]))
+                    else:
+                        self.units.append(plain(paragraph))
+                        story.append(Paragraph(self.inline(paragraph), self.styles["note_cont"]))
+                continue
+            image = re.fullmatch(r"!\[([^\]]*)\]\((?:<([^>]+)>|([^\)]+))\)", visible)
+            if image:
+                story.extend(self.anchor_block(block))
+                caption, angled, simple = image.groups()
+                path = (input_path.parent / (angled or simple)).resolve()
+                if not path.is_relative_to(ROOT):
+                    raise ValueError(f"图像必须在本书目录内：{path}")
+                with PILImage.open(path) as source:
+                    width, height = source.size
+                scale = min(BODY_WIDTH / width, 154 * mm / height)
+                picture = Image(str(path), width=width * scale, height=height * scale)
+                picture.hAlign = "LEFT"
+                story.append(KeepTogether([picture, Spacer(1, 3 * mm), self.paragraph(caption, "meta")]))
+                self.images.append({"path": relative(path), "sha256": digest(path), "caption": caption})
+                continue
+            if visible.startswith("|"):
+                story.extend(self.anchor_block(block))
+                story.append(self.table(block))
+                story.append(Spacer(1, 4 * mm))
+                continue
+            if visible.startswith(">"):
+                content = re.sub(r"(?m)^> ?", "", block)
+                which = "editorial" if "【译校说明】" in content else "quote"
+                # Repeated quote markers separated by blank lines are distinct
+                # paragraphs; lineated verse within one quoted block keeps its
+                # explicit line breaks. Inline provenance anchors stay in place.
+                for paragraph in re.split(r"\n[ \t]*\n", content):
+                    self.units.append(plain(paragraph))
+                    lines = paragraph.splitlines()
+                    xml = "<br/>".join(self.inline(line) for line in lines)
+                    flowable = Paragraph(xml, self.styles[which])
+                    # Short lineated quotations (such as the eight-line maxim)
+                    # read as a unit. Keep them together without disabling
+                    # normal page splitting for long prose quotations.
+                    short_lineated = 2 <= len(lines) <= 12 and len(plain(paragraph)) <= 320
+                    story.append(KeepTogether([flowable]) if short_lineated else flowable)
+                continue
+            if visible.startswith(("- ", "* ")):
+                # Each list line is a paragraph; preserve all literal text.
+                story.extend(self.anchor_block(block))
+                for line in visible.splitlines():
+                    story.append(self.paragraph(line.strip(), "body"))
+                continue
+            story.append(self.paragraph(block))
+        return story
+
+
+def progress_scope(progress):
+    if not isinstance(progress, dict):
+        return None
+    for key in ["stage_scope", "scope", "范围说明", "当前范围"]:
+        value = progress.get(key)
+        if isinstance(value, str) and value:
+            return value
+    current = progress.get("current_stage")
+    return progress_scope(current) if isinstance(current, dict) else None
+
+
+def build(args):
+    inputs = [project_path(p) for p in args.input] if args.input else sorted((ROOT / "第十五卷").glob("*中文）.md"))
+    if not inputs:
+        raise ValueError("未找到中文输入；请使用 --input 指定本轮实际编辑源")
+    for path in inputs:
+        if not path.is_relative_to(ROOT) or path.suffix.lower() != ".md" or not path.is_file():
+            raise ValueError(f"输入须为本书目录中存在的 Markdown：{path}")
+    progress_path = project_path(args.progress) if args.progress else ROOT / "第十五卷/翻译进度.json"
+    progress = json.loads(progress_path.read_text(encoding="utf-8")) if progress_path.is_file() else None
+    scope = args.scope or progress_scope(progress)
+    if not scope:
+        raise ValueError("须在进度中记录 stage_scope，或使用 --scope 明确阶段范围")
+    output = stage_output(args.output)
+    if output.suffix.lower() != ".pdf":
+        raise ValueError("输出文件扩展名必须为 .pdf")
+    manifest_path = stage_output(args.manifest) if args.manifest else output.with_suffix(".build.json")
+    renderer = Renderer()
+    title = "剑桥中国史 第15卷"
+    story = [
+        Spacer(1, 30 * mm), renderer.paragraph(title, "cover"),
+        renderer.paragraph("中华人民共和国下册", "coverSmall"),
+        renderer.paragraph("1966—1982", "coverSmall"),
+        Spacer(1, 9 * mm), renderer.paragraph("阶段译稿", "coverSmall"),
+        renderer.paragraph(scope, "body"), Spacer(1, 12 * mm),
+        renderer.paragraph(args.missing_notice, "meta"),
+        renderer.paragraph("本文件只收录注明范围；未完成全卷校订和正式版核验。", "meta"),
+        renderer.paragraph(f"更新日期：{args.date}", "meta"), PageBreak(),
+    ]
+    story.append(renderer.heading("阅读目录", 0))
+    toc = TableOfContents()
+    toc.levelStyles = [
+        style("toc0", fontSize=10, leading=16, spaceAfter=5, alignment=TA_LEFT, rightIndent=24),
+        style("toc1", fontSize=9.5, leading=14.5, spaceAfter=3, alignment=TA_LEFT, leftIndent=12, rightIndent=24),
+    ]
+    story.extend([toc, PageBreak()])
+    sources = []
+    for i, path in enumerate(inputs):
+        if i:
+            story.append(PageBreak())
+        text = path.read_text(encoding="utf-8")
+        sources.append({"path": relative(path), "sha256": digest(path), "bytes": path.stat().st_size})
+        story.extend(renderer.markdown(text, path))
+    unresolved = sorted(set(renderer.refs) - set(renderer.defs))
+    unreferenced = sorted(set(renderer.defs) - set(renderer.refs))
+    duplicates = {"notes": {k: n for k, n in renderer.defs.items() if n > 1}, "anchors": {k: n for k, n in renderer.anchors.items() if n > 1}}
+    if unresolved or unreferenced or any(duplicates.values()) or renderer.missing:
+        raise ValueError(json.dumps({"undefined_notes": unresolved, "unreferenced_notes": unreferenced, "duplicates": duplicates, "missing_glyphs": dict(renderer.missing)}, ensure_ascii=False))
+    # Verify source anchors in prose, headings, tables, and notes were all retained.
+    expected_anchors = Counter()
+    for path in inputs:
+        expected_anchors.update(ANCHOR_RE.findall(path.read_text(encoding="utf-8")))
+    if expected_anchors != renderer.anchors:
+        raise ValueError(f"页锚渲染不一致：{expected_anchors - renderer.anchors}")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    doc = StageBook(output, title + "（阶段译稿）")
+    # The generated reading-contents title is not an entry in its own table.
+    original_after = doc.afterFlowable
+    def after_flowable(flowable):
+        if isinstance(flowable, Heading) and flowable.title_text == "阅读目录":
+            doc.canv.bookmarkHorizontalAbsolute(flowable.key, doc.frame._y + flowable.height)
+            doc.canv.addOutlineEntry(flowable.title_text, flowable.key, level=0)
+            doc.headings.append({"title": flowable.title_text, "key": flowable.key, "level": 0, "page": doc.page})
+        else:
+            original_after(flowable)
+    doc.afterFlowable = after_flowable
+    doc.multiBuild(story, maxPasses=6, canvasmaker=NamedCanvas)
+    reader = PdfReader(output)
+    manifest = {
+        "schema": 1, "stage_only": True, "date": args.date, "scope": scope,
+        "missing_notice": args.missing_notice,
+        "pdf": relative(output), "sha256": digest(output), "bytes": output.stat().st_size,
+        "pages": len(reader.pages), "inputs": sources,
+        "progress": {"path": relative(progress_path), "sha256": digest(progress_path)} if progress_path.is_file() else None,
+        "font_files": renderer.fonts,
+        "build_tools": {
+            relative(Path(__file__).resolve()): digest(Path(__file__).resolve()),
+            "scripts/volume15_typography.py": digest(ROOT / "scripts/volume15_typography.py"),
+        },
+        "source_anchors": dict(renderer.anchors), "note_definitions": dict(renderer.defs),
+        "note_references": dict(renderer.refs), "missing_glyphs": dict(renderer.missing),
+        "images": renderer.images, "headings": doc.headings, "layout_passes": doc.pass_no,
+        "text_units": renderer.units,
+        "body_rect_points": [M, H - BODY_TOP, W - M, H - BODY_BOTTOM],
+        "verification": "构建结果；须运行自动检查并实际查看渲染图片后才能交付",
+    }
+    manifest_path.parent.mkdir(parents=True, exist_ok=True)
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    print(json.dumps({key: manifest[key] for key in ["pdf", "sha256", "pages", "scope"]}, ensure_ascii=False, indent=2))
+    print("构建清单：" + relative(manifest_path))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--input", action="append", help="相对于本书目录的中文稿；可重复")
+    parser.add_argument("--output", default="tmp/volume15/pdfs/15-阶段译稿.pdf")
+    parser.add_argument("--manifest", help="默认与 PDF 同目录的 .build.json")
+    parser.add_argument("--progress", help="默认第十五卷/翻译进度.json")
+    parser.add_argument("--scope", help="本轮明确翻译范围；优先于进度记录")
+    parser.add_argument("--date", default=date.today().isoformat())
+    parser.add_argument("--missing-notice", default="现存原书缺第1章（原书1—104页）及1025页起的词汇索引。")
+    build(parser.parse_args())
+
+
+if __name__ == "__main__":
+    main()

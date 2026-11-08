@@ -1,0 +1,254 @@
+{
+  "updated": "2026-11-08",
+  "volume": 15,
+  "title": "中华人民共和国下册：1966—1982",
+  "translation_order": "卷册15、14、13……；卷内按原书顺序",
+  "status": "翻译进行中；第1章采用另版补译；原卷同版第1章及词汇索引仍缺失",
+  "source": {
+    "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "pages": 946,
+    "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "paper_year": 1991
+  },
+  "supplement": {
+    "file": "../补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+    "sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+    "paper_year": 1989,
+    "pdf_pages": [
+      105,
+      203
+    ],
+    "printed_pages": [
+      95,
+      193
+    ],
+    "authorization": "2026-11-08用户明确采用对应部分，单独标注补译",
+    "edition_status": "作者称作过少量编辑修改；未取得原卷同版原章逐句核对"
+  },
+  "editing_source": "各章中文Markdown；英文提取底稿和PDF均非中文编辑源",
+  "current_chapter": {
+    "number": 1,
+    "file": "第01章 毛泽东思想：1949—1976（补译·中文）.md",
+    "status": "补译进行中，非已完成章节",
+    "translated_full_pdf_pages": [
+      105,
+      125
+    ],
+    "translated_partial_pdf_page": 126,
+    "last_source_sentence": "Because of the importance which class struggle was to assume from 1957 to 1976, this theme merits detailed discussion in a separate section.",
+    "notes_translated": [
+      1,
+      50
+    ],
+    "next_source": "PDF126/书内116：People, classes and contradictions（人民、阶级与矛盾）",
+    "review": "当前已译范围逐段对照所见英文、中文通读及重点原图核对；页锚和50条原注结构已检查。非全章完成，非独立专业逐句复审。",
+    "completed_subsections": [
+      "开头导论",
+      "统治模式",
+      "发展模式"
+    ],
+    "markdown_sha256": "d38729069083942d62bbb016da0f7c144e00d527cfff30ce7fe0e6e7766dca30"
+  },
+  "completed_chapters": [],
+  "pending_chapters": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "front_matter_status": "尚未翻译",
+  "back_matter_status": "尾声、附录、书目述评、参考书目尚未翻译；词汇索引原源缺失",
+  "professional_independent_review": false,
+  "unresolved": [
+    "补译与第15卷同版原章的逐句差异未知",
+    "所有中文史料引文目前据英文回译，尚未核中文原典",
+    "全卷正文、原注、地图和表格仍需随翻译逐页核对"
+  ],
+  "stage_pdf": {
+    "pdf": "tmp/volume15/pdfs/15-阶段译稿.pdf",
+    "sha256": "4df7d1d913abca1bf35df870a4230253bd2c05bd71f5ee0f8b4bb100000930c2",
+    "bytes": 493879,
+    "pages": 21,
+    "scope": "第1章补译开头、统治模式、发展模式；补充源物理105—125页及126页首段／书内95—115页及116页首段；原注1—50",
+    "path_from_progress": "../tmp/volume15/pdfs/15-阶段译稿.pdf",
+    "automatic_check": "通过：150个独立Markdown文字单元全部进入PDF，22个页锚、50条原注、110条内部链接，问题0",
+    "visual_check": "已查看最新21页全部联系表，放大查看1、2、3、8、9、14、18、19、20、21页；修复八行口诀跨页后重新导出并查看。",
+    "formal_full_volume": false
+  },
+  "formal_pdf": null,
+  "stage_scope": "第1章补译开头、统治模式、发展模式；补充源物理105—125页及126页首段／书内95—115页及116页首段；原注1—50",
+  "chapters": [
+    {
+      "number": 1,
+      "english_title": "Mao Tse-tung's thought from 1949 to 1976",
+      "original_volume_printed_pages": [
+        1,
+        104
+      ],
+      "main_source_pdf_pages": null,
+      "translation_status": "补译进行中，尚未完成",
+      "same_edition_original_status": "missing"
+    },
+    {
+      "number": 2,
+      "english_title": "The Chinese state in crisis",
+      "original_volume_printed_pages": [
+        107,
+        217
+      ],
+      "main_source_pdf_pages": [
+        29,
+        139
+      ],
+      "translation_status": "尚未翻译",
+      "same_edition_original_status": "present, not semantically audited"
+    },
+    {
+      "number": 3,
+      "english_title": "China confronts the Soviet Union: warfare and diplomacy on China's Inner Asian frontiers",
+      "original_volume_printed_pages": [
+        218,
+        302
+      ],
+      "main_source_pdf_pages": [
+        140,
+        224
+      ],
+      "translation_status": "尚未翻译",
+      "same_edition_original_status": "present, not semantically audited"
+    },
+    {
+      "number": 4,
+      "english_title": "The succession to Mao and the end of Maoism",
+      "original_volume_printed_pages": [
+        305,
+        401
+      ],
+      "main_source_pdf_pages": [
+        227,
+        323
+      ],
+      "translation_status": "尚未翻译",
+      "same_edition_original_status": "present, not semantically audited"
+    },
+    {
+      "number": 5,
+      "english_title": "The opening to America",
+      "original_volume_printed_pages": [
+        402,
+        472
+      ],
+      "main_source_pdf_pages": [
+        324,
+        394
+      ],
+      "translation_status": "尚未翻译",
+      "same_edition_original_status": "present, not semantically audited"
+    },
+    {
+      "number": 6,
+      "english_title": "China's economic policy and performance",
+      "original_volume_printed_pages": [
+        475,
+        539
+      ],
+      "main_source_pdf_pages": [
+        397,
+        461
+      ],
+      "translation_status": "尚未翻译",
+      "same_edition_original_status": "present, not semantically audited"
+    },
+    {
+      "number": 7,
+      "english_title": "Education",
+      "original_volume_printed_pages": [
+        540,
+        593
+      ],
+      "main_source_pdf_pages": [
+        462,
+        515
+      ],
+      "translation_status": "尚未翻译",
+      "same_edition_original_status": "present, not semantically audited"
+    },
+    {
+      "number": 8,
+      "english_title": "Creativity and politics",
+      "original_volume_printed_pages": [
+        594,
+        616
+      ],
+      "main_source_pdf_pages": [
+        516,
+        538
+      ],
+      "translation_status": "尚未翻译",
+      "same_edition_original_status": "present, not semantically audited"
+    },
+    {
+      "number": 9,
+      "english_title": "The countryside under communism",
+      "original_volume_printed_pages": [
+        619,
+        681
+      ],
+      "main_source_pdf_pages": [
+        541,
+        603
+      ],
+      "translation_status": "尚未翻译",
+      "same_edition_original_status": "present, not semantically audited"
+    },
+    {
+      "number": 10,
+      "english_title": "Urban life in the People's Republic",
+      "original_volume_printed_pages": [
+        682,
+        742
+      ],
+      "main_source_pdf_pages": [
+        604,
+        664
+      ],
+      "translation_status": "尚未翻译",
+      "same_edition_original_status": "present, not semantically audited"
+    },
+    {
+      "number": 11,
+      "english_title": "Literature under communism",
+      "original_volume_printed_pages": [
+        743,
+        812
+      ],
+      "main_source_pdf_pages": [
+        665,
+        734
+      ],
+      "translation_status": "尚未翻译",
+      "same_edition_original_status": "present, not semantically audited"
+    },
+    {
+      "number": 12,
+      "english_title": "Taiwan under Nationalist rule, 1949-1982",
+      "original_volume_printed_pages": [
+        815,
+        874
+      ],
+      "main_source_pdf_pages": [
+        737,
+        796
+      ],
+      "translation_status": "尚未翻译",
+      "same_edition_original_status": "present, not semantically audited"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-08",
+  "source": {
+    "path": "补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+    "bytes": 8221004,
+    "sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+    "pdf_pages": 252,
+    "title": "The Thought of Mao Tse-tung",
+    "author": "Stuart Schram",
+    "first_published": 1989,
+    "reprinted": 1990,
+    "transferred_to_digital_printing": 1999,
+    "identity_evidence_pdf_pages": [
+      3,
+      4
+    ]
+  },
+  "authorization": "用户本轮已明确采用Schram对应部分，单列补译；不声称恢复同版第1章。",
+  "relationship": "序言物理7页称本书正文由《剑桥中国史》第13卷相关章及拟刊第15卷1949—1976章组成，作过少量编辑修改；其Introduction及独立Conclusion另为此书所写。",
+  "adopted_range": {
+    "part": 2,
+    "title": "Mao Tse-tung's thought from 1949 to 1976",
+    "pdf_pages": [
+      105,
+      203
+    ],
+    "printed_pages": [
+      95,
+      193
+    ],
+    "page_count": 99,
+    "nominal_offset": -10
+  },
+  "excluded_boundaries": [
+    {
+      "pdf_page": 104,
+      "printed_page": 94,
+      "content": "Part1末页，非补译范围"
+    },
+    {
+      "pdf_page": 204,
+      "printed_page": null,
+      "content": "空白分隔页，已看原图"
+    },
+    {
+      "pdf_page": 205,
+      "printed_page": 195,
+      "content": "单独Conclusion首页，为专著另写，非补译范围"
+    }
+  ],
+  "subsection_directory": [
+    {
+      "heading": "FROM PEOPLE'S DEMOCRACY TO CONTRADICTIONS AMONG THE PEOPLE",
+      "matches": [
+        {
+          "pdf_page": 107,
+          "printed_page": 97
+        }
+      ]
+    },
+    {
+      "heading": "MAO'S SEARCH FOR A 'CHINESE ROAD'",
+      "matches": [
+        {
+          "pdf_page": 135,
+          "printed_page": 125
+        }
+      ]
+    },
+    {
+      "heading": "CAUSES AND CONSEQUENCES OF THE SINO-SOVIET SPLIT",
+      "matches": [
+        {
+          "pdf_page": 156,
+          "printed_page": 146
+        }
+      ]
+    },
+    {
+      "heading": "THE IDEOLOGY OF THE CULTURAL REVOLUTION",
+      "matches": [
+        {
+          "pdf_page": 181,
+          "printed_page": 171
+        }
+      ]
+    },
+    {
+      "heading": "IN SEARCH OF MAO TSE-TUNG'S IDEOLOGICAL LEGACY",
+      "matches": [
+        {
+          "pdf_page": 195,
+          "printed_page": 185
+        }
+      ]
+    }
+  ],
+  "text_read_pdf_pages": [
+    3,
+    4,
+    5,
+    7,
+    104,
+    105,
+    203,
+    204,
+    205
+  ],
+  "generated_png_pdf_pages": [
+    5,
+    7,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    203,
+    204,
+    205
+  ],
+  "actually_viewed_contact_sheets": [
+    "tmp/volume15/schram-visual/schram-contact-1.jpg",
+    "tmp/volume15/schram-visual/schram-contact-2.jpg",
+    "tmp/volume15/schram-visual/schram-contact-3.jpg",
+    "tmp/volume15/schram-visual/schram-boundaries-contact.jpg",
+    "tmp/volume15/schram-visual/schram-contact-4.jpg",
+    "tmp/volume15/schram-visual/schram-contact-5.jpg"
+  ],
+  "actually_viewed_contact_sheet_pdf_pages": [
+    5,
+    7,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    203,
+    204,
+    205
+  ],
+  "actually_viewed_full_png_pdf_pages": [
+    126
+  ],
+  "visual_scope": "联系表结构检查：目录/序言关系、补译首尾、空白204与另写Conclusion205，以及105—119的标题、连续页码与脚注排布；不等于密集脚注逐字核对。",
+  "findings": [
+    "105页可见Part2标题及印刷95，203页可见印刷193并以该部分论述完整结束；204页为空白；205页另起CONCLUSION并标印刷195。",
+    "107页（书页97）中途进入From people's democracy to contradictions among the people。",
+    "119页（书页109）中途进入Patterns of development，前一小节可在此标题前作为阶段翻译完整边界。",
+    "105—119中脚注从1继续，部分注释为罗马页码、书目缩写与页码范围；须在翻译时用原图核对，不能凭OCR数量判断无误。"
+  ],
+  "limits": [
+    "未将99页与原版缺章逐句对齐；不声称版本完全相同。",
+    "未翻译或改写任何正文，也未改原书PDF。",
+    "本报告只写本人实际看图范围；主代理另行放大看图的记录不计入本报告。"
+  ],
+  "additional_visual_reviews": [
+    {
+      "date": "2026-11-08",
+      "generated_png_pdf_pages": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126
+      ],
+      "resolution_dpi": 130,
+      "actually_viewed_contact_sheets": [
+        "tmp/volume15/schram-visual/schram-contact-4.jpg",
+        "tmp/volume15/schram-visual/schram-contact-5.jpg"
+      ],
+      "actually_viewed_full_png_pdf_pages": [
+        126
+      ],
+      "scope": "原图排布与小节边界；非翻译或语义复核。",
+      "finding": "126页（书页116）顶部是前页段落的接续，首个标题People, classes and contradictions位于其下；Patterns of development可译至该标题之前，需保留125—126跨页句法接续。"
+    }
+  ]
+}

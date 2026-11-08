@@ -1,0 +1,89 @@
+{
+  "generated_by": "scripts/extract_volume15.py",
+  "sources": [
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "physical_page_count": 946
+    },
+    {
+      "source_file": "补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+      "source_sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+      "physical_page_count": 252
+    }
+  ],
+  "english_manuscripts": [
+    {
+      "path": "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md",
+      "sha256": "f341f2dcce10d884a1fac7d99c5bdf26bc2a00209f9ff78faa68b3cbf0fb6482"
+    },
+    {
+      "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·英文）.md",
+      "sha256": "e45e16c97ca6a716c2f59b2592031b36cff133f37077704969f0ea2b09c452c9"
+    }
+  ],
+  "raw_page_json": [
+    "data/volume15/volume15-pages.json",
+    "data/volume15/schram-pages.json"
+  ],
+  "recorded_correction_layers": [
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "scope": "Only explicitly recorded corrections are applied; all other text remains unreviewed. This is not a whole-page review status.",
+      "applied_count": 0,
+      "applied_corrections": [],
+      "data_file": "data/volume15/extraction-corrections.json",
+      "data_sha256": "941bb691ba4adb4c796777e884487656e49c0480265fe9ada9839a3e5ae965fc",
+      "applies_to_this_source": false,
+      "status": "Recorded data refers to a different source; no corrections applied."
+    },
+    {
+      "source_file": "补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+      "scope": "Only explicitly recorded corrections are applied; all other text remains unreviewed. This is not a whole-page review status.",
+      "applied_count": 7,
+      "applied_corrections": [
+        {
+          "id": "schram-p110-ocr-1ae5c12fc4",
+          "pdf_page": 110,
+          "evidence": "tmp/volume15/schram-visual/p-110.png，原注10"
+        },
+        {
+          "id": "schram-p115-ocr-082cd96b2f",
+          "pdf_page": 115,
+          "evidence": "tmp/volume15/schram-visual/p-115.png，正文第一类分权"
+        },
+        {
+          "id": "schram-p115-ocr-2c4663ecc0",
+          "pdf_page": 115,
+          "evidence": "tmp/volume15/schram-visual/p-115.png，正文第二类分权"
+        },
+        {
+          "id": "schram-p120-ocr-344c4370ec",
+          "pdf_page": 120,
+          "evidence": "tmp/volume15/schram-visual/p-120.png，原注34（已查看联系表4）"
+        },
+        {
+          "id": "schram-p121-ocr-6727e2d471",
+          "pdf_page": 121,
+          "evidence": "tmp/volume15/schram-visual/p-121.png，原注35（已查看联系表4）"
+        },
+        {
+          "id": "schram-p125-ocr-686ed75db0",
+          "pdf_page": 125,
+          "evidence": "tmp/volume15/schram-visual/p-125.png，原注49，已放大查看"
+        },
+        {
+          "id": "schram-p125-ocr-a1a1d4ed95",
+          "pdf_page": 125,
+          "evidence": "tmp/volume15/schram-visual/p-125.png，原注50，已放大查看"
+        }
+      ],
+      "data_file": "data/volume15/extraction-corrections.json",
+      "data_sha256": "941bb691ba4adb4c796777e884487656e49c0480265fe9ada9839a3e5ae965fc",
+      "applies_to_this_source": true,
+      "status": "Applied all listed, uniquely matched, source-hash-bound corrections. Remaining text is not certified reviewed."
+    }
+  ],
+  "translated_pages": 0,
+  "chinese_manuscripts_modified": false
+}

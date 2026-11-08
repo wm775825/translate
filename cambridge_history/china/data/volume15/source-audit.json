@@ -1,0 +1,907 @@
+{
+  "date": "2026-11-08",
+  "source": {
+    "path": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "bytes": 57381766,
+    "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "pdf_pages": 946,
+    "book_title": "The Cambridge History of China, Volume15, The People's Republic, Part2: Revolutions within the Chinese Revolution, 1966-1982",
+    "volume_editors": [
+      "Roderick MacFarquhar",
+      "John K. Fairbank"
+    ],
+    "general_editors": [
+      "Denis Twitchett",
+      "John K. Fairbank"
+    ],
+    "paper_first_published": 1991,
+    "online_footer_year": 2008,
+    "identity_evidence_pdf_pages": [
+      1,
+      3,
+      4
+    ],
+    "metadata": {
+      "/CreationDate": "D:20080402092718+05'30'",
+      "/Subject": "",
+      "/Author": "",
+      "/Creator": "ABBYY FineReader",
+      "/Producer": "",
+      "/ModDate": "D:20080712230339+02'00'",
+      "/Title": ""
+    },
+    "bookmarks": 0,
+    "page_labels_in_pdf": false
+  },
+  "front_matter": [
+    {
+      "title": "Half-title/title/copyright",
+      "pdf_pages": [
+        1,
+        4
+      ]
+    },
+    {
+      "title": "General editors' preface",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "printed_pages": [
+        "v",
+        "vi"
+      ]
+    },
+    {
+      "title": "Contents",
+      "pdf_pages": [
+        7,
+        11
+      ],
+      "printed_pages": [
+        "vii",
+        "xi"
+      ]
+    },
+    {
+      "title": "List of maps",
+      "pdf_pages": [
+        12,
+        12
+      ],
+      "printed_pages": [
+        "xii",
+        "xii"
+      ]
+    },
+    {
+      "title": "List of tables",
+      "pdf_pages": [
+        13,
+        14
+      ],
+      "printed_pages": [
+        "xiii",
+        "xiv"
+      ]
+    },
+    {
+      "title": "Pinyin/Wade-Giles conversion tables",
+      "pdf_pages": [
+        15,
+        19
+      ],
+      "printed_pages": [
+        "xv",
+        "xix"
+      ]
+    },
+    {
+      "title": "Blank",
+      "pdf_pages": [
+        20,
+        20
+      ]
+    },
+    {
+      "title": "Preface to volume15",
+      "pdf_pages": [
+        21,
+        23
+      ],
+      "printed_pages": [
+        "xxi",
+        "xxiii"
+      ]
+    },
+    {
+      "title": "Acronyms",
+      "pdf_pages": [
+        24,
+        25
+      ],
+      "printed_pages": [
+        "xxiv",
+        "xxv"
+      ]
+    },
+    {
+      "title": "Blank",
+      "pdf_pages": [
+        26,
+        26
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Mao Tse-tung's thought from 1949 to 1976",
+      "author": "Stuart R. Schram",
+      "printed_pages": [
+        1,
+        104
+      ],
+      "pdf_pages": null,
+      "status": "missing"
+    },
+    {
+      "title": "The Chinese state in crisis",
+      "printed_pages": [
+        107,
+        217
+      ],
+      "pdf_pages": [
+        29,
+        139
+      ],
+      "boundary_text": {
+        "first": "CHAPTER 2\n\n\n\n         THE CHINESE STATE IN CRISIS\n\n\n\n\nThe Great Proletarian Cultural Revolution, which by official Chinese\nreckoning lasted from the beginning of 1966 to the death of Mao Tse-\ntung some ten years later, was one of the most extraordinary events of\nthis century. The images of the Cultural Revolution remain vivid: the\nyoung Red Guards, in military uniform, filling the vast T'ien An Men\nSquare in Peking, many weeping in rapture at the sight of their Great\nHelmsman standing atop the Gate of Heavenly Peace; veteran Commu-\nnist officials, wearing dunce caps and placards defiling them as \"mon-\nsters\" and \"freaks,\" herded in the backs of open-bed trucks, and driven\nthrough the streets of major cities by youth only one-third their age; the\nwall posters, often many sheets of newsprint in size, filled with vitriolic\ncondemnations of the \"revisionist\" or \"counterrevolutionary\" acts of\nsenior leaders. The little red book carried by the Red Guards - a plastic-\nbound volume containing ",
+        "last": "e recurrence of similar under-\ntakings in the future. From the vantage point of the 1980s, of course, the\ninnoculatory effects of the Cultural Revolution appeared to be the greater.\nThe damage done by the Red Guards, without any countervailing accom-\nplishments, warns strongly against launching a similar \"open door\"\nrectification soon. Over time, however, it remains possible that memories\nwill dim, and that the Cultural Revolution will appear more noble and\nsalutary in retrospect than it does today. If so, the Cultural Revolution\ncould still serve as a prototype for another struggle for political power in\nChina, or another attempt to purify the country of inequality, corruption,\nand elitism through mass mobilization. The issue is whether the post-\nMao reforms will create sufficient political institutionalization, economic\nprosperity, social stability, and cultural modernization such that the Cul-\ntural Revolution will have little appeal even after the inoculatory effects\nhave worn off."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "chapter": 2,
+      "author": "Harry Harding",
+      "status": "present, not semantically audited"
+    },
+    {
+      "title": "China confronts the Soviet Union: warfare and diplomacy on China's Inner Asian frontiers",
+      "printed_pages": [
+        218,
+        302
+      ],
+      "pdf_pages": [
+        140,
+        224
+      ],
+      "boundary_text": {
+        "first": "CHAPTER 3\n\n\n       CHINA CONFRONTS THE SOVIET\n      UNION: WARFARE AND DIPLOMACY\n          ON CHINA'S INNER ASIAN\n                FRONTIERS\n\n\nDuring the \"active phase\" of the Cultural Revolution, up to 1969, China\ndeliberately adopted a low profile in foreign policy, as the country was\nconsumed by internal disorder. The conscious foreign policy of the Cul-\ntural Revolution was to have as little of it as possible. China purposely\nwent into diplomatic isolation, kept foreigners out of the country,\nlowered the level of commercial intercourse with other countries, steered\nclear of international institutions, and substituted Maoist rhetoric for\nmore tangible means of policy. For a while, China was not a factor of\nconsequence in global politics or even in Asian international relations.\n   Nevertheless, a chapter on this brief period can illustrate several\nverities of Chinese foreign policy. Among these are the interdependence\nand interpenetration of Chinese domestic developments and the inte",
+        "last": ""
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "chapter": 3,
+      "author": "Thomas Robinson",
+      "status": "present, not semantically audited"
+    },
+    {
+      "title": "The succession to Mao and the end of Maoism",
+      "printed_pages": [
+        305,
+        401
+      ],
+      "pdf_pages": [
+        227,
+        323
+      ],
+      "boundary_text": {
+        "first": "CHAPTER 4\n\n\n\n              THE SUCCESSION TO MAO AND\n                  THE END OF MAOISM\n\n\n                                         INTRODUCTION\n\nThe Great Proletarian Cultural Revolution was an attempt to shape the\nfuture of China. Its method was to change the nature of the Chinese\npeople. It was to be a \"great revolution that touches people to their very\nsouls.\"1 The masses were to liberate themselves by class struggle against\nthe main target, \"those within the Party who are in authority and are\ntaking the capitalist road.\"2 These so-called Soviet-style revisionists were\nalleged to be seeking to corrupt the masses by using old ideas to restore\ncapitalism. By transforming the ideological realm - education, literature,\nthe arts - and embracing Mao Tse-tung Thought, the Chinese people\nwere to inoculate themselves against poisonous contagion.\n   Mao's objective was a China that was pure though poor, more egali-\ntarian and less privileged, more collectivist but less bureaucratic, a\nsociet",
+        "last": " HSIAO-P'ING'S PROGRAM                              401\n\npresence of its officials. Habits of obedience and memories of suffering\ninhibited any attempt to test the new permissiveness too far. The bureau-\ncracy might be on the defensive, but it was still enormously powerful.\n   That may be the historians' final verdict on the Cultural Revolution. By\nthe CCP's Twelfth Congress, in 1982, the erosion of the Party's authority\nas a result of the Cultural Revolution, the subsequent moves to restrain\narbitrary use of power, the decline in the force of ideology, the unleash-\ning of the peasant and the attempt to free up the urban economy - all\ncarried the potential for a role for society vis-a-vis the state possibly\ngreater than at any previous time when China was united under a strong\ncentral government. Mao had always stressed that out of bad things came\ngood things. Those burgeoning social forces would finally challenge the\nbonds of state authority in the T'ien An Men demonstrations of 1989."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "chapter": 4,
+      "author": "Roderick MacFarquhar",
+      "status": "present, not semantically audited"
+    },
+    {
+      "title": "The opening to America",
+      "printed_pages": [
+        402,
+        472
+      ],
+      "pdf_pages": [
+        324,
+        394
+      ],
+      "boundary_text": {
+        "first": "CHAPTER 5\n\n\n\n                THE OPENING TO AMERICA\n\n\n\n\nAmong the legacies of the era of Mao Tse-tung, the opening to the\nUnited States ranks as one of the most important. More than any other\nforeign policy initiative in Mao's twenty-seven years in power, the Sino-\nAmerican accommodation reflected the Chairman's determination to es-\ntablish China's legitimacy among the world's major powers. In a near-term\nsense, the restoration of Sino-American relations reversed China's inter-\nnational isolation and estrangement of the Cultural Revolution period. In\na more long-term perspective, it ended two decades of diplomatic abnor-\nmality between the United States and China, and without it Peking's\ninternational emergence in the 1970s and 1980s would have been incalcu-\nlably more difficult, and probably much less successful.\n   From the earliest hints of Sino-American accommodation in 1968, Mao\nwas vital to this process. Yet even as the Chairman understood that closer\nrelations with the West were",
+        "last": "472                         OPENING TO AMERICA\n\none could not be achieved without the other. Full relations with the\nUnited States did not resolve more than a century of internal debate about\nresponding to the economic and technological superiority of the Western\nworld, but it elevated this enduring question to central importance within\nthe Chinese political process. The opening to America, therefore, marked\na beginning as much as an end."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "chapter": 5,
+      "author": "Jonathan D. Pollack",
+      "status": "present, not semantically audited"
+    },
+    {
+      "title": "China's economic policy and performance",
+      "printed_pages": [
+        475,
+        539
+      ],
+      "pdf_pages": [
+        397,
+        461
+      ],
+      "boundary_text": {
+        "first": "CHAPTER 6\n\n\n\n            CHINA'S ECONOMIC POLICY\n               AND PERFORMANCE\n\n\n\n                                 INTRODUCTION\n\nFew really new economic ideas or policies were put forward during the\nCultural Revolution decade (1966-76). There were economic debates\nleading up to and during the Cultural Revolution, but these debates had\ntheir roots in an earlier period, specifically in the Great Leap Forward and\nits immediate afftermath, when Chinese high and low attempted to under-\nstand what had gone wrong.\n   By 1956 the Chinese state had completed the takeover of private indus-\ntry and commerce, and agriculture had been collectivized. The tools of\nplanning and control over this socialized economy had been borrowed\nwholesale from the Soviet Union. China's economic strategy emphasizing\nmachinery and steel was virtually a carbon copy of Stalin's development\nstrategy for Russia in the 1930s.\n   This choice of planning tools and development strategy in part re-\nflected a view among the l",
+        "last": "ilies began to purchase such\nconsumer durables as refrigerators and television sets. Conceivably, con-\ntinued rapid growth based on market principles could lead to increasing\ninequality. But in the late 1980s China still had a highly egalitarian dis-\ntribution of the benefits of growth.\n   China by the end of 1987, therefore, was not a carbon copy of its East\nAsian neighbors on a mammoth scale. A socialist system evolving out of\nSoviet-style central planning was bound to end up somewhat differently\nfrom the mixed planning and market systems based on private ownership\nfound elsewhere in East Asia no matter how hard Chinese reformers\npushed for greater use of the market. China was also still some distance\nfrom the urban prosperity found in the rest of East Asia in the late 1980s.\nBut China by the late 1980s had taken several giant steps away from the\nrural peasant economy steeped in poverty that had existed for millennia\nand that was still in evidence in modified form in the early 1970s."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "chapter": 6,
+      "author": "Dwight H. Perkins",
+      "status": "present, not semantically audited"
+    },
+    {
+      "title": "Education",
+      "printed_pages": [
+        540,
+        593
+      ],
+      "pdf_pages": [
+        462,
+        515
+      ],
+      "boundary_text": {
+        "first": "CHAPTER 7\n\n\n                                   EDUCATION\n\n\n\n\n                    THE ROLE OF THE SCHOOLS IN THE GPCR\n\nEducation emerged as both a means and an end during the Cultural\nRevolution decade. School-system reform was one of the movement's\nultimate aims. But it was also launched from the schools with students\nand teachers mobilized as vanguards. Their influence extended well be-\nyond education, setting the stage for changes in education and all other\nsectors as well. Because in retrospect the dual nature of education's role\nwas often confused, this chapter distinguishes between the mobilization\nphase, which launched the movement, and the consolidation phase,\naimed at institutionalizing the \"revolution in education\" thereafter.1\n   The events of 1966-68 can be interpreted as the mobilization phase of a\nmass movement like several others (beginning with the land revolution in\nthe 1940s) that bear the Maoist imprint. This interpretation assumes that\nMao, as initiator, had a larger",
+        "last": "lance of forces remained\nin an uncertain relationship with the mass base on which it rested. The\nprotests \"in society,\" both urban and rural, over closing schools and the\nelitism of the keypoint system was indicative of the tensions underlying\nthe post-Mao strategy. Nor were Party leaders themselves, worried as\nthey seemed to be about \"spiritual pollution,\" completely at ease with the\npro-Western orientation their policies had encouraged.\n   The outside observer cannot but speculate as to what might have been\nthe result had Mao tried to harness the energies generated in the course of\nthe mass movement, using them instead to devise a less disruptive but\nequally determined way to implement his objectives. Perhaps the achieve-\nment would not have been quite so impressive. But because the excesses\nwould also have been muted and the costs therefore less, the inevitable\nbacklash against them might not have been so extreme.\n\n                       j4 Chung-kuo t'ung-cht nien-cbien, 198), J14."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "chapter": 7,
+      "author": "Suzanne Pepper",
+      "status": "present, not semantically audited"
+    },
+    {
+      "title": "Creativity and politics",
+      "printed_pages": [
+        594,
+        616
+      ],
+      "pdf_pages": [
+        516,
+        538
+      ],
+      "boundary_text": {
+        "first": "CHAPTER 8\n\n\n\n            CREATIVITY AND POLITICS\n\n\n\n\nEver since the establishment of the People's Republic, there has been a\nclose relation between artistic creation and political life. The Cultural\nRevolution confirmed this, but also showed that variations in the relation\nwere possible. In 1966 the relatively favorable political climate of earlier\nyears, which had enabled literature to become a medium for veiled criti-\ncism of current politics, came to a sudden end. More fearful of artistic\nthought than any democratic government would be, the Chinese leaders\nsupporting the Cultural Revolution turned against a number of literary\nworks and operas and tried to replace them with new artistic productions.\nAlmost all established writers were persecuted, and their role was taken\nover by lesser-known figures, who often preferred (or were forced) to\nwork anonymously.\n   There are various ways t o interpret and describe these events. One\napproach is to see literary production during the Cultura",
+        "last": ""
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "chapter": 8,
+      "author": "Douwe Fokkema",
+      "status": "present, not semantically audited"
+    },
+    {
+      "title": "The countryside under communism",
+      "printed_pages": [
+        619,
+        681
+      ],
+      "pdf_pages": [
+        541,
+        603
+      ],
+      "boundary_text": {
+        "first": "CHAPTER 9\n\n\n\n                          THE COUNTRYSIDE\n                          UNDER COMMUNISM\n\n\nIn his famous \"Investigation of the peasant movement in Hunan,\" Mao\nTse-tung described \"four thick ropes binding the Chinese people, par-\nticularly the peasants.\" These ropes represented the bonds of four kinds\nof authority:\n(1) the state system (political authority) ... ; (2) the clan system (clan authority),\nranging from the central ancestral temple and its branch temples down to the\nhead of the household; and (3) the supernatural system (religious authority),\nranging from the King of Hell down to the town and village gods belonging to\nthe nether world, and from the Emperor of Heaven down to all the various gods\nand spirits belonging to the celestial world. As for women, in addition to being\ndominated by these three systems of authority, they are also dominated by the\nmen (the authority of the husband). These four authorities — political, clan,\nreligious, and masculine — are the embodim",
+        "last": "CONCLUSIONS                                             68l\n\nilies. Although shamans and fortune-tellers have been suppressed, the\ngovernment at the end of the 1970s was expressing concern that some of\nthem were still practicing their \"feudal superstitions.\"110 At least some\nghosts, those traditional symbols of the dangerous, the alien, and the\nirrational that such religious practitioners evoke, seem, though outlawed,\nto be still alive.\n\n      110 Richard Madsen, \"Religion and feudal superstition,\" Cbingfeng, 190-96, 217-18."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "chapter": 9,
+      "author": "Richard Madsen",
+      "status": "present, not semantically audited"
+    },
+    {
+      "title": "Urban life in the People's Republic",
+      "printed_pages": [
+        682,
+        742
+      ],
+      "pdf_pages": [
+        604,
+        664
+      ],
+      "boundary_text": {
+        "first": "CHAPTER 10\n\n\n                   URBAN LIFE IN\n               THE PEOPLE'S REPUBLIC\n\n\n\nWhen the Chinese Communists swept to power in 1949, they rapidly\nwent from being a movement controlling large tracts of the Chinese\ncountryside to a central government having to digest and manage the\ncomplexities of China's urban centers. China's new leaders were not, of\ncourse, country bumpkins: Most had had considerable urban experience\nbefore they took to the hills in 1927. Still, the task of bending the cities to\nsuit the programs of the new government appeared formidable. For cities\nhad been not only the center of power of the Chinese Nationalists but also\nthe focus for much of the foreign influence that had streamed into China\nover the previous century. Their cosmopolitan natures made it appear\ndifficult to transform them to suit the populist ideals of China's new\nrulers. Indeed, some urban elites and foreigners complacently assumed\nthat their positions would not be threatened, because the Chine",
+        "last": "rt to do so will challenge\nthe skills of China's elite in the 1990s and beyond.\n78 These new foreign advantages involve not only things such as being able to invest directly in\n   China and bring in large numbers of foreign personnel, but even such measures as converting\n   workers' rest homes in the famous seaside resort of Peitaiho back into hotels for foreigners. Some\n   popular opposition to the new openness can be seen in the press debate after 1978 over whether\n   the nineteenth-century Chinese westernizers were good or bad, charges that crime was being\n   fostered by foreign influences, and, more dramatically, in occasional incidents in which a Chinese\n   assaults or spits on a foreign visitor. See, for example, Garrett, \"China's beauty spot,\" 5 5 z. In the\n   mid-1980s riots occurred in Peking and in other cities in reaction to such things as a loss to a\n   Hong Kong team in a soccer match and the flooding of Chinese markets with Japanese goods that\n   were seen as substandard."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "chapter": 10,
+      "author": "Martin King Whyte",
+      "status": "present, not semantically audited"
+    },
+    {
+      "title": "Literature under communism",
+      "printed_pages": [
+        743,
+        812
+      ],
+      "pdf_pages": [
+        665,
+        734
+      ],
+      "boundary_text": {
+        "first": "CHAPTER 11\n\n\n\n        LITERATURE UNDER COMMUNISM\n\n\n\n     THE INSTITUTION OF A SOCIALIST LITERATURE, I 949—I 9 5 6\n\n\n                          The organisation of literary production\nThe first national Congress of Literature and Art Workers assembled 650\ndelegates in Peking from 2 July through 19 July 1949, some three months\nbefore the formal establishment of the People's Republic itself.1 Mao\nTse-tung, Chou En-lai, and other national figures emphasized by their\npresence the importance the leadership would attach to the development\nof a new socialist culture and the establishment of the necessary organs\nfor its direction. The umbrella organization under which all cultural\nactivities were to be coordinated was later (1953) to be christened the\nAll-China Federation of Literary and Art Circles. Beneath this umbrella\nhave come into existence, through four decades and with a pronounced\nhiatus at the time of the Cultural Revolution (roughly the ten years\n1966—76), ten unions, covering fiction",
+        "last": " way of life, in fact this life itself. And every-\nthing which may seem to be bitter truth, the actual state of things, commonsense\nconsiderations and so on is, in fact nothing but the insignificant outer skin of the\nreal process.58\n   Since the end of the Mao era, the outer skin of \"bitter truth ... and so\non\" has revealed itself more and more in Chinese literary works. Writers\nboth new and established continue to press against the frontiers of theme\nand technique. The process of ever tightening restriction has been\nslowed, although it is not yet clear that it has been reversed. Literature\nunder communism has survived the imposition of all but intolerable\nburdens. It has reflected much of the vision of the makers of the new\nsociety, and may now have begun to cope with some greater part of the\nreality, in its slow advance into the world of modernism.\n\nj8 Alexander Zinoviev, The radiantfuture, quoted in Clive James, \"Laughter in the dark,\" New York\n   Review of Books, 19 March 1981, 20."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "chapter": 11,
+      "author": "Cyril Birch",
+      "status": "present, not semantically audited"
+    },
+    {
+      "title": "Taiwan under Nationalist rule, 1949-1982",
+      "printed_pages": [
+        815,
+        874
+      ],
+      "pdf_pages": [
+        737,
+        796
+      ],
+      "boundary_text": {
+        "first": "CHAPTER 12\n\n\n   TAIWAN UNDER NATIONALIST RULE,\n              1949-1982\n\n\n\nWhen the Nationalist General Ch'en I received the Japanese surrender in\nTaipei on 25 October 1945 and took over as governor of Taiwan prov-\nince, he assumed control of an area with a history very different from that\nof other parts of China. Settled relatively late, mainly by Chinese from\nFukien province during and after the sixteenth century, Taiwan became a\nJapanese colony in 1895.1 The changes in material conditions and atti-\ntudes of the people of Taiwan during the fifty years of Japanese rule\naffected in important ways the subsequent development of Taiwan under\nthe Nationalists.\n   An early and central objective of the Japanese was the establishment of\nlaw and order among a sometimes rebellious people. First through mili-\ntary operations and later through the creation of an extensive police ap-\nparatus, the Japanese introduced an administrative and legal system that\nfostered an orderly and peaceful society. S",
+        "last": "ion of whether the new\nleaders will drop the \"one China\" position and declare Taiwan an inde-\npendent state. The PRC's threat to prevent secession by military force is\na powerful deterrent to such action. More likely is a continuation of\nTaiwan's ambiguous status as a de facto independent political entity and a\nfurther increase in trade and other forms of interaction between Taiwan\nand the mainland, a trend that gained momentum after Chiang Ching-\nkuo's decision in 1987 to allow visits to relatives on the mainland.\n   If tension between Taiwan arid the PRC declines further and a stable\nstate of peaceful coexistence develops, the risk of military action against\nTaiwan will also decline and the diminishing flow of weapons from the\nUnited States, as provided for in the U.S.-PRC joint communique of Aug-\nust 1982, will not adversely affect Taiwan's security. Should this trend be\nreversed for any reason, the United States, as well as the two Chinese par-\nties, would face difficult decisions."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "chapter": 12,
+      "author": "Ralph Clough",
+      "status": "present, not semantically audited"
+    }
+  ],
+  "part_leaves": [
+    {
+      "title": "The Cultural Revolution: China in turmoil, 1966-1969",
+      "printed_pages": [
+        105,
+        106
+      ],
+      "pdf_pages": [
+        27,
+        28
+      ],
+      "boundary_text": {
+        "first": "PART I\n\n\nTHE CULTURAL REVOLUTION:\nCHINA IN TURMOIL, 1966-1969",
+        "last": ""
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "part": "I"
+    },
+    {
+      "title": "The Cultural Revolution: the struggle for the succession, 1969-1982",
+      "printed_pages": [
+        303,
+        304
+      ],
+      "pdf_pages": [
+        225,
+        226
+      ],
+      "boundary_text": {
+        "first": "PART II\n\n\nTHE CULTURAL REVOLUTION:\n  THE STRUGGLE FOR THE\n    SUCCESSION, 1969-1982",
+        "last": ""
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "part": "II"
+    },
+    {
+      "title": "The Cultural Revolution and its aftermath",
+      "printed_pages": [
+        473,
+        474
+      ],
+      "pdf_pages": [
+        395,
+        396
+      ],
+      "boundary_text": {
+        "first": "P A R T III\n\n\nTHE CULTURAL REVOLUTION\n   AND ITS AFTERMATH",
+        "last": ""
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "part": "III"
+    },
+    {
+      "title": "Life and letters under communism",
+      "printed_pages": [
+        617,
+        618
+      ],
+      "pdf_pages": [
+        539,
+        540
+      ],
+      "boundary_text": {
+        "first": "PART IV\n\n\n     LIFE AND LETTERS\n     UNDER COMMUNISM",
+        "last": ""
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "part": "IV"
+    },
+    {
+      "title": "The separated province",
+      "printed_pages": [
+        813,
+        814
+      ],
+      "pdf_pages": [
+        735,
+        736
+      ],
+      "boundary_text": {
+        "first": "PART V\n\n\nTHE SEPARATED PROVINCE",
+        "last": ""
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose.",
+      "part": "V"
+    }
+  ],
+  "back_matter": [
+    {
+      "title": "Epilogue: the onus of unity",
+      "printed_pages": [
+        875,
+        882
+      ],
+      "pdf_pages": [
+        797,
+        804
+      ],
+      "boundary_text": {
+        "first": "EPILOGUE: THE ONUS OF UNITY\n\n\n\n\nIn the preface to Volume 14, we said that a rounded perspective on the\nCommunist enterprise in China might be possible only after a century. An\nepilogue appended to the final volume of a history of China covering two\nthousand years is a hazardous venture. Yet to take our narrative so close\nto the present and not offer some contemporary reflections seems craven,\neven if the result will only provide harmless amusement for future\nhistorians.\n   In our introduction to these final two volumes, entitled \"The Reunifi-\ncation of China,\" we pointed out that \"a billion or so Europeans in Europe\nand the Americas live divided into some fifty separate and sovereign states, while\nmore than a billion Chinese live in only one state.\"1 We rejected geography and\nethnic diversity as sufficient explanations for the failure of Europeans to\nrevive the Roman empire, as compared with the success of the Chinese\nin restoring theirs. We argued, rather, that the disorder of the War",
+        "last": ""
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose."
+    },
+    {
+      "title": "Appendixes: meetings and leaders",
+      "printed_pages": [
+        883,
+        888
+      ],
+      "pdf_pages": [
+        805,
+        810
+      ],
+      "boundary_text": {
+        "first": "APPENDIXES:\n                  MEETINGS AND LEADERS\n\n\n                                           TABLE 32\n                      High-levelformal' Party meetings, 1966—\n\n11 th plenum, 8th CC, Peking                                                          I-I 2 Aug. 1966\n12th plenum, 8th CC, Peking                                                          13-31 Oct. 1968\n\nCCP Ninth National Congress, Peking                                                  1-24 Apr. 1969\nist plenum, 9th CC, Peking*                                                            28 Apr. 1969\n2nd plenum, 9th CC, Lushan                                                      23 Aug.-6 Sep. 1970\n\nCCP Tenth National Congress, Peking                                                 24-28 Aug. 1973\nist plenum, 10th CC, Peking*'                                                           30 Aug. 1973\n2nd plenum, 10th CC, Peking                                                           8-10 Jan. 1975\n3rd plenum, 10th CC, Peki",
+        "last": "888                                        APPENDIXES\n\n' Died in 1965.\n•^Li Hsien-nien was the only vice-premier appointed in 1965 to serve throughout the GPCR; the pre-\ncise dates of formal dismissal of the others are difficult to establish.\n* Arrested on 6 October 1976.\n* Resigned in September 1980.\n'Dismissed in April 1980.\n•'Wang Jen-chung was appointed in December 1978; Ch'en Yun, Po 1-po, and Yao I-lin in July\n 1979, Chi P'eng-fei in September 1979, Chao Tzu-yang and Wan Li in April 1980; and Yang Ching-\n jen, Chang Ai-p'ing, and Huang Hua in September 1980.\nSources: Successive editions of Chung-hua jen-min kung-ho-kuo ti X chit cb'uan-kuojm-min tai-piao ta-hui ti\nX fz'a *'\"\"' \"\"i-tiii\" (Documents of the X session of the X NPC of the PRC); Hao and Tuan,\nChung-kuo kung-ch'an-tang liu-shib-nitn."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose."
+    },
+    {
+      "title": "Bibliographical essays",
+      "printed_pages": [
+        889,
+        938
+      ],
+      "pdf_pages": [
+        811,
+        860
+      ],
+      "boundary_text": {
+        "first": "BIBLIOGRAPHICAL ESSAYS\n\n\n\n         I . MAO TSE-TUNG'S THOUGHT FROM I 9 4 9 TO 1 9 7 6\n\nThis essay continues the bibliographical essay on Mao's thought to 1949\npublished in Volume 14 of The Cambridge History of China in 1987. The\nstudy of Mao Tse-tung's thought for the period after 1949 has long been\nimpeded by the fact that many writings of crucial importance were not\navailable at all, and those issued in China had often been so extensively\nrevised as to constitute an unreliable guide as to what he originally said.\nAlthough large numbers of previously unpublished documents were put\ninto circulation in the early years of the Cultural Revolution, there is,\neven today, no comprehensive edition of the Chinese texts of Mao's\npost-1949 writings comparable to the twenty-volume compilation for the\nearlier period produced in Japan. (For details regarding this edition of the\npre-1949 works, supervised by Takeuchi Minoru, see the bibliographic\nessay on Mao Tse-tung Thought to 1949 in Volume 13, a",
+        "last": "n Taiwan's interna-\ntional relations since its exclusion from the United Nations. Hungdah\nChiu, with Shao-chuan Leng, ed., China: seventy years after the 1911 Hsin-\nHai Revolution contains a chapter on Taiwan's international relations from\n1949 to 1981.\n   The principal collections of literature from Taiwan are: Ch'i Pang-yuan\net al., eds., An anthology of contemporary Chinese literature: Taiwan, 1949-\n1974, vol. 1: Poems and essays; vol. 2: Short stories; Vivian Ling Hsu, ed., Born\nof the same roots: stories of modern Chinese women, Hwang [or Huang]\nChun-ming (trans. Howard Goldblatt), The drowning of an old cat and other\nstories; Joseph S. M. Lau and Timothy A. Ross, eds., Chinese stories from\nTaiwan, 1960-1970. Jeannette L. Faurot, ed., Chinesefictionfrom Taiwan:\ncritical perspectives, contains critical evaluations of the principal writers and\ntrends in fiction on Taiwan. See also the discussion of new fiction and\npoetry in Taiwan in Chapter 11 of the present volume, by Cyril Birch."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose."
+    },
+    {
+      "title": "Bibliography",
+      "printed_pages": [
+        939,
+        1024
+      ],
+      "pdf_pages": [
+        861,
+        946
+      ],
+      "boundary_text": {
+        "first": "BIBLIOGRAPHY\n\n\n\n\nA built-in ambiguity haunts any bibliography of Chinese writings: entries that\nare immediately intelligible to the reader of English, like Central Daily News or\nLiberation Daily, are not directly clued to the Chinese characters in which the\noriginals are written (Chtmg-yang jih-pao, Chieh-fang jih-pao). Yet, on the other\nhand, an entry like Chin-tai shibyen-chiu-so, though more accurate in the esoteric\nscript of romanization, may be translated variously as Modern History Institute\nor Institute of Modern History. In this situation we have put romanized accuracy\nahead of English-translated intelligibility, but with occasional cross-references.\n    Another problem in that large compilations of documents are usually edited\nby committees, departments, or other institutional organs, so that listing such\nworks by compiler or editor would confront the reader with many words but\nlittle information. In such cases we prefer to list by title. Compilers and editors\nare then cited i",
+        "last": "hovtsev, A. \"Kul'turnaja revolitusiya\" s bli^kogo rasstojaniya (%apiski\n  ochevidtsa). Moscow: Politizdat, 1973. Originally published as a three-part\n  article in Novyi Mir, 44.1, z, 3 (January, February, March 1968). Published in\n  English as The \"Cultural Revolution\": a close-up {An eyewitness account). Moscow:\n  Progress, 1975.\nZhou Enlai. See Chou En-lai.\nZhou Jin. \"Housing China's 900 million people.\" Beijing Review, 48 (1979), 17—\n\nZinoviev, Alexander [Aleksandr]. The radiant future. Trans. Gordon Clough.\n  London: Bodley Head, 1981; New York: Random House, 1980.\nZweig, David. Agrarian radicalism in China, 1968-1981. Cambridge, Mass.: Har-\n  vard University Press, 1989.\nZweig, David. \"Opposition to change in rural China: the system of responsibility\n  and people's comrmvnus.\" Asian Survey, 23.7 (July 1983), 879-900.\nZweig, David. \"Strategies of policy implementation: policy 'winds' and brigade\n  accounting in rural China, 1966-1978.\" World Politics, 37.2 (January 1985),\n  267-93."
+      },
+      "range_basis": "Directory start; end precedes next chapter/part/section, not a claim that all terminal pages contain prose."
+    }
+  ],
+  "maps": [
+    {
+      "number": 1,
+      "title": "China's physical features",
+      "directory_printed_page": 108,
+      "nominal_pdf_page": 30,
+      "presence_status": "visually verified complete landscape original image; physical30 blank",
+      "actual_pdf_page": 31
+    },
+    {
+      "number": 2,
+      "title": "PRC: political (Wade-Giles romanization)",
+      "directory_printed_page": 154,
+      "nominal_pdf_page": 76,
+      "presence_status": "visually verified complete landscape original image; physical76 blank",
+      "actual_pdf_page": 77,
+      "printed_range": [
+        154,
+        155
+      ]
+    },
+    {
+      "number": 3,
+      "title": "PRC: political (pinyin romanization)",
+      "directory_printed_page": 156,
+      "nominal_pdf_page": 78,
+      "presence_status": "visually verified complete landscape original image; physical78 blank",
+      "actual_pdf_page": 79,
+      "printed_range": [
+        156,
+        157
+      ]
+    },
+    {
+      "number": 4,
+      "title": "The Sino-Soviet border",
+      "directory_printed_page": 258,
+      "nominal_pdf_page": 180,
+      "presence_status": "directory listed; individual image verification pending"
+    },
+    {
+      "number": 5,
+      "title": "Sino-Soviet clashes, March and August 1969",
+      "directory_printed_page": 259,
+      "nominal_pdf_page": 181,
+      "presence_status": "directory listed; individual image verification pending"
+    },
+    {
+      "number": 6,
+      "title": "China's invasion of Vietnam, 17 February - 5 March 1979",
+      "directory_printed_page": 446,
+      "nominal_pdf_page": 368,
+      "presence_status": "directory listed; individual image verification pending"
+    },
+    {
+      "number": 7,
+      "title": "Population",
+      "directory_printed_page": 476,
+      "nominal_pdf_page": 398,
+      "presence_status": "directory listed; individual image verification pending"
+    },
+    {
+      "number": 8,
+      "title": "Railways",
+      "directory_printed_page": 484,
+      "nominal_pdf_page": 406,
+      "presence_status": "directory listed; individual image verification pending"
+    },
+    {
+      "number": 9,
+      "title": "PRC: economic",
+      "directory_printed_page": 485,
+      "nominal_pdf_page": 407,
+      "presence_status": "directory listed; individual image verification pending"
+    },
+    {
+      "number": 10,
+      "title": "Treaty ports under the unequal treaties to 1911",
+      "directory_printed_page": 504,
+      "nominal_pdf_page": 426,
+      "presence_status": "directory listed; individual image verification pending"
+    },
+    {
+      "number": 11,
+      "title": "Coastal areas open to foreign investment, 1984",
+      "directory_printed_page": 505,
+      "nominal_pdf_page": 427,
+      "presence_status": "directory listed; individual image verification pending"
+    },
+    {
+      "number": 12,
+      "title": "Taiwan",
+      "directory_printed_page": 816,
+      "nominal_pdf_page": 738,
+      "presence_status": "directory listed; individual image verification pending"
+    }
+  ],
+  "tables": [
+    {
+      "number": 1,
+      "title": "Soviet and Chinese force levels, 1969-1976",
+      "directory_printed_page": 297,
+      "nominal_pdf_page": 219,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 2,
+      "title": "Soviet and Chinese force dispositions, 1969-1976",
+      "directory_printed_page": 299,
+      "nominal_pdf_page": 221,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 3,
+      "title": "Soviet and Chinese nuclear delivery vehicles, 1969-1976",
+      "directory_printed_page": 300,
+      "nominal_pdf_page": 222,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 4,
+      "title": "Politburo named after CCP's Ninth Congress, April 1969",
+      "directory_printed_page": 308,
+      "nominal_pdf_page": 230,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 5,
+      "title": "Lin Piao's team: allies and conspirators",
+      "directory_printed_page": 327,
+      "nominal_pdf_page": 249,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 6,
+      "title": "Leadership changes, April 1969-August 1973",
+      "directory_printed_page": 344,
+      "nominal_pdf_page": 266,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 7,
+      "title": "The political complexion of the Politburo after the death of Chou En-lai",
+      "directory_printed_page": 359,
+      "nominal_pdf_page": 281,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 8,
+      "title": "Indexes of industrial output during the Cultural Revolution",
+      "directory_printed_page": 481,
+      "nominal_pdf_page": 403,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 9,
+      "title": "Agricultural outputs and inputs during the Cultural Revolution",
+      "directory_printed_page": 481,
+      "nominal_pdf_page": 403,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 10,
+      "title": "Transport and commerce during the Cultural Revolution",
+      "directory_printed_page": 482,
+      "nominal_pdf_page": 404,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 11,
+      "title": "Realization of plan targets",
+      "directory_printed_page": 487,
+      "nominal_pdf_page": 409,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 12,
+      "title": "Foreign trade ratios",
+      "directory_printed_page": 490,
+      "nominal_pdf_page": 412,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 13,
+      "title": "Investment in capital construction by sector",
+      "directory_printed_page": 491,
+      "nominal_pdf_page": 413,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 14,
+      "title": "Investment-output ratios in selected industries",
+      "directory_printed_page": 492,
+      "nominal_pdf_page": 414,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 15,
+      "title": "The marginal capital-output ratio",
+      "directory_printed_page": 493,
+      "nominal_pdf_page": 415,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 16,
+      "title": "Real and nominal wages and rural collective incomes",
+      "directory_printed_page": 494,
+      "nominal_pdf_page": 416,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 17,
+      "title": "Economic indicators during the first phase of the readjustment period, 1979-1981",
+      "directory_printed_page": 499,
+      "nominal_pdf_page": 421,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 18,
+      "title": "Growth of foreign trade",
+      "directory_printed_page": 501,
+      "nominal_pdf_page": 423,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 19,
+      "title": "Structure of Chinese exports",
+      "directory_printed_page": 502,
+      "nominal_pdf_page": 424,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 20,
+      "title": "Financing China's trade deficit",
+      "directory_printed_page": 502,
+      "nominal_pdf_page": 424,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 21,
+      "title": "Industrial growth, 1981-1986",
+      "directory_printed_page": 507,
+      "nominal_pdf_page": 429,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 22,
+      "title": "Heavy and light industry: output and investment",
+      "directory_printed_page": 507,
+      "nominal_pdf_page": 429,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 23,
+      "title": "Growth rates of agricultural output",
+      "directory_printed_page": 517,
+      "nominal_pdf_page": 439,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 24,
+      "title": "Agricultural inputs",
+      "directory_printed_page": 518,
+      "nominal_pdf_page": 440,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 25,
+      "title": "Accounting for China's agricultural growth",
+      "directory_printed_page": 520,
+      "nominal_pdf_page": 442,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 26,
+      "title": "Small-scale cement plants",
+      "directory_printed_page": 523,
+      "nominal_pdf_page": 445,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 27,
+      "title": "Grain imports and exports",
+      "directory_printed_page": 529,
+      "nominal_pdf_page": 451,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 28,
+      "title": "Urban and rural consumption per capita",
+      "directory_printed_page": 534,
+      "nominal_pdf_page": 456,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 29,
+      "title": "Primary schools and enrollments",
+      "directory_printed_page": 578,
+      "nominal_pdf_page": 500,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 30,
+      "title": "Secondary schools and students: general secondary",
+      "directory_printed_page": 581,
+      "nominal_pdf_page": 503,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 31,
+      "title": "Secondary schools and students: specialized secondary",
+      "directory_printed_page": 582,
+      "nominal_pdf_page": 504,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 32,
+      "title": "High-level formal Party meetings, 1966-1982",
+      "directory_printed_page": 883,
+      "nominal_pdf_page": 805,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 33,
+      "title": "Party leadership, 1965-1969",
+      "directory_printed_page": 884,
+      "nominal_pdf_page": 806,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 34,
+      "title": "Party leadership, 1973-1982",
+      "directory_printed_page": 885,
+      "nominal_pdf_page": 807,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    },
+    {
+      "number": 35,
+      "title": "State leaders, 1965-1983",
+      "directory_printed_page": 887,
+      "nominal_pdf_page": 809,
+      "presence_status": "directory listed; individual values/layout verification pending"
+    }
+  ],
+  "missing": [
+    {
+      "content": "Chapter1",
+      "printed_pages": [
+        1,
+        104
+      ],
+      "evidence": "Directory includes chapter1 on p1; physical26 blank is followed by PartI leaf105 and chapter2 at107. No chapter1 text exists among the 946 extracted pages.",
+      "supplement": "../第15卷补充来源.json",
+      "supplement_is_not_same_edition_restoration": true
+    },
+    {
+      "content": "Glossary-index",
+      "printed_start": 1025,
+      "printed_end": null,
+      "evidence": "Contents lists Glossary-index1025; final physical946 is Bibliography1024, not index."
+    }
+  ],
+  "automatic_checks": {
+    "all_physical_pages_extracted": 946,
+    "arabic_pages_with_matching_ocr_header": 839,
+    "arabic_pages_total": 920,
+    "empty_text_candidates": [
+      2,
+      20,
+      26,
+      28,
+      30,
+      76,
+      78,
+      224,
+      226,
+      396,
+      399,
+      538,
+      540,
+      736,
+      804
+    ],
+    "nonstandard_width_pages": [
+      31,
+      77,
+      79
+    ],
+    "replacement_character_pages": []
+  },
+  "limits": [
+    "All 946 physical pages were mechanically extracted and headers examined; this is not full semantic or paragraph/footnote completeness review.",
+    "Chapter/section starts and directory were read in extracted text; generated boundary contact sheets require actual visual inspection separately recorded in report.",
+    "Map/table lists are directory inventories, not evidence that all map labels/table cells have been verified.",
+    "No original PDF was edited, no missing text synthesized, and the Schram supplement was not merged."
+  ]
+}
