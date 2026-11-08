@@ -2,10 +2,10 @@
   "date": "2026-11-08",
   "directory": "cambridge_history/china",
   "move_method": "移动原件并保留原文件名；没有重新编码或合并PDF",
-  "total_files": 20,
+  "total_files": 19,
   "pdf_files": 19,
-  "djvu_files": 1,
-  "total_bytes": 881311778,
+  "djvu_files": 0,
+  "total_bytes": 866745077,
   "sha256_verified_after_move": true,
   "files": [
     {
@@ -174,18 +174,6 @@
       "current_path": "14 中华人民共和国上册（英文原书）.pdf"
     },
     {
-      "file": "15 中华人民共和国下册（英文原书·内容待核）.djvu",
-      "original_download_path": "C:\\Users\\11749\\Downloads\\The Cambridge History of China Volume 15_ The People's -- Roderick MacFarquhar; John King Fairbank; Denis Crispin -- The Cambridge History of China, -- isbn13 9780511467417 -- 329215136fa97c21d82fb89b3fdaa9fb -- A.djvu",
-      "bytes": 14566701,
-      "sha256": "4170af22571e78d5dede80351970c11ebf26d8615a2db78be03605056a0dfde4",
-      "format": "djvu",
-      "kind": "series_or_ancient_china",
-      "page_components": 948,
-      "content_decoded": false,
-      "original_filename": "The Cambridge History of China Volume 15_ The People's -- Roderick MacFarquhar; John King Fairbank; Denis Crispin -- The Cambridge History of China, -- isbn13 9780511467417 -- 329215136fa97c21d82fb89b3fdaa9fb -- A.djvu",
-      "current_path": "15 中华人民共和国下册（英文原书·内容待核）.djvu"
-    },
-    {
       "file": "15 中华人民共和国下册（英文原书·版本A·缺第1章）.pdf",
       "original_download_path": "C:\\Users\\11749\\Downloads\\The Cambridge History of China_ Volume 15, The People's -- Ed_ by Roderick MacFarquhar a_ John K_ Fairbank -- Cambridge history of China, volume 15, -- isbn13 9780521214469 -- 66cf0ec6dcac38a2394001a0722b9bf6 -- An.pdf",
       "bytes": 57381766,
@@ -195,7 +183,8 @@
       "physical_pages": 946,
       "original_filename": "The Cambridge History of China_ Volume 15, The People's -- Ed_ by Roderick MacFarquhar a_ John K_ Fairbank -- Cambridge history of China, volume 15, -- isbn13 9780521214469 -- 66cf0ec6dcac38a2394001a0722b9bf6 -- An.pdf",
       "current_path": "15 中华人民共和国下册（英文原书·版本A·缺第1章）.pdf",
-      "local_variant_label": "A（仅为文件对照标签，不代表出版版次）"
+      "local_variant_label": "A（仅为文件对照标签，不代表出版版次）",
+      "recommended_for_reading_and_translation": true
     },
     {
       "file": "15 中华人民共和国下册（英文原书·版本B·缺第1章）.pdf",
@@ -207,7 +196,8 @@
       "physical_pages": 946,
       "original_filename": "The Cambridge History of China_ Volume 15, The People's -- General Editors  John K_ Fairbank, Denis Twitchett -- Volume 15, Part 2, 1991 -- Cambridge -- isbn13 9780521214469 -- 80d409b03645f5518b1748da9c2fe8ba -- A.pdf",
       "current_path": "15 中华人民共和国下册（英文原书·版本B·缺第1章）.pdf",
-      "local_variant_label": "B（仅为文件对照标签，不代表出版版次）"
+      "local_variant_label": "B（仅为文件对照标签，不代表出版版次）",
+      "recommended_for_reading_and_translation": false
     },
     {
       "file": "中国上古史（英文原书）.pdf",
@@ -235,5 +225,24 @@
   "naming_scheme": "卷号＋简洁中文标题＋英文原书标记；第5、9卷用卷号-分册；独立上古史不编造卷号；施拉姆标补充；第15卷PDF标本地版本A/B及缺第1章，DjVu标内容待核。",
   "renamed_on": "2026-11-08",
   "sha256_verified_after_rename": true,
-  "naming_record": "../reports/2026-11-08_文件名整理.json"
+  "naming_record": "../reports/2026-11-08_文件名整理.json",
+  "removed_files": [
+    {
+      "file": "15 中华人民共和国下册（英文原书·内容待核）.djvu",
+      "original_download_path": "C:\\Users\\11749\\Downloads\\The Cambridge History of China Volume 15_ The People's -- Roderick MacFarquhar; John King Fairbank; Denis Crispin -- The Cambridge History of China, -- isbn13 9780511467417 -- 329215136fa97c21d82fb89b3fdaa9fb -- A.djvu",
+      "bytes": 14566701,
+      "sha256": "4170af22571e78d5dede80351970c11ebf26d8615a2db78be03605056a0dfde4",
+      "format": "djvu",
+      "kind": "series_or_ancient_china",
+      "page_components": 948,
+      "content_decoded": false,
+      "original_filename": "The Cambridge History of China Volume 15_ The People's -- Roderick MacFarquhar; John King Fairbank; Denis Crispin -- The Cambridge History of China, -- isbn13 9780511467417 -- 329215136fa97c21d82fb89b3fdaa9fb -- A.djvu",
+      "current_path": "15 中华人民共和国下册（英文原书·内容待核）.djvu",
+      "removed_on": "2026-11-08",
+      "reason": "用户要求删除DjVu版本",
+      "recoverable_from_commit": "999b37f8fb68c953291478071eb4e0e1292bb3ef"
+    }
+  ],
+  "volume15_preferred_pdf": "A",
+  "volume15_comparison_report": "../reports/2026-11-08_第15卷版本比较与DjVu删除.json"
 }

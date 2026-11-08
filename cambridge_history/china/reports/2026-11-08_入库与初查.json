@@ -287,5 +287,6 @@
     "blank_page_confirmed": 204
   },
   "historical_note": "初查与去重记录中的下载目录路径为历史位置；当前文件以原书清单的file相对本书系根目录定位。 入库时保留原名，后续按用户要求统一改名；历史字段不反向改写，现名及对应哈希见原书清单和文件名整理记录。",
-  "subsequent_naming_record": "2026-11-08_文件名整理.json"
+  "subsequent_naming_record": "2026-11-08_文件名整理.json",
+  "subsequent_volume15_comparison_and_djvu_deletion": "2026-11-08_第15卷版本比较与DjVu删除.json"
 }

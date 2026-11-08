@@ -1,0 +1,314 @@
+{
+  "date": "2026-11-08",
+  "scope": "按用户要求删除第15卷DjVu，并比较现存两份PDF的阅读和翻译用途；没有编辑、合并或删除两份PDF。",
+  "preferred_source": "A",
+  "recommendation": "优先使用A版：两版正文按保留布局方式提取并除去已知版权页脚后，946页字符序列一致；底图尺寸、页面尺寸一致，B未显示清晰度、文本或导航优势，A体积较小。",
+  "files": {
+    "A": {
+      "path": "E:\\codes\\translations\\cambridge_history\\china\\15 中华人民共和国下册（英文原书·版本A·缺第1章）.pdf",
+      "bytes": 57381766,
+      "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "physical_pages": 946,
+      "copyright_footer_matches": 946,
+      "bookmarks": 0,
+      "annotations_by_type": {},
+      "page_labels_present": false,
+      "encryption": false,
+      "text_anomalies": {
+        "replacement_character_count": 0,
+        "cid_placeholders": 0,
+        "private_use_characters": 0,
+        "control_characters_excluding_layout": 0,
+        "soft_hyphens": 0,
+        "ff_ligature": 0,
+        "fi_ligature": 0,
+        "fl_ligature": 0
+      }
+    },
+    "B": {
+      "path": "E:\\codes\\translations\\cambridge_history\\china\\15 中华人民共和国下册（英文原书·版本B·缺第1章）.pdf",
+      "bytes": 88732364,
+      "sha256": "fa45849ccfbe716bb976b3adc2456a4ec23884276b0bee143ea18671f88e68d2",
+      "physical_pages": 946,
+      "copyright_footer_matches": 0,
+      "bookmarks": 0,
+      "annotations_by_type": {},
+      "page_labels_present": false,
+      "encryption": false,
+      "text_anomalies": {
+        "replacement_character_count": 0,
+        "cid_placeholders": 0,
+        "private_use_characters": 0,
+        "control_characters_excluding_layout": 0,
+        "soft_hyphens": 0,
+        "ff_ligature": 0,
+        "fi_ligature": 0,
+        "fl_ligature": 0
+      }
+    }
+  },
+  "text_comparison": {
+    "method": "pdftotext -layout逐页提取，移除Cambridge Histories Online版权页脚并规范空白，再比较正文字符序列",
+    "physical_pages_compared": 946,
+    "different_body_pages": [],
+    "default_mode_difference_page_count": 56,
+    "default_mode_difference_classification": {
+      "same_characters_different_order_pages": [
+        19,
+        31,
+        73,
+        77,
+        79,
+        180,
+        230,
+        414,
+        504,
+        738,
+        806,
+        807
+      ],
+      "letter_digit_sequence_equal_punctuation_only_pages": [
+        66,
+        70,
+        257,
+        266,
+        270,
+        280,
+        332,
+        356,
+        365,
+        370,
+        460,
+        482,
+        486,
+        496,
+        503,
+        523,
+        530,
+        602,
+        637,
+        639,
+        649,
+        651,
+        674,
+        675,
+        678,
+        696,
+        712,
+        717,
+        720,
+        760,
+        764,
+        767,
+        768,
+        781,
+        813,
+        835,
+        836,
+        837,
+        849,
+        855,
+        856,
+        881,
+        895,
+        911
+      ],
+      "other_character_differences": []
+    },
+    "footnotes_spot_checks": [
+      {
+        "physical_page": 35,
+        "footnote_number": 2,
+        "A_extractable": true,
+        "B_extractable": true,
+        "same_footnote_line": true
+      },
+      {
+        "physical_page": 35,
+        "footnote_number": 3,
+        "A_extractable": true,
+        "B_extractable": true,
+        "same_footnote_line": true
+      },
+      {
+        "physical_page": 35,
+        "footnote_number": 4,
+        "A_extractable": true,
+        "B_extractable": true,
+        "same_footnote_line": true
+      },
+      {
+        "physical_page": 36,
+        "footnote_number": 5,
+        "A_extractable": true,
+        "B_extractable": true,
+        "same_footnote_line": true
+      },
+      {
+        "physical_page": 37,
+        "footnote_number": 6,
+        "A_extractable": true,
+        "B_extractable": true,
+        "same_footnote_line": true
+      },
+      {
+        "physical_page": 37,
+        "footnote_number": 7,
+        "A_extractable": true,
+        "B_extractable": true,
+        "same_footnote_line": true
+      },
+      {
+        "physical_page": 38,
+        "footnote_number": 8,
+        "A_extractable": true,
+        "B_extractable": true,
+        "same_footnote_line": true
+      }
+    ],
+    "limitations": "0替换字符或CID占位不等于没有OCR误识；地图中文字与原书中的中文汉字仍需看图校对。脚注可提取性只对所列代表页检查，没有逐条验证全卷所有注。"
+  },
+  "page_image_comparison": {
+    "method": "逐页解码全部嵌入图像，比较尺寸、像素模式、原始像素SHA256；逐页比较MediaBox、CropBox和旋转",
+    "physical_pages_compared": 946,
+    "pixel_identical_pages": 941,
+    "image_difference_pages": [
+      31,
+      260,
+      299,
+      676,
+      850
+    ],
+    "geometry_difference_pages": [],
+    "difference_details": [
+      {
+        "pdf_page": 31,
+        "different_pixels": 100441,
+        "total_pixels": 2443590,
+        "different_pixel_percent": 4.110386767010833,
+        "mean_absolute_difference_0_255": 0.041120237028306715,
+        "max_absolute_difference": 2,
+        "difference_bbox": [
+          73,
+          72,
+          1640,
+          1360
+        ],
+        "a_darker_pixels": 1260,
+        "b_darker_pixels": 99181
+      },
+      {
+        "pdf_page": 260,
+        "different_pixels": 150,
+        "total_pixels": 4970771,
+        "different_pixel_percent": 0.003017640522969173,
+        "mean_absolute_difference_0_255": 0.007694983333571392,
+        "max_absolute_difference": 255,
+        "difference_bbox": [
+          495,
+          2586,
+          1259,
+          2590
+        ],
+        "a_darker_pixels": 150,
+        "b_darker_pixels": 0
+      },
+      {
+        "pdf_page": 299,
+        "different_pixels": 2,
+        "total_pixels": 4809774,
+        "different_pixel_percent": 4.158199532867865e-05,
+        "mean_absolute_difference_0_255": 0.00010603408808813055,
+        "max_absolute_difference": 255,
+        "difference_bbox": [
+          918,
+          2586,
+          920,
+          2587
+        ],
+        "a_darker_pixels": 2,
+        "b_darker_pixels": 0
+      },
+      {
+        "pdf_page": 676,
+        "different_pixels": 2,
+        "total_pixels": 5272956,
+        "different_pixel_percent": 3.792938913201627e-05,
+        "mean_absolute_difference_0_255": 9.67199422866415e-05,
+        "max_absolute_difference": 255,
+        "difference_bbox": [
+          729,
+          2602,
+          730,
+          2604
+        ],
+        "a_darker_pixels": 2,
+        "b_darker_pixels": 0
+      },
+      {
+        "pdf_page": 850,
+        "different_pixels": 19,
+        "total_pixels": 4982365,
+        "different_pixel_percent": 0.00038134500382850316,
+        "mean_absolute_difference_0_255": 0.000972429759762683,
+        "max_absolute_difference": 255,
+        "difference_bbox": [
+          1294,
+          2582,
+          1304,
+          2584
+        ],
+        "a_darker_pixels": 19,
+        "b_darker_pixels": 0
+      }
+    ],
+    "interpretation": "941页的全部嵌入底图像素完全一致。第31页为灰度地图，像素最大仅差2/255；另4页共173个黑白像素在B中被移除，位置在页底细小笔画或噪点附近。没有新增图像信息，也未见清晰度提升。"
+  },
+  "visual_review": {
+    "paired_full_pages_actually_viewed": [
+      29,
+      31,
+      100,
+      900
+    ],
+    "details_actually_viewed": [
+      100,
+      260,
+      299,
+      676,
+      850,
+      900
+    ],
+    "generated_but_not_viewed": [
+      "detail-p29.jpg",
+      "embedded-pair-p31.png",
+      "embedded-pair-p260.png",
+      "embedded-pair-p299.png",
+      "embedded-pair-p676.png",
+      "embedded-pair-p850.png"
+    ],
+    "image_directory": "../tmp/volume15-comparison/visual",
+    "limitations": "自动比较覆盖946页，但本轮没有将946页全部逐页目视，也未逐句复审正文或逐条核对全卷脚注。"
+  },
+  "shared_incompleteness": "两PDF都缺第1章（原书第1—104页）及原书第1025页起索引；补充来源仍按既有记录单独保存。",
+  "djvu_deletion": {
+    "date": "2026-11-08",
+    "removed_file": "15 中华人民共和国下册（英文原书·内容待核）.djvu",
+    "bytes": 14566701,
+    "sha256": "4170af22571e78d5dede80351970c11ebf26d8615a2db78be03605056a0dfde4",
+    "recoverable_from_commit": "999b37f8fb68c953291478071eb4e0e1292bb3ef",
+    "git_blob": "d61eee812656923f08d0563374574a2b56d5b460",
+    "reason": "用户明确要求删除DjVu版本",
+    "method": "git rm（保留Git历史，可恢复）",
+    "content_decoded": false
+  },
+  "current_source_count": 19,
+  "current_pdf_count": 19,
+  "current_djvu_count": 0,
+  "current_total_bytes": 866745077,
+  "evidence_intermediates": [
+    "../tmp/volume15-comparison/text-comparison.json",
+    "../tmp/volume15-comparison/all-page-image-comparison.json",
+    "../tmp/volume15-comparison/image-difference-details.json"
+  ]
+}
