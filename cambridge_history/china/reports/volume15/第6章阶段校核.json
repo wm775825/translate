@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-08",
+  "status": "第6章阶段译稿，原章未完成",
+  "markdown": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
+  "markdown_sha256": "04afdd8a033ef74b7eb57eb3e0b505f4ca5ec972fb30f4f73b2abc897710df62",
+  "full_pdf_pages": [
+    397,
+    404
+  ],
+  "partial_pdf_page": 405,
+  "partial_page_end": "The Soviet withdrawal of technical assistance in 1960 with only two weeks notice, of course, had more than a little to do with the slowness of this recovery.",
+  "notes": {
+    "references": 5,
+    "definitions": 5,
+    "display_range": [
+      1,
+      5
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 9,
+    "range": [
+      397,
+      405
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "405粮棉/猪与工业恢复两段逐段回看英文并通读中文。26%/38%以1958峰为基、猪52%以1957为基，1958—59工业峰值虚增与计划既投产能的反事实、1965最早复原及苏援撤离双因果完整；原注4—5齐。下一段跨两地图，待原图图例/地名全核后连续接译。",
+  "next": "主卷PDF405／原书483，In many respects the best comparisons of the degree of disruption…跨406—407图至408。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T19:51:58.163970+08:00",
+    "local_images": [],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "map7_status_record": "data/volume15/map-07-source-status.json",
+  "root_source_images_actually_viewed": [
+    "tmp/volume15/main-visual/detail-p-398.png",
+    "tmp/volume15/main-visual/detail-p-399.png"
+  ],
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c8bc8aa041b3bf2e74b48c5e86bb39bf0b0fff0ae368630542613577dea290e5",
+      "full_pdf_pages": [
+        397,
+        401
+      ],
+      "partial_pdf_page": 402,
+      "partial_page_end": "But even policies designed to do little more than respond to short-run considerations can over time add up to a long-run strategy of a sort.",
+      "content_review": "397章首至402导论末，逐段回看英文并通读中文。苏联模式/1957调整/大跃进与恢复分歧、毛介入及孙冶方财务指标论证完整，原注1齐。根代理实看398、399原图，确认前者出版方移图说明、后者除版权页脚空白；两页锚保留于397—400连续句，原图说明放段后，未虚构人口地图。",
+      "next": "主卷PDF402／原书480，DISRUPTION IN THE ECONOMY, 1966–1969小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "a0725f2b1d80309c6cb2ede3114630bd893411b731189be97c586f8b5b8d297f",
+      "full_pdf_pages": [
+        397,
+        404
+      ],
+      "partial_pdf_page": 405,
+      "partial_page_end": "Overall, the growth rate of national product in the 3rd Five-Year Plan (FYP) period (1966–70) may have averaged as much as 6 percent per year.",
+      "content_review": "402经济中断小节至405三五增长段，逐段回看英文并通读中文。表8—10原像素PNG根代理实际查看，27数据行/243数值逐格与核定英文资源相等，单位保留百万/十亿，表9总重量/养分表注全译；115.35、棉花指数52与ton/km原印保留另注。跨402—404被三表分开的句先接齐再放表，原注2—3齐，百分率及作者短/长时段论证未省略。",
+      "next": "主卷PDF405／原书483，The contrast between the disruption caused by the Cultural Revolution…"
+    }
+  ],
+  "tables8_10": {
+    "root_actually_viewed": [
+      "第十五卷/assets/table-08-source-p403.png",
+      "第十五卷/assets/table-09-source-p403.png",
+      "第十五卷/assets/table-10-source-p404.png"
+    ],
+    "numeric_rows": 27,
+    "numeric_cells": 243,
+    "all_cells_match_english_data": true,
+    "exceptions_preserved": [
+      "表9化肥供给1970原印115.35",
+      "表9棉花1962指数52",
+      "表10原单位ton/km未静改吨公里"
+    ]
+  }
+}

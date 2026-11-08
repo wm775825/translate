@@ -3,7 +3,7 @@
   "volume": 15,
   "title": "中华人民共和国下册：1966—1982",
   "translation_order": "卷册15、14、13……；卷内按原书顺序",
-  "status": "第1章另版补译及第2—4章同版全文译齐并通过329页阶段PDF核验；第5章翻译进行中，全卷未完成",
+  "status": "第1章另版补译及第2—4章同版全文通过329页阶段PDF核验；第5章可得内容与章节整理完成、PDF待核验；第6章翻译进行中，全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -27,23 +27,23 @@
   },
   "editing_source": "各章中文Markdown；英文提取底稿和PDF均非中文编辑源",
   "current_chapter": {
-    "number": 5,
-    "file": "第05章 向美国开放（中文）.md",
-    "status": "可得内容与章节语言整理完成，PDF待核验",
+    "number": 6,
+    "file": "第06章 中国经济政策及其成效（中文）.md",
+    "status": "翻译进行中",
     "translated_full_pdf_pages": [
-      324,
-      394
+      397,
+      404
     ],
-    "translated_partial_pdf_page": null,
-    "partial_page_end": null,
-    "last_source_sentence": null,
+    "translated_partial_pdf_page": 405,
+    "partial_page_end": "The Soviet withdrawal of technical assistance in 1960 with only two weeks notice, of course, had more than a little to do with the slowness of this recovery.",
+    "last_source_sentence": "The Soviet withdrawal of technical assistance in 1960 with only two weeks notice, of course, had more than a little to do with the slowness of this recovery.",
     "notes_translated": [
       1,
-      125
+      5
     ],
-    "next_source": "第5章已译齐，章节语言与术语定向整理完成；PDF待核验，继续主卷PDF397页第6章。",
-    "review": "全章逐块原文回看及中文通读后，本轮63项定向语言/标点/指代与SALT术语整理（实际64处替换），记录data/volume15/chapter5-language-edits.json。71页锚、125原注、未编号作者声明及一原图保留；图6一个地名未核、380原印错行缺文及三处日期冲突明示，非独立专业逐句精校，PDF待核验。",
-    "markdown_sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7"
+    "next_source": "主卷PDF405／原书483，In many respects the best comparisons of the degree of disruption…跨406—407图至408。",
+    "review": "405粮棉/猪与工业恢复两段逐段回看英文并通读中文。26%/38%以1958峰为基、猪52%以1957为基，1958—59工业峰值虚增与计划既投产能的反事实、1965最早复原及苏援撤离双因果完整；原注4—5齐。下一段跨两地图，待原图图例/地名全核后连续接译。",
+    "markdown_sha256": "04afdd8a033ef74b7eb57eb3e0b505f4ca5ec972fb30f4f73b2abc897710df62"
   },
   "completed_chapters": [
     2,
@@ -69,7 +69,8 @@
     "全卷正文、原注、地图和表格仍需随翻译逐页核对",
     "Shou-shih生产队名称汉字尚未核定，保留原书转写",
     "原书相邻段落1952/1951年文本修订日期差异，已据图保留并说明",
-    "图1少数细字尚未完全辨明；103项地名或可辨主词已附中文对照，其余仍保留原图"
+    "图1少数细字尚未完全辨明；103项地名或可辨主词已附中文对照，其余仍保留原图",
+    "图7人口地图已由出版方从现存主源398页移出，仅余说明，尚未取得原图"
   ],
   "stage_pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-4/15-阶段译稿.pdf",
@@ -82,10 +83,10 @@
     "visual_check": "主技术读者全部28联系表与40放大页，第二技术读者241—329联系表及28放大页（合计54个不同放大页）；根代理另实际查看248、250、263、274、283、298、309、329页。五图原始RGB像素一致。",
     "formal_full_volume": false,
     "translation_current": true,
-    "note": "第1章另版补译及第2—4章同版全文；当前在译第5章未收入。"
+    "note": "第1章另版补译及第2—4章同版全文；第5章已译齐但尚未收入，当前续译第6章。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF含第1章另版补译及第2—4章同版全文；当前维护稿已另行推进至第5章主卷PDF394页。",
+  "stage_scope": "阶段PDF含第1章另版补译及第2—4章同版全文；当前维护稿已另行推进至第6章主卷PDF405页部分。",
   "chapters": [
     {
       "number": 1,
@@ -165,7 +166,7 @@
         397,
         461
       ],
-      "translation_status": "尚未翻译",
+      "translation_status": "已译主源397—404页及405页部分；原注1—5；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
