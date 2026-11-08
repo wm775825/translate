@@ -3,7 +3,7 @@
   "volume": 15,
   "title": "中华人民共和国下册：1966—1982",
   "translation_order": "卷册15、14、13……；卷内按原书顺序",
-  "status": "第1章另版补译及第2—8章通过520页阶段PDF；第9章可得全文/110原注、190项中文整理及结构复核完成，待合并PDF；继续第10章，全卷未完成",
+  "status": "第1章另版补译及第2—8章通过520页阶段PDF；第9章可得全文及中文整理/结构复核完成待合并PDF；当前翻译第10章，全卷未完成",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -27,23 +27,23 @@
   },
   "editing_source": "各章中文Markdown；英文提取底稿和PDF均非中文编辑源",
   "current_chapter": {
-    "number": 9,
-    "file": "第09章 共产主义体制下的农村（中文）.md",
+    "number": 10,
+    "file": "第10章 中华人民共和国的城市生活（中文）.md",
     "status": "翻译进行中",
     "translated_full_pdf_pages": [
-      541,
-      603
+      604,
+      637
     ],
-    "translated_partial_pdf_page": null,
-    "partial_page_end": null,
+    "translated_partial_pdf_page": 638,
+    "partial_page_end": "That time arrived in 1966.",
     "notes_translated": [
       1,
-      110
+      48
     ],
-    "next_source": "主卷PDF604第10章。第9章中文通读、190项整理及结构复核完成，待合并阶段PDF。",
-    "last_source_sentence": null,
-    "review": "63页正文和110原注全部译齐并逐块回看英文；另通读185个中文单元和全部原注，完成190项语言整理。页锚/注号连续且每条呼应页同原注清单一致；已实际查看541/552/565/577/583/586/603原页。未作独立专业精校，PDF待核。",
-    "markdown_sha256": "96b437925c0e66020c603be0a03423c251b5a60335495d939269754d47241147"
+    "next_source": "主卷PDF638：THE CULTURAL REVOLUTION DECADE, 1966–1976。",
+    "last_source_sentence": "That time arrived in 1966.",
+    "review": "632大跃进失败评价至638中期小节末逐段回看英文并通读中文。苏联观察者整段巴士比喻和43注、官方与各群体解释、中苏决裂差异、社教/教育就业竞争/单位僵化全译；原注43至48齐，Linqvist原印与前注异拼分列，各页连续。",
+    "markdown_sha256": "57cf4b183cdd01ee1f03f2072384fe7296179143aea8f4ccf19bd51700ee19b3"
   },
   "completed_chapters": [
     2,
@@ -224,7 +224,7 @@
         604,
         664
       ],
-      "translation_status": "尚未翻译",
+      "translation_status": "已译主源604—637页及638页部分；原注1—48；仍在推进",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
