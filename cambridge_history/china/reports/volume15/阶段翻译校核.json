@@ -130,9 +130,9 @@
     "kind": "back_matter",
     "id": "bibliography",
     "markdown": "第十五卷/参考书目（中文）.md",
-    "markdown_sha256": "d87482ee496caa68e9e6fb7b29c94a674945eb09fb10ec58310bc5df171ff130",
-    "status": "已核对五段编者说明及481条参考文献，完成原书第939—962页（源PDF第861—884页）。",
-    "next": "主卷885／原书963页首继续。"
+    "markdown_sha256": "3afd73489e07244988dfb97f543e9efaf3e267996f2f611e5d8959ce382a631d",
+    "status": "已核对五段编者说明及648条参考文献，完成原书第939—970页（源PDF第861—892页）。",
+    "next": "主卷893／原书971页首继续。"
   },
   "pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
@@ -400,6 +400,6 @@
   },
   "bibliography_review_record": {
     "path": "reports/volume15/参考书目阶段校核.json",
-    "sha256": "a55093d41270aace4b787971fda6db38b74888ec046759b98c6e2ef4962d11c3"
+    "sha256": "288fa2950ae80bbdecda3391abd832f31addab6aa3f1796b31d4305865809e48"
   }
 }
