@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-08",
+  "chapter": 12,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    745,
+    746,
+    747,
+    748,
+    749,
+    750,
+    751,
+    752
+  ],
+  "before_pages_sha256": "4f8b24a1c6f9e39d9fab4bac7e6a2f8da4901114b2f4ab5a9d565dce4d13745a",
+  "after_pages_sha256": "ffd243407890ba73ff5f8dd301b9c23cf8f57ba31f92f4a4ced2d56b56a5327d",
+  "applied_count": 7,
+  "total_main_corrections": 2102,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    {
+      "pdf_page": 746,
+      "find": "19$ 5",
+      "replace": "1955",
+      "evidence": "tmp/volume15/chapter12-native/p-746.png",
+      "evidence_sha256": "47da164768e51606a4656d741a38ed9cad63feafb00fdfb950ae757725e9f7b2",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 747,
+      "find": "The pattern 0]Sino- American crises",
+      "replace": "The pattern of Sino-American crises",
+      "evidence": "tmp/volume15/chapter12-native/p-747.png",
+      "evidence_sha256": "abfe8187db1bde13e8f8d9aae1fa7a72abdba281979f63d8aec99d77959006d0",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 749,
+      "find": "19SOS",
+      "replace": "1950s",
+      "evidence": "tmp/volume15/chapter12-native/p-749.png",
+      "evidence_sha256": "89a4f422614093a1903b160940d3dc1602450ea985e6b93be60151671c634a72",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 749,
+      "find": "1949-1969',",
+      "replace": "1949-1969;",
+      "evidence": "tmp/volume15/chapter12-native/p-749.png",
+      "evidence_sha256": "89a4f422614093a1903b160940d3dc1602450ea985e6b93be60151671c634a72",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 750,
+      "find": "by i960",
+      "replace": "by 1960",
+      "evidence": "tmp/volume15/chapter12-native/p-750.png",
+      "evidence_sha256": "00227349c130b3580ff133a61aad9ecdbc5e08e7200e3a8afa640fe21d95378b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 750,
+      "find": "o/Formosan",
+      "replace": "of Formosan",
+      "evidence": "tmp/volume15/chapter12-native/p-750.png",
+      "evidence_sha256": "00227349c130b3580ff133a61aad9ecdbc5e08e7200e3a8afa640fe21d95378b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 751,
+      "find": "3 j 3.",
+      "replace": "353.",
+      "evidence": "tmp/volume15/chapter12-native/p-751.png",
+      "evidence_sha256": "47a60c895d91cf515f2561093a66a49c056bb3030fc164a278a12fd606e6138e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    }
+  ],
+  "scope": "全部所列原图已实际查看；仅这些唯一匹配条目进入修复层。历史事实及其他疑误不由修复程序改写。",
+  "independent_professional_review": false
+}

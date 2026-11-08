@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-08",
+  "chapter": 12,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    737,
+    738,
+    739,
+    740,
+    741,
+    742,
+    743,
+    744
+  ],
+  "before_pages_sha256": "7529a91b60c8b099316d2753d475313443469a60f9643aed82a55ab79661c315",
+  "after_pages_sha256": "4f8b24a1c6f9e39d9fab4bac7e6a2f8da4901114b2f4ab5a9d565dce4d13745a",
+  "applied_count": 12,
+  "total_main_corrections": 2095,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    {
+      "pdf_page": 737,
+      "find": "after 194J",
+      "replace": "after 1945",
+      "evidence": "tmp/volume15/main-visual/detail-p-737.png",
+      "evidence_sha256": "ace105b08575eab665528d3bfc8c52ae92a2eb74eb4d9299d33139af12ac835f",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 737,
+      "find": "{kuoju in Chinese)",
+      "replace": "(kuo yü in Chinese)",
+      "evidence": "tmp/volume15/main-visual/detail-p-737.png",
+      "evidence_sha256": "ace105b08575eab665528d3bfc8c52ae92a2eb74eb4d9299d33139af12ac835f",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 739,
+      "find": "licensedrevolution and theHome Rule movement, iSp)-i94J,   18 j",
+      "replace": "licensed revolution and the Home Rule movement, 1895-1945, 185",
+      "evidence": "tmp/volume15/chapter12-native/p-739.png",
+      "evidence_sha256": "fad90fae98cbc607dd97f53b1e7276387ba05194709a157c767ee15db28de6c7",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 742,
+      "find": "5 2-year-old",
+      "replace": "52-year-old",
+      "evidence": "tmp/volume15/chapter12-native/p-742.png",
+      "evidence_sha256": "fc7e61f7c3bd8682421dbe7c574c026e832f6d89dee645649c9e28868fd37254",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 743,
+      "find": "16 January 19JO",
+      "replace": "16 January 1950",
+      "evidence": "tmp/volume15/chapter12-native/p-743.png",
+      "evidence_sha256": "df1da35edfbfcbca63ea794d991d0f09413ff87bc5a58c1c4751590bd8aaecf4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 743,
+      "find": "j For assessments",
+      "replace": "5 For assessments",
+      "evidence": "tmp/volume15/chapter12-native/p-743.png",
+      "evidence_sha256": "df1da35edfbfcbca63ea794d991d0f09413ff87bc5a58c1c4751590bd8aaecf4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 743,
+      "find": "UnitedStatesforeign policy",
+      "replace": "United States foreign policy",
+      "evidence": "tmp/volume15/chapter12-native/p-743.png",
+      "evidence_sha256": "df1da35edfbfcbca63ea794d991d0f09413ff87bc5a58c1c4751590bd8aaecf4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 743,
+      "find": "Hollington K. T o n g",
+      "replace": "Hollington K. Tong",
+      "evidence": "tmp/volume15/chapter12-native/p-743.png",
+      "evidence_sha256": "df1da35edfbfcbca63ea794d991d0f09413ff87bc5a58c1c4751590bd8aaecf4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 743,
+      "find": "ch. to,",
+      "replace": "ch. 20,",
+      "evidence": "tmp/volume15/chapter12-native/p-743.png",
+      "evidence_sha256": "df1da35edfbfcbca63ea794d991d0f09413ff87bc5a58c1c4751590bd8aaecf4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 743,
+      "find": "611-24",
+      "replace": "612-24",
+      "evidence": "tmp/volume15/chapter12-native/p-743.png",
+      "evidence_sha256": "df1da35edfbfcbca63ea794d991d0f09413ff87bc5a58c1c4751590bd8aaecf4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 743,
+      "find": "1 j (July-September 1963)",
+      "replace": "15 (July-September 1963)",
+      "evidence": "tmp/volume15/chapter12-native/p-743.png",
+      "evidence_sha256": "df1da35edfbfcbca63ea794d991d0f09413ff87bc5a58c1c4751590bd8aaecf4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 744,
+      "find": "Departmint of State Bulletin, 5 July 1950",
+      "replace": "Department of State Bulletin, 3 July 1950",
+      "evidence": "tmp/volume15/chapter12-native/p-744.png",
+      "evidence_sha256": "b4d489dbb575ff5da342b41ffbe38615411d55a6d676a93e75da388e6ea7d09e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    }
+  ],
+  "scope": "全部所列原图已实际查看；仅这些唯一匹配条目进入修复层。历史事实及其他疑误不由修复程序改写。",
+  "independent_professional_review": false
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-08",
+  "chapter": 12,
+  "scope": "章首至759页的局部中文回读修订；不代表已做整章中文通读",
+  "before_sha256": "8ba737b71cbe7cb27e7f2d15f926dfe9dd4df8f9fc7b8c21838b5aa715de9798",
+  "after_sha256": "6bb049df120b5594bdc86f5f313ee70f8e27acc1d3150e05cfe533a0eb9c8d59",
+  "edits": [
+    {
+      "before": "规模最大的之一",
+      "after": "规模最大的顾问团之一"
+    },
+    {
+      "before": "只有同美国“共同同意”，才会",
+      "after": "只有“经双方同意”，才会"
+    },
+    {
+      "before": "监督官员的监察院，<a id=\"pdf-752\"></a><!-- source: 15 中华人民共和国下册（英文原书·缺第1章）.pdf; PDF page 752; original page 830 -->以及主持文官考试的考试院。",
+      "after": "<a id=\"pdf-752\"></a><!-- source: 15 中华人民共和国下册（英文原书·缺第1章）.pdf; PDF page 752; original page 830 -->监督官员的监察院，以及主持文官考试的考试院。"
+    }
+  ]
+}

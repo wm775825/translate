@@ -1,0 +1,167 @@
+{
+  "date": "2026-11-08",
+  "map": 12,
+  "source_pdf_page": 738,
+  "original_page": 816,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_page_image": {
+    "path": "第十五卷/assets/map-12-source-page-p738.tiff",
+    "sha256": "bebcf5f48d469fff0f50e270e505544443f0be09eccbbe54644bdd1f4351d069",
+    "bytes": 38058
+  },
+  "source_page_pixels": [
+    1839,
+    2688
+  ],
+  "crop_box_pixels": [
+    205,
+    295,
+    1640,
+    2410
+  ],
+  "cropped_image": {
+    "path": "第十五卷/assets/map-12-source-p738.png",
+    "sha256": "8de77ff27e46e85bd559c0a243dacff8a01dabd9b1da913e13f5cf072988217f",
+    "bytes": 61673
+  },
+  "cropped_pixels": [
+    1435,
+    2115
+  ],
+  "operation": "保存PDF原始图像对象TIFF；由其原像素裁出地图完整图框，未重绘、缩放、替换或补造内容。",
+  "actual_views": [
+    "tmp/volume15/main-visual/detail-p-738.png",
+    "tmp/volume15/chapter12-native/map-12-native.png",
+    "第十五卷/assets/map-12-source-p738.png"
+  ],
+  "caption_translation": "图12 台湾",
+  "labels": [
+    {
+      "source_label": "FUKIEN",
+      "chinese": "福建"
+    },
+    {
+      "source_label": "Formosa Strait",
+      "chinese": "台湾海峡"
+    },
+    {
+      "source_label": "TAIWAN",
+      "chinese": "台湾"
+    },
+    {
+      "source_label": "Tamsui",
+      "chinese": "淡水"
+    },
+    {
+      "source_label": "Keelung",
+      "chinese": "基隆"
+    },
+    {
+      "source_label": "Taipei",
+      "chinese": "台北"
+    },
+    {
+      "source_label": "Hsinchu",
+      "chinese": "新竹"
+    },
+    {
+      "source_label": "Su-ao",
+      "chinese": "苏澳"
+    },
+    {
+      "source_label": "East-West Highway",
+      "chinese": "东西横贯公路"
+    },
+    {
+      "source_label": "Taichung",
+      "chinese": "台中"
+    },
+    {
+      "source_label": "Hualien",
+      "chinese": "花莲"
+    },
+    {
+      "source_label": "Sun-Moon L.",
+      "chinese": "日月潭"
+    },
+    {
+      "source_label": "Makung",
+      "chinese": "马公"
+    },
+    {
+      "source_label": "PENGHU LIEHTAO (PESCADORES)",
+      "chinese": "澎湖列岛"
+    },
+    {
+      "source_label": "Chia-i",
+      "chinese": "嘉义"
+    },
+    {
+      "source_label": "Tainan",
+      "chinese": "台南"
+    },
+    {
+      "source_label": "Kaohsiung",
+      "chinese": "高雄"
+    },
+    {
+      "source_label": "Ping-tung",
+      "chinese": "屏东"
+    },
+    {
+      "source_label": "T'aitung",
+      "chinese": "台东"
+    },
+    {
+      "source_label": "PACIFIC OCEAN",
+      "chinese": "太平洋"
+    },
+    {
+      "source_label": "SOUTH CHINA SEA",
+      "chinese": "南海"
+    },
+    {
+      "source_label": "Land over 1500m (5000ft)",
+      "chinese": "海拔1500米（5000英尺）以上地区：斜线阴影"
+    },
+    {
+      "source_label": "Population over 2,500,000",
+      "chinese": "人口超过250万：实心圆"
+    },
+    {
+      "source_label": "Population over 1,000,000",
+      "chinese": "人口超过100万：实心方块"
+    },
+    {
+      "source_label": "Population over 500,000",
+      "chinese": "人口超过50万：空心圆"
+    },
+    {
+      "source_label": "Population over 200,000",
+      "chinese": "人口超过20万：空心小方块"
+    },
+    {
+      "source_label": "Population under 200,000",
+      "chinese": "人口不足20万：实心三角"
+    },
+    {
+      "source_label": "Industrial centres",
+      "chinese": "工业中心：空心大方框"
+    },
+    {
+      "source_label": "0—500 km",
+      "chinese": "0—500公里"
+    },
+    {
+      "source_label": "0—300 miles",
+      "chinese": "0—300英里"
+    }
+  ],
+  "source_observations": [
+    "比例尺原印500km及300miles照录；不据地图比例猜改。",
+    "21项地理文字、7项图例及2项比例尺逐项对照，原图未标明人口统计年份。",
+    "737和739正文同句跨越地图页，738页锚保留在接续处，地图移到完整段落后显示。"
+  ],
+  "root_actually_viewed": true,
+  "professional_independent_review": false
+}

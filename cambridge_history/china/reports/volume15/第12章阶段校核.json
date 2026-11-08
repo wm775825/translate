@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-08",
+  "status": "第12章阶段译稿，原章未完成",
+  "markdown": "第十五卷/第12章 国民党统治下的台湾：1949—1982年（中文）.md",
+  "markdown_sha256": "6bb049df120b5594bdc86f5f313ee70f8e27acc1d3150e05cfe533a0eb9c8d59",
+  "full_pdf_pages": [
+    737,
+    759
+  ],
+  "partial_pdf_page": null,
+  "partial_page_end": null,
+  "notes": {
+    "references": 16,
+    "definitions": 16,
+    "display_range": [
+      1,
+      16
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 23,
+    "range": [
+      737,
+      759
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "737至759阶段译文已保存；752二二八段至759逐段回看英文并通读中文，原注13各死亡估计与被杀或被监禁区别及原注14至16完整。753至759全页原图已看并作9处OCR修复。另回读749至759及全部16注，改正一处缺词、一处生硬措辞与752页锚位置，单列局部语言记录；不称整章中文通读。图12及30项对照完整，后续从760页接续。",
+  "next": "主卷PDF760／原书838页开头。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T23:07:47.780961+08:00",
+    "local_images": [
+      {
+        "target": "assets/map-12-source-p738.png",
+        "path": "第十五卷/assets/map-12-source-p738.png",
+        "sha256": "8de77ff27e46e85bd559c0a243dacff8a01dabd9b1da913e13f5cf072988217f"
+      }
+    ],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "5178c6280b78fcd7fe3ff3970eae3c44785c5375842a56fa965543469bc8858d",
+      "full_pdf_pages": [
+        737,
+        744
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "737至744逐段回看英文并通读中文；日本统治遗产、三条发展线索、国民党撤台与杜鲁门政策两段长引文完整，原注1至6齐。737至744全页原图实际看，12处OCR字形/文献定位修复单列。图12原图提取裁切并实际查看，21地理文字、7图例和2比例尺共30项对照；未补统计年份，正文跨地图页同句连续。735分部题名另存，736原图确认空白。",
+      "next": "主卷PDF745／原书823，These actions were intended。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "40d0ccba054ccaa0c66ab1cf59104afbfe91a7a718891a0eecc1bead7c897fdd",
+      "full_pdf_pages": [
+        737,
+        751
+      ],
+      "partial_pdf_page": 752,
+      "partial_page_end": "many of whom were more interested in making personal fortunes out of confiscated Japanese properties than in establishing a just and efficient provincial government.",
+      "content_review": "745至752二二八段前逐段回看英文并通读中文。1954至1958两次台海危机、同盟分歧和双边外交、国防现代化全部措施、国民党政府体制与改造、族群紧张背景完整；原注7至12齐。745至752全页原图实际看，7处OCR修复单列；748苏联代表返安理会月份及承认国家数量/五年说法照原印保留另注，未将大陈岛名改成作者未写出的具体名称。跨页句法连续。",
+      "next": "主卷PDF752／原书830，On 28 February 1947，二二八事件段起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "8ba737b71cbe7cb27e7f2d15f926dfe9dd4df8f9fc7b8c21838b5aa715de9798",
+      "full_pdf_pages": [
+        737,
+        759
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "752二二八段至759逐段回看英文并通读中文；事件及省籍分歧、地方选举/教育/国语措施、威权控制、经济稳定与三阶段土改、农复会全部职能与数字完整。原注13的各死亡估计及一万名被杀或被监禁区别、引述来源链完整保留；原注14至16齐。753至759全页原图实际看，9处OCR修复单列。地主债券跨页句、约三分之一援款与近60%资本形成的关系、4%/3.6%/73%/9000万美元数字复核。",
+      "next": "主卷PDF760／原书838页开头。"
+    }
+  ]
+}
