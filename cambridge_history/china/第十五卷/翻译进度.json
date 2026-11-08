@@ -29,21 +29,21 @@
   "current_chapter": {
     "number": 4,
     "file": "第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
-    "status": "翻译进行中",
+    "status": "内容与章节语言整理完成，PDF待核验",
     "translated_full_pdf_pages": [
       227,
-      298
+      323
     ],
-    "translated_partial_pdf_page": 299,
+    "translated_partial_pdf_page": null,
     "notes_translated": [
       1,
-      264
+      337
     ],
-    "next_source": "主卷PDF299／原书377，The Third Plenum小节，跨300。",
-    "partial_page_end": "This, too, would be used against him.",
-    "last_source_sentence": "This, too, would be used against him.",
-    "review": "295余段至299华大跃进小节结束，逐段回看英文并通读中文。叶李对邓的复杂态度、邓函支持华的未公开/推测、十一大邓妥协及领导层比例范围完整；钢油产量/投资/1974—76损失等值单位逐项核对。原注257—264齐，262未刊讲稿转交细节全译。",
-    "markdown_sha256": "fe558eba582850e938dc9b6a6b6b91b3d880b7eeb9edabb6ff5e0e3573a9f42e"
+    "next_source": "第4章内容译齐，统一语言与术语整理完成；进行四表及原注排版核验，随后第5章324页。",
+    "partial_page_end": null,
+    "last_source_sentence": null,
+    "review": "全章逐块原文对照和中文通读后，本轮53项主谓标点/指代/语义定向整理，另6项核名修订及208/324补来源。梁效据北大校史，牛坊小学据同日同事对应（明确推定），帕金斯据复旦主办方译名。原注337、97页锚与四表分类不变；非独立专业逐句复审，PDF待核验。",
+    "markdown_sha256": "930cb1d5f9af4dd5bba01e398f0792d164136f09582ffaaa0565b726a5d81af6"
   },
   "completed_chapters": [
     2,
@@ -85,7 +85,7 @@
     "note": "第1章另版补译及第2—3章同版全文；当前第4章未收录。"
   },
   "formal_pdf": null,
-  "stage_scope": "阶段PDF含第1章另版补译及第2—3章同版全文；当前维护稿已另行推进至第4章主卷PDF299页部分。",
+  "stage_scope": "阶段PDF含第1章另版补译及第2—3章同版全文；当前维护稿已另行推进至第4章主卷PDF323页。",
   "chapters": [
     {
       "number": 1,
@@ -137,7 +137,7 @@
         227,
         323
       ],
-      "translation_status": "已译主源227—298页及299页部分；原注1—264；仍在推进",
+      "translation_status": "主卷227—323全文、337注、四表译齐；53项定向语言整理与核名完成，PDF待核验，非独立专业精校",
       "same_edition_original_status": "present, not semantically audited"
     },
     {
@@ -256,7 +256,8 @@
   "continuation_instruction": "2026-11-08用户要求继续并翻译完整本书；持续到第15卷全部可得目标内容译完、校订、PDF导出核验，不以单章或阶段稿视作任务完成。",
   "content_complete_chapters": [
     2,
-    3
+    3,
+    4
   ],
   "completed_supplements": [
     {

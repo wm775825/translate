@@ -1,38 +1,38 @@
 {
   "date": "2026-11-08",
-  "status": "第4章阶段译稿，原章未完成",
+  "status": "第4章内容译齐，53项定向语言整理及核名完成，PDF待核验",
   "markdown": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
-  "markdown_sha256": "fe558eba582850e938dc9b6a6b6b91b3d880b7eeb9edabb6ff5e0e3573a9f42e",
+  "markdown_sha256": "930cb1d5f9af4dd5bba01e398f0792d164136f09582ffaaa0565b726a5d81af6",
   "full_pdf_pages": [
     227,
-    298
+    323
   ],
-  "partial_pdf_page": 299,
-  "partial_page_end": "This, too, would be used against him.",
+  "partial_pdf_page": null,
+  "partial_page_end": null,
   "notes": {
-    "references": 264,
-    "definitions": 264,
+    "references": 337,
+    "definitions": 337,
     "display_range": [
       1,
-      264
+      337
     ],
     "missing": []
   },
   "anchors": {
-    "count": 73,
+    "count": 97,
     "range": [
       227,
-      299
+      323
     ],
     "ordered_unique": true
   },
-  "content_review": "295余段至299华大跃进小节结束，逐段回看英文并通读中文。叶李对邓的复杂态度、邓函支持华的未公开/推测、十一大邓妥协及领导层比例范围完整；钢油产量/投资/1974—76损失等值单位逐项核对。原注257—264齐，262未刊讲稿转交细节全译。",
-  "next": "主卷PDF299／原书377，The Third Plenum小节，跨300。",
+  "content_review": "全章逐块原文对照和中文通读后，本轮53项主谓标点/指代/语义定向整理，另6项核名修订及208/324补来源。梁效据北大校史，牛坊小学据同日同事对应（明确推定），帕金斯据复旦主办方译名。原注337、97页锚与四表分类不变；非独立专业逐句复审，PDF待核验。",
+  "next": "第4章内容译齐，统一语言与术语整理完成；进行四表及原注排版核验，随后第5章324页。",
   "independent_professional_review": false,
   "formal_pdf": false,
   "automatic_structure_check": {
     "tool": "scripts/record_volume15_block.py",
-    "checked_at": "2026-11-08T18:56:28.847488+08:00",
+    "checked_at": "2026-11-08T19:16:18.070534+08:00",
     "local_images": [],
     "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
   },
@@ -204,6 +204,90 @@
       "partial_page_end": "At any rate, he rejected the demands of Ch’en and Wang and even refused to allow their speeches to be printed in the conference record.",
       "content_review": "290余段至295拒印陈王发言段逐段回看英文并通读中文。250跨292—293及254跨294—295长注全部译入；逮捕不同地点时间版本并列。root实际看293原图，原印9月7日与前文冲突明确另注；246655—66按原印保留，未改655—56。114ü已据原图释读但其后撇号仍未辨，另注。原注243—256齐。",
       "next": "主卷PDF295／原书373，There is no suggestion in Chinese accounts of this work conference…跨296。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "fe558eba582850e938dc9b6a6b6b91b3d880b7eeb9edabb6ff5e0e3573a9f42e",
+      "full_pdf_pages": [
+        227,
+        298
+      ],
+      "partial_pdf_page": 299,
+      "partial_page_end": "This, too, would be used against him.",
+      "content_review": "295余段至299华大跃进小节结束，逐段回看英文并通读中文。叶李对邓的复杂态度、邓函支持华的未公开/推测、十一大邓妥协及领导层比例范围完整；钢油产量/投资/1974—76损失等值单位逐项核对。原注257—264齐，262未刊讲稿转交细节全译。",
+      "next": "主卷PDF299／原书377，The Third Plenum小节，跨300。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "8e320e4e9b883e3c2dfc11cb46a6431e3c109bbefbe3306ca5bdf4955089d561",
+      "full_pdf_pages": [
+        227,
+        303
+      ],
+      "partial_pdf_page": 304,
+      "partial_page_end": "When he addressed the annual session of the NPC in June, he had to announce that rather than press ahead at the hectic speed he had espoused a year earlier, reassessment by the State Council since the Third Plenum had led to a decision to dedicate the years 1979–81 to “readjusting, restructuring, consolidating and improving” the economy.",
+      "content_review": "299三中全会起至304工业调整段逐段回看英文并通读中文。真理文章三个标题、胡福明原稿与改稿/否认、罗瑞卿作用、真理与毛关系长引均保留；农村公报跨303—304长引全部译入，所有权/决定权/人力资金产品物资/按劳/自留地副业集市/三级所有核算齐。265—285原注完整，前段75%/70%分母进一步明确为十大中央委员类别。",
+      "next": "主卷PDF304／原书382，Democracy Wall小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "b4e1058f008257b1d9cba9a0702041c60f0a73e43c643becd9b707b4a523601f",
+      "full_pdf_pages": [
+        227,
+        307
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "304民主墙至307小节完，逐段回看英文并通读中文。八行诗逐行完整回译；初期正面/随后转折、干部军官动机、对越战争解释与推测、四原则原文proletariat、邓长引及魏案/删宪法部分完整，286—296原注齐。303公报引文按英文去除误添的各尽所劳，只保留按劳分配。",
+      "next": "主卷PDF308／原书386，The fall of Hua Kuo-feng小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "9f8abe606e68351d1051a382d0aafc074540967c75eac2a0e55f4bf8a9f8867f",
+      "full_pdf_pages": [
+        227,
+        309
+      ],
+      "partial_pdf_page": 310,
+      "partial_page_end": "The Hua interregnum had formally ended.",
+      "content_review": "308华垮台至310过渡期结束，逐段回看英文并通读中文。root实看308五中全会月份原图，3月与前文/注304的2月差异分别保留；pragmatic原作者sic明示，华先免实权后去头衔及汪候补末位完整。297—304原注齐。",
+      "next": "主卷PDF310／原书388，TENG HSIAO-P’ING’S PROGRAM小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "a283064862427310baa571429258f3c7eb0e20a42750c30998ea721cff3bb7eb",
+      "full_pdf_pages": [
+        227,
+        313
+      ],
+      "partial_pdf_page": 314,
+      "partial_page_end": "Hu Yao-pang and, to a lesser extent, Chao Tzu-yang had their networks, too, but they were not comparable in power and prestige as allies for governing China.",
+      "content_review": "310邓纲领起至314关系网络段逐段回看英文并通读中文。接班训练、保毛与党正当性张力、审判近73万/近3.5万人数字的指控归属、决议长引及功过平衡、民主制度化质疑完整。保留308/309三个省略号及文献276/278定位，305原交叉304另注未静改，312灰色领袖模型长注齐；原注305—316完整。",
+      "next": "主卷PDF314／原书392，Partly it was a question of emergent factionalism…跨315。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "2f96f3dc4e48f85e4f383db1ae3c6a6d1c87ae20a55a62bf52da0e7db7a38bac",
+      "full_pdf_pages": [
+        227,
+        317
+      ],
+      "partial_pdf_page": 318,
+      "partial_page_end": "As the above account has indicated, how its political influence will be utilized will depend on the CCP’s program and policies.",
+      "content_review": "314派系因素至318党军关系小节结束，逐段回看英文并通读中文。代际/关系/派系/才干/党军多因素均保留，1982国家军委与党的军委逐项区分；彭真长引、双军委关系/作者推测、1987后预测保持原著语境，未改写为今日制度；317—323原注齐，323关于九大合法性长注完整。",
+      "next": "主卷PDF318／原书396，After Mao, what?最后小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "0b9ab8ed569767435c899c492bab7951d1bbe210c13a91cf674780e169313393",
+      "full_pdf_pages": [
+        227,
+        323
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "318末小节至323章末逐段回看英文并通读中文。农村利益/干部转型/城乡改革得失四群体、红专阴阳比喻、意识形态与党正当性/党政关系/法制及最后1989年预叙均完整；337官僚主义全部表现逐项译入，333西欧比较长注完整。root实际看321整页核334formal原注与正文，原样保留未补正文。324—337注齐，全章97页锚、337原注、四中文表已译齐；PDF待核验。",
+      "next": "第4章已译齐；章节复核、表格与原注排版核验后继续主卷PDF324／原书402第5章。"
     }
   ],
   "tables": {
@@ -257,19 +341,44 @@
     "原注23题名1948/英释1949分别保留",
     "原注56起讫23日与两天半不合，照原书说明",
     "原注66最近庐山全会与1969疏散时间不合，照原文说明",
-    "两工厂名称依英文回译，未另核中文原称",
     "中文史料引文依英文回译，未另核中文原典",
     "Chou Chien-p’ing汉字名未核；余表5姓名的外部核字依据另列，不改原书职务",
     "Liu Hsi-ming汉字名未核，保留原转写与原文争议归属",
-    "Liang Hsiao暂按Two Schools回译两校，中文笔名待核",
     "148/149 CQ58原月份4—5月保留",
     "114原图可辨ü，其后独立撇号仍未辨，中文按可辨部分明示，英文共有层未改",
-    "Cow Lane Primary School校名暂回译牛巷小学，保留英文",
-    "原书293页9月7日同前文毛死/四人帮被捕日期冲突，按原图保留并另注"
+    "原书293页9月7日同前文毛死/四人帮被捕日期冲突，按原图保留并另注",
+    "308五中全会原印3月23—29与前文/注304的2月有别，原图保留",
+    "原注334说formal，321原图正文未印此词，原注照录，未补改正文",
+    "北京第27机车车辆厂与上海第17国营棉纺厂名称仍依英文回译，未另核中文原称"
   ],
   "specific_source_visual_checks_by_root": [
     "tmp/volume15/main-visual/detail-p-293.png",
     "tmp/volume15/main-visual/detail-note114-transliteration-p260-520.png",
-    "tmp/volume15/main-visual/detail-note114-word-p260-520.png"
-  ]
+    "tmp/volume15/main-visual/detail-note114-word-p260-520.png",
+    "tmp/volume15/ch4-source-audit-301-323/detail-images/fifth-plenum-month-p308.png",
+    "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-321.png"
+  ],
+  "language_review": {
+    "record": "data/volume15/chapter4-language-edits.json",
+    "language_edits": 53,
+    "name_edits": 6,
+    "scope": "全章逐块回看英文及通读中文，本轮定向整理；非独立专业逐句复审"
+  },
+  "name_checks": {
+    "Liang Hsiao": {
+      "chinese": "梁效",
+      "source": "https://zys.pku.edu.cn/wwbh/wwxx/6bazys362.htm",
+      "note": "只核汉字及两校谐音，未借外部材料改变成立人数和日期"
+    },
+    "Cow Lane Primary School": {
+      "chinese": "牛坊小学",
+      "source": "https://cpc.people.com.cn/n1/2016/0819/c69113-28649477.html",
+      "note": "据同日献首个花圈的同一事件作名称对应，明示推定"
+    },
+    "Dwight Perkins": {
+      "chinese": "德怀特·帕金斯",
+      "source": "https://econ.fudan.edu.cn/info/1024/3417.htm",
+      "note": "译名来自主办方官方报告，未更新原著职衔"
+    }
+  }
 }
