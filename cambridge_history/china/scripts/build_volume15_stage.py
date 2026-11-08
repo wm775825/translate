@@ -103,6 +103,9 @@ def markdown_blocks(text: str):
     # Unix line endings identically. Otherwise CRLF blank lines are mistaken
     # for soft line breaks and can collapse an entire manuscript into a block.
     text = text.replace("\r\n", "\n").replace("\r", "\n")
+    # Markdown permits consecutive definitions without intervening blank
+    # lines. Each unindented definition starts its own note block.
+    text = re.sub(r"(?m)(?<!\n)\n(?=\[\^[^\]\n]+\]:)", "\n\n", text)
     blocks = re.split(r"\n[ \t]*\n", text)
     index = 0
     while index < len(blocks):
@@ -355,7 +358,16 @@ class Renderer:
             widths = [BODY_WIDTH / ncol] * ncol
         # A repeated header is itself a row: leave at least two data rows in
         # the final fragment, rather than counting a header plus one lone row.
-        result = Table(rows, colWidths=widths, repeatRows=1, hAlign="LEFT", rowSplitRange=(2, -3) if len(rows) > 5 else None)
+        statistical = ncol >= 6
+        result = Table(rows, colWidths=widths, repeatRows=1, hAlign="LEFT", rowSplitRange=(2, -3) if len(rows) > 5 and not statistical else None)
+        if statistical and len(rows) > 5:
+            # A split-range constraint can split its remainder again in the
+            # same frame, repeating the header halfway down one page. These
+            # row groups instead keep the final three data rows together.
+            result.setStyle(TableStyle([
+                ("NOSPLIT", (0, 0), (-1, 2)),
+                ("NOSPLIT", (0, -3), (-1, -1)),
+            ]))
         vertical_padding = 3 if ncol == 4 and headers[1] == headers[3] == "中文" else 3.5
         result.setStyle(TableStyle([
             ("VALIGN", (0, 0), (-1, -1), "TOP"),
@@ -489,7 +501,12 @@ class Renderer:
                     story.append(self.paragraph(line.strip(), "body"))
                 continue
             paragraph = self.paragraph(block)
-            if block_index + 1 < len(blocks) and strip_meta(blocks[block_index + 1]).startswith("|"):
+            if re.fullmatch(r"\*\*[^\n]+\*\*", visible) or (
+                block_index + 1 < len(blocks)
+                and strip_meta(blocks[block_index + 1]).startswith("|")
+            ):
+                # Country labels also stay with an intervening grouped-column
+                # explanation and its table, rather than ending a page alone.
                 paragraph.keepWithNext = True
             story.append(paragraph)
         return story

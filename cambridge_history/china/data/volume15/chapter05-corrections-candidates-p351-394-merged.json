@@ -1,0 +1,1438 @@
+{
+  "date": "2026-11-08",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "scope_physical_pages": [
+    351,
+    394
+  ],
+  "applied": false,
+  "candidate_count": 84,
+  "batch_counts": [
+    49,
+    35
+  ],
+  "batch_provenance": [
+    {
+      "file": "data/volume15/chapter5-source-candidates-351-375.json",
+      "sha256": "a37488531039bd5e1b732eebf964bc0cb598c82ec11bc07d135292c1b49f5d54",
+      "candidate_count": 49
+    },
+    {
+      "file": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "sha256": "86f839999f3bee0d65c818bc0e7bfadee032b97940331be4b6e873498d374e8c",
+      "candidate_count": 35
+    }
+  ],
+  "corrections": [
+    {
+      "id": "c05-p351-001",
+      "pdf_page": 351,
+      "original_page": 429,
+      "find": "Soviet-American detente",
+      "replace": "Soviet-American détente",
+      "location": "body",
+      "reason": "原印acute。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-351.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "98fbf0a064619b7a5e442466247f16bae5f1c6379c9fc68c933865a8000c7124",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p352-002",
+      "pdf_page": 352,
+      "original_page": 430,
+      "find": "65 Ibid., 56, 67.",
+      "replace": "63 Ibid., 56, 67.",
+      "location": "note63",
+      "reason": "原印编号63，对应正文63。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-352.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "cc1a12964bcb14a30d370a2fc1fa60fc862c296205d5ae768062428fdcc1987c",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p352-003",
+      "pdf_page": 352,
+      "original_page": 430,
+      "find": "detente when Soviet",
+      "replace": "détente when Soviet",
+      "location": "body",
+      "reason": "原印acute。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-352.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "cc1a12964bcb14a30d370a2fc1fa60fc862c296205d5ae768062428fdcc1987c",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p353-004",
+      "pdf_page": 353,
+      "original_page": 431,
+      "find": "43 I",
+      "replace": "431",
+      "location": "running page number",
+      "reason": "原印431。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "54969fcdb851966ba80d6eac5120b584786b67c925cbaaf8c3ff05dc1b9fea67",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p353-005",
+      "pdf_page": 353,
+      "original_page": 431,
+      "find": "6j Chou's remarks",
+      "replace": "65 Chou's remarks",
+      "location": "note65",
+      "reason": "原印编号65。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "54969fcdb851966ba80d6eac5120b584786b67c925cbaaf8c3ff05dc1b9fea67",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p353-006",
+      "pdf_page": 353,
+      "original_page": 431,
+      "find": "(24 August 1975)",
+      "replace": "(24 August 1973)",
+      "location": "note65",
+      "reason": "原像素清楚为1973。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "54969fcdb851966ba80d6eac5120b584786b67c925cbaaf8c3ff05dc1b9fea67",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p353-007",
+      "pdf_page": 353,
+      "original_page": 431,
+      "find": "Soviet-American detente",
+      "replace": "Soviet-American détente",
+      "location": "body",
+      "reason": "原印acute。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "54969fcdb851966ba80d6eac5120b584786b67c925cbaaf8c3ff05dc1b9fea67",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p354-008",
+      "pdf_page": 354,
+      "original_page": 432,
+      "find": "White Housejears",
+      "replace": "White House years",
+      "location": "note66",
+      "reason": "原印years。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-354.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "d1f6257be437db1c19a5d05e55434c013b6cfc4c2ea1e87d0db9d97c7876d551",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p354-009",
+      "pdf_page": 354,
+      "original_page": 432,
+      "find": "Sino-American detente",
+      "replace": "Sino-American détente",
+      "location": "body",
+      "reason": "原印acute。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-354.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "d1f6257be437db1c19a5d05e55434c013b6cfc4c2ea1e87d0db9d97c7876d551",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p355-010",
+      "pdf_page": 355,
+      "original_page": 433,
+      "find": "Shanghai\nCommunique",
+      "replace": "Shanghai\nCommuniqué",
+      "location": "body",
+      "reason": "原印acute；保留原布局换行。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-355.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "c6580f1c1f65a01110664b98cd5bac47afd4df9fa981ec00770731aebf82f86d",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p357-011",
+      "pdf_page": 357,
+      "original_page": 435,
+      "find": "THE ROAD TO NORMALIZATION, 1 9 7 7 - I 979",
+      "replace": "THE ROAD TO NORMALIZATION, 1977-1979",
+      "location": "section heading",
+      "reason": "原印标题年份1977—1979。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-357.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "da4e8c993504fe90f712d5e55e5f3d10e6492f6c8680024147ee5244472f3aa4",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p358-012",
+      "pdf_page": 358,
+      "original_page": 436,
+      "find": "43^",
+      "replace": "436",
+      "location": "running page number",
+      "reason": "原印436。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-358.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p358-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "a467aaa46343665dd518aed3c78b1c8e88f31673124d4fa68bb177addcb08bf5",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p358-013",
+      "pdf_page": 358,
+      "original_page": 436,
+      "find": "n t h National Congress",
+      "replace": "11th National Congress",
+      "location": "note68",
+      "reason": "原印11th；同注to China原印措辞不改。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-358.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p358-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "a467aaa46343665dd518aed3c78b1c8e88f31673124d4fa68bb177addcb08bf5",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p358-014",
+      "pdf_page": 358,
+      "original_page": 436,
+      "find": "Shanghai Communique",
+      "replace": "Shanghai Communiqué",
+      "location": "body",
+      "reason": "原印acute。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-358.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p358-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "a467aaa46343665dd518aed3c78b1c8e88f31673124d4fa68bb177addcb08bf5",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p359-015",
+      "pdf_page": 359,
+      "original_page": 437,
+      "find": "emerged in the West\nLike",
+      "replace": "emerged in the West....\nLike",
+      "location": "indented quotation",
+      "reason": "原像素West后4点省略标记被漏提。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "a3ca7c7ad0ace45d4e6a9c056d7e2d8ba6191b9763c1b9bbda014a3f3771c397",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p359-016",
+      "pdf_page": 359,
+      "original_page": 437,
+      "find": "frightening]",
+      "replace": "frighten[ing]",
+      "location": "indented quotation",
+      "reason": "原像素为frighten[ing]，保留作者方括号。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "a3ca7c7ad0ace45d4e6a9c056d7e2d8ba6191b9763c1b9bbda014a3f3771c397",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p359-017",
+      "pdf_page": 359,
+      "original_page": 437,
+      "find": "•977;",
+      "replace": "1977;",
+      "location": "note73",
+      "reason": "原印1977。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "a3ca7c7ad0ace45d4e6a9c056d7e2d8ba6191b9763c1b9bbda014a3f3771c397",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p359-018",
+      "pdf_page": 359,
+      "original_page": 437,
+      "find": "WallStreet journal",
+      "replace": "Wall Street Journal",
+      "location": "note73",
+      "reason": "原印分词和Journal首字母。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "a3ca7c7ad0ace45d4e6a9c056d7e2d8ba6191b9763c1b9bbda014a3f3771c397",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p359-019",
+      "pdf_page": 359,
+      "original_page": 437,
+      "find": "attacks on detente",
+      "replace": "attacks on détente",
+      "location": "body",
+      "reason": "原印acute。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "a3ca7c7ad0ace45d4e6a9c056d7e2d8ba6191b9763c1b9bbda014a3f3771c397",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p360-020",
+      "pdf_page": 360,
+      "original_page": 438,
+      "find": "so \" The fact",
+      "replace": "so....\" The fact",
+      "location": "cross-page quotation ending",
+      "reason": "原印so后4点并接内层右引号。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "de06c3dc5b025e69c2e7164d652b703bfff182c102819aea6a54aa16181ede55",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p360-021",
+      "pdf_page": 360,
+      "original_page": 438,
+      "find": "\"detente\"",
+      "replace": "\"détente\"",
+      "location": "indented quotation",
+      "reason": "原印acute。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "de06c3dc5b025e69c2e7164d652b703bfff182c102819aea6a54aa16181ede55",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p360-022",
+      "pdf_page": 360,
+      "original_page": 438,
+      "find": "military\nattaches",
+      "replace": "military\nattachés",
+      "location": "body",
+      "reason": "原印attachés。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "de06c3dc5b025e69c2e7164d652b703bfff182c102819aea6a54aa16181ede55",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p360-023",
+      "pdf_page": 360,
+      "original_page": 438,
+      "find": "memo of j October 1979",
+      "replace": "memo of 5 October 1979",
+      "location": "note78",
+      "reason": "原像素5；原印1979不改。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "de06c3dc5b025e69c2e7164d652b703bfff182c102819aea6a54aa16181ede55",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p361-024",
+      "pdf_page": 361,
+      "original_page": 439,
+      "find": "investment of S600",
+      "replace": "investment of $600",
+      "location": "body amount",
+      "reason": "原印货币符号$。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "f64339031812495e47de865b181853b4abb734bb72f9f5272d97d30833561e02",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p361-025",
+      "pdf_page": 361,
+      "original_page": 439,
+      "find": "imperialism      Moscow",
+      "replace": "imperialism.... Moscow",
+      "location": "body quotation",
+      "reason": "原印4点省略标记被漏提。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "f64339031812495e47de865b181853b4abb734bb72f9f5272d97d30833561e02",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p361-026",
+      "pdf_page": 361,
+      "original_page": 439,
+      "find": "war All [the U.S. ]",
+      "replace": "war.... All [the U.S.]",
+      "location": "indented quotation",
+      "reason": "原像素4点和方括号内空格位置。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "f64339031812495e47de865b181853b4abb734bb72f9f5272d97d30833561e02",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p361-027",
+      "pdf_page": 361,
+      "original_page": 439,
+      "find": "global strategy         The Soviet",
+      "replace": "global strategy.... The Soviet",
+      "location": "indented quotation",
+      "reason": "原像素4点省略标记。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "f64339031812495e47de865b181853b4abb734bb72f9f5272d97d30833561e02",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p361-028",
+      "pdf_page": 361,
+      "original_page": 439,
+      "find": "four modernisations:",
+      "replace": "four modernizations:",
+      "location": "note79",
+      "reason": "原像素书名用z。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "f64339031812495e47de865b181853b4abb734bb72f9f5272d97d30833561e02",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p361-029",
+      "pdf_page": 361,
+      "original_page": 439,
+      "find": "tang-chu fan-hua k'an Su-)ien",
+      "replace": "tang-chü fan-hua k'an Su-lien",
+      "location": "note80",
+      "reason": "原像素chü的ü及Su-lien的l可辨。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "f64339031812495e47de865b181853b4abb734bb72f9f5272d97d30833561e02",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p362-030",
+      "pdf_page": 362,
+      "original_page": 440,
+      "find": "44°",
+      "replace": "440",
+      "location": "running page number",
+      "reason": "原印440。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-362.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p362-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "afe6d2bf1ebffb61cf71e910ac410ea94db295f00a69a50484ff001dde6bd230",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p362-031",
+      "pdf_page": 362,
+      "original_page": 440,
+      "find": "Tiao-yii Tao",
+      "replace": "Tiao-yü Tao",
+      "location": "body place name",
+      "reason": "原印ü，非ii。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-362.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p362-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "afe6d2bf1ebffb61cf71e910ac410ea94db295f00a69a50484ff001dde6bd230",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p362-032",
+      "pdf_page": 362,
+      "original_page": 440,
+      "find": "'235-49-",
+      "replace": "1235-49.",
+      "location": "note83",
+      "reason": "原像素1235—49。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-362.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p362-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "afe6d2bf1ebffb61cf71e910ac410ea94db295f00a69a50484ff001dde6bd230",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p364-033",
+      "pdf_page": 364,
+      "original_page": 442,
+      "find": "joint communique",
+      "replace": "joint communiqué",
+      "location": "body",
+      "reason": "原印acute。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "2c5b04937930abdf796afbd714b30a6049f4d2551c12b3364e4380d1154e51d7",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p364-034",
+      "pdf_page": 364,
+      "original_page": 442,
+      "find": "Shanghai Communique",
+      "replace": "Shanghai Communiqué",
+      "location": "body",
+      "reason": "原印acute。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "2c5b04937930abdf796afbd714b30a6049f4d2551c12b3364e4380d1154e51d7",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p364-035",
+      "pdf_page": 364,
+      "original_page": 442,
+      "find": "[ch'eng-jeri)",
+      "replace": "[ch'eng-jen]",
+      "location": "body romanization",
+      "reason": "原图jen及方括号。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "2c5b04937930abdf796afbd714b30a6049f4d2551c12b3364e4380d1154e51d7",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p364-036",
+      "pdf_page": 364,
+      "original_page": 442,
+      "find": "The China/actor",
+      "replace": "The China factor",
+      "location": "note85",
+      "reason": "原印factor。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "2c5b04937930abdf796afbd714b30a6049f4d2551c12b3364e4380d1154e51d7",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p364-037",
+      "pdf_page": 364,
+      "original_page": 442,
+      "find": "Tie China factor\\",
+      "replace": "The China factor,",
+      "location": "note87",
+      "reason": "原印The和书名后逗号，非反斜线。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "2c5b04937930abdf796afbd714b30a6049f4d2551c12b3364e4380d1154e51d7",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p366-038",
+      "pdf_page": 366,
+      "original_page": 444,
+      "find": "1971—1979-",
+      "replace": "1975-1979.",
+      "location": "note89",
+      "reason": "原像素书名年份1975—1979。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-366.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p366-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "d9f04a5211ce2b057c5337d48a6f8f732b48844b66733b389473aab40f1c2eef",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p369-039",
+      "pdf_page": 369,
+      "original_page": 447,
+      "find": "Power andprinciple",
+      "replace": "Power and principle",
+      "location": "note90",
+      "reason": "原印词间分开。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-369.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "6191f170ec5b7029b8392b8bf03825f45191f19f229b859fdae7c253bc4fdfdc",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p370-040",
+      "pdf_page": 370,
+      "original_page": 448,
+      "find": "\"3-33-",
+      "replace": "113-33.",
+      "location": "note91",
+      "reason": "原图113—33。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-370.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "af8d76cd2c7adeea8adb550223e39b0f243eb12c81b2f90340aaa25807ee6cf0",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p371-041",
+      "pdf_page": 371,
+      "original_page": 449,
+      "find": "CQ, IOJ (March 1986)",
+      "replace": "CQ, 105 (March 1986)",
+      "location": "note92",
+      "reason": "原像素105。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-371.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p371-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "f6b1a34b33b722c8663efc807a34adbbd04942a4314ce0458ddad4e4d1e80ae8",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p371-042",
+      "pdf_page": 371,
+      "original_page": 449,
+      "find": "1986), 2).",
+      "replace": "1986), 23.",
+      "location": "note92",
+      "reason": "原像素23。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-371.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p371-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "f6b1a34b33b722c8663efc807a34adbbd04942a4314ce0458ddad4e4d1e80ae8",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p372-043",
+      "pdf_page": 372,
+      "original_page": 450,
+      "find": "4J0",
+      "replace": "450",
+      "location": "running page number",
+      "reason": "原印450。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "63bec3330fded169b0803e6d0fbe7ffe117d805e13780b45039099f8702bd6af",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p372-044",
+      "pdf_page": 372,
+      "original_page": 450,
+      "find": "Los Angeles Timts",
+      "replace": "Los Angeles Times",
+      "location": "note94",
+      "reason": "原印Times。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "63bec3330fded169b0803e6d0fbe7ffe117d805e13780b45039099f8702bd6af",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p372-045",
+      "pdf_page": 372,
+      "original_page": 450,
+      "find": "N I T , 20 April",
+      "replace": "NYT, 20 April",
+      "location": "note95",
+      "reason": "原印NYT。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "63bec3330fded169b0803e6d0fbe7ffe117d805e13780b45039099f8702bd6af",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p372-046",
+      "pdf_page": 372,
+      "original_page": 450,
+      "find": "Bei/ing Review",
+      "replace": "Beijing Review",
+      "location": "note96",
+      "reason": "原印Beijing。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "63bec3330fded169b0803e6d0fbe7ffe117d805e13780b45039099f8702bd6af",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p373-047",
+      "pdf_page": 373,
+      "original_page": 451,
+      "find": "policy-making in China,\" 59.",
+      "replace": "policy-making in China,\" 39.",
+      "location": "note97",
+      "reason": "原像素定位39。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-373.png",
+        "tmp/volume15/ch5-source-audit-351-375/native-details/p373-native-footer.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "5a677a9ca132bf4c80e0fb44476ba11f8ebe21d18578b64417adb2c5032dccb4",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p374-048",
+      "pdf_page": 374,
+      "original_page": 452,
+      "find": "with an arms control treaty.\" Teng",
+      "replace": "with an arms control treaty.99 Teng",
+      "location": "body call99",
+      "reason": "原印上标99，非右引号。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-374.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "512079a7e730afb894b2a6b247c17e3affa99d70c5edac0a3ab898d392e6d30d",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "id": "c05-p375-049",
+      "pdf_page": 375,
+      "original_page": 453,
+      "find": "Power andprinciple",
+      "replace": "Power and principle",
+      "location": "note100",
+      "reason": "原印词间分开。",
+      "kind": "image_confirmed_extraction_error",
+      "evidence": [
+        "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-375.png"
+      ],
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "2fda8412af367449964577d8df360157c280d2b904d0df33f33ca9f714c7760f",
+      "expected_occurrences": 1,
+      "status": "confirmed_pending_parent_authorization",
+      "applied": false,
+      "source_batch": "data/volume15/chapter5-source-candidates-351-375.json"
+    },
+    {
+      "pdf_page": 376,
+      "find": "Hung-cb'i further observed",
+      "replace": "Hung-ch'i further observed",
+      "evidence": "tmp/volume15/main-visual/main-contact-376-380.jpg",
+      "evidence_sha256": "f6dfe0558e9c1ee8b49251e0d3c85e402effab2850a29494ef4a6fb5fba94cf8",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c001",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 376,
+      "find": "wei-hsien yii pao-wei",
+      "replace": "wei-hsien yü pao-wei",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png",
+      "evidence_sha256": "1b9fbda6d16a18c4a0130202763b698af8ca33d8dc5c8b5b0798396f88b2cf1a",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c002",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 376,
+      "find": "HC, u\n    (November 1979)",
+      "replace": "HC, 11\n    (November 1979)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png",
+      "evidence_sha256": "1b9fbda6d16a18c4a0130202763b698af8ca33d8dc5c8b5b0798396f88b2cf1a",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c003",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 376,
+      "find": "HC, 2(16 January",
+      "replace": "HC, 2 (16 January",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png",
+      "evidence_sha256": "1b9fbda6d16a18c4a0130202763b698af8ca33d8dc5c8b5b0798396f88b2cf1a",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c004",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 377,
+      "find": "counterencirclemetit",
+      "replace": "counterencirclement",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-377.png",
+      "evidence_sha256": "45426e8bbe5d39c654efdf6110c6695b8166f45314d3791f541f2592ef1dfa13",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c005",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 378,
+      "find": "23.io(October 1983)",
+      "replace": "23.10 (October 1983)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-378.png",
+      "evidence_sha256": "6f8f4023ac900b33f80c74c148631947cc0bc377429513a2a6eb4d09ee9b564c",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c006",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 379,
+      "find": "a relendessly expansionist",
+      "replace": "a relentlessly expansionist",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png",
+      "evidence_sha256": "98fa760c3fc6a34588d8aaaab05b6c9e371cadfbcbb2c6923cb3445a415d67b0",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c007",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 379,
+      "find": "wasfirstand",
+      "replace": "was first and",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png",
+      "evidence_sha256": "98fa760c3fc6a34588d8aaaab05b6c9e371cadfbcbb2c6923cb3445a415d67b0",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c008",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 380,
+      "find": "period of peace secured Not only",
+      "replace": "period of peace secured.... Not only",
+      "evidence": "tmp/volume15/main-visual/detail-p-380.png",
+      "evidence_sha256": "fad2d33722dc68048ace0d1b3a056b55681ecba11232ed33aa2d59991d6dfb7c",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图四个句点在raw漏出。",
+      "candidate_id": "chapter05-p376-394-c009",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 380,
+      "find": "Hsiao-p'ing iven-hsuan",
+      "replace": "Hsiao-p'ing wen-hsuan",
+      "evidence": "tmp/volume15/main-visual/detail-p-380.png",
+      "evidence_sha256": "fad2d33722dc68048ace0d1b3a056b55681ecba11232ed33aa2d59991d6dfb7c",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c010",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 380,
+      "find": "p'ing), 169-9J.",
+      "replace": "p'ing), 169-95.",
+      "evidence": "tmp/volume15/main-visual/detail-p-380.png",
+      "evidence_sha256": "fad2d33722dc68048ace0d1b3a056b55681ecba11232ed33aa2d59991d6dfb7c",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c011",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 383,
+      "find": "n o For representative examples",
+      "replace": "110 For representative examples",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c012",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 383,
+      "find": "Yang Tung-Hang",
+      "replace": "Yang Tung-liang",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c013",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 383,
+      "find": "Report: China, j March 1981",
+      "replace": "Report: China, 5 March 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c014",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 383,
+      "find": "activities,\"/Af/P, 50 March 1981",
+      "replace": "activities,\" JMJP, 30 March 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c015",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 383,
+      "find": "Report: China, 1 j May 1981",
+      "replace": "Report: China, 15 May 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c016",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 383,
+      "find": "82.48J (September 1983)",
+      "replace": "82.485 (September 1983)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c017",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 384,
+      "find": "112 N C N A ,",
+      "replace": "112 NCNA,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-384.png",
+      "evidence_sha256": "778c8994116a0727746ccab60822f5722161b0ec14e200b03ac4088bd82682b8",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c018",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 384,
+      "find": "ibid., n June 1981",
+      "replace": "ibid., 11 June 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-384.png",
+      "evidence_sha256": "778c8994116a0727746ccab60822f5722161b0ec14e200b03ac4088bd82682b8",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c019",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 385,
+      "find": "political entity     There are",
+      "replace": "political entity.... There are",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图四个句点在raw漏出。",
+      "candidate_id": "chapter05-p376-394-c020",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 385,
+      "find": "country's favor      China hopes",
+      "replace": "country's favor.... China hopes",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图四个句点在raw漏出。",
+      "candidate_id": "chapter05-p376-394-c021",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 385,
+      "find": "should not be one-sided\nIt is nothing",
+      "replace": "should not be one-sided....\nIt is nothing",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图四个句点在raw漏出。",
+      "candidate_id": "chapter05-p376-394-c022",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 385,
+      "find": "China will not collapse The Chinese",
+      "replace": "China will not collapse.... The Chinese",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图四个句点在raw漏出。",
+      "candidate_id": "chapter05-p376-394-c023",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 385,
+      "find": "11 j \"A key link",
+      "replace": "115 \"A key link",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c024",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 385,
+      "find": "Mingpao, 2j August 1981",
+      "replace": "Ming pao, 25 August 1981",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c025",
+      "reviewer": "technical_second_reader",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 387,
+      "find": "joint\ncommunique governing",
+      "replace": "joint\ncommuniqué governing",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-387.png; body accent, visible in note crop above original note 118; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c026",
+      "reviewer": "primary_technical_auditor",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 387,
+      "find": "Department ofState Bulletin",
+      "replace": "Department of State Bulletin",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-387.png; original note 118 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c027",
+      "reviewer": "primary_technical_auditor",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 388,
+      "find": "the communique ex-",
+      "replace": "the communiqué ex-",
+      "evidence": "tmp/volume15/main-visual/detail-p-388.png; body acute accent; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c028",
+      "reviewer": "primary_technical_auditor",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 388,
+      "find": "Kuan-yii wo-kuo",
+      "replace": "Kuan-yü wo-kuo",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png; original note 119 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c029",
+      "reviewer": "primary_technical_auditor",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 388,
+      "find": "8(i6April 1982)",
+      "replace": "8 (16 April 1982)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png; original note 119 issue/date; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c030",
+      "reviewer": "primary_technical_auditor",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 389,
+      "find": "Perez de Cuellar",
+      "replace": "Perez de Cuéllar",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png; body name acute accent; only surname accent visible in source; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c031",
+      "reviewer": "primary_technical_auditor",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 389,
+      "find": "i2i Ibid.",
+      "replace": "121 Ibid.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png; original note 121 number; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c032",
+      "reviewer": "primary_technical_auditor",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 390,
+      "find": "sale communique had",
+      "replace": "sale communiqué had",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-390.png; body acute accent, visible in note crop; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c033",
+      "reviewer": "primary_technical_auditor",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 392,
+      "find": "47°",
+      "replace": "470",
+      "evidence": "tmp/volume15/main-visual/detail-p-392.png; header printed page number; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c034",
+      "reviewer": "primary_technical_auditor",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    },
+    {
+      "pdf_page": 393,
+      "find": "IZJ Sec Samuel",
+      "replace": "125 See Samuel",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-393.png; original note 125 number and initial word; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c035",
+      "reviewer": "primary_technical_auditor",
+      "source_batch": "data/volume15/chapter05-corrections-candidates-p376-394.json"
+    }
+  ],
+  "source_anomalies_not_repaired": [
+    {
+      "pdf_page": 380,
+      "printed_page": 458,
+      "kind": "现存PDF原图重复错行及可见缺项",
+      "raw_fragment": "address, Teng set forth three main goals for the 1980s: (1) \"to oppose\nhegemonism still seemed very short on details. Finally, Teng's attention to\nmotherland,\" and (3) \"to step up economic construction.\"",
+      "raw_unique_match_count": 1,
+      "evidence": "tmp/volume15/main-visual/detail-source-wrong-line-p380-260.png",
+      "evidence_sha256": "e4332eb0a289f6c790d9c8f538fd9672235eed9f1aefb06be7c0ddde55c54ffa",
+      "visible_repeated_line": "hegemonism still seemed very short on details. Finally, Teng's attention to",
+      "comment": "该整行也出现在下方正文；原图在第(1)项后直接续motherland并出现第(3)项，第(2)项不可见，不能从本页恢复缺文。此为源PDF图像本有情况，不作为OCR修复，未推测缺失文字，也未断言其他纸本版本同误。",
+      "status": "原文保留；已通知主核，引用内容另核由根代理决定。",
+      "applied": false,
+      "primary_auditor_independent_review": {
+        "actual_viewed": "tmp/volume15/main-visual/detail-p-380.png",
+        "result": "同样确认原图首段整行与下方正文重复，(2)未显示；不是OCR损坏，不在提取层补文。",
+        "cited_source_to_check_separately": "原注107指16 January 1980, The present situation and our tasks, in Teng Hsiao-p’ing wen-hsuan, 169–95；本次未核外部引文版本。"
+      }
+    }
+  ],
+  "source_wording_to_preserve": [
+    {
+      "pdf_page": 358,
+      "location": "note68 title",
+      "source_reading": "Communist Party to China",
+      "handling": "原像素确印to，不按标准书名静默改of。"
+    },
+    {
+      "pdf_page": 369,
+      "location": "body first paragraph",
+      "source_reading": "global rather then a regional context",
+      "handling": "原图确印then，保留原书措辞，不当OCR修than。"
+    }
+  ],
+  "validation": "Every find is unique in raw/current and sequential in-memory replacement; no duplicate page/find pair. No shared data written."
+}

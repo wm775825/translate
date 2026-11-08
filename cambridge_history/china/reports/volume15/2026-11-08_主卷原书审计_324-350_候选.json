@@ -1,0 +1,460 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 5,
+  "pdf_page_range": [
+    324,
+    350
+  ],
+  "printed_page_range": [
+    402,
+    428
+  ],
+  "scope": "只读英文原书技术审计；题名/目录署名、原注、数字/书目/转写及引文省略号等明确OCR核对。324—337为独立第二技术读者，338—350为主技术代理；两人各自查看源图。非全范围逐句语义审计，也不涉及中文。",
+  "outputs": {
+    "identity": "data/volume15/chapter05-source-identity.json",
+    "candidates": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+    "notes": "data/volume15/chapter05-note-inventory-p324-350.json"
+  },
+  "candidate_count": 71,
+  "candidate_count_by_reviewer": {
+    "second_reader_324_337": 22,
+    "primary_338_350": 49
+  },
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "sequential_in_memory_unique_match_every_row": true,
+    "shared_source_files_modified": false
+  },
+  "application_state": {
+    "applied": false,
+    "shared_pages_corrections_english_manuscript_not_written": true,
+    "source_pdf_not_modified": true,
+    "chinese_progress_readme_not_modified": true,
+    "git_commit_not_made": true
+  },
+  "chapter_identity": {
+    "chapter": 5,
+    "title": "The opening to America",
+    "chapter_opening_pdf_page": 324,
+    "printed_page": 402,
+    "author": "Jonathan D. Pollack",
+    "author_affiliation_as_printed": "Corporate Research Manager for International Policy, The RAND Corporation",
+    "attribution_evidence": {
+      "directory_pdf_page": 8,
+      "directory_printed_page": "viii",
+      "directory_image": "tmp/volume15/main-visual/detail-p-8.png",
+      "actual_chapter_opening_image": "tmp/volume15/main-visual/detail-p-324.png",
+      "chapter_opening_repeats_byline": false,
+      "comparison": "目录的题名、章号、原书起页402与实际章首页一致；作者和职衔明确来自目录，章首不重复署名。"
+    },
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "primary_auditor_confirmation": {
+      "actual_viewed": [
+        "tmp/volume15/main-visual/p-8.png",
+        "tmp/volume15/main-visual/p-324.png"
+      ],
+      "result": "目录题名、章号5、印402与实际章首相符；Jonathan D. Pollack及历史职衔只据目录署名，不当作章首重复署名或当前职衔。"
+    },
+    "unnumbered_author_note": {
+      "pdf_page": 324,
+      "text": "The opinions in this essay are the author's and do not reflect the views of the RAND Corporation or any of its governmental sponsors.",
+      "evidence": "tmp/volume15/main-visual/detail-p-324.png",
+      "classification": "实质性不编号作者声明；不是版权页脚，也不编号为原注1。"
+    }
+  },
+  "unnumbered_author_note": {
+    "pdf_page": 324,
+    "text": "The opinions in this essay are the author's and do not reflect the views of the RAND Corporation or any of its governmental sponsors.",
+    "evidence": "tmp/volume15/main-visual/detail-p-324.png",
+    "classification": "实质性不编号作者声明；不是版权页脚，也不编号为原注1。"
+  },
+  "headings": [
+    {
+      "pdf_page": 326,
+      "printed_page": 404,
+      "text": "THE POLITICAL PROCESS AND CHINESE FOREIGN POLICY"
+    },
+    {
+      "pdf_page": 329,
+      "printed_page": 407,
+      "text": "THE ROAD TO PEKING, 1968-1972"
+    },
+    {
+      "pdf_page": 348,
+      "printed_page": 426,
+      "text": "STAGNATION AND TURMOIL, 1973-1976"
+    }
+  ],
+  "original_notes": {
+    "range": [
+      1,
+      60
+    ],
+    "definitions": 60,
+    "continuous": true,
+    "cross_page_definitions": []
+  },
+  "complex_layout": {
+    "tables": [],
+    "figures": [],
+    "maps": [],
+    "noteworthy_block_quotations_pdf_pages": [
+      327,
+      332,
+      336,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      350
+    ],
+    "recovered_visible_ellipsis_locations": [
+      {
+        "pdf_page": 332,
+        "source": "cations.... We should"
+      },
+      {
+        "pdf_page": 336,
+        "source": "you.... The result"
+      },
+      {
+        "pdf_page": 340,
+        "source": "deeds.\".... One; enemy.... The; tactics.... The"
+      },
+      {
+        "pdf_page": 342,
+        "source": "revisionists.... Because"
+      },
+      {
+        "pdf_page": 343,
+        "source": "U. N...."
+      },
+      {
+        "pdf_page": 350,
+        "source": "being.... Do not"
+      }
+    ],
+    "classification": "省略号是作者所引外文的展示删节；提取遗漏依原图补回，不补写删略的内容。"
+  },
+  "body_continuities": [
+    {
+      "from_pdf_page": 324,
+      "to_pdf_page": 325,
+      "end": "Mao's foreign",
+      "start": "policy directives"
+    },
+    {
+      "from_pdf_page": 325,
+      "to_pdf_page": 326,
+      "end": "it is first",
+      "start": "necessary to sketch"
+    },
+    {
+      "from_pdf_page": 326,
+      "to_pdf_page": 327,
+      "end": "affirmed:",
+      "start": "In [Mao's] later years"
+    },
+    {
+      "from_pdf_page": 327,
+      "to_pdf_page": 328,
+      "end": "a broader process",
+      "start": "of strategic and political reassessment"
+    },
+    {
+      "from_pdf_page": 328,
+      "to_pdf_page": 329,
+      "end": "weaken China in its",
+      "start": "dealings with other states."
+    },
+    {
+      "from_pdf_page": 329,
+      "to_pdf_page": 330,
+      "end": "It was only following",
+      "start": "the Soviet invasion"
+    },
+    {
+      "from_pdf_page": 330,
+      "to_pdf_page": 331,
+      "end": "its air and naval",
+      "start": "power deployed"
+    },
+    {
+      "from_pdf_page": 331,
+      "to_pdf_page": 332,
+      "end": "possibilities for any",
+      "start": "near-term improvement"
+    },
+    {
+      "from_pdf_page": 332,
+      "to_pdf_page": 333,
+      "end": "China",
+      "start": "seemed increasingly on a war footing"
+    },
+    {
+      "from_pdf_page": 333,
+      "to_pdf_page": 334,
+      "end": "United States from",
+      "start": "any Soviet coercive designs"
+    },
+    {
+      "from_pdf_page": 334,
+      "to_pdf_page": 335,
+      "end": "largely in a",
+      "start": "shambles"
+    },
+    {
+      "from_pdf_page": 335,
+      "to_pdf_page": 336,
+      "end": "becomes more com-",
+      "start": "prehensible."
+    },
+    {
+      "from_pdf_page": 336,
+      "to_pdf_page": 337,
+      "end": "as coequal",
+      "start": "threats to Chinese security."
+    },
+    {
+      "from_pdf_page": 337,
+      "to_pdf_page": 338,
+      "end": "If",
+      "start": "more compelling evidence existed of Lin’s working “hand in glove”...",
+      "review": "338原文与原图由主技术代理接续读取。"
+    },
+    {
+      "from_pdf_page": 338,
+      "to_pdf_page": 339,
+      "end": "In retro-",
+      "start": "spect, it appears..."
+    },
+    {
+      "from_pdf_page": 339,
+      "to_pdf_page": 340,
+      "end": "Chou supplied it during",
+      "start": "Kissinger’s first visit..."
+    },
+    {
+      "from_pdf_page": 340,
+      "to_pdf_page": 341,
+      "end": "The Nixon visit was the",
+      "start": "crucial opening move..."
+    },
+    {
+      "from_pdf_page": 342,
+      "to_pdf_page": 343,
+      "end": "in exchange for Chinese support for U.S. policy",
+      "start": "in other areas."
+    },
+    {
+      "from_pdf_page": 344,
+      "to_pdf_page": 345,
+      "end": "did not reflect Chinese foreign",
+      "start": "policy."
+    },
+    {
+      "from_pdf_page": 345,
+      "to_pdf_page": 346,
+      "end": "With",
+      "start": "this prospect in mind...",
+      "type": "block quotation continues"
+    },
+    {
+      "from_pdf_page": 346,
+      "to_pdf_page": 347,
+      "end": "The consequences ... were also",
+      "start": "important..."
+    },
+    {
+      "from_pdf_page": 348,
+      "to_pdf_page": 349,
+      "end": "hostilities in",
+      "start": "Vietnam."
+    },
+    {
+      "from_pdf_page": 349,
+      "to_pdf_page": 350,
+      "end": "a major expansion of",
+      "start": "China’s foreign policy activities..."
+    },
+    {
+      "pdf_page": 350,
+      "last_visible_body_text": "foreign relations dwindling to near zero.",
+      "status": "页末完整段落；未将此当作本章结束。"
+    }
+  ],
+  "source_readings_preserved": [
+    {
+      "pdf_page": 330,
+      "note": 7,
+      "text": "Sino-American detente; CQ, 82 June 1980, 336",
+      "comment": "原图detente无重音符，82之后无日期括号，保持原书。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-330.png"
+    },
+    {
+      "pdf_page": 333,
+      "text": "On 5 March – the day of the first clashes on Chen-pao Island – Chou",
+      "comment": "原书明确印5 March；原书年代/事实疑误保留，不用历史常识改为2 March。",
+      "evidence": "tmp/volume15/main-visual/detail-p-333.png"
+    },
+    {
+      "pdf_page": 333,
+      "note": 9,
+      "text": "Chien-ying chuan-lueh",
+      "comment": "原图lueh无ü，保持所印字形。",
+      "evidence": "tmp/volume15/main-visual/detail-note9-p333-520.png"
+    },
+    {
+      "pdf_page": 337,
+      "note": 20,
+      "text": "Chou En-lai, Report to the Tenth CCP National Congress\"",
+      "comment": "原图题名前无成对开引号，末尾有闭引号；不在OCR层补造开引号。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-337.png"
+    },
+    {
+      "pdf_page": 340,
+      "note": 29,
+      "text": "Informatin Service; Daily Report East: Europe",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png",
+      "comment": "原图Information一词确漏o，East后的冒号位置亦如印；只修首字母l/I识别，保留Informatin，不静默补o或移冒号。"
+    },
+    {
+      "pdf_page": 341,
+      "location": "block quotation from Edgar Snow",
+      "text": "the Cambodian invasion of March 1970",
+      "evidence": "tmp/volume15/main-visual/detail-p-341.png",
+      "comment": "原图实印March，保留作者引文月份，不按外部历史日期改写。"
+    },
+    {
+      "pdf_page": 344,
+      "location": "body",
+      "text": "Kissinger’s second visit to Peking in November",
+      "evidence": "tmp/volume15/main-visual/detail-p-344.png",
+      "comment": "原图实印November；与本章348页写25 October 1971同时为second visit存在月分差异，两处照原文保留。"
+    },
+    {
+      "pdf_page": 348,
+      "location": "body",
+      "text": "25 October 1971, at the very time when Kissinger was making a second visit",
+      "evidence": "tmp/volume15/main-visual/p-348.png",
+      "comment": "与344页月份差异分开记录，不统一改写；这里只记录源书措辞。"
+    },
+    {
+      "pdf_page": 348,
+      "location": "body below new major heading",
+      "text": "the signing of the Paris peace accords ... on 23 January 1973",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-348.png",
+      "comment": "原图日期23 January 1973照录，不在技术OCR层以外部日期推改。"
+    },
+    {
+      "pdf_page": 350,
+      "location": "first paragraph",
+      "text": "Febuary 1973",
+      "evidence": "tmp/volume15/main-visual/detail-p-350.png",
+      "comment": "原图实印漏r的Febuary；保留，不作为OCR改成February。"
+    },
+    {
+      "pdf_page": 350,
+      "location": "Mao quotation",
+      "text": "Do not take matters on this world so rapidly.",
+      "evidence": "tmp/volume15/main-visual/detail-p-350.png",
+      "comment": "原图介词on照录，不凭英语习惯改成in。"
+    }
+  ],
+  "generated_images": {
+    "130dpi_pdf_pages": [
+      324,
+      350
+    ],
+    "260dpi_full_and_note_crop_pdf_pages": [
+      324,
+      350
+    ],
+    "body_contacts": [
+      "tmp/volume15/main-visual/main-contact-324-328.jpg",
+      "tmp/volume15/main-visual/main-contact-329-333.jpg",
+      "tmp/volume15/main-visual/main-contact-334-338.jpg",
+      "tmp/volume15/main-visual/main-contact-339-343.jpg",
+      "tmp/volume15/main-visual/main-contact-344-348.jpg",
+      "tmp/volume15/main-visual/main-contact-349-350.jpg"
+    ]
+  },
+  "actually_viewed": {
+    "second_reader": [
+      "tmp/volume15/main-visual/detail-p-8.png",
+      "tmp/volume15/main-visual/detail-p-324.png",
+      "tmp/volume15/main-visual/detail-p-331.png",
+      "tmp/volume15/main-visual/detail-p-332.png",
+      "tmp/volume15/main-visual/detail-p-333.png",
+      "tmp/volume15/main-visual/detail-p-334.png",
+      "tmp/volume15/main-visual/detail-note9-p333-520.png",
+      "tmp/volume15/main-visual/main-contact-324-328.jpg",
+      "tmp/volume15/main-visual/main-contact-329-333.jpg",
+      "tmp/volume15/main-visual/main-contact-334-338.jpg",
+      "tmp/volume15/main-visual/detail-notes-p-327.png",
+      "tmp/volume15/main-visual/detail-notes-p-328.png",
+      "tmp/volume15/main-visual/detail-notes-p-329.png",
+      "tmp/volume15/main-visual/detail-notes-p-330.png",
+      "tmp/volume15/main-visual/detail-notes-p-332.png",
+      "tmp/volume15/main-visual/detail-notes-p-333.png",
+      "tmp/volume15/main-visual/detail-notes-p-334.png",
+      "tmp/volume15/main-visual/detail-notes-p-335.png",
+      "tmp/volume15/main-visual/detail-notes-p-336.png",
+      "tmp/volume15/main-visual/detail-notes-p-337.png"
+    ],
+    "second_reader_scope_limit": "联系表334–338中的338为相邻缩略页偶然显示，不计本轮细核。260dpi/520dpi已生成全页与实际查看的PNG逐一列开；无全范围逐句语义审查声明。",
+    "primary": {
+      "130dpi_identity_pages": [
+        8,
+        324
+      ],
+      "body_contacts_pdf_pages": [
+        334,
+        350
+      ],
+      "260dpi_note_crop_pdf_pages": [
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        346,
+        347,
+        348,
+        349,
+        350
+      ],
+      "260dpi_full_pdf_pages": [
+        340,
+        341,
+        342,
+        344,
+        345,
+        347,
+        349,
+        350
+      ],
+      "native_quote_crop": "tmp/volume15/main-visual/chapter05-quotation-p340.png"
+    },
+    "limit": "生成但未实际打开的图片不自动视为已查看；源图全页查看也不等于正文逐字或逐句语义审查。"
+  },
+  "shared_snapshot_at_report": {
+    "pages_sha256": "5678a09c81a741604abc16002a0debe8f2ec07e1a8d84f1a64c8ab4af23ef6fc",
+    "correction_layer_sha256": "a85a371f06c23799286cec6e8068e32a1a0d430a059e12eb31e71d69bf82f350"
+  },
+  "claim_limits": [
+    "未经串行通知不应用候选。",
+    "保持raw字段及原书原文件。",
+    "作者职衔按原书历史署名，不表示当前任职。",
+    "原书疑误与OCR修复分开记录。",
+    "所有中间文件在china/tmp/volume15内。"
+  ]
+}

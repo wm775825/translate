@@ -1,0 +1,320 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 5,
+  "pdf_page_range": [
+    376,
+    394
+  ],
+  "printed_page_range": [
+    454,
+    472
+  ],
+  "scope": "只读技术审计：376—385由第二技术读者、386—394及相邻章末边界由主技术代理据图核对；不含中文，不声称正文逐句或全字审校。",
+  "candidate_count": 35,
+  "reviewer_counts": {
+    "second_reader": 25,
+    "primary": 10
+  },
+  "outputs": {
+    "candidates": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+    "note_inventory": "data/volume15/chapter05-note-inventory-p376-394.json",
+    "chapter_end_boundary": "data/volume15/chapter05-end-boundary.json"
+  },
+  "application_state": {
+    "applied": false,
+    "shared_pages_corrections_english_manuscript_modified": false,
+    "chinese_progress_readme_modified": false,
+    "original_pdf_modified": false,
+    "git_commit_made": false
+  },
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "sequential_in_memory_unique_match_every_row": true
+  },
+  "original_notes": {
+    "range": [
+      101,
+      125
+    ],
+    "definitions": 25,
+    "continuous": true,
+    "cross_page_notes": []
+  },
+  "headings": [
+    {
+      "pdf_page": 377,
+      "printed_page": 455,
+      "text": "China and South Asia"
+    },
+    {
+      "pdf_page": 379,
+      "printed_page": 457,
+      "text": "TOWARD AN INDEPENDENT POSTURE, 1980-1982"
+    },
+    {
+      "pdf_page": 391,
+      "printed_page": 469,
+      "text": "THE IMPLICATIONS OF SINO-AMERICAN RELATIONS"
+    }
+  ],
+  "tables_figures_maps": [],
+  "source_anomalies_not_repaired": [
+    {
+      "pdf_page": 380,
+      "printed_page": 458,
+      "kind": "现存PDF原图重复错行及可见缺项",
+      "raw_fragment": "address, Teng set forth three main goals for the 1980s: (1) \"to oppose\nhegemonism still seemed very short on details. Finally, Teng's attention to\nmotherland,\" and (3) \"to step up economic construction.\"",
+      "raw_unique_match_count": 1,
+      "evidence": "tmp/volume15/main-visual/detail-source-wrong-line-p380-260.png",
+      "evidence_sha256": "e4332eb0a289f6c790d9c8f538fd9672235eed9f1aefb06be7c0ddde55c54ffa",
+      "visible_repeated_line": "hegemonism still seemed very short on details. Finally, Teng's attention to",
+      "comment": "该整行也出现在下方正文；原图在第(1)项后直接续motherland并出现第(3)项，第(2)项不可见，不能从本页恢复缺文。此为源PDF图像本有情况，不作为OCR修复，未推测缺失文字，也未断言其他纸本版本同误。",
+      "status": "原文保留；已通知主核，引用内容另核由根代理决定。",
+      "applied": false,
+      "primary_auditor_independent_review": {
+        "actual_viewed": "tmp/volume15/main-visual/detail-p-380.png",
+        "result": "同样确认原图首段整行与下方正文重复，(2)未显示；不是OCR损坏，不在提取层补文。",
+        "cited_source_to_check_separately": "原注107指16 January 1980, The present situation and our tasks, in Teng Hsiao-p’ing wen-hsuan, 169–95；本次未核外部引文版本。"
+      }
+    }
+  ],
+  "source_readings_preserved": [
+    {
+      "pdf_page": 376,
+      "note": 103,
+      "text": "ch'in-lueh",
+      "comment": "原图lueh未标ü；不依转写惯例补变音符号。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png"
+    },
+    {
+      "pdf_page": 379,
+      "note": 106,
+      "text": "chan-lueh",
+      "comment": "原图lueh未标ü；不依转写惯例补变音符号。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png"
+    },
+    {
+      "pdf_page": 388,
+      "note": 120,
+      "text": "Joao Bernardo Viera",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png",
+      "comment": "原图姓名照录，不按外部惯用拼法补字或重音。"
+    },
+    {
+      "pdf_page": 389,
+      "location": "body name",
+      "text": "Perez de Cuéllar",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png",
+      "comment": "只恢复图上可见的姓氏重音；Perez无可见重音，保持原书。"
+    },
+    {
+      "pdf_page": 390,
+      "location": "between first and second body paragraphs",
+      "text": "colon-like stray mark",
+      "evidence": "tmp/volume15/main-visual/p-390.png",
+      "comment": "原图有点状痕，raw有独立冒号；未擅删除或解释为正文。"
+    }
+  ],
+  "chapter_end_boundary": {
+    "chapter": 5,
+    "actual_chapter_opening_pdf_page": 324,
+    "actual_first_printed_page": 402,
+    "actual_last_text_pdf_page": 394,
+    "actual_last_printed_page": 472,
+    "last_visible_sentence": "The opening to America, therefore, marked a beginning as much as an end.",
+    "last_original_note": {
+      "number": 125,
+      "pdf_page": 393,
+      "printed_page": 471
+    },
+    "following_pages": [
+      {
+        "pdf_page": 395,
+        "nominal_printed_page": 473,
+        "visible_printed_page_number": false,
+        "classification": "Part III divider",
+        "title": "THE CULTURAL REVOLUTION AND ITS AFTERMATH",
+        "belongs_to_chapter5": false,
+        "actually_viewed": "tmp/volume15/main-visual/p-395.png"
+      },
+      {
+        "pdf_page": 396,
+        "nominal_printed_page": 474,
+        "visible_printed_page_number": false,
+        "classification": "blank",
+        "raw_after_footer_removal_repr": "'\\n'",
+        "belongs_to_chapter5": false,
+        "actually_viewed": "tmp/volume15/main-visual/p-396.png"
+      },
+      {
+        "pdf_page": 397,
+        "printed_page": 475,
+        "classification": "Chapter 6 opening",
+        "title": "CHINA’S ECONOMIC POLICY AND PERFORMANCE",
+        "first_section": "INTRODUCTION",
+        "belongs_to_chapter5": false,
+        "actually_viewed": "tmp/volume15/main-visual/p-397.png"
+      }
+    ],
+    "agreement_with_existing_source_audit": "现有source-audit原已列第5章324—394/402—472，本轮据图复核一致；未修改既有结构报告。",
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53"
+  },
+  "body_continuities": [
+    {
+      "from_pdf_page": 375,
+      "to_pdf_page": 376,
+      "end": "confrontation between the",
+      "start": "superpowers.\""
+    },
+    {
+      "from_pdf_page": 376,
+      "to_pdf_page": 377,
+      "end": "But this more",
+      "start": "benign view"
+    },
+    {
+      "from_pdf_page": 377,
+      "to_pdf_page": 378,
+      "end": "Atal Behari Vaj-",
+      "start": "payee,"
+    },
+    {
+      "from_pdf_page": 379,
+      "to_pdf_page": 380,
+      "end": "a conference of high-level",
+      "start": "cadres convened"
+    },
+    {
+      "from_pdf_page": 380,
+      "to_pdf_page": 381,
+      "end": "may have hoped",
+      "start": "for a period of consolidation"
+    },
+    {
+      "from_pdf_page": 381,
+      "to_pdf_page": 382,
+      "end": "constituted potent",
+      "start": "evidence"
+    },
+    {
+      "from_pdf_page": 382,
+      "to_pdf_page": 383,
+      "end": "Chinese officials",
+      "start": "were openly hinting"
+    },
+    {
+      "from_pdf_page": 383,
+      "to_pdf_page": 384,
+      "end": "that he had",
+      "start": "oversold the Sino-American relationship"
+    },
+    {
+      "from_pdf_page": 384,
+      "to_pdf_page": 385,
+      "end": "when American",
+      "start": "intentions were deemed suspect."
+    },
+    {
+      "from_pdf_page": 386,
+      "to_pdf_page": 387,
+      "end": "The United States informed Peking",
+      "start": "that it would approve..."
+    },
+    {
+      "from_pdf_page": 388,
+      "to_pdf_page": 389,
+      "end": "Chinese con-",
+      "start": "cerns about..."
+    },
+    {
+      "from_pdf_page": 389,
+      "to_pdf_page": 390,
+      "end": "Twelfth CCP National",
+      "start": "Congress."
+    },
+    {
+      "from_pdf_page": 391,
+      "to_pdf_page": 392,
+      "end": "at an early date,",
+      "start": "Mao provided the sanction..."
+    },
+    {
+      "from_pdf_page": 392,
+      "to_pdf_page": 393,
+      "end": "in particular",
+      "start": "Peking’s advocacy..."
+    },
+    {
+      "from_pdf_page": 393,
+      "to_pdf_page": 394,
+      "end": "international engagement;",
+      "start": "one could not be achieved without the other."
+    }
+  ],
+  "generated_images": {
+    "130dpi_pdf_pages": [
+      376,
+      397
+    ],
+    "260dpi_primary_range": [
+      386,
+      397
+    ],
+    "body_contacts": [
+      "tmp/volume15/main-visual/main-contact-376-380.jpg",
+      "tmp/volume15/main-visual/main-contact-381-385.jpg",
+      "tmp/volume15/main-visual/main-contact-386-390.jpg",
+      "tmp/volume15/main-visual/main-contact-391-395.jpg",
+      "tmp/volume15/main-visual/main-contact-396-397.jpg"
+    ]
+  },
+  "actually_viewed": {
+    "second_reader": [
+      "tmp/volume15/main-visual/detail-notes-p-375.png",
+      "tmp/volume15/main-visual/detail-p-380.png",
+      "tmp/volume15/main-visual/detail-p-385.png",
+      "tmp/volume15/main-visual/detail-source-wrong-line-p380-260.png",
+      "tmp/volume15/main-visual/main-contact-376-380.jpg",
+      "tmp/volume15/main-visual/main-contact-381-385.jpg",
+      "tmp/volume15/main-visual/detail-notes-p-376.png",
+      "tmp/volume15/main-visual/detail-notes-p-377.png",
+      "tmp/volume15/main-visual/detail-notes-p-378.png",
+      "tmp/volume15/main-visual/detail-notes-p-379.png",
+      "tmp/volume15/main-visual/detail-notes-p-381.png",
+      "tmp/volume15/main-visual/detail-notes-p-382.png",
+      "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "tmp/volume15/main-visual/detail-notes-p-384.png"
+    ],
+    "second_reader_scope_limit": "375仅核下部正文接续及完整原注100；376–385全页联系表和列出的260dpi细图为实际查看范围，不作全范围逐句语义审查声明。",
+    "primary": {
+      "body_contacts_pdf_pages": [
+        386,
+        395
+      ],
+      "260dpi_note_crops_pdf_pages": [
+        386,
+        387,
+        388,
+        389,
+        390,
+        393
+      ],
+      "260dpi_full_pdf_pages": [
+        380,
+        388,
+        392,
+        394
+      ],
+      "130dpi_boundary_pages": [
+        395,
+        396,
+        397
+      ]
+    },
+    "claim_limit": "生成不等于已查看；只对以上实际范围作技术结论，不宣称正文语义已审清。"
+  },
+  "merge_status_351_375": "该批当前仅见tmp工作目录，正式候选交付后再合并唯一命中/原注连续性；未将未交付工作当作已审。"
+}

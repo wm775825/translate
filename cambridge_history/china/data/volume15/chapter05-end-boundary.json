@@ -1,0 +1,45 @@
+{
+  "chapter": 5,
+  "actual_chapter_opening_pdf_page": 324,
+  "actual_first_printed_page": 402,
+  "actual_last_text_pdf_page": 394,
+  "actual_last_printed_page": 472,
+  "last_visible_sentence": "The opening to America, therefore, marked a beginning as much as an end.",
+  "last_original_note": {
+    "number": 125,
+    "pdf_page": 393,
+    "printed_page": 471
+  },
+  "following_pages": [
+    {
+      "pdf_page": 395,
+      "nominal_printed_page": 473,
+      "visible_printed_page_number": false,
+      "classification": "Part III divider",
+      "title": "THE CULTURAL REVOLUTION AND ITS AFTERMATH",
+      "belongs_to_chapter5": false,
+      "actually_viewed": "tmp/volume15/main-visual/p-395.png"
+    },
+    {
+      "pdf_page": 396,
+      "nominal_printed_page": 474,
+      "visible_printed_page_number": false,
+      "classification": "blank",
+      "raw_after_footer_removal_repr": "'\\n'",
+      "belongs_to_chapter5": false,
+      "actually_viewed": "tmp/volume15/main-visual/p-396.png"
+    },
+    {
+      "pdf_page": 397,
+      "printed_page": 475,
+      "classification": "Chapter 6 opening",
+      "title": "CHINA’S ECONOMIC POLICY AND PERFORMANCE",
+      "first_section": "INTRODUCTION",
+      "belongs_to_chapter5": false,
+      "actually_viewed": "tmp/volume15/main-visual/p-397.png"
+    }
+  ],
+  "agreement_with_existing_source_audit": "现有source-audit原已列第5章324—394/402—472，本轮据图复核一致；未修改既有结构报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53"
+}

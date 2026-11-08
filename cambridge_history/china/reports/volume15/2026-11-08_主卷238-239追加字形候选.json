@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "scope": "根代理请求的两个字形定点复核；仅候选，不改共有层。",
+  "candidate_count": 2,
+  "applied": false,
+  "corrections": [
+    {
+      "pdf_page": 238,
+      "find": "Ta-timg-luan-ti",
+      "replace": "Ta-tung-luan-ti",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-238.png；主技术代理实际打开260dpi原图核准；原注40末Wang书名；图上tung清楚，非timg。",
+      "evidence_sha256": "57f7f11fed502a679941c51a029248f9a3a26425227ec18daf3d80212ae2ab53",
+      "raw_unique_match_count": 1,
+      "corrected_unique_match_count": 1,
+      "applied": false
+    },
+    {
+      "pdf_page": 239,
+      "find": "yuan-sbou",
+      "replace": "yuan-shou",
+      "evidence": "tmp/volume15/main-visual/detail-p-239.png；主技术代理实际打开260dpi原图核准；正文head of state的括注；图上shou清楚，非sbou。",
+      "evidence_sha256": "9e0183a5880479f5710bd47df5fca797f42a403f08f189944c9a239537114f6a",
+      "raw_unique_match_count": 1,
+      "corrected_unique_match_count": 1,
+      "applied": false
+    }
+  ],
+  "candidate_file": "data/volume15/chapter04-additional-candidates-p238-239.json",
+  "actually_viewed": [
+    "tmp/volume15/main-visual/detail-notes-p-238.png",
+    "tmp/volume15/main-visual/detail-p-239.png"
+  ],
+  "shared_data_modified": false,
+  "chinese_progress_readme_modified": false,
+  "limits": "仅两个字形，不扩大为整页正文或书目已校净。"
+}

@@ -1,0 +1,248 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 5,
+  "pdf_page_range": [
+    324,
+    350
+  ],
+  "printed_page_range": [
+    402,
+    428
+  ],
+  "original_note_range": [
+    1,
+    60
+  ],
+  "definitions": 60,
+  "continuous": true,
+  "page_inventory": [
+    {
+      "pdf_page": 324,
+      "original_note_numbers": [],
+      "printed_page": 402
+    },
+    {
+      "pdf_page": 325,
+      "original_note_numbers": [],
+      "printed_page": 403
+    },
+    {
+      "pdf_page": 326,
+      "original_note_numbers": [],
+      "printed_page": 404
+    },
+    {
+      "pdf_page": 327,
+      "original_note_numbers": [
+        1,
+        2
+      ],
+      "printed_page": 405
+    },
+    {
+      "pdf_page": 328,
+      "original_note_numbers": [
+        3,
+        4,
+        5
+      ],
+      "printed_page": 406
+    },
+    {
+      "pdf_page": 329,
+      "original_note_numbers": [
+        6
+      ],
+      "printed_page": 407
+    },
+    {
+      "pdf_page": 330,
+      "original_note_numbers": [
+        7
+      ],
+      "printed_page": 408
+    },
+    {
+      "pdf_page": 331,
+      "original_note_numbers": [],
+      "printed_page": 409
+    },
+    {
+      "pdf_page": 332,
+      "original_note_numbers": [
+        8
+      ],
+      "printed_page": 410
+    },
+    {
+      "pdf_page": 333,
+      "original_note_numbers": [
+        9
+      ],
+      "printed_page": 411
+    },
+    {
+      "pdf_page": 334,
+      "original_note_numbers": [
+        10
+      ],
+      "printed_page": 412
+    },
+    {
+      "pdf_page": 335,
+      "original_note_numbers": [
+        11,
+        12
+      ],
+      "printed_page": 413
+    },
+    {
+      "pdf_page": 336,
+      "original_note_numbers": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "printed_page": 414
+    },
+    {
+      "pdf_page": 337,
+      "original_note_numbers": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "printed_page": 415
+    },
+    {
+      "pdf_page": 338,
+      "original_note_numbers": [
+        21,
+        22
+      ],
+      "printed_page": 416
+    },
+    {
+      "pdf_page": 339,
+      "original_note_numbers": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "printed_page": 417
+    },
+    {
+      "pdf_page": 340,
+      "original_note_numbers": [
+        27,
+        28,
+        29
+      ],
+      "printed_page": 418
+    },
+    {
+      "pdf_page": 341,
+      "original_note_numbers": [
+        30,
+        31,
+        32
+      ],
+      "printed_page": 419
+    },
+    {
+      "pdf_page": 342,
+      "original_note_numbers": [
+        33,
+        34
+      ],
+      "printed_page": 420
+    },
+    {
+      "pdf_page": 343,
+      "original_note_numbers": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "printed_page": 421
+    },
+    {
+      "pdf_page": 344,
+      "original_note_numbers": [
+        41,
+        42,
+        43
+      ],
+      "printed_page": 422
+    },
+    {
+      "pdf_page": 345,
+      "original_note_numbers": [
+        44
+      ],
+      "printed_page": 423
+    },
+    {
+      "pdf_page": 346,
+      "original_note_numbers": [
+        45,
+        46,
+        47
+      ],
+      "printed_page": 424
+    },
+    {
+      "pdf_page": 347,
+      "original_note_numbers": [
+        48,
+        49,
+        50,
+        51
+      ],
+      "printed_page": 425
+    },
+    {
+      "pdf_page": 348,
+      "original_note_numbers": [
+        52,
+        53
+      ],
+      "printed_page": 426
+    },
+    {
+      "pdf_page": 349,
+      "original_note_numbers": [
+        54,
+        55,
+        56
+      ],
+      "printed_page": 427
+    },
+    {
+      "pdf_page": 350,
+      "original_note_numbers": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "printed_page": 428
+    }
+  ],
+  "cross_page_footnote_definitions": [],
+  "separate_unnumbered_author_note": {
+    "pdf_page": 324,
+    "text": "The opinions in this essay are the author's and do not reflect the views of the RAND Corporation or any of its governmental sponsors.",
+    "evidence": "tmp/volume15/main-visual/detail-p-324.png",
+    "classification": "实质性不编号作者声明；不是版权页脚，也不编号为原注1。"
+  },
+  "scope_limit": "仅324—350；不能据此断言整章原注已查清。"
+}

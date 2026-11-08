@@ -1,0 +1,31 @@
+{
+  "chapter": 5,
+  "title": "The opening to America",
+  "chapter_opening_pdf_page": 324,
+  "printed_page": 402,
+  "author": "Jonathan D. Pollack",
+  "author_affiliation_as_printed": "Corporate Research Manager for International Policy, The RAND Corporation",
+  "attribution_evidence": {
+    "directory_pdf_page": 8,
+    "directory_printed_page": "viii",
+    "directory_image": "tmp/volume15/main-visual/detail-p-8.png",
+    "actual_chapter_opening_image": "tmp/volume15/main-visual/detail-p-324.png",
+    "chapter_opening_repeats_byline": false,
+    "comparison": "目录的题名、章号、原书起页402与实际章首页一致；作者和职衔明确来自目录，章首不重复署名。"
+  },
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "primary_auditor_confirmation": {
+    "actual_viewed": [
+      "tmp/volume15/main-visual/p-8.png",
+      "tmp/volume15/main-visual/p-324.png"
+    ],
+    "result": "目录题名、章号5、印402与实际章首相符；Jonathan D. Pollack及历史职衔只据目录署名，不当作章首重复署名或当前职衔。"
+  },
+  "unnumbered_author_note": {
+    "pdf_page": 324,
+    "text": "The opinions in this essay are the author's and do not reflect the views of the RAND Corporation or any of its governmental sponsors.",
+    "evidence": "tmp/volume15/main-visual/detail-p-324.png",
+    "classification": "实质性不编号作者声明；不是版权页脚，也不编号为原注1。"
+  }
+}

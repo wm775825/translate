@@ -15,7 +15,7 @@
   "english_manuscripts": [
     {
       "path": "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md",
-      "sha256": "58988c113499bfedb60169d29ce58d3d9fb9c8c86881014f978727dc2757dc17"
+      "sha256": "767864e60cff4a9497d7aa082c6510d4a349658d9d08beda682a9356db7bffd3"
     },
     {
       "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·英文）.md",
@@ -30,7 +30,7 @@
     {
       "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
       "scope": "Only explicitly recorded corrections are applied; all other text remains unreviewed. This is not a whole-page review status.",
-      "applied_count": 878,
+      "applied_count": 1035,
       "applied_corrections": [
         {
           "id": "volume15-p35-ocr-70aa3a370b",
@@ -4811,10 +4811,795 @@
             "tmp/volume15/ch4-bibliography-glyph-review/name-p205/liu-hsin-name-p205-native-crop.png",
             "tmp/volume15/ch4-bibliography-glyph-review/name-p205/liu-hsin-name-p205-520dpi.png"
           ]
+        },
+        {
+          "id": "volume15-p238-ocr-a8e80d366e",
+          "pdf_page": 238,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-238.png；主技术代理实际打开260dpi原图核准；原注40末Wang书名；图上tung清楚，非timg。"
+        },
+        {
+          "id": "volume15-p239-ocr-0972179447",
+          "pdf_page": 239,
+          "evidence": "tmp/volume15/main-visual/detail-p-239.png；主技术代理实际打开260dpi原图核准；正文head of state的括注；图上shou清楚，非sbou。"
+        },
+        {
+          "id": "volume15-p327-ocr-f29c6a02cf",
+          "pdf_page": 327,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-327.png"
+        },
+        {
+          "id": "volume15-p328-ocr-ac01966936",
+          "pdf_page": 328,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-328.png"
+        },
+        {
+          "id": "volume15-p328-ocr-54bcfd293f",
+          "pdf_page": 328,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-328.png"
+        },
+        {
+          "id": "volume15-p328-ocr-0d7b5016a5",
+          "pdf_page": 328,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-328.png"
+        },
+        {
+          "id": "volume15-p329-ocr-8cbd86412a",
+          "pdf_page": 329,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-329.png"
+        },
+        {
+          "id": "volume15-p330-ocr-0caef51e95",
+          "pdf_page": 330,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-330.png"
+        },
+        {
+          "id": "volume15-p331-ocr-4a7d6ac77f",
+          "pdf_page": 331,
+          "evidence": "tmp/volume15/main-visual/detail-p-331.png"
+        },
+        {
+          "id": "volume15-p332-ocr-2109809c1b",
+          "pdf_page": 332,
+          "evidence": "tmp/volume15/main-visual/detail-p-332.png"
+        },
+        {
+          "id": "volume15-p332-ocr-f0a05a8376",
+          "pdf_page": 332,
+          "evidence": "tmp/volume15/main-visual/detail-p-332.png"
+        },
+        {
+          "id": "volume15-p332-ocr-9fb7058d05",
+          "pdf_page": 332,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-332.png"
+        },
+        {
+          "id": "volume15-p333-ocr-a05d0af042",
+          "pdf_page": 333,
+          "evidence": "tmp/volume15/main-visual/detail-note9-p333-520.png"
+        },
+        {
+          "id": "volume15-p333-ocr-4941b4ecc2",
+          "pdf_page": 333,
+          "evidence": "tmp/volume15/main-visual/detail-note9-p333-520.png"
+        },
+        {
+          "id": "volume15-p334-ocr-e9fcbbcbd4",
+          "pdf_page": 334,
+          "evidence": "tmp/volume15/main-visual/detail-p-334.png"
+        },
+        {
+          "id": "volume15-p334-ocr-c61cde5814",
+          "pdf_page": 334,
+          "evidence": "tmp/volume15/main-visual/detail-p-334.png"
+        },
+        {
+          "id": "volume15-p334-ocr-6cc099a234",
+          "pdf_page": 334,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-334.png"
+        },
+        {
+          "id": "volume15-p335-ocr-72a4d9985f",
+          "pdf_page": 335,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-335.png"
+        },
+        {
+          "id": "volume15-p335-ocr-56c992acdd",
+          "pdf_page": 335,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-335.png"
+        },
+        {
+          "id": "volume15-p336-ocr-f4a8f73cb2",
+          "pdf_page": 336,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-336.png"
+        },
+        {
+          "id": "volume15-p336-ocr-ff0eb24bb8",
+          "pdf_page": 336,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-336.png"
+        },
+        {
+          "id": "volume15-p336-ocr-c03b420231",
+          "pdf_page": 336,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-336.png"
+        },
+        {
+          "id": "volume15-p337-ocr-5d5df293b1",
+          "pdf_page": 337,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-337.png"
+        },
+        {
+          "id": "volume15-p337-ocr-8809280b3d",
+          "pdf_page": 337,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-337.png"
+        },
+        {
+          "id": "volume15-p338-ocr-78de0edd4f",
+          "pdf_page": 338,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-338.png; original note 21 document series; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p339-ocr-251a46b61e",
+          "pdf_page": 339,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-339.png; original note 25 number; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p339-ocr-b7eb2c4cf1",
+          "pdf_page": 339,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-339.png; original note 25 title; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p340-ocr-cee052005f",
+          "pdf_page": 340,
+          "evidence": "tmp/volume15/main-visual/detail-p-340.png; body word spacing; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p340-ocr-0b2ced647d",
+          "pdf_page": 340,
+          "evidence": "tmp/volume15/main-visual/detail-p-340.png; body quotation; source four dots after closing quotation mark; additional native crop chapter05-quotation-p340.png viewed; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p340-ocr-c2d214d161",
+          "pdf_page": 340,
+          "evidence": "tmp/volume15/main-visual/detail-p-340.png; body quotation; source four dots; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p340-ocr-71ba0468d3",
+          "pdf_page": 340,
+          "evidence": "tmp/volume15/main-visual/detail-p-340.png; body quotation; source four dots; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p340-ocr-c812ac43c3",
+          "pdf_page": 340,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 27 author; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p340-ocr-0077b3ab13",
+          "pdf_page": 340,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 28 article title; retain source quotation placement; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p340-ocr-bd871bc845",
+          "pdf_page": 340,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 28 series; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p340-ocr-78bf80d45b",
+          "pdf_page": 340,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 28 pages; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p340-ocr-5dd0843240",
+          "pdf_page": 340,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 29 spacing; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p340-ocr-d8d4a6ce7e",
+          "pdf_page": 340,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 29 first capital letter only; original missing-o spelling retained; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p341-ocr-1e8a1218d3",
+          "pdf_page": 341,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-341.png; original note 30 title/pages; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p342-ocr-4f55569e46",
+          "pdf_page": 342,
+          "evidence": "tmp/volume15/main-visual/detail-p-342.png; body quotation; source ellipsis after sentence; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p342-ocr-e2749eb10b",
+          "pdf_page": 342,
+          "evidence": "tmp/volume15/main-visual/detail-p-342.png; body quotation word spacing; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p342-ocr-53a8192577",
+          "pdf_page": 342,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-342.png; original note 34 title; source has space, not a supplied hyphen; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p343-ocr-b25149ce6a",
+          "pdf_page": 343,
+          "evidence": "tmp/volume15/main-visual/detail-p-343.png; body quotation; four dots visibly printed after N; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p343-ocr-b2b1717c24",
+          "pdf_page": 343,
+          "evidence": "tmp/volume15/main-visual/detail-p-343.png; body quotation spacing; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p343-ocr-c3bbced695",
+          "pdf_page": 343,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-343.png; original note 35 number; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p343-ocr-8a9c2f7058",
+          "pdf_page": 343,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-343.png; original note 35 title; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p343-ocr-382e7bc403",
+          "pdf_page": 343,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-343.png; original note 38 title; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p343-ocr-2984f7658a",
+          "pdf_page": 343,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-343.png; original note 40 title; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p343-ocr-ba4273cfc2",
+          "pdf_page": 343,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-343.png; original note 40 final page, distinctly 22 on image; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p344-ocr-c5d2bb40b5",
+          "pdf_page": 344,
+          "evidence": "tmp/volume15/main-visual/detail-p-344.png; body personal name; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p344-ocr-f4a0e4a6ad",
+          "pdf_page": 344,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-344.png; original note 41 newspaper title; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p344-ocr-204bccbed6",
+          "pdf_page": 344,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-344.png; original note 42 title; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p344-ocr-bd2a2da151",
+          "pdf_page": 344,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-344.png; original note 43 number; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p345-ocr-d15cadc921",
+          "pdf_page": 345,
+          "evidence": "tmp/volume15/main-visual/detail-p-345.png; body acute accent; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p345-ocr-25e12d67f5",
+          "pdf_page": 345,
+          "evidence": "tmp/volume15/main-visual/detail-p-345.png; body acute accent; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p345-ocr-4a66929c2e",
+          "pdf_page": 345,
+          "evidence": "tmp/volume15/main-visual/detail-p-345.png; body romanized term; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p346-ocr-eb6b107e0d",
+          "pdf_page": 346,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-346.png; original note 45 title; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p346-ocr-ce7963f07e",
+          "pdf_page": 346,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-346.png; original note 46 title; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p347-ocr-c737b20700",
+          "pdf_page": 347,
+          "evidence": "tmp/volume15/main-visual/detail-p-347.png; body acute accent; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p347-ocr-ea56291328",
+          "pdf_page": 347,
+          "evidence": "tmp/volume15/main-visual/detail-p-347.png; body acute accent; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p347-ocr-2bea4ae1f2",
+          "pdf_page": 347,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-347.png; original note 49 page; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p347-ocr-a76023e4fd",
+          "pdf_page": 347,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-347.png; original note 50 number; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p347-ocr-106a2877be",
+          "pdf_page": 347,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-347.png; original note 50 year; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p347-ocr-2b644c46a1",
+          "pdf_page": 347,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-347.png; original note 51 number; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p347-ocr-2d5f557516",
+          "pdf_page": 347,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-347.png; original note 51 split word acute accent; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p348-ocr-26b54d2e59",
+          "pdf_page": 348,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-348.png; original note 52 title/pages; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p348-ocr-4fb0b73703",
+          "pdf_page": 348,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-348.png; original note 53 number; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p349-ocr-3e09582562",
+          "pdf_page": 349,
+          "evidence": "tmp/volume15/main-visual/detail-p-349.png; body personal name, visible in note crop above original notes; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p349-ocr-553ecf8443",
+          "pdf_page": 349,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-349.png; original note 54 number; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p349-ocr-df66208dcf",
+          "pdf_page": 349,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-349.png; original note 56 number; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p349-ocr-e1dc987bc1",
+          "pdf_page": 349,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-349.png; original note 56; source t is visible; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p350-ocr-df1535ad65",
+          "pdf_page": 350,
+          "evidence": "tmp/volume15/main-visual/detail-p-350.png; body quotation; source sentence period plus ellipsis; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p350-ocr-62430b7c5d",
+          "pdf_page": 350,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-350.png; original note 57 number; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p350-ocr-0bc7ba5870",
+          "pdf_page": 350,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-350.png; original note 58 page; actually viewed at 260 dpi"
+        },
+        {
+          "id": "c05-p351-001",
+          "pdf_page": 351,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-351.png"
+        },
+        {
+          "id": "c05-p352-002",
+          "pdf_page": 352,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-352.png"
+        },
+        {
+          "id": "c05-p352-003",
+          "pdf_page": 352,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-352.png"
+        },
+        {
+          "id": "c05-p353-004",
+          "pdf_page": 353,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png; tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png"
+        },
+        {
+          "id": "c05-p353-005",
+          "pdf_page": 353,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png; tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png"
+        },
+        {
+          "id": "c05-p353-006",
+          "pdf_page": 353,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png; tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png"
+        },
+        {
+          "id": "c05-p353-007",
+          "pdf_page": 353,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png; tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png"
+        },
+        {
+          "id": "c05-p354-008",
+          "pdf_page": 354,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-354.png"
+        },
+        {
+          "id": "c05-p354-009",
+          "pdf_page": 354,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-354.png"
+        },
+        {
+          "id": "c05-p355-010",
+          "pdf_page": 355,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-355.png"
+        },
+        {
+          "id": "c05-p357-011",
+          "pdf_page": 357,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-357.png"
+        },
+        {
+          "id": "c05-p358-012",
+          "pdf_page": 358,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-358.png; tmp/volume15/ch5-source-audit-351-375/native-details/p358-native-footer.png"
+        },
+        {
+          "id": "c05-p358-013",
+          "pdf_page": 358,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-358.png; tmp/volume15/ch5-source-audit-351-375/native-details/p358-native-footer.png"
+        },
+        {
+          "id": "c05-p358-014",
+          "pdf_page": 358,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-358.png; tmp/volume15/ch5-source-audit-351-375/native-details/p358-native-footer.png"
+        },
+        {
+          "id": "c05-p359-015",
+          "pdf_page": 359,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png; tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png"
+        },
+        {
+          "id": "c05-p359-016",
+          "pdf_page": 359,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png; tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png"
+        },
+        {
+          "id": "c05-p359-017",
+          "pdf_page": 359,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png; tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png"
+        },
+        {
+          "id": "c05-p359-018",
+          "pdf_page": 359,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png; tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png"
+        },
+        {
+          "id": "c05-p359-019",
+          "pdf_page": 359,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png; tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png"
+        },
+        {
+          "id": "c05-p360-020",
+          "pdf_page": 360,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png; tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png"
+        },
+        {
+          "id": "c05-p360-021",
+          "pdf_page": 360,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png; tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png"
+        },
+        {
+          "id": "c05-p360-022",
+          "pdf_page": 360,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png; tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png"
+        },
+        {
+          "id": "c05-p360-023",
+          "pdf_page": 360,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png; tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png"
+        },
+        {
+          "id": "c05-p361-024",
+          "pdf_page": 361,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+        },
+        {
+          "id": "c05-p361-025",
+          "pdf_page": 361,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+        },
+        {
+          "id": "c05-p361-026",
+          "pdf_page": 361,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+        },
+        {
+          "id": "c05-p361-027",
+          "pdf_page": 361,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+        },
+        {
+          "id": "c05-p361-028",
+          "pdf_page": 361,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+        },
+        {
+          "id": "c05-p361-029",
+          "pdf_page": 361,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png"
+        },
+        {
+          "id": "c05-p362-030",
+          "pdf_page": 362,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-362.png; tmp/volume15/ch5-source-audit-351-375/native-details/p362-native-footer.png"
+        },
+        {
+          "id": "c05-p362-031",
+          "pdf_page": 362,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-362.png; tmp/volume15/ch5-source-audit-351-375/native-details/p362-native-footer.png"
+        },
+        {
+          "id": "c05-p362-032",
+          "pdf_page": 362,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-362.png; tmp/volume15/ch5-source-audit-351-375/native-details/p362-native-footer.png"
+        },
+        {
+          "id": "c05-p364-033",
+          "pdf_page": 364,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png"
+        },
+        {
+          "id": "c05-p364-034",
+          "pdf_page": 364,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png"
+        },
+        {
+          "id": "c05-p364-035",
+          "pdf_page": 364,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png"
+        },
+        {
+          "id": "c05-p364-036",
+          "pdf_page": 364,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png"
+        },
+        {
+          "id": "c05-p364-037",
+          "pdf_page": 364,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png"
+        },
+        {
+          "id": "c05-p366-038",
+          "pdf_page": 366,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-366.png; tmp/volume15/ch5-source-audit-351-375/native-details/p366-native-footer.png"
+        },
+        {
+          "id": "c05-p369-039",
+          "pdf_page": 369,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-369.png"
+        },
+        {
+          "id": "c05-p370-040",
+          "pdf_page": 370,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-370.png"
+        },
+        {
+          "id": "c05-p371-041",
+          "pdf_page": 371,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-371.png; tmp/volume15/ch5-source-audit-351-375/native-details/p371-native-footer.png"
+        },
+        {
+          "id": "c05-p371-042",
+          "pdf_page": 371,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-371.png; tmp/volume15/ch5-source-audit-351-375/native-details/p371-native-footer.png"
+        },
+        {
+          "id": "c05-p372-043",
+          "pdf_page": 372,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png"
+        },
+        {
+          "id": "c05-p372-044",
+          "pdf_page": 372,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png"
+        },
+        {
+          "id": "c05-p372-045",
+          "pdf_page": 372,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png"
+        },
+        {
+          "id": "c05-p372-046",
+          "pdf_page": 372,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png"
+        },
+        {
+          "id": "c05-p373-047",
+          "pdf_page": 373,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-373.png; tmp/volume15/ch5-source-audit-351-375/native-details/p373-native-footer.png"
+        },
+        {
+          "id": "c05-p374-048",
+          "pdf_page": 374,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-374.png"
+        },
+        {
+          "id": "c05-p375-049",
+          "pdf_page": 375,
+          "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-375.png"
+        },
+        {
+          "id": "volume15-p376-ocr-e18ed99be7",
+          "pdf_page": 376,
+          "evidence": "tmp/volume15/main-visual/main-contact-376-380.jpg"
+        },
+        {
+          "id": "volume15-p376-ocr-46086cce34",
+          "pdf_page": 376,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png"
+        },
+        {
+          "id": "volume15-p376-ocr-4212cb2448",
+          "pdf_page": 376,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png"
+        },
+        {
+          "id": "volume15-p376-ocr-fa7fe7238c",
+          "pdf_page": 376,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png"
+        },
+        {
+          "id": "volume15-p377-ocr-13ef26003c",
+          "pdf_page": 377,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-377.png"
+        },
+        {
+          "id": "volume15-p378-ocr-d3a75d9e4a",
+          "pdf_page": 378,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-378.png"
+        },
+        {
+          "id": "volume15-p379-ocr-e4b4b61404",
+          "pdf_page": 379,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png"
+        },
+        {
+          "id": "volume15-p379-ocr-4c16dd9833",
+          "pdf_page": 379,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png"
+        },
+        {
+          "id": "volume15-p380-ocr-c584aef931",
+          "pdf_page": 380,
+          "evidence": "tmp/volume15/main-visual/detail-p-380.png"
+        },
+        {
+          "id": "volume15-p380-ocr-5ac244c187",
+          "pdf_page": 380,
+          "evidence": "tmp/volume15/main-visual/detail-p-380.png"
+        },
+        {
+          "id": "volume15-p380-ocr-4fdc2fb7e7",
+          "pdf_page": 380,
+          "evidence": "tmp/volume15/main-visual/detail-p-380.png"
+        },
+        {
+          "id": "volume15-p383-ocr-54afb80780",
+          "pdf_page": 383,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png"
+        },
+        {
+          "id": "volume15-p383-ocr-bbdca92975",
+          "pdf_page": 383,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png"
+        },
+        {
+          "id": "volume15-p383-ocr-f1a6993f41",
+          "pdf_page": 383,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png"
+        },
+        {
+          "id": "volume15-p383-ocr-b14b3f2979",
+          "pdf_page": 383,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png"
+        },
+        {
+          "id": "volume15-p383-ocr-ac246d3eda",
+          "pdf_page": 383,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png"
+        },
+        {
+          "id": "volume15-p383-ocr-d5f53d20c4",
+          "pdf_page": 383,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png"
+        },
+        {
+          "id": "volume15-p384-ocr-a2d8c394eb",
+          "pdf_page": 384,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-384.png"
+        },
+        {
+          "id": "volume15-p384-ocr-2d8e2574da",
+          "pdf_page": 384,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-384.png"
+        },
+        {
+          "id": "volume15-p385-ocr-6d1aa59b5f",
+          "pdf_page": 385,
+          "evidence": "tmp/volume15/main-visual/detail-p-385.png"
+        },
+        {
+          "id": "volume15-p385-ocr-41b29b41eb",
+          "pdf_page": 385,
+          "evidence": "tmp/volume15/main-visual/detail-p-385.png"
+        },
+        {
+          "id": "volume15-p385-ocr-fe79e32ff9",
+          "pdf_page": 385,
+          "evidence": "tmp/volume15/main-visual/detail-p-385.png"
+        },
+        {
+          "id": "volume15-p385-ocr-9ccf8042ce",
+          "pdf_page": 385,
+          "evidence": "tmp/volume15/main-visual/detail-p-385.png"
+        },
+        {
+          "id": "volume15-p385-ocr-518c09e83d",
+          "pdf_page": 385,
+          "evidence": "tmp/volume15/main-visual/detail-p-385.png"
+        },
+        {
+          "id": "volume15-p385-ocr-f2bbf96fe4",
+          "pdf_page": 385,
+          "evidence": "tmp/volume15/main-visual/detail-p-385.png"
+        },
+        {
+          "id": "volume15-p387-ocr-318f07a8d7",
+          "pdf_page": 387,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-387.png; body accent, visible in note crop above original note 118; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p387-ocr-e10cb041ef",
+          "pdf_page": 387,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-387.png; original note 118 title; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p388-ocr-3b267534ed",
+          "pdf_page": 388,
+          "evidence": "tmp/volume15/main-visual/detail-p-388.png; body acute accent; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p388-ocr-43acaca561",
+          "pdf_page": 388,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png; original note 119 title; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p388-ocr-08b01b2713",
+          "pdf_page": 388,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png; original note 119 issue/date; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p389-ocr-cc1dcef0c8",
+          "pdf_page": 389,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png; body name acute accent; only surname accent visible in source; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p389-ocr-558e7f6458",
+          "pdf_page": 389,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png; original note 121 number; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p390-ocr-06f18a0d72",
+          "pdf_page": 390,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-390.png; body acute accent, visible in note crop; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p392-ocr-240a201868",
+          "pdf_page": 392,
+          "evidence": "tmp/volume15/main-visual/detail-p-392.png; header printed page number; actually viewed at 260 dpi"
+        },
+        {
+          "id": "volume15-p393-ocr-ac08a7ae88",
+          "pdf_page": 393,
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-393.png; original note 125 number and initial word; actually viewed at 260 dpi"
         }
       ],
       "data_file": "data/volume15/volume15-extraction-corrections.json",
-      "data_sha256": "a85a371f06c23799286cec6e8068e32a1a0d430a059e12eb31e71d69bf82f350",
+      "data_sha256": "6f789ded101495a0c4476e299c68ee35627171df2b762b57fcd9fb04fdf74cee",
       "applies_to_this_source": true,
       "cross_page_notes_preserved": [
         {
@@ -5058,6 +5843,147 @@
           "visible": "stray colon-like mark",
           "evidence": "tmp/volume15/main-visual/detail-p-300.png",
           "handling": "源图有两个点状痕，raw作单撇号；不把它计成正文词，也未纳入修复。"
+        },
+        {
+          "pdf_page": 330,
+          "note": 7,
+          "text": "Sino-American detente; CQ, 82 June 1980, 336",
+          "comment": "原图detente无重音符，82之后无日期括号，保持原书。",
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-330.png"
+        },
+        {
+          "pdf_page": 333,
+          "text": "On 5 March – the day of the first clashes on Chen-pao Island – Chou",
+          "comment": "原书明确印5 March；原书年代/事实疑误保留，不用历史常识改为2 March。",
+          "evidence": "tmp/volume15/main-visual/detail-p-333.png"
+        },
+        {
+          "pdf_page": 333,
+          "note": 9,
+          "text": "Chien-ying chuan-lueh",
+          "comment": "原图lueh无ü，保持所印字形。",
+          "evidence": "tmp/volume15/main-visual/detail-note9-p333-520.png"
+        },
+        {
+          "pdf_page": 337,
+          "note": 20,
+          "text": "Chou En-lai, Report to the Tenth CCP National Congress\"",
+          "comment": "原图题名前无成对开引号，末尾有闭引号；不在OCR层补造开引号。",
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-337.png"
+        },
+        {
+          "pdf_page": 340,
+          "note": 29,
+          "text": "Informatin Service; Daily Report East: Europe",
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png",
+          "comment": "原图Information一词确漏o，East后的冒号位置亦如印；只修首字母l/I识别，保留Informatin，不静默补o或移冒号。"
+        },
+        {
+          "pdf_page": 341,
+          "location": "block quotation from Edgar Snow",
+          "text": "the Cambodian invasion of March 1970",
+          "evidence": "tmp/volume15/main-visual/detail-p-341.png",
+          "comment": "原图实印March，保留作者引文月份，不按外部历史日期改写。"
+        },
+        {
+          "pdf_page": 344,
+          "location": "body",
+          "text": "Kissinger’s second visit to Peking in November",
+          "evidence": "tmp/volume15/main-visual/detail-p-344.png",
+          "comment": "原图实印November；与本章348页写25 October 1971同时为second visit存在月分差异，两处照原文保留。"
+        },
+        {
+          "pdf_page": 348,
+          "location": "body",
+          "text": "25 October 1971, at the very time when Kissinger was making a second visit",
+          "evidence": "tmp/volume15/main-visual/p-348.png",
+          "comment": "与344页月份差异分开记录，不统一改写；这里只记录源书措辞。"
+        },
+        {
+          "pdf_page": 348,
+          "location": "body below new major heading",
+          "text": "the signing of the Paris peace accords ... on 23 January 1973",
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-348.png",
+          "comment": "原图日期23 January 1973照录，不在技术OCR层以外部日期推改。"
+        },
+        {
+          "pdf_page": 350,
+          "location": "first paragraph",
+          "text": "Febuary 1973",
+          "evidence": "tmp/volume15/main-visual/detail-p-350.png",
+          "comment": "原图实印漏r的Febuary；保留，不作为OCR改成February。"
+        },
+        {
+          "pdf_page": 350,
+          "location": "Mao quotation",
+          "text": "Do not take matters on this world so rapidly.",
+          "evidence": "tmp/volume15/main-visual/detail-p-350.png",
+          "comment": "原图介词on照录，不凭英语习惯改成in。"
+        },
+        {
+          "pdf_page": 358,
+          "location": "note68 title",
+          "source_reading": "Communist Party to China",
+          "handling": "原像素确印to，不按标准书名静默改of。"
+        },
+        {
+          "pdf_page": 369,
+          "location": "body first paragraph",
+          "source_reading": "global rather then a regional context",
+          "handling": "原图确印then，保留原书措辞，不当OCR修than。"
+        },
+        {
+          "pdf_page": 376,
+          "note": 103,
+          "text": "ch'in-lueh",
+          "comment": "原图lueh未标ü；不依转写惯例补变音符号。",
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png"
+        },
+        {
+          "pdf_page": 379,
+          "note": 106,
+          "text": "chan-lueh",
+          "comment": "原图lueh未标ü；不依转写惯例补变音符号。",
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png"
+        },
+        {
+          "pdf_page": 388,
+          "note": 120,
+          "text": "Joao Bernardo Viera",
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png",
+          "comment": "原图姓名照录，不按外部惯用拼法补字或重音。"
+        },
+        {
+          "pdf_page": 389,
+          "location": "body name",
+          "text": "Perez de Cuéllar",
+          "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png",
+          "comment": "只恢复图上可见的姓氏重音；Perez无可见重音，保持原书。"
+        },
+        {
+          "pdf_page": 390,
+          "location": "between first and second body paragraphs",
+          "text": "colon-like stray mark",
+          "evidence": "tmp/volume15/main-visual/p-390.png",
+          "comment": "原图有点状痕，raw有独立冒号；未擅删除或解释为正文。"
+        },
+        {
+          "pdf_page": 380,
+          "printed_page": 458,
+          "kind": "现存PDF原图重复错行及可见缺项",
+          "raw_fragment": "address, Teng set forth three main goals for the 1980s: (1) \"to oppose\nhegemonism still seemed very short on details. Finally, Teng's attention to\nmotherland,\" and (3) \"to step up economic construction.\"",
+          "raw_unique_match_count": 1,
+          "evidence": "tmp/volume15/main-visual/detail-source-wrong-line-p380-260.png",
+          "evidence_sha256": "e4332eb0a289f6c790d9c8f538fd9672235eed9f1aefb06be7c0ddde55c54ffa",
+          "visible_repeated_line": "hegemonism still seemed very short on details. Finally, Teng's attention to",
+          "comment": "该整行也出现在下方正文；原图在第(1)项后直接续motherland并出现第(3)项，第(2)项不可见，不能从本页恢复缺文。此为源PDF图像本有情况，不作为OCR修复，未推测缺失文字，也未断言其他纸本版本同误。",
+          "status": "原文保留；已通知主核，引用内容另核由根代理决定。",
+          "applied": false,
+          "primary_auditor_independent_review": {
+            "actual_viewed": "tmp/volume15/main-visual/detail-p-380.png",
+            "result": "同样确认原图首段整行与下方正文重复，(2)未显示；不是OCR损坏，不在提取层补文。",
+            "cited_source_to_check_separately": "原注107指16 January 1980, The present situation and our tasks, in Teng Hsiao-p’ing wen-hsuan, 169–95；本次未核外部引文版本。"
+          }
         }
       ],
       "status": "Applied all listed, uniquely matched, source-hash-bound corrections. Remaining text is not certified reviewed."

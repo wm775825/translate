@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-08",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "scope": "第5章三批155条加238/239两条独立字形候选的只读合并校验；应用另记后续报告。",
+  "chapter5_batch_counts": [
+    71,
+    49,
+    35
+  ],
+  "chapter5_candidate_total": 155,
+  "extra_chapter4_candidates": 2,
+  "authorized_pending_total": 157,
+  "all_raw_unique": true,
+  "all_current_unique": true,
+  "all_sequential_unique": true,
+  "duplicate_page_find_pairs": 0,
+  "source_380_wrong_line_exactly_retained_in_simulation": true,
+  "chapter5_note_definitions_continuous_1_125": true,
+  "cross_page_footnotes": [],
+  "separate_unnumbered_author_note_kept": true,
+  "351_375_scope_field_hashes_match_frozen_snapshot": true,
+  "merged_351_394_file": "data/volume15/chapter05-corrections-candidates-p351-394-merged.json",
+  "full_note_inventory": "data/volume15/chapter05-note-inventory.json",
+  "provenance": [
+    {
+      "file": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "sha256": "f96b8dfbf2faac03ce5328b230a2c2664f9ace1e5ee74ce1a48c59a5fe3b44f2",
+      "candidate_count": 71
+    },
+    {
+      "file": "data/volume15/chapter5-source-candidates-351-375.json",
+      "sha256": "a37488531039bd5e1b732eebf964bc0cb598c82ec11bc07d135292c1b49f5d54",
+      "candidate_count": 49
+    },
+    {
+      "file": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "sha256": "86f839999f3bee0d65c818bc0e7bfadee032b97940331be4b6e873498d374e8c",
+      "candidate_count": 35
+    }
+  ],
+  "source_anomaly_380": {
+    "pdf_page": 380,
+    "printed_page": 458,
+    "kind": "现存PDF原图重复错行及可见缺项",
+    "raw_fragment": "address, Teng set forth three main goals for the 1980s: (1) \"to oppose\nhegemonism still seemed very short on details. Finally, Teng's attention to\nmotherland,\" and (3) \"to step up economic construction.\"",
+    "raw_unique_match_count": 1,
+    "evidence": "tmp/volume15/main-visual/detail-source-wrong-line-p380-260.png",
+    "evidence_sha256": "e4332eb0a289f6c790d9c8f538fd9672235eed9f1aefb06be7c0ddde55c54ffa",
+    "visible_repeated_line": "hegemonism still seemed very short on details. Finally, Teng's attention to",
+    "comment": "该整行也出现在下方正文；原图在第(1)项后直接续motherland并出现第(3)项，第(2)项不可见，不能从本页恢复缺文。此为源PDF图像本有情况，不作为OCR修复，未推测缺失文字，也未断言其他纸本版本同误。",
+    "status": "原文保留；已通知主核，引用内容另核由根代理决定。",
+    "applied": false,
+    "primary_auditor_independent_review": {
+      "actual_viewed": "tmp/volume15/main-visual/detail-p-380.png",
+      "result": "同样确认原图首段整行与下方正文重复，(2)未显示；不是OCR损坏，不在提取层补文。",
+      "cited_source_to_check_separately": "原注107指16 January 1980, The present situation and our tasks, in Teng Hsiao-p’ing wen-hsuan, 169–95；本次未核外部引文版本。"
+    }
+  },
+  "map6_information_from_other_technical_reader": {
+    "physical_page": 368,
+    "nominal_original_page": 446,
+    "printed_page_number_visible": false,
+    "native_pixels": [
+      2870,
+      1959
+    ],
+    "native_image_sha256": "f22933c27bbba494b7e2001974f8a90e2c6c481a4be79d01fbd202c37c0e64e2",
+    "legend_and_caption_read": true,
+    "geographic_label_count": 17,
+    "not_translated": true
+  },
+  "actual_351_375_review_credit": {
+    "full_pages": [
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375
+    ],
+    "full_page_count": 25,
+    "contact_sheets": [
+      "tmp/volume15/ch5-source-audit-351-375/contacts-351-362.jpg",
+      "tmp/volume15/ch5-source-audit-351-375/contacts-363-374.jpg",
+      "tmp/volume15/ch5-source-audit-351-375/contacts-375-375.jpg"
+    ],
+    "native_footer_crops": [
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p358-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p362-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p366-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p371-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p373-native-footer.png"
+    ],
+    "map_native_crops": [
+      "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-west-native.png",
+      "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-east-native.png",
+      "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-legend-caption-native.png"
+    ],
+    "distinction": "生成的内嵌整图TIFF只作像素来源；实际看页为25张整页、3张联系表、9张原像素页脚及3张地图局部。"
+  },
+  "source_351_375_report": "reports/volume15/2026-11-08_第5章源页351-375技术审计.json",
+  "shared_source_modified_by_merge": false,
+  "chinese_progress_readme_modified": false,
+  "claim_limit": "此合并步骤只核技术替换范围与结构，不新增已看源图范围或声称全章语义审查。"
+}

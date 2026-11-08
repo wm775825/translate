@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-08",
+  "status": "第4章阶段译稿，原章未完成",
+  "markdown": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
+  "markdown_sha256": "3b76e00b5a699e82c407cd382cef7b1e6d3ee73e50995d0a750d85b88e930182",
+  "full_pdf_pages": [
+    227,
+    263
+  ],
+  "partial_pdf_page": 264,
+  "partial_page_end": "The radicals resumed their offensive.",
+  "notes": {
+    "references": 129,
+    "definitions": 129,
+    "display_range": [
+      1,
+      129
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 38,
+    "range": [
+      227,
+      264
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "258四人帮小节至264反左攻势结束逐段回看英文并通读中文。三群体定义/两线接班制度/邓复出/王晋升及工农业反左时序完整，钢粮统计以百万吨等值换万吨，所有年份数值核对；脚注127长篇伍豪事件未概述替代。114转写疑点仍单列，原注112—129齐。",
+  "next": "主卷PDF264／原书342，The Tenth Party Congress小节。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T18:12:07.451232+08:00",
+    "local_images": [],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "972a0af84d21c951d120fdd5fe92ff4484bc2e00437d8a0e1e4b8ee79125ee0e",
+      "full_pdf_pages": [
+        227,
+        229
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "227—229导论及军事化开头已逐段回看英文并通读中文；After Mao三个问题及制度层次、王朝军事化论证均保留。原注1—9齐，注4三段与不编号作者致谢全部译入；统计定义不同未合并。",
+      "next": "主卷PDF230／原书308表4。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "6b9892a238d42c8d570b342c378fd54917e77bb73fef030788c1424ed4ebe7c3",
+      "full_pdf_pages": [
+        227,
+        245
+      ],
+      "partial_pdf_page": 246,
+      "partial_page_end": "Finally, on 29 April, at a central meeting called to discuss progress in the anti-Ch’en Po-ta rectification campaign, Chou En-lai accused Huang Yung-sheng, Wu Fa-hsien, Yeh Ch’ün, Li Tso-p’eng, and Ch’iu Hui-tso of mistakes in political line and factionalism.",
+      "content_review": "230表4及231—246完整段落已逐段回看英文并通读中文；原图表4实际查看，25人/13粗体/3大写类别/8实际排序及全部统计表注核对。林陈权力动机和政策分歧保留作者推测，57、66等原书时间矛盾另注。原注10—72完整含跨244—245长注66；注40转写字形待核。",
+      "next": "主卷PDF246／原书324，Mixing in sand段起；随后247重组北京军区。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "75008c474580ee16c259a29ddc60686b21644a7225a8187ce3b1b2ca484609e5",
+      "full_pdf_pages": [
+        227,
+        249
+      ],
+      "partial_pdf_page": 250,
+      "partial_page_end": "Talking to them, he described the activities of Lin Piao’s allies at the Second Plenum as a “two-line struggle,” thus equating it with the cases of Liu Shao-ch’i, P’eng Te-huai, Kao Kang, and other anathematized former leaders.",
+      "content_review": "246掺沙子段至250南巡两条路线段已回看英文与通读中文。表5原图实际查看，20人分类/职务及a4、b5、c2、括号问号/0190均保留，未核汉字的Chou Chien-p’ing保留转写。原注76长篇证据来源及版本不确定性全文译入。238/239追加字形已由技术原图核定，注40tung已修正。",
+      "next": "主卷PDF250／原书328，At first, refraining from blaming Lin Piao by name…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "7289d0c3e47271662b321eb7db46e6ddc67b5133052ac52d8aeb6b7c5f64510f",
+      "full_pdf_pages": [
+        227,
+        252
+      ],
+      "partial_pdf_page": 253,
+      "partial_page_end": "This time the commander telephoned Peking.",
+      "content_review": "250末至253警卫致电北京段已回看英文并通读中文。保留毛反军事支配论证、暗杀多方案与推测语气；85/91/92/97多版本和出处不确定性全文译入。豆豆原书Bean Curd释义单标保留；Liu Hsi-ming汉字未核，未猜改为熟悉姓名。原注83—97齐。",
+      "next": "主卷PDF253／原书331，When the report reached Premier Chou En-lai at about 10:30 P.M.…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "55d570707c4a1ca792663ef7a1e66b27f4a44451e6a3b326946c923d1cbd604f",
+      "full_pdf_pages": [
+        227,
+        257
+      ],
+      "partial_pdf_page": 258,
+      "partial_page_end": "While the turbulence and purges of the early years of the Cultural Revolution probably disillusioned most of Mao’s closest colleagues, the fall of Lin Piao almost certainly spread that disillusionment among a far wider group, and would be a source of political malaise when Mao’s successors tried to rebuild after his death.",
+      "content_review": "253末—258林垮台影响小节完，逐段回看英文并通读中文。保留0:32/2:30时间、八男一女及各版本出处；104跨255—256与110跨257—258长注全部译入，未把传闻当既定事实。军方机构/非军人主导及毛声望的论证完整，107汪王转写及110原交叉号另注。",
+      "next": "主卷PDF258／原书336，THE RISE AND FALL OF THE GANG OF FOUR小节。"
+    }
+  ],
+  "tables": {
+    "4": {
+      "source_pdf_page": 230,
+      "root_actually_viewed": "第十五卷/assets/table-04-source-p230.png",
+      "main_rows": 25,
+      "bold": 13,
+      "capitals_represented_by_tag": 3,
+      "actual_ranking_ordinary": 8,
+      "source_caption_notes_and_stats": "已完整翻译，所有数量及分类保留；姓名/职务二栏标题为中文阅读所加"
+    },
+    "5": {
+      "source_pdf_page": 249,
+      "root_actually_viewed": "第十五卷/assets/table-05-source-p249.png",
+      "persons": 20,
+      "note_marker_counts": {
+        "a": 4,
+        "b": 5,
+        "c": 2
+      },
+      "handling": "未改原职务及分类，跨页句完成后放表；郑维山括号问号/0190/Chou Chien-p’ing未核汉字保留"
+    }
+  },
+  "unresolved": [
+    "原注23题名1948/英释1949分别保留",
+    "原注56起讫23日与两天半不合，照原书说明",
+    "原注66最近庐山全会与1969疏散时间不合，照原文说明",
+    "两工厂名称依英文回译，未另核中文原称",
+    "中文史料引文依英文回译，未另核中文原典",
+    "Chou Chien-p’ing汉字名未核；余表5姓名的外部核字依据另列，不改原书职务"
+  ]
+}

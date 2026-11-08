@@ -1,0 +1,354 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "table_number": 5,
+  "pdf_page": 249,
+  "printed_page": 327,
+  "table_label": "TABLE 5",
+  "title": "Lin Piao’s team: allies and conspirators",
+  "title_style": "italic",
+  "printed_column_headers": null,
+  "layout_note": "Single printed text column; parsed name/role fields are metadata, not source column headings.",
+  "top_rows": [
+    {
+      "name": "Lin Piao",
+      "role": null,
+      "name_style": "ordinary",
+      "role_style": null,
+      "note_marker": "a",
+      "note_marker_superscript": true,
+      "parenthesized": false,
+      "question_mark_after_role": false
+    },
+    {
+      "name": "Yeh Ch’ün",
+      "role": null,
+      "name_style": "ordinary",
+      "role_style": null,
+      "note_marker": "a",
+      "note_marker_superscript": true,
+      "parenthesized": false,
+      "question_mark_after_role": false
+    }
+  ],
+  "groups": [
+    {
+      "heading": "Allies",
+      "heading_style": "ordinary",
+      "subgroups": [
+        {
+          "heading": "Politburo members",
+          "heading_style": "italic",
+          "rows": [
+            {
+              "name": "Huang Yung-sheng",
+              "role": "PLA chief of staff",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": "b",
+              "note_marker_superscript": true,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Wu Fa-hsien",
+              "role": "PLA AF CO",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": "b",
+              "note_marker_superscript": true,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Li Tso-p’eng",
+              "role": "PLA Navy, 1st political commissar",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": "b",
+              "note_marker_superscript": true,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Ch’iu Hui-tso",
+              "role": "director, PLA logistics dept.",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": "b",
+              "note_marker_superscript": true,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            }
+          ]
+        },
+        {
+          "heading": "Others",
+          "heading_style": "italic",
+          "rows": [
+            {
+              "name": "Cheng Wei-shan",
+              "role": "acting CO, Peking MR",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": null,
+              "note_marker_superscript": false,
+              "parenthesized": true,
+              "question_mark_after_role": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Conspirators",
+      "heading_style": "ordinary",
+      "subgroups": [
+        {
+          "heading": "“Joint Fleet”",
+          "heading_style": "italic",
+          "rows": [
+            {
+              "name": "Lin Li-kuo",
+              "role": "deputy director, PLA AF General Office",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": "a",
+              "note_marker_superscript": true,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Wang Wei-kuo",
+              "role": "political commissar, PLA AF 4th Group, Nanking",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": null,
+              "note_marker_superscript": false,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Ch’en Li-yun",
+              "role": "political commissar, PLA AF 5th Group, Chekiang",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": null,
+              "note_marker_superscript": false,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Chou Chien-p’ing",
+              "role": "deputy CO, PLA Nanking units",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": null,
+              "note_marker_superscript": false,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Chiang T’eng-chiao",
+              "role": "former political commissar, PLA AF, Nanking",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": "b",
+              "note_marker_superscript": true,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Chou Yü-ch’ih",
+              "role": "deputy director, PLA AF Political Dept., Peking",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": "c",
+              "note_marker_superscript": true,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Hu P’ing",
+              "role": "deputy chief of staff, PLA AF, Peking",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": null,
+              "note_marker_superscript": false,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Kuan Kuang-lieh",
+              "role": "political commissar, PLA unit 0190",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": null,
+              "note_marker_superscript": false,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Li Wei-hsin",
+              "role": "deputy director, PLA AF 4th Group political Dept.",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": null,
+              "note_marker_superscript": false,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Liu Pei-feng",
+              "role": "PLA AF HQ CCP office",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": "a",
+              "note_marker_superscript": true,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Lu Min",
+              "role": "director, PLA AF Operations Dept., Peking",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": null,
+              "note_marker_superscript": false,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Wang Fei",
+              "role": "deputy chief of staff, PLA AF, Peking",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": null,
+              "note_marker_superscript": false,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            },
+            {
+              "name": "Yü Hsin-yeh",
+              "role": "deputy director, PLA AF political dept, Peking",
+              "name_style": "ordinary",
+              "role_style": "ordinary",
+              "note_marker": "c",
+              "note_marker_superscript": true,
+              "parenthesized": false,
+              "question_mark_after_role": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "marker": "a",
+      "marker_superscript": true,
+      "marker_style": "italic",
+      "text": "Killed in air crash in Mongolia."
+    },
+    {
+      "marker": "b",
+      "marker_superscript": true,
+      "marker_style": "italic",
+      "text": "Tried in 1980–81."
+    },
+    {
+      "marker": "c",
+      "marker_superscript": true,
+      "marker_style": "italic",
+      "text": "Committed suicide after failure of 571."
+    }
+  ],
+  "counts": {
+    "top_rows": 2,
+    "allies_politburo_members": 4,
+    "allies_others": 1,
+    "conspirators_joint_fleet": 13,
+    "all_person_rows": 20,
+    "superscript_a": 4,
+    "superscript_b": 5,
+    "superscript_c": 2
+  },
+  "source_cautions": [
+    {
+      "text": "(Cheng Wei-shan, acting CO, Peking MR?)",
+      "handling": "Preserve full parentheses and question mark; do not assert the queried role as certain."
+    },
+    {
+      "text": "Kuan Kuang-lieh ... PLA unit 0190",
+      "handling": "Preserve leading zero in 0190."
+    },
+    {
+      "text": "Political Dept.; political Dept.; political dept",
+      "handling": "Source case and punctuation differ among rows; retain these differences."
+    }
+  ],
+  "source_image": "tmp/volume15/main-visual/table-05-source-page-p249.png",
+  "source_image_sha256": "063e248af342b489e2dcbfe4fe967b09e0ebe9caf48c17c202f310479d8cd3a5",
+  "source_image_dimensions": [
+    1776,
+    2702
+  ],
+  "source_image_resampled": false,
+  "actual_viewed": [
+    "tmp/volume15/main-visual/table-05-source-page-p249.png"
+  ],
+  "review_status": "Primary technical source auditor: full original-pixel preview actually viewed and every displayed entry/role/marker transcribed. No translation or external factual correction.",
+  "shared_extraction_modified": false,
+  "english_manuscript_modified": false,
+  "body_outside_table": {
+    "following_body_begins": "between 20 and 24 March he plotted with them and Li Wei-hsin, a deputy",
+    "original_note_78_not_part_of_table": true
+  },
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "table_number": 5,
+    "source_pdf_page": 249,
+    "nominal_printed_page": 327,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1776,
+      2702
+    ],
+    "full_original_page_asset": "第十五卷/assets/table-05-source-page-p249.tiff",
+    "full_asset_sha256": "c1874c3f4860bbd7bd28c760af88afa67ac336256e0ffb232c24eb258536b4be",
+    "original_xobject_stream_sha256": "d4e6e90814885a2ec84883995ccf7a191adf7b64f3fcc03077e2534c143dade6",
+    "original_xobject_stream_bytes": 29753,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "cropped_table_asset": "第十五卷/assets/table-05-source-p249.png",
+    "cropped_table_asset_sha256": "1d4d3da0f389876648edbacd0a56aa8a7f90d55cfe87a5404491cd0ea4e58631",
+    "crop_box_native_pixels": [
+      170,
+      300,
+      1630,
+      1780
+    ],
+    "crop_dimensions": [
+      1460,
+      1480
+    ],
+    "crop_pixels_sha256": "2a8dcfc5e63c7b8f13cfebaa9510e41ddcb71d6853c7ade53b6986129ec620cc",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equals_actually_viewed_proposal_byte_for_byte": true,
+    "english_transcription": "data/volume15/chapter04-table05-english.json",
+    "note": "完整页原始CCITT压缩流以TIFF容器保存；PNG仅按原像素裁切，不重采样，保留字体、变音符、注标和全部表注。表5裁片不含表后正文及原注78。两位技术读者各自逐项看原图核对，不修改共有英文提取。"
+  },
+  "permanent_assets_written": true,
+  "applied_to_shared_extraction": false,
+  "english_source_resource_status": "已据原图逐项核定的完整英文技术资源；根代理负责中文翻译。未改共有pages、修复层或英文整卷底稿。",
+  "independent_second_reader_review": {
+    "actual_viewed": [
+      "tmp/volume15/main-visual/table-05-source-page-p249.png",
+      "tmp/volume15/main-visual/table-05-crop-proposed-p249.png"
+    ],
+    "result": "独立逐项对照20人、姓名变音符、角色case/Dept./dept标点、0190前导0、括号问号、分组及a4/b5/c2和三条注全文；无差异。"
+  }
+}

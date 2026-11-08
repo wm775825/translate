@@ -41,6 +41,8 @@ def markdown_visible_units(text):
     footnote paragraphs, captions and individual table cells remain checkable.
     The reader displays note IDs by their final numeric component.
     """
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
+    text = re.sub(r"(?m)(?<!\n)\n(?=\[\^[^\]\n]+\]:)", "\n\n", text)
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
     text = re.sub(r'<a\s+id="[^"]+"\s*></a>', "", text)
 
@@ -211,10 +213,32 @@ def check(args):
     if empty_pages:
         issue("unexpected_empty_pages", pages=empty_pages)
     joined = normalized("".join(text_pages))
+    # Geometric line extraction interleaves wrapped cells in a table header.
+    # For source table cells only, also check the PDF content-stream order,
+    # which retains each ReportLab cell's consecutive text. Prose continues
+    # to require the cropped geometric reading-order extraction above.
+    table_probes = set()
+    for item in manifest["inputs"]:
+        path = task_path(item["path"])
+        if path.is_file():
+            for block in re.split(r"\n[ \t]*\n", path.read_text(encoding="utf-8")):
+                if block.lstrip().startswith("|"):
+                    table_probes.update(normalized(unit) for unit in markdown_visible_units(block))
+    content_order = normalized("".join(page.extract_text() or "" for page in reader.pages))
+    table_cell_fallbacks = set()
+
+    def covered(probe):
+        if probe in joined:
+            return True
+        if probe in table_probes and probe in content_order:
+            table_cell_fallbacks.add(probe)
+            return True
+        return False
+
     missing_units = []
     for i, unit in enumerate(manifest["text_units"]):
         probe = normalized(unit)
-        if probe and probe not in joined:
+        if probe and not covered(probe):
             missing_units.append({"unit": i, "text": unit})
     if missing_units:
         issue("text_units_not_found", count=len(missing_units), units=missing_units)
@@ -226,7 +250,7 @@ def check(args):
         for i, unit in enumerate(markdown_visible_units(path.read_text(encoding="utf-8"))):
             source_units_checked += 1
             probe = normalized(unit)
-            if probe and probe not in joined:
+            if probe and not covered(probe):
                 source_units_missing.append({"input": item["path"], "unit": i, "text": unit})
     if source_units_missing:
         issue("source_markdown_text_not_found", count=len(source_units_missing), units=source_units_missing)
@@ -243,6 +267,8 @@ def check(args):
         "text_units_checked": len(manifest["text_units"]), "text_units_not_found": len(missing_units),
         "source_markdown_units_checked": source_units_checked,
         "source_markdown_units_not_found": len(source_units_missing),
+        "wrapped_table_cells_verified_in_content_order": sorted(table_cell_fallbacks),
+        "text_coverage_method": "Cropped geometric extraction; source table cells may additionally match consecutive content-stream text when wrapped headers interleave geometrically.",
         "source_anchors": len(manifest["source_anchors"]), "named_destinations": len(destinations),
         "notes": len(defs), "note_references": sum(refs.values()),
         "links": {"total": link_count, "internal": internal_links, "external": external_links},

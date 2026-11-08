@@ -1,0 +1,575 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "table_number": 4,
+  "pdf_page": 230,
+  "printed_page": 308,
+  "table_label": "TABLE 4",
+  "table_label_style": "ordinary capitals",
+  "title": "Politburo named after CCP's Ninth Congress, April 1969",
+  "title_style": "italic",
+  "explanatory_note": "(Leaders named to the Politburo after the two sessions of the Eighth Congress in 1956 and 1958 appear in ordinary type; those added at the CC’s Eleventh Plenum in 1966 appear in caps; those added after the Ninth Congress are in boldface.)",
+  "explanatory_note_style": "ordinary",
+  "style_meanings": {
+    "ordinary": "Leaders named to the Politburo after the two sessions of the Eighth Congress in 1956 and 1958.",
+    "capitals": "Those added at the CC’s Eleventh Plenum in 1966.",
+    "boldface": "Those added after the Ninth Congress."
+  },
+  "column_headers": [
+    null,
+    null
+  ],
+  "column_fields": [
+    "name",
+    "role"
+  ],
+  "column_header_note": "The source has no printed labels above the two columns. The field names name and role are structural metadata, not added headings.",
+  "groups": [
+    {
+      "heading": "Standing committee: ranked",
+      "heading_style": "italic",
+      "blank_line_before": false,
+      "rows": [
+        {
+          "name": "Mao Tse-tung",
+          "name_style": "ordinary",
+          "name_bold": false,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Chairman",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 1
+        },
+        {
+          "name": "Lin Piao",
+          "name_style": "ordinary",
+          "name_bold": false,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Vice-chairman",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 2
+        }
+      ]
+    },
+    {
+      "heading": "Standing committee: unranked",
+      "heading_style": "italic",
+      "blank_line_before": true,
+      "rows": [
+        {
+          "name": "Ch'en Po-ta",
+          "name_style": "ordinary",
+          "name_bold": false,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Chair, CRG",
+          "role_style": "ordinary",
+          "role_note_markers": [
+            {
+              "after": "CRG",
+              "marker": "a",
+              "superscript": true
+            }
+          ],
+          "source_order": 3
+        },
+        {
+          "name": "Chou En-lai",
+          "name_style": "ordinary",
+          "name_bold": false,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Premier",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 4
+        },
+        {
+          "name": "K'ang Sheng",
+          "name_style": "ordinary",
+          "name_bold": false,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Adviser, CRG",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 5
+        }
+      ]
+    },
+    {
+      "heading": "Full members: unranked",
+      "heading_style": "italic",
+      "blank_line_before": true,
+      "rows": [
+        {
+          "name": "Yeh Ch'ün",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "PLA CRG",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 6
+        },
+        {
+          "name": "YEH CHIEN-YING",
+          "name_style": "capitals",
+          "name_bold": false,
+          "name_all_capitals": true,
+          "name_italic": false,
+          "role": "Marshal",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 7
+        },
+        {
+          "name": "Liu Po-ch'eng",
+          "name_style": "ordinary",
+          "name_bold": false,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Marshal",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 8
+        },
+        {
+          "name": "Chiang Ch'ing",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Vice-chair, CRG",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 9
+        },
+        {
+          "name": "Chu Te",
+          "name_style": "ordinary",
+          "name_bold": false,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Marshal",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 10
+        },
+        {
+          "name": "Hsu Shih-yu",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Gen.; CO Nanking MR; Chair, Kiangsu RevCom",
+          "role_style": "ordinary",
+          "role_note_markers": [
+            {
+              "after": "MR",
+              "marker": "a",
+              "superscript": true
+            },
+            {
+              "after": "RevCom",
+              "marker": "a",
+              "superscript": true
+            }
+          ],
+          "source_order": 11
+        },
+        {
+          "name": "Ch'en Hsi-lien",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Gen.; CO Shenyang MR; Chair, Liaoning RevCom",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 12
+        },
+        {
+          "name": "Li Hsien-nien",
+          "name_style": "ordinary",
+          "name_bold": false,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Vice-premier",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 13
+        },
+        {
+          "name": "Li Tso-p'eng",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Gen.; Navy Political Commissar",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 14
+        },
+        {
+          "name": "Wu Fa-hsien",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Gen.; Air Force CO",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 15
+        },
+        {
+          "name": "Chang Ch'un-ch'iao",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Vice-chair, CRG; Chair, Shanghai RevCom",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 16
+        },
+        {
+          "name": "Ch'iu Hui-tso",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Gen.; Head, PLA Logistics",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 17
+        },
+        {
+          "name": "Yao Wen-yuan",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Member, CRG; Vice-chair, Shanghai RevCom",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 18
+        },
+        {
+          "name": "Huang Yung-sheng",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Gen.; PLA chief of staff",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 19
+        },
+        {
+          "name": "Tung Pi-wu",
+          "name_style": "ordinary",
+          "name_bold": false,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Vice—head of state",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 20
+        },
+        {
+          "name": "HSIEH FU-CHIH",
+          "name_style": "capitals",
+          "name_bold": false,
+          "name_all_capitals": true,
+          "name_italic": false,
+          "role": "Min. Public Security; Chair, Peking RevCom",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 21
+        }
+      ]
+    },
+    {
+      "heading": "Alternates: unranked",
+      "heading_style": "italic",
+      "blank_line_before": true,
+      "rows": [
+        {
+          "name": "Chi Teng-k'uei",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Vice-chair, Honan RevCom",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 22
+        },
+        {
+          "name": "LI HSUEH-FENG",
+          "name_style": "capitals",
+          "name_bold": false,
+          "name_all_capitals": true,
+          "name_italic": false,
+          "role": "Chair, Hopei RevCom",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 23
+        },
+        {
+          "name": "Li Te-sheng",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "Gen.; Chair, Anhwei RevCom",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 24
+        },
+        {
+          "name": "Wang Tung-hsing",
+          "name_style": "boldface",
+          "name_bold": true,
+          "name_all_capitals": false,
+          "name_italic": false,
+          "role": "CO Central Bodyguard",
+          "role_style": "ordinary",
+          "role_note_markers": [],
+          "source_order": 25
+        }
+      ]
+    }
+  ],
+  "actual_ranking": {
+    "heading": "Actual ranking",
+    "heading_style": "italic",
+    "heading_note_markers": [
+      {
+        "marker": "b",
+        "superscript": true
+      }
+    ],
+    "blank_line_before": true,
+    "rows": [
+      {
+        "name": "Mao Tse-tung",
+        "name_style": "ordinary",
+        "name_bold": false,
+        "name_all_capitals": false,
+        "name_italic": false,
+        "role": null,
+        "source_rank_order": 1
+      },
+      {
+        "name": "Lin Piao",
+        "name_style": "ordinary",
+        "name_bold": false,
+        "name_all_capitals": false,
+        "name_italic": false,
+        "role": null,
+        "source_rank_order": 2
+      },
+      {
+        "name": "Chou En-lai",
+        "name_style": "ordinary",
+        "name_bold": false,
+        "name_all_capitals": false,
+        "name_italic": false,
+        "role": null,
+        "source_rank_order": 3
+      },
+      {
+        "name": "Ch'en Po-ta",
+        "name_style": "ordinary",
+        "name_bold": false,
+        "name_all_capitals": false,
+        "name_italic": false,
+        "role": null,
+        "source_rank_order": 4
+      },
+      {
+        "name": "K'ang Sheng",
+        "name_style": "ordinary",
+        "name_bold": false,
+        "name_all_capitals": false,
+        "name_italic": false,
+        "role": null,
+        "source_rank_order": 5
+      },
+      {
+        "name": "Chiang Ch'ing",
+        "name_style": "ordinary",
+        "name_bold": false,
+        "name_all_capitals": false,
+        "name_italic": false,
+        "role": null,
+        "source_rank_order": 6
+      },
+      {
+        "name": "Chang Ch'un-ch'iao",
+        "name_style": "ordinary",
+        "name_bold": false,
+        "name_all_capitals": false,
+        "name_italic": false,
+        "role": null,
+        "source_rank_order": 7
+      },
+      {
+        "name": "Yao Wen-yuan",
+        "name_style": "ordinary",
+        "name_bold": false,
+        "name_all_capitals": false,
+        "name_italic": false,
+        "role": null,
+        "source_rank_order": 8
+      }
+    ],
+    "style_scope_note": "Each of these eight names is printed in ordinary type in this separate section. Do not copy the same person’s name styling from the main membership section."
+  },
+  "notes": [
+    {
+      "marker": null,
+      "label": "Note:",
+      "label_style": "italic",
+      "body_style": "ordinary",
+      "text": "(1) Of 23 members of pre-GPCR Politburo, 14 dropped. (2) Of 16 new members since GPCR started, 10 = military. (3) Of 25 members of new Politburo, 12 = military; of these, 10 were on active service. This compares with 7 out of 26 in 1956–58 Politburo, of whom only 2 were on active service. 8th CC: civil = 76.3%, PLA = 23.7%; 9th CC: civil = 52.5%, PLA = 47.5%. (4) 3 men with provincial jobs in pre-GPCR Politburo, 8 in this one. Provincials in 8th CC = 37%; 9th CC = 58.6%."
+    },
+    {
+      "marker": "a",
+      "marker_superscript": true,
+      "marker_style": "italic",
+      "body_style": "ordinary",
+      "text": "CRG = Cultural Revolution Group; MR = Military Region; RevCom = Revolutionary Committee."
+    },
+    {
+      "marker": "b",
+      "marker_superscript": true,
+      "marker_style": "italic",
+      "body_style": "mixed",
+      "text": "Derived from picture in Chung-kuo kung-ch'an-tang ti-chiu-tz'u ch'uan-kuo tai-piao ta-hui (hua-ts'e) (Ninth Congress of the Chinese Communist Party [picture volume]).",
+      "runs": [
+        {
+          "text": "Derived from picture in ",
+          "style": "ordinary"
+        },
+        {
+          "text": "Chung-kuo kung-ch'an-tang ti-chiu-tz'u ch'uan-kuo tai-piao ta-hui (hua-ts'e)",
+          "style": "italic"
+        },
+        {
+          "text": " (Ninth Congress of the Chinese Communist Party [picture volume]).",
+          "style": "ordinary"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "main_membership": 25,
+    "main_group_sizes": [
+      2,
+      3,
+      16,
+      4
+    ],
+    "main_name_styles": {
+      "ordinary": 9,
+      "capitals": 3,
+      "boldface": 13
+    },
+    "actual_ranking": 8,
+    "actual_ranking_name_styles": {
+      "ordinary": 8,
+      "capitals": 0,
+      "boldface": 0
+    }
+  },
+  "scope": "Independent second technical reader; complete English row/column transcription with source name styling, group order, blank right cells, note markers and note styles. No translation and no external factual validation.",
+  "actual_viewed": [
+    "tmp/volume15/main-visual/detail-p-230.png",
+    "tmp/volume15/main-visual/table-04-source-page-p230.png"
+  ],
+  "source_image": "tmp/volume15/main-visual/table-04-source-page-p230.png",
+  "source_image_sha256": "a3f8940e036eee811d794ae1d89875670d3a7e71dd1a0a2ddacb7233680c95fa",
+  "source_image_dimensions": [
+    1797,
+    2711
+  ],
+  "source_image_resampled": false,
+  "source_manifest": "tmp/volume15/table-04-source-preview.json",
+  "unresolved": [],
+  "applied": false,
+  "permanent_assets_written": true,
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "table_number": 4,
+    "source_pdf_page": 230,
+    "nominal_printed_page": 308,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1797,
+      2711
+    ],
+    "full_original_page_asset": "第十五卷/assets/table-04-source-page-p230.tiff",
+    "full_asset_sha256": "e441d33bcdb8ca6c0f7c09df069bd8807d85e78e74bdd0b32bc8f8b5f5c4471b",
+    "original_xobject_stream_sha256": "2c88a9319c9d1bb123402811e59de2adb4f1c98469f51f844ac2e692553887d2",
+    "original_xobject_stream_bytes": 31868,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "cropped_table_asset": "第十五卷/assets/table-04-source-p230.png",
+    "cropped_table_asset_sha256": "87c8f988214fe91f48a58fd32535e868ae3ac2c6deb287ad58ff311213ebc8f8",
+    "crop_box_native_pixels": [
+      170,
+      260,
+      1640,
+      2510
+    ],
+    "crop_dimensions": [
+      1470,
+      2250
+    ],
+    "crop_pixels_sha256": "0c0a68782ff807f2f8ce03f0d6a4478aa02cac3c71f859a03814cd272a34fbb7",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equals_actually_viewed_proposal_byte_for_byte": true,
+    "english_transcription": "data/volume15/chapter04-table04-english.json",
+    "note": "完整页原始CCITT压缩流以TIFF容器保存；PNG仅按原像素裁切，不重采样，保留字体、变音符、注标和全部表注。表5裁片不含表后正文及原注78。两位技术读者各自逐项看原图核对，不修改共有英文提取。"
+  },
+  "applied_to_shared_extraction": false,
+  "english_source_resource_status": "已据原图逐项核定的完整英文技术资源；根代理负责中文翻译。未改共有pages、修复层或英文整卷底稿。",
+  "primary_auditor_independent_review": {
+    "actual_viewed": [
+      "tmp/volume15/main-visual/table-04-source-page-p230.png",
+      "tmp/volume15/main-visual/table-04-crop-proposed-p230.png"
+    ],
+    "result": "逐项对照25名主表人名/职务/字体、组序2+3+16+4、三处a呼应、Actual ranking的8行普通体、四分项Note及a/b注；未发现转录差异。",
+    "counts_confirmed": {
+      "main_membership": 25,
+      "main_group_sizes": [
+        2,
+        3,
+        16,
+        4
+      ],
+      "main_name_styles": {
+        "ordinary": 9,
+        "capitals": 3,
+        "boldface": 13
+      },
+      "actual_ranking": 8,
+      "actual_ranking_name_styles": {
+        "ordinary": 8,
+        "capitals": 0,
+        "boldface": 0
+      }
+    },
+    "critical_scope_note": "主表字体三类只按本表说明；Actual ranking区8行全部普通体，不能继承主表同名的粗体。"
+  }
+}

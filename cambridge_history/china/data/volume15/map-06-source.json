@@ -1,0 +1,38 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "map_number": 6,
+  "source_pdf_page": 368,
+  "nominal_printed_page": 446,
+  "visible_printed_page_number": false,
+  "pdf_mediabox": [
+    0.0,
+    0.0,
+    414.0,
+    634.32
+  ],
+  "pdf_rotate": 90,
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/CCITTFaxDecode",
+  "pixel_dimensions": [
+    2870,
+    1959
+  ],
+  "bits_per_component": 1,
+  "asset_tiff": "第十五卷/assets/map-06-source-p368.tiff",
+  "asset_tiff_sha256": "8a47ea1eefca636abd91bb24b8776853d7a1f3d99e462174fc30d2a2bbcb854f",
+  "asset_png": "第十五卷/assets/map-06-source-p368.png",
+  "asset_png_sha256": "74a5c5982b30a2ca47fed1e932f9cb6e3dce8c96e0b546c02daa34e6930395a7",
+  "original_xobject_stream_bytes": 25299,
+  "original_xobject_stream_sha256": "a3182c51248628dd2dd1068b922e16a72fc7d16b109f8a8a46ae1cba0ac52ace",
+  "tiff_strip_bytes_equal_original_stream": true,
+  "original_stream_preserved": true,
+  "decoded_pixels_sha256": "6af631be40df970ee5342dd2d09561f47a0c8b871dbb91be5560ebdac285b825",
+  "native_pixels_equal_previously_reviewed_candidate": true,
+  "png_lossless_pixel_equality": true,
+  "resampled": false,
+  "cropped": false,
+  "english_labels": "data/volume15/map-06-english-labels.json",
+  "body_continuity": "物理367正文末first “proxy war”越过368全页地图，续369首between the Soviet Union and China。",
+  "note": "TIFF只包裹原CCITT压缩流；PNG是同一1位原像素解码图，不裁切、不重采样、不描绘或改标签。"
+}

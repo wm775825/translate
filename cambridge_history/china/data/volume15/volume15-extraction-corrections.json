@@ -2,7 +2,7 @@
   "source_key": "volume15",
   "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
   "date": "2026-11-08",
-  "scope": "只修已看图的35—323页所列OCR及已核表格提取；范围内未列出的字形仍需核对。raw_layout_text保持不变；未宣称正文逐字或语义校净，原书可见疑误保留。276—300批次114条标量及1条表7整体恢复，共追加115条；260注114及293注250未定字形保留。 追加39条已核书目/姓名字形，原注247末原印数字61—62保留，未按FBIS格式猜改G1—G2。",
+  "scope": "只修已看图的35—394页所列OCR及已核表格提取，未列出的字形仍需逐页核对。当前1035条包括原有878条、238/239两条定点字形及第5章三批71＋49＋35条。raw与原始提取文件保持不变；不宣称全页语义审清，380页现存原图错行及其他原书疑误保留。",
   "corrections": [
     {
       "pdf_page": 35,
@@ -7344,6 +7344,1260 @@
       "batch": "2026-11-08_book_titles_and_name_glyphs39",
       "audit_report": "reports/volume15/2026-11-08_第4章书目及205页姓名字形复核.json",
       "actual_visual_review": "追加复核报告所列360dpi、520dpi及原像素裁片已实际查看。"
+    },
+    {
+      "pdf_page": 238,
+      "find": "Ta-timg-luan-ti",
+      "replace": "Ta-tung-luan-ti",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-238.png；主技术代理实际打开260dpi原图核准；原注40末Wang书名；图上tung清楚，非timg。",
+      "candidate_record": "data/volume15/chapter04-additional-candidates-p238-239.json"
+    },
+    {
+      "pdf_page": 239,
+      "find": "yuan-sbou",
+      "replace": "yuan-shou",
+      "evidence": "tmp/volume15/main-visual/detail-p-239.png；主技术代理实际打开260dpi原图核准；正文head of state的括注；图上shou清楚，非sbou。",
+      "candidate_record": "data/volume15/chapter04-additional-candidates-p238-239.json"
+    },
+    {
+      "pdf_page": 327,
+      "find": "Reso/u/ion on certain questions",
+      "replace": "Resolution on certain questions",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-327.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c001"
+    },
+    {
+      "pdf_page": 328,
+      "find": "Sino-Sovitt crisis politics",
+      "replace": "Sino-Soviet crisis politics",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-328.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c002"
+    },
+    {
+      "pdf_page": 328,
+      "find": "Cbinesi foreign policy",
+      "replace": "Chinese foreign policy",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-328.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c003"
+    },
+    {
+      "pdf_page": 328,
+      "find": "j I.ucian W. Pye",
+      "replace": "5 Lucian W. Pye",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-328.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c004"
+    },
+    {
+      "pdf_page": 329,
+      "find": "foreign policyfactional-",
+      "replace": "foreign policy factional-",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-329.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c005"
+    },
+    {
+      "pdf_page": 330,
+      "find": "1980,336.",
+      "replace": "1980, 336.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-330.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c006"
+    },
+    {
+      "pdf_page": 331,
+      "find": "•including ground forces",
+      "replace": "including ground forces",
+      "evidence": "tmp/volume15/main-visual/detail-p-331.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c007"
+    },
+    {
+      "pdf_page": 332,
+      "find": "resumed.                                   ,",
+      "replace": "resumed.",
+      "evidence": "tmp/volume15/main-visual/detail-p-332.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c008"
+    },
+    {
+      "pdf_page": 332,
+      "find": "cations      We should",
+      "replace": "cations.... We should",
+      "evidence": "tmp/volume15/main-visual/detail-p-332.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c009"
+    },
+    {
+      "pdf_page": 332,
+      "find": "Sino-Sovict crisis politics,\n  75-95-",
+      "replace": "Sino-Soviet crisis politics,\n  75-95.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-332.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c010"
+    },
+    {
+      "pdf_page": 333,
+      "find": "Kun-lun, j (September 198;)",
+      "replace": "Kun-lun, 5 (September 1985)",
+      "evidence": "tmp/volume15/main-visual/detail-note9-p333-520.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c011"
+    },
+    {
+      "pdf_page": 333,
+      "find": "Chitn-fingehuan-luth",
+      "replace": "Chien-ying chuan-lueh",
+      "evidence": "tmp/volume15/main-visual/detail-note9-p333-520.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c012"
+    },
+    {
+      "pdf_page": 334,
+      "find": "Peking. On i\nAugust 1969",
+      "replace": "Peking. On 1\nAugust 1969",
+      "evidence": "tmp/volume15/main-visual/detail-p-334.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c013"
+    },
+    {
+      "pdf_page": 334,
+      "find": "Nixon-Sato communique",
+      "replace": "Nixon-Sato communiqué",
+      "evidence": "tmp/volume15/main-visual/detail-p-334.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c014"
+    },
+    {
+      "pdf_page": 334,
+      "find": "While Housejears",
+      "replace": "White House years",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-334.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c015"
+    },
+    {
+      "pdf_page": 335,
+      "find": "as well.\"",
+      "replace": "as well.11",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-335.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c016"
+    },
+    {
+      "pdf_page": 335,
+      "find": "Nieb ]ung-chen bui-ji lu (Memoirs ofixieh Jung-chen)",
+      "replace": "Nieh Jung-chen hui-yi lu (Memoirs of Nieh Jung-chen)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-335.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c017"
+    },
+    {
+      "pdf_page": 336,
+      "find": "tact with you       The result",
+      "replace": "tact with you.... The result",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-336.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c018"
+    },
+    {
+      "pdf_page": 336,
+      "find": "two MiG-i9s",
+      "replace": "two MiG-19s",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-336.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c019"
+    },
+    {
+      "pdf_page": 336,
+      "find": "White Hottsejears",
+      "replace": "White House years",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-336.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c020"
+    },
+    {
+      "pdf_page": 337,
+      "find": "Groupof the CCP Hupei",
+      "replace": "Group of the CCP Hupei",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-337.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c021"
+    },
+    {
+      "pdf_page": 337,
+      "find": "Washington Pott",
+      "replace": "Washington Post",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-337.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c022"
+    },
+    {
+      "pdf_page": 338,
+      "find": "Chang-fa, 34 (1973)",
+      "replace": "Chung-fa, 34 (1973)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-338.png; original note 21 document series; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c023"
+    },
+    {
+      "pdf_page": 339,
+      "find": "2j Ibid.",
+      "replace": "25 Ibid.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-339.png; original note 25 number; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c024"
+    },
+    {
+      "pdf_page": 339,
+      "find": "RiV; the memoirs 0/Richard Nixon",
+      "replace": "RN: the memoirs of Richard Nixon",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-339.png; original note 25 title; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c025"
+    },
+    {
+      "pdf_page": 340,
+      "find": "firstvisit",
+      "replace": "first visit",
+      "evidence": "tmp/volume15/main-visual/detail-p-340.png; body word spacing; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c026"
+    },
+    {
+      "pdf_page": 340,
+      "find": "their evil deeds.\"     One",
+      "replace": "their evil deeds.\".... One",
+      "evidence": "tmp/volume15/main-visual/detail-p-340.png; body quotation; source four dots after closing quotation mark; additional native crop chapter05-quotation-p340.png viewed; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c027"
+    },
+    {
+      "pdf_page": 340,
+      "find": "important enemy The theory",
+      "replace": "important enemy.... The theory",
+      "evidence": "tmp/volume15/main-visual/detail-p-340.png; body quotation; source four dots; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c028"
+    },
+    {
+      "pdf_page": 340,
+      "find": "Marxist-Leninist tactics The consequence",
+      "replace": "Marxist-Leninist tactics.... The consequence",
+      "evidence": "tmp/volume15/main-visual/detail-p-340.png; body quotation; source four dots; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c029"
+    },
+    {
+      "pdf_page": 340,
+      "find": "So\\omon, Chinese",
+      "replace": "Solomon, Chinese",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 27 author; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c030"
+    },
+    {
+      "pdf_page": 340,
+      "find": "\" A n analysis of Lin Piao and the ' G a n g of F o u r ' s ' ultraleft foreign policy",
+      "replace": "\"An analysis of Lin Piao and the 'Gang of Four's' ultraleft foreign policy",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 28 article title; retain source quotation placement; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c031"
+    },
+    {
+      "pdf_page": 340,
+      "find": "in J P R S , 76141",
+      "replace": "in JPRS, 76141",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 28 series; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c032"
+    },
+    {
+      "pdf_page": 340,
+      "find": "4 8 - 4 9 .",
+      "replace": "48-49.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 28 pages; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c033"
+    },
+    {
+      "pdf_page": 340,
+      "find": "Letter t o the CCP",
+      "replace": "Letter to the CCP",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 29 spacing; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c034"
+    },
+    {
+      "pdf_page": 340,
+      "find": "lnformatin Service",
+      "replace": "Informatin Service",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png; original note 29 first capital letter only; original missing-o spelling retained; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c035"
+    },
+    {
+      "pdf_page": 341,
+      "find": "Tie long revolution, 1 1 - u .",
+      "replace": "The long revolution, 11-12.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-341.png; original note 30 title/pages; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c036"
+    },
+    {
+      "pdf_page": 342,
+      "find": "Soviet revisionists        Because",
+      "replace": "Soviet revisionists.... Because",
+      "evidence": "tmp/volume15/main-visual/detail-p-342.png; body quotation; source ellipsis after sentence; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c037"
+    },
+    {
+      "pdf_page": 342,
+      "find": "willfindit",
+      "replace": "will find it",
+      "evidence": "tmp/volume15/main-visual/detail-p-342.png; body quotation word spacing; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c038"
+    },
+    {
+      "pdf_page": 342,
+      "find": "T'uanchieh jen-min",
+      "replace": "T'uan chieh jen-min",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-342.png; original note 34 title; source has space, not a supplied hyphen; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c039"
+    },
+    {
+      "pdf_page": 343,
+      "find": "the U. N\n",
+      "replace": "the U. N....\n",
+      "evidence": "tmp/volume15/main-visual/detail-p-343.png; body quotation; four dots visibly printed after N; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c040"
+    },
+    {
+      "pdf_page": 343,
+      "find": "solvedfirst.This",
+      "replace": "solved first. This",
+      "evidence": "tmp/volume15/main-visual/detail-p-343.png; body quotation spacing; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c041"
+    },
+    {
+      "pdf_page": 343,
+      "find": "3 j See,",
+      "replace": "35 See,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-343.png; original note 35 number; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c042"
+    },
+    {
+      "pdf_page": 343,
+      "find": "The price ofpower: Kissinger",
+      "replace": "The price of power: Kissinger",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-343.png; original note 35 title; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c043"
+    },
+    {
+      "pdf_page": 343,
+      "find": "The price ofpower, 361",
+      "replace": "The price of power, 361",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-343.png; original note 38 title; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c044"
+    },
+    {
+      "pdf_page": 343,
+      "find": "last )o years",
+      "replace": "last 30 years",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-343.png; original note 40 title; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c045"
+    },
+    {
+      "pdf_page": 343,
+      "find": "1979,11.",
+      "replace": "1979, 22.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-343.png; original note 40 final page, distinctly 22 on image; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c046"
+    },
+    {
+      "pdf_page": 344,
+      "find": "election year 1972, Map",
+      "replace": "election year 1972, Mao",
+      "evidence": "tmp/volume15/main-visual/detail-p-344.png; body personal name; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c047"
+    },
+    {
+      "pdf_page": 344,
+      "find": "De wlkskrant",
+      "replace": "De volkskrant",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-344.png; original note 41 newspaper title; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c048"
+    },
+    {
+      "pdf_page": 344,
+      "find": "Vietnam—China rtlations",
+      "replace": "Vietnam—China relations",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-344.png; original note 42 title; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c049"
+    },
+    {
+      "pdf_page": 344,
+      "find": "45 The information",
+      "replace": "43 The information",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-344.png; original note 43 number; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c050"
+    },
+    {
+      "pdf_page": 345,
+      "find": "Shanghai Communique of",
+      "replace": "Shanghai Communiqué of",
+      "evidence": "tmp/volume15/main-visual/detail-p-345.png; body acute accent; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c051"
+    },
+    {
+      "pdf_page": 345,
+      "find": "aspects of the communique",
+      "replace": "aspects of the communiqué",
+      "evidence": "tmp/volume15/main-visual/detail-p-345.png; body acute accent; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c052"
+    },
+    {
+      "pdf_page": 345,
+      "find": "ren-sbih tao",
+      "replace": "ren-shih tao",
+      "evidence": "tmp/volume15/main-visual/detail-p-345.png; body romanized term; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c053"
+    },
+    {
+      "pdf_page": 346,
+      "find": "V.S.—China relations",
+      "replace": "U.S.—China relations",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-346.png; original note 45 title; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c054"
+    },
+    {
+      "pdf_page": 346,
+      "find": "White Houseyean",
+      "replace": "White House years",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-346.png; original note 46 title; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c055"
+    },
+    {
+      "pdf_page": 347,
+      "find": "Sato communique of",
+      "replace": "Sato communiqué of",
+      "evidence": "tmp/volume15/main-visual/detail-p-347.png; body acute accent; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c056"
+    },
+    {
+      "pdf_page": 347,
+      "find": "Shanghai Communique\nof",
+      "replace": "Shanghai Communiqué\nof",
+      "evidence": "tmp/volume15/main-visual/detail-p-347.png; body acute accent; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c057"
+    },
+    {
+      "pdf_page": 347,
+      "find": "postwar era, 8 j .",
+      "replace": "postwar era, 85.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-347.png; original note 49 page; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c058"
+    },
+    {
+      "pdf_page": 347,
+      "find": "jo Nixon's remarks",
+      "replace": "50 Nixon's remarks",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-347.png; original note 50 number; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c059"
+    },
+    {
+      "pdf_page": 347,
+      "find": "a 197) deposition",
+      "replace": "a 1975 deposition",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-347.png; original note 50 year; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c060"
+    },
+    {
+      "pdf_page": 347,
+      "find": "j 1 As cited",
+      "replace": "51 As cited",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-347.png; original note 51 number; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c061"
+    },
+    {
+      "pdf_page": 347,
+      "find": "munique to the U.S.-Japan",
+      "replace": "muniqué to the U.S.-Japan",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-347.png; original note 51 split word acute accent; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c062"
+    },
+    {
+      "pdf_page": 348,
+      "find": "Japanfaces China, 106-u.",
+      "replace": "Japan faces China, 106-11.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-348.png; original note 52 title/pages; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c063"
+    },
+    {
+      "pdf_page": 348,
+      "find": "5 3 The evidence",
+      "replace": "53 The evidence",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-348.png; original note 53 number; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c064"
+    },
+    {
+      "pdf_page": 349,
+      "find": "Chou En-Iai's",
+      "replace": "Chou En-lai's",
+      "evidence": "tmp/volume15/main-visual/detail-p-349.png; body personal name, visible in note crop above original notes; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c065"
+    },
+    {
+      "pdf_page": 349,
+      "find": "J4 Henry Kissinger",
+      "replace": "54 Henry Kissinger",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-349.png; original note 54 number; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c066"
+    },
+    {
+      "pdf_page": 349,
+      "find": ")6 Solomon",
+      "replace": "56 Solomon",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-349.png; original note 56 number; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c067"
+    },
+    {
+      "pdf_page": 349,
+      "find": "at the cime of the Nixon visit",
+      "replace": "at the time of the Nixon visit",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-349.png; original note 56; source t is visible; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c068"
+    },
+    {
+      "pdf_page": 350,
+      "find": "time being      Do not",
+      "replace": "time being.... Do not",
+      "evidence": "tmp/volume15/main-visual/detail-p-350.png; body quotation; source sentence period plus ellipsis; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c069"
+    },
+    {
+      "pdf_page": 350,
+      "find": "J7 Kissinger",
+      "replace": "57 Kissinger",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-350.png; original note 57 number; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c070"
+    },
+    {
+      "pdf_page": 350,
+      "find": "58 Ibid., 69a.",
+      "replace": "58 Ibid., 692.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-350.png; original note 58 page; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p324-350.json",
+      "candidate_id": "chapter05-p324-350-c071"
+    },
+    {
+      "pdf_page": 351,
+      "find": "Soviet-American detente",
+      "replace": "Soviet-American détente",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-351.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p351-001"
+    },
+    {
+      "pdf_page": 352,
+      "find": "65 Ibid., 56, 67.",
+      "replace": "63 Ibid., 56, 67.",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-352.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p352-002"
+    },
+    {
+      "pdf_page": 352,
+      "find": "detente when Soviet",
+      "replace": "détente when Soviet",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-352.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p352-003"
+    },
+    {
+      "pdf_page": 353,
+      "find": "43 I",
+      "replace": "431",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png; tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p353-004"
+    },
+    {
+      "pdf_page": 353,
+      "find": "6j Chou's remarks",
+      "replace": "65 Chou's remarks",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png; tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p353-005"
+    },
+    {
+      "pdf_page": 353,
+      "find": "(24 August 1975)",
+      "replace": "(24 August 1973)",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png; tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p353-006"
+    },
+    {
+      "pdf_page": 353,
+      "find": "Soviet-American detente",
+      "replace": "Soviet-American détente",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-353.png; tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p353-007"
+    },
+    {
+      "pdf_page": 354,
+      "find": "White Housejears",
+      "replace": "White House years",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-354.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p354-008"
+    },
+    {
+      "pdf_page": 354,
+      "find": "Sino-American detente",
+      "replace": "Sino-American détente",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-354.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p354-009"
+    },
+    {
+      "pdf_page": 355,
+      "find": "Shanghai\nCommunique",
+      "replace": "Shanghai\nCommuniqué",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-355.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p355-010"
+    },
+    {
+      "pdf_page": 357,
+      "find": "THE ROAD TO NORMALIZATION, 1 9 7 7 - I 979",
+      "replace": "THE ROAD TO NORMALIZATION, 1977-1979",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-357.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p357-011"
+    },
+    {
+      "pdf_page": 358,
+      "find": "43^",
+      "replace": "436",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-358.png; tmp/volume15/ch5-source-audit-351-375/native-details/p358-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p358-012"
+    },
+    {
+      "pdf_page": 358,
+      "find": "n t h National Congress",
+      "replace": "11th National Congress",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-358.png; tmp/volume15/ch5-source-audit-351-375/native-details/p358-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p358-013"
+    },
+    {
+      "pdf_page": 358,
+      "find": "Shanghai Communique",
+      "replace": "Shanghai Communiqué",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-358.png; tmp/volume15/ch5-source-audit-351-375/native-details/p358-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p358-014"
+    },
+    {
+      "pdf_page": 359,
+      "find": "emerged in the West\nLike",
+      "replace": "emerged in the West....\nLike",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png; tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p359-015"
+    },
+    {
+      "pdf_page": 359,
+      "find": "frightening]",
+      "replace": "frighten[ing]",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png; tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p359-016"
+    },
+    {
+      "pdf_page": 359,
+      "find": "•977;",
+      "replace": "1977;",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png; tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p359-017"
+    },
+    {
+      "pdf_page": 359,
+      "find": "WallStreet journal",
+      "replace": "Wall Street Journal",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png; tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p359-018"
+    },
+    {
+      "pdf_page": 359,
+      "find": "attacks on detente",
+      "replace": "attacks on détente",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-359.png; tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p359-019"
+    },
+    {
+      "pdf_page": 360,
+      "find": "so \" The fact",
+      "replace": "so....\" The fact",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png; tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p360-020"
+    },
+    {
+      "pdf_page": 360,
+      "find": "\"detente\"",
+      "replace": "\"détente\"",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png; tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p360-021"
+    },
+    {
+      "pdf_page": 360,
+      "find": "military\nattaches",
+      "replace": "military\nattachés",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png; tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p360-022"
+    },
+    {
+      "pdf_page": 360,
+      "find": "memo of j October 1979",
+      "replace": "memo of 5 October 1979",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-360.png; tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p360-023"
+    },
+    {
+      "pdf_page": 361,
+      "find": "investment of S600",
+      "replace": "investment of $600",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p361-024"
+    },
+    {
+      "pdf_page": 361,
+      "find": "imperialism      Moscow",
+      "replace": "imperialism.... Moscow",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p361-025"
+    },
+    {
+      "pdf_page": 361,
+      "find": "war All [the U.S. ]",
+      "replace": "war.... All [the U.S.]",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p361-026"
+    },
+    {
+      "pdf_page": 361,
+      "find": "global strategy         The Soviet",
+      "replace": "global strategy.... The Soviet",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p361-027"
+    },
+    {
+      "pdf_page": 361,
+      "find": "four modernisations:",
+      "replace": "four modernizations:",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p361-028"
+    },
+    {
+      "pdf_page": 361,
+      "find": "tang-chu fan-hua k'an Su-)ien",
+      "replace": "tang-chü fan-hua k'an Su-lien",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-361.png; tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p361-029"
+    },
+    {
+      "pdf_page": 362,
+      "find": "44°",
+      "replace": "440",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-362.png; tmp/volume15/ch5-source-audit-351-375/native-details/p362-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p362-030"
+    },
+    {
+      "pdf_page": 362,
+      "find": "Tiao-yii Tao",
+      "replace": "Tiao-yü Tao",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-362.png; tmp/volume15/ch5-source-audit-351-375/native-details/p362-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p362-031"
+    },
+    {
+      "pdf_page": 362,
+      "find": "'235-49-",
+      "replace": "1235-49.",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-362.png; tmp/volume15/ch5-source-audit-351-375/native-details/p362-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p362-032"
+    },
+    {
+      "pdf_page": 364,
+      "find": "joint communique",
+      "replace": "joint communiqué",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p364-033"
+    },
+    {
+      "pdf_page": 364,
+      "find": "Shanghai Communique",
+      "replace": "Shanghai Communiqué",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p364-034"
+    },
+    {
+      "pdf_page": 364,
+      "find": "[ch'eng-jeri)",
+      "replace": "[ch'eng-jen]",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p364-035"
+    },
+    {
+      "pdf_page": 364,
+      "find": "The China/actor",
+      "replace": "The China factor",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p364-036"
+    },
+    {
+      "pdf_page": 364,
+      "find": "Tie China factor\\",
+      "replace": "The China factor,",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-364.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p364-037"
+    },
+    {
+      "pdf_page": 366,
+      "find": "1971—1979-",
+      "replace": "1975-1979.",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-366.png; tmp/volume15/ch5-source-audit-351-375/native-details/p366-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p366-038"
+    },
+    {
+      "pdf_page": 369,
+      "find": "Power andprinciple",
+      "replace": "Power and principle",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-369.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p369-039"
+    },
+    {
+      "pdf_page": 370,
+      "find": "\"3-33-",
+      "replace": "113-33.",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-370.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p370-040"
+    },
+    {
+      "pdf_page": 371,
+      "find": "CQ, IOJ (March 1986)",
+      "replace": "CQ, 105 (March 1986)",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-371.png; tmp/volume15/ch5-source-audit-351-375/native-details/p371-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p371-041"
+    },
+    {
+      "pdf_page": 371,
+      "find": "1986), 2).",
+      "replace": "1986), 23.",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-371.png; tmp/volume15/ch5-source-audit-351-375/native-details/p371-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p371-042"
+    },
+    {
+      "pdf_page": 372,
+      "find": "4J0",
+      "replace": "450",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p372-043"
+    },
+    {
+      "pdf_page": 372,
+      "find": "Los Angeles Timts",
+      "replace": "Los Angeles Times",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p372-044"
+    },
+    {
+      "pdf_page": 372,
+      "find": "N I T , 20 April",
+      "replace": "NYT, 20 April",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p372-045"
+    },
+    {
+      "pdf_page": 372,
+      "find": "Bei/ing Review",
+      "replace": "Beijing Review",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-372.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p372-046"
+    },
+    {
+      "pdf_page": 373,
+      "find": "policy-making in China,\" 59.",
+      "replace": "policy-making in China,\" 39.",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-373.png; tmp/volume15/ch5-source-audit-351-375/native-details/p373-native-footer.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p373-047"
+    },
+    {
+      "pdf_page": 374,
+      "find": "with an arms control treaty.\" Teng",
+      "replace": "with an arms control treaty.99 Teng",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-374.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p374-048"
+    },
+    {
+      "pdf_page": 375,
+      "find": "Power andprinciple",
+      "replace": "Power and principle",
+      "evidence": "tmp/volume15/ch5-source-audit-351-375/source-images/source-pdf-375.png",
+      "candidate_record": "data/volume15/chapter5-source-candidates-351-375.json",
+      "id": "c05-p375-049"
+    },
+    {
+      "pdf_page": 376,
+      "find": "Hung-cb'i further observed",
+      "replace": "Hung-ch'i further observed",
+      "evidence": "tmp/volume15/main-visual/main-contact-376-380.jpg",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c001"
+    },
+    {
+      "pdf_page": 376,
+      "find": "wei-hsien yii pao-wei",
+      "replace": "wei-hsien yü pao-wei",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c002"
+    },
+    {
+      "pdf_page": 376,
+      "find": "HC, u\n    (November 1979)",
+      "replace": "HC, 11\n    (November 1979)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c003"
+    },
+    {
+      "pdf_page": 376,
+      "find": "HC, 2(16 January",
+      "replace": "HC, 2 (16 January",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c004"
+    },
+    {
+      "pdf_page": 377,
+      "find": "counterencirclemetit",
+      "replace": "counterencirclement",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-377.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c005"
+    },
+    {
+      "pdf_page": 378,
+      "find": "23.io(October 1983)",
+      "replace": "23.10 (October 1983)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-378.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c006"
+    },
+    {
+      "pdf_page": 379,
+      "find": "a relendessly expansionist",
+      "replace": "a relentlessly expansionist",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c007"
+    },
+    {
+      "pdf_page": 379,
+      "find": "wasfirstand",
+      "replace": "was first and",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c008"
+    },
+    {
+      "pdf_page": 380,
+      "find": "period of peace secured Not only",
+      "replace": "period of peace secured.... Not only",
+      "evidence": "tmp/volume15/main-visual/detail-p-380.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c009"
+    },
+    {
+      "pdf_page": 380,
+      "find": "Hsiao-p'ing iven-hsuan",
+      "replace": "Hsiao-p'ing wen-hsuan",
+      "evidence": "tmp/volume15/main-visual/detail-p-380.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c010"
+    },
+    {
+      "pdf_page": 380,
+      "find": "p'ing), 169-9J.",
+      "replace": "p'ing), 169-95.",
+      "evidence": "tmp/volume15/main-visual/detail-p-380.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c011"
+    },
+    {
+      "pdf_page": 383,
+      "find": "n o For representative examples",
+      "replace": "110 For representative examples",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c012"
+    },
+    {
+      "pdf_page": 383,
+      "find": "Yang Tung-Hang",
+      "replace": "Yang Tung-liang",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c013"
+    },
+    {
+      "pdf_page": 383,
+      "find": "Report: China, j March 1981",
+      "replace": "Report: China, 5 March 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c014"
+    },
+    {
+      "pdf_page": 383,
+      "find": "activities,\"/Af/P, 50 March 1981",
+      "replace": "activities,\" JMJP, 30 March 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c015"
+    },
+    {
+      "pdf_page": 383,
+      "find": "Report: China, 1 j May 1981",
+      "replace": "Report: China, 15 May 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c016"
+    },
+    {
+      "pdf_page": 383,
+      "find": "82.48J (September 1983)",
+      "replace": "82.485 (September 1983)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c017"
+    },
+    {
+      "pdf_page": 384,
+      "find": "112 N C N A ,",
+      "replace": "112 NCNA,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-384.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c018"
+    },
+    {
+      "pdf_page": 384,
+      "find": "ibid., n June 1981",
+      "replace": "ibid., 11 June 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-384.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c019"
+    },
+    {
+      "pdf_page": 385,
+      "find": "political entity     There are",
+      "replace": "political entity.... There are",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c020"
+    },
+    {
+      "pdf_page": 385,
+      "find": "country's favor      China hopes",
+      "replace": "country's favor.... China hopes",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c021"
+    },
+    {
+      "pdf_page": 385,
+      "find": "should not be one-sided\nIt is nothing",
+      "replace": "should not be one-sided....\nIt is nothing",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c022"
+    },
+    {
+      "pdf_page": 385,
+      "find": "China will not collapse The Chinese",
+      "replace": "China will not collapse.... The Chinese",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c023"
+    },
+    {
+      "pdf_page": 385,
+      "find": "11 j \"A key link",
+      "replace": "115 \"A key link",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c024"
+    },
+    {
+      "pdf_page": 385,
+      "find": "Mingpao, 2j August 1981",
+      "replace": "Ming pao, 25 August 1981",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c025"
+    },
+    {
+      "pdf_page": 387,
+      "find": "joint\ncommunique governing",
+      "replace": "joint\ncommuniqué governing",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-387.png; body accent, visible in note crop above original note 118; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c026"
+    },
+    {
+      "pdf_page": 387,
+      "find": "Department ofState Bulletin",
+      "replace": "Department of State Bulletin",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-387.png; original note 118 title; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c027"
+    },
+    {
+      "pdf_page": 388,
+      "find": "the communique ex-",
+      "replace": "the communiqué ex-",
+      "evidence": "tmp/volume15/main-visual/detail-p-388.png; body acute accent; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c028"
+    },
+    {
+      "pdf_page": 388,
+      "find": "Kuan-yii wo-kuo",
+      "replace": "Kuan-yü wo-kuo",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png; original note 119 title; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c029"
+    },
+    {
+      "pdf_page": 388,
+      "find": "8(i6April 1982)",
+      "replace": "8 (16 April 1982)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png; original note 119 issue/date; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c030"
+    },
+    {
+      "pdf_page": 389,
+      "find": "Perez de Cuellar",
+      "replace": "Perez de Cuéllar",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png; body name acute accent; only surname accent visible in source; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c031"
+    },
+    {
+      "pdf_page": 389,
+      "find": "i2i Ibid.",
+      "replace": "121 Ibid.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png; original note 121 number; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c032"
+    },
+    {
+      "pdf_page": 390,
+      "find": "sale communique had",
+      "replace": "sale communiqué had",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-390.png; body acute accent, visible in note crop; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c033"
+    },
+    {
+      "pdf_page": 392,
+      "find": "47°",
+      "replace": "470",
+      "evidence": "tmp/volume15/main-visual/detail-p-392.png; header printed page number; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c034"
+    },
+    {
+      "pdf_page": 393,
+      "find": "IZJ Sec Samuel",
+      "replace": "125 See Samuel",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-393.png; original note 125 number and initial word; actually viewed at 260 dpi",
+      "candidate_record": "data/volume15/chapter05-corrections-candidates-p376-394.json",
+      "candidate_id": "chapter05-p376-394-c035"
     }
   ],
   "source_cautions_preserved": [
@@ -7546,6 +8800,147 @@
       "visible": "stray colon-like mark",
       "evidence": "tmp/volume15/main-visual/detail-p-300.png",
       "handling": "源图有两个点状痕，raw作单撇号；不把它计成正文词，也未纳入修复。"
+    },
+    {
+      "pdf_page": 330,
+      "note": 7,
+      "text": "Sino-American detente; CQ, 82 June 1980, 336",
+      "comment": "原图detente无重音符，82之后无日期括号，保持原书。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-330.png"
+    },
+    {
+      "pdf_page": 333,
+      "text": "On 5 March – the day of the first clashes on Chen-pao Island – Chou",
+      "comment": "原书明确印5 March；原书年代/事实疑误保留，不用历史常识改为2 March。",
+      "evidence": "tmp/volume15/main-visual/detail-p-333.png"
+    },
+    {
+      "pdf_page": 333,
+      "note": 9,
+      "text": "Chien-ying chuan-lueh",
+      "comment": "原图lueh无ü，保持所印字形。",
+      "evidence": "tmp/volume15/main-visual/detail-note9-p333-520.png"
+    },
+    {
+      "pdf_page": 337,
+      "note": 20,
+      "text": "Chou En-lai, Report to the Tenth CCP National Congress\"",
+      "comment": "原图题名前无成对开引号，末尾有闭引号；不在OCR层补造开引号。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-337.png"
+    },
+    {
+      "pdf_page": 340,
+      "note": 29,
+      "text": "Informatin Service; Daily Report East: Europe",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-340.png",
+      "comment": "原图Information一词确漏o，East后的冒号位置亦如印；只修首字母l/I识别，保留Informatin，不静默补o或移冒号。"
+    },
+    {
+      "pdf_page": 341,
+      "location": "block quotation from Edgar Snow",
+      "text": "the Cambodian invasion of March 1970",
+      "evidence": "tmp/volume15/main-visual/detail-p-341.png",
+      "comment": "原图实印March，保留作者引文月份，不按外部历史日期改写。"
+    },
+    {
+      "pdf_page": 344,
+      "location": "body",
+      "text": "Kissinger’s second visit to Peking in November",
+      "evidence": "tmp/volume15/main-visual/detail-p-344.png",
+      "comment": "原图实印November；与本章348页写25 October 1971同时为second visit存在月分差异，两处照原文保留。"
+    },
+    {
+      "pdf_page": 348,
+      "location": "body",
+      "text": "25 October 1971, at the very time when Kissinger was making a second visit",
+      "evidence": "tmp/volume15/main-visual/p-348.png",
+      "comment": "与344页月份差异分开记录，不统一改写；这里只记录源书措辞。"
+    },
+    {
+      "pdf_page": 348,
+      "location": "body below new major heading",
+      "text": "the signing of the Paris peace accords ... on 23 January 1973",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-348.png",
+      "comment": "原图日期23 January 1973照录，不在技术OCR层以外部日期推改。"
+    },
+    {
+      "pdf_page": 350,
+      "location": "first paragraph",
+      "text": "Febuary 1973",
+      "evidence": "tmp/volume15/main-visual/detail-p-350.png",
+      "comment": "原图实印漏r的Febuary；保留，不作为OCR改成February。"
+    },
+    {
+      "pdf_page": 350,
+      "location": "Mao quotation",
+      "text": "Do not take matters on this world so rapidly.",
+      "evidence": "tmp/volume15/main-visual/detail-p-350.png",
+      "comment": "原图介词on照录，不凭英语习惯改成in。"
+    },
+    {
+      "pdf_page": 358,
+      "location": "note68 title",
+      "source_reading": "Communist Party to China",
+      "handling": "原像素确印to，不按标准书名静默改of。"
+    },
+    {
+      "pdf_page": 369,
+      "location": "body first paragraph",
+      "source_reading": "global rather then a regional context",
+      "handling": "原图确印then，保留原书措辞，不当OCR修than。"
+    },
+    {
+      "pdf_page": 376,
+      "note": 103,
+      "text": "ch'in-lueh",
+      "comment": "原图lueh未标ü；不依转写惯例补变音符号。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png"
+    },
+    {
+      "pdf_page": 379,
+      "note": 106,
+      "text": "chan-lueh",
+      "comment": "原图lueh未标ü；不依转写惯例补变音符号。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png"
+    },
+    {
+      "pdf_page": 388,
+      "note": 120,
+      "text": "Joao Bernardo Viera",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png",
+      "comment": "原图姓名照录，不按外部惯用拼法补字或重音。"
+    },
+    {
+      "pdf_page": 389,
+      "location": "body name",
+      "text": "Perez de Cuéllar",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png",
+      "comment": "只恢复图上可见的姓氏重音；Perez无可见重音，保持原书。"
+    },
+    {
+      "pdf_page": 390,
+      "location": "between first and second body paragraphs",
+      "text": "colon-like stray mark",
+      "evidence": "tmp/volume15/main-visual/p-390.png",
+      "comment": "原图有点状痕，raw有独立冒号；未擅删除或解释为正文。"
+    },
+    {
+      "pdf_page": 380,
+      "printed_page": 458,
+      "kind": "现存PDF原图重复错行及可见缺项",
+      "raw_fragment": "address, Teng set forth three main goals for the 1980s: (1) \"to oppose\nhegemonism still seemed very short on details. Finally, Teng's attention to\nmotherland,\" and (3) \"to step up economic construction.\"",
+      "raw_unique_match_count": 1,
+      "evidence": "tmp/volume15/main-visual/detail-source-wrong-line-p380-260.png",
+      "evidence_sha256": "e4332eb0a289f6c790d9c8f538fd9672235eed9f1aefb06be7c0ddde55c54ffa",
+      "visible_repeated_line": "hegemonism still seemed very short on details. Finally, Teng's attention to",
+      "comment": "该整行也出现在下方正文；原图在第(1)项后直接续motherland并出现第(3)项，第(2)项不可见，不能从本页恢复缺文。此为源PDF图像本有情况，不作为OCR修复，未推测缺失文字，也未断言其他纸本版本同误。",
+      "status": "原文保留；已通知主核，引用内容另核由根代理决定。",
+      "applied": false,
+      "primary_auditor_independent_review": {
+        "actual_viewed": "tmp/volume15/main-visual/detail-p-380.png",
+        "result": "同样确认原图首段整行与下方正文重复，(2)未显示；不是OCR损坏，不在提取层补文。",
+        "cited_source_to_check_separately": "原注107指16 January 1980, The present situation and our tasks, in Teng Hsiao-p’ing wen-hsuan, 169–95；本次未核外部引文版本。"
+      }
     }
   ],
   "cross_page_notes_preserved": [
