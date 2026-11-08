@@ -130,9 +130,9 @@
     "kind": "back_matter",
     "id": "bibliographical_essays",
     "markdown": "第十五卷/书目述评（中文）.md",
-    "sha256": "8ca24ec143ee588b1f777f53dd6202169ddd5a520de62b84299d900c769db94e",
-    "status": "第一篇可得全文及第二篇至818人物研究段已译；书目述评未完，独立中文整理待继续",
-    "next": "主卷818／原书896，Three of the social groups most centrally involved，段落接819。"
+    "markdown_sha256": "9bfbe527d01d20e5aeec95882260a2763925b7fcf7993fd448554c6b6087d7d6",
+    "status": "前三篇全文及第四篇至826红卫兵报刊段已译；分块中文回读完成，书目述评全篇语言整理待后续",
+    "next": "主卷826／原书904，Only after the end of the Cultural Revolution段，接827。"
   },
   "pdf": {
     "pdf": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
@@ -396,6 +396,6 @@
   },
   "bibliographical_essays_review_record": {
     "path": "reports/volume15/书目述评阶段校核.json",
-    "sha256": "b070ed03cd4c7b9c47dbb04ef72bb7e59f4e31ceb902d9deb9dc44d4223f3ec9"
+    "sha256": "d275597e14facf19ef090361369820e9bb37b27aa856262d4b62088311b5aac5"
   }
 }

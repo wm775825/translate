@@ -19460,6 +19460,402 @@
       "evidence_sha256": "ec9c6567be46a95ad256887166faa77db1bb637a8ba5da2b3ac1d230ec5d2b39",
       "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
       "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 819,
+      "find": "New heft",
+      "replace": "New Left",
+      "evidence": "tmp/volume15/backmatter-native/p-819.png",
+      "evidence_sha256": "f25bc2bee5814f41551ea389b7f640f30c14a8dd9c9eea104333025e95773275",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 819,
+      "find": "Educatedjouth",
+      "replace": "Educated youth",
+      "evidence": "tmp/volume15/backmatter-native/p-819.png",
+      "evidence_sha256": "f25bc2bee5814f41551ea389b7f640f30c14a8dd9c9eea104333025e95773275",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 819,
+      "find": "China'sfading",
+      "replace": "China's fading",
+      "evidence": "tmp/volume15/backmatter-native/p-819.png",
+      "evidence_sha256": "f25bc2bee5814f41551ea389b7f640f30c14a8dd9c9eea104333025e95773275",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 819,
+      "find": "Jiirgen Domes, \"The Cultural",
+      "replace": "Jürgen Domes, \"The Cultural",
+      "evidence": "tmp/volume15/backmatter-native/p-819.png",
+      "evidence_sha256": "f25bc2bee5814f41551ea389b7f640f30c14a8dd9c9eea104333025e95773275",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 819,
+      "find": "Jiirgen Domes, \"The role",
+      "replace": "Jürgen Domes, \"The role",
+      "evidence": "tmp/volume15/backmatter-native/p-819.png",
+      "evidence_sha256": "f25bc2bee5814f41551ea389b7f640f30c14a8dd9c9eea104333025e95773275",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 821,
+      "find": "Chieh-fang-ch'un",
+      "replace": "Chieh-fang-ch'ün",
+      "evidence": "tmp/volume15/backmatter-native/p-821.png",
+      "evidence_sha256": "76d239fb1597b2e9fa41a9ae9da151d10ab481891c3299a2605a7093a1a2da9c",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 821,
+      "find": "Shih-cbieh",
+      "replace": "Shih-chieh",
+      "evidence": "tmp/volume15/backmatter-native/p-821.png",
+      "evidence_sha256": "76d239fb1597b2e9fa41a9ae9da151d10ab481891c3299a2605a7093a1a2da9c",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 821,
+      "find": "I^vestia",
+      "replace": "Izvestia",
+      "evidence": "tmp/volume15/backmatter-native/p-821.png",
+      "evidence_sha256": "76d239fb1597b2e9fa41a9ae9da151d10ab481891c3299a2605a7093a1a2da9c",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 821,
+      "find": "analysis, z volumes",
+      "replace": "analysis, 2 volumes",
+      "evidence": "tmp/volume15/backmatter-native/p-821.png",
+      "evidence_sha256": "76d239fb1597b2e9fa41a9ae9da151d10ab481891c3299a2605a7093a1a2da9c",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 822,
+      "find": "li-shib chiang-i",
+      "replace": "li-shih chiang-i",
+      "evidence": "tmp/volume15/backmatter-native/p-822.png",
+      "evidence_sha256": "7eb21a10588430ca70738a4b5b46032233f0d1e9a5b6b2b3376b3b57d8abbd66",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 822,
+      "find": "me^bdunarodnye",
+      "replace": "mezhdunarodnye",
+      "evidence": "tmp/volume15/backmatter-native/p-822.png",
+      "evidence_sha256": "7eb21a10588430ca70738a4b5b46032233f0d1e9a5b6b2b3376b3b57d8abbd66",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 822,
+      "find": "Me^hdunarodnaia ^hi^n'",
+      "replace": "Mezhdunarodnaia zhizn'",
+      "evidence": "tmp/volume15/backmatter-native/p-822.png",
+      "evidence_sha256": "7eb21a10588430ca70738a4b5b46032233f0d1e9a5b6b2b3376b3b57d8abbd66",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 822,
+      "find": "Cosudarstvo",
+      "replace": "Gosudarstvo",
+      "evidence": "tmp/volume15/backmatter-native/p-822.png",
+      "evidence_sha256": "7eb21a10588430ca70738a4b5b46032233f0d1e9a5b6b2b3376b3b57d8abbd66",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 822,
+      "find": "u n p u b l i s h e d",
+      "replace": "unpublished",
+      "evidence": "tmp/volume15/backmatter-native/p-822.png",
+      "evidence_sha256": "7eb21a10588430ca70738a4b5b46032233f0d1e9a5b6b2b3376b3b57d8abbd66",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 822,
+      "find": "1949-19-/j",
+      "replace": "1949–1975",
+      "evidence": "tmp/volume15/backmatter-native/p-822.png",
+      "evidence_sha256": "7eb21a10588430ca70738a4b5b46032233f0d1e9a5b6b2b3376b3b57d8abbd66",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 823,
+      "find": "Problemj Dal'nego",
+      "replace": "Problemy Dal'nego",
+      "evidence": "tmp/volume15/backmatter-native/p-823.png",
+      "evidence_sha256": "479c169839a0f1f203e75820082e80889b9f69b64d7601065daffafbb3e1b2d8",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 823,
+      "find": "Narody A%ii",
+      "replace": "Narody Azii",
+      "evidence": "tmp/volume15/backmatter-native/p-823.png",
+      "evidence_sha256": "479c169839a0f1f203e75820082e80889b9f69b64d7601065daffafbb3e1b2d8",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 823,
+      "find": "I^yestia",
+      "replace": "Izvestia",
+      "evidence": "tmp/volume15/backmatter-native/p-823.png",
+      "evidence_sha256": "479c169839a0f1f203e75820082e80889b9f69b64d7601065daffafbb3e1b2d8",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 823,
+      "find": "194J-197}",
+      "replace": "1945–1973",
+      "evidence": "tmp/volume15/backmatter-native/p-823.png",
+      "evidence_sha256": "479c169839a0f1f203e75820082e80889b9f69b64d7601065daffafbb3e1b2d8",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 823,
+      "find": "196)—67",
+      "replace": "1963–67",
+      "evidence": "tmp/volume15/backmatter-native/p-823.png",
+      "evidence_sha256": "479c169839a0f1f203e75820082e80889b9f69b64d7601065daffafbb3e1b2d8",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 823,
+      "find": "Chineseforeign policyfactionalism",
+      "replace": "Chinese foreign policy factionalism",
+      "evidence": "tmp/volume15/backmatter-native/p-823.png",
+      "evidence_sha256": "479c169839a0f1f203e75820082e80889b9f69b64d7601065daffafbb3e1b2d8",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 823,
+      "find": "1964-196;",
+      "replace": "1964–1965",
+      "evidence": "tmp/volume15/backmatter-native/p-823.png",
+      "evidence_sha256": "479c169839a0f1f203e75820082e80889b9f69b64d7601065daffafbb3e1b2d8",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 824,
+      "find": "197os and beyond",
+      "replace": "1970s and beyond",
+      "evidence": "tmp/volume15/backmatter-native/p-824.png",
+      "evidence_sha256": "417c49d4eaf59c81537cd3bb32e9bdd44775c611ed0af3f58eecdfd7a6484e7e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 824,
+      "find": "1966—19//",
+      "replace": "1966–1977",
+      "evidence": "tmp/volume15/backmatter-native/p-824.png",
+      "evidence_sha256": "417c49d4eaf59c81537cd3bb32e9bdd44775c611ed0af3f58eecdfd7a6484e7e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 824,
+      "find": "19/6-1961",
+      "replace": "1956–1961",
+      "evidence": "tmp/volume15/backmatter-native/p-824.png",
+      "evidence_sha256": "417c49d4eaf59c81537cd3bb32e9bdd44775c611ed0af3f58eecdfd7a6484e7e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 824,
+      "find": "19/6—1961",
+      "replace": "1956–1961",
+      "evidence": "tmp/volume15/backmatter-native/p-824.png",
+      "evidence_sha256": "417c49d4eaf59c81537cd3bb32e9bdd44775c611ed0af3f58eecdfd7a6484e7e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 824,
+      "find": "v jo-e gody",
+      "replace": "v 70-e gody",
+      "evidence": "tmp/volume15/backmatter-native/p-824.png",
+      "evidence_sha256": "417c49d4eaf59c81537cd3bb32e9bdd44775c611ed0af3f58eecdfd7a6484e7e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 824,
+      "find": "194/-1970",
+      "replace": "1945–1970",
+      "evidence": "tmp/volume15/backmatter-native/p-824.png",
+      "evidence_sha256": "417c49d4eaf59c81537cd3bb32e9bdd44775c611ed0af3f58eecdfd7a6484e7e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 824,
+      "find": "kri^is prodol^haetsia",
+      "replace": "krizis prodolzhaetsia",
+      "evidence": "tmp/volume15/backmatter-native/p-824.png",
+      "evidence_sha256": "417c49d4eaf59c81537cd3bb32e9bdd44775c611ed0af3f58eecdfd7a6484e7e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 824,
+      "find": "rol'kitaiskoi armii {19/8—1969)",
+      "replace": "rol'kitaiskoi armii (1958–1969)",
+      "evidence": "tmp/volume15/backmatter-native/p-824.png",
+      "evidence_sha256": "417c49d4eaf59c81537cd3bb32e9bdd44775c611ed0af3f58eecdfd7a6484e7e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 824,
+      "find": "195 8-1969",
+      "replace": "1958–1969",
+      "evidence": "tmp/volume15/backmatter-native/p-824.png",
+      "evidence_sha256": "417c49d4eaf59c81537cd3bb32e9bdd44775c611ed0af3f58eecdfd7a6484e7e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 824,
+      "find": "mekhani^m",
+      "replace": "mekhanizm",
+      "evidence": "tmp/volume15/backmatter-native/p-824.png",
+      "evidence_sha256": "417c49d4eaf59c81537cd3bb32e9bdd44775c611ed0af3f58eecdfd7a6484e7e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 824,
+      "find": "ra^yitiia",
+      "replace": "razvitiia",
+      "evidence": "tmp/volume15/backmatter-native/p-824.png",
+      "evidence_sha256": "417c49d4eaf59c81537cd3bb32e9bdd44775c611ed0af3f58eecdfd7a6484e7e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 825,
+      "find": "19j} (~i979)",
+      "replace": "1973 (–1979)",
+      "evidence": "tmp/volume15/backmatter-native/p-825.png",
+      "evidence_sha256": "e8f673d74f42b392acd8b2d0f95bafcb0238656f835e7f6dd7d54ab94f30fc52",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 825,
+      "find": "s\\rmiia Kitaia",
+      "replace": "Armiia Kitaia",
+      "evidence": "tmp/volume15/backmatter-native/p-825.png",
+      "evidence_sha256": "e8f673d74f42b392acd8b2d0f95bafcb0238656f835e7f6dd7d54ab94f30fc52",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 825,
+      "find": "ra^yitii",
+      "replace": "razvitii",
+      "evidence": "tmp/volume15/backmatter-native/p-825.png",
+      "evidence_sha256": "e8f673d74f42b392acd8b2d0f95bafcb0238656f835e7f6dd7d54ab94f30fc52",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 825,
+      "find": "Ts^e-duna",
+      "replace": "Tsze-duna",
+      "evidence": "tmp/volume15/backmatter-native/p-825.png",
+      "evidence_sha256": "e8f673d74f42b392acd8b2d0f95bafcb0238656f835e7f6dd7d54ab94f30fc52",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 825,
+      "find": "^arube^nykh",
+      "replace": "zarubezhnykh",
+      "evidence": "tmp/volume15/backmatter-native/p-825.png",
+      "evidence_sha256": "e8f673d74f42b392acd8b2d0f95bafcb0238656f835e7f6dd7d54ab94f30fc52",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 825,
+      "find": "Ksobitiiam",
+      "replace": "K sobitiiam",
+      "evidence": "tmp/volume15/backmatter-native/p-825.png",
+      "evidence_sha256": "e8f673d74f42b392acd8b2d0f95bafcb0238656f835e7f6dd7d54ab94f30fc52",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 825,
+      "find": "unrehearsed; talks",
+      "replace": "unrehearsed: talks",
+      "evidence": "tmp/volume15/backmatter-native/p-825.png",
+      "evidence_sha256": "e8f673d74f42b392acd8b2d0f95bafcb0238656f835e7f6dd7d54ab94f30fc52",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 825,
+      "find": "19J6-71",
+      "replace": "1956–71",
+      "evidence": "tmp/volume15/backmatter-native/p-825.png",
+      "evidence_sha256": "e8f673d74f42b392acd8b2d0f95bafcb0238656f835e7f6dd7d54ab94f30fc52",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 825,
+      "find": "Chinese Laa>",
+      "replace": "Chinese Law",
+      "evidence": "tmp/volume15/backmatter-native/p-825.png",
+      "evidence_sha256": "e8f673d74f42b392acd8b2d0f95bafcb0238656f835e7f6dd7d54ab94f30fc52",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 826,
+      "find": "of.the criticisms",
+      "replace": "of the criticisms",
+      "evidence": "tmp/volume15/backmatter-native/p-826.png",
+      "evidence_sha256": "d9f5615eddb576406e6f68d7710c68cebc18c565d950dd67dbafce1bdfc3a5fa",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 826,
+      "find": "Jiirgen",
+      "replace": "Jürgen",
+      "evidence": "tmp/volume15/backmatter-native/p-826.png",
+      "evidence_sha256": "d9f5615eddb576406e6f68d7710c68cebc18c565d950dd67dbafce1bdfc3a5fa",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
     }
   ],
   "source_cautions_preserved": [

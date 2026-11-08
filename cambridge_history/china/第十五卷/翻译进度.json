@@ -384,24 +384,26 @@
       ],
       "translated_full_pdf_pages": [
         811,
-        817
+        825
       ],
-      "translated_partial_pdf_page": 818,
-      "partial_page_end": "The revenge of heaven: journal of a young Chinese.",
+      "translated_partial_pdf_page": 826,
+      "partial_page_end": "which, despite its title, also covers the events from January 1976.",
       "numbered_essays_content_complete": [
-        1
+        1,
+        2,
+        3
       ],
-      "current_numbered_essay": 2,
-      "status": "第一篇可得全文及第二篇至818人物研究段已译；书目述评未完，独立中文整理待继续",
-      "markdown_sha256": "8ca24ec143ee588b1f777f53dd6202169ddd5a520de62b84299d900c769db94e",
+      "current_numbered_essay": 4,
+      "status": "前三篇全文及第四篇至826红卫兵报刊段已译；分块中文回读完成，书目述评全篇语言整理待后续",
+      "markdown_sha256": "9bfbe527d01d20e5aeec95882260a2763925b7fcf7993fd448554c6b6087d7d6",
       "notes_in_current_range": 0,
-      "next": "主卷818／原书896，Three of the social groups most centrally involved，段落接819。"
+      "next": "主卷826／原书904，Only after the end of the Cultural Revolution段，接827。"
     }
   },
   "active_work": {
     "kind": "back_matter",
     "id": "bibliographical_essays",
     "file": "书目述评（中文）.md",
-    "next": "主卷818／原书896，Three of the social groups most centrally involved，段落接819。"
+    "next": "主卷826／原书904，Only after the end of the Cultural Revolution段，接827。"
   }
 }
