@@ -401,5 +401,11 @@
   "bibliography_review_record": {
     "path": "reports/volume15/参考书目阶段校核.json",
     "sha256": "cdaa31e4b9f6737cd356797fd553be0baca6792bb1d3eaa9baacc4f371e2f06e"
-  }
+  },
+  "front_matter_review_record": {
+    "path": "reports/volume15/卷首与分部校核.json",
+    "sha256": "3a2380ad1063c330013fa78a343ec7439d3007879743b6f801333e6b32924f05",
+    "bytes": 8112
+  },
+  "whole_volume_review_status": "定向核对卷末书目与章节姓名、书名和术语；合订稿与待核验PDF按顺序生成。"
 }

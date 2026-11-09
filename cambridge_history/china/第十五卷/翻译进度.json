@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-08",
+  "updated": "2026-11-09",
   "volume": 15,
   "title": "中华人民共和国下册：1966—1982",
   "translation_order": "卷册15、14、13……；卷内按原书顺序",
-  "status": "第1章另版补译及第2—8章通过520页阶段PDF；第9—12章可得全文、中文整理及结构复核完成待合并PDF；继续卷首卷末，全卷未完成",
+  "status": "第2—12章及现存卷首、卷末可得内容已译；第1章另版补译。现进入全卷术语与文字校订、合订及PDF核验，原卷同版第1章和索引仍缺。",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -25,7 +25,7 @@
     "authorization": "2026-11-08用户明确采用对应部分，单独标注补译",
     "edition_status": "作者称作过少量编辑修改；未取得原卷同版原章逐句核对"
   },
-  "editing_source": "各章中文Markdown；英文提取底稿和PDF均非中文编辑源",
+  "editing_source": "第1章补译、各章、卷首、分部及卷末中文Markdown；英文提取底稿、合订稿和PDF均非中文编辑源",
   "current_chapter": {
     "number": 12,
     "file": "第12章 国民党统治下的台湾：1949—1982年（中文）.md",
@@ -65,7 +65,7 @@
     11,
     12
   ],
-  "front_matter_status": "尚未翻译",
+  "front_matter_status": "卷首i—xxvi和第一至第五部分题页已译齐；目录保留英文版页码并链接译文。",
   "back_matter_status": "尾声可得全文、附录、十二篇书目述评已译并核对，待合并PDF；尾声注4缺释文明示。已核对五段编者说明及1714条参考文献，完成原书第939—1024页（源PDF第861—946页）的全部现存参考书目。主源索引缺失，出版社候选未取得可核副本。",
   "professional_independent_review": false,
   "unresolved": [
@@ -297,6 +297,62 @@
   ],
   "part_dividers": [
     {
+      "part": 1,
+      "file": "第一部分 文化大革命：中国陷入动荡，1966—1969年（中文）.md",
+      "source_pdf_pages": [
+        27,
+        28
+      ],
+      "printed_pages": [
+        105,
+        106
+      ],
+      "markdown_sha256": "0c1d8cf8b94c1669bf62a5b8655895221e3365672da1de9fdc468bb6f72abd6d",
+      "status": "题名已译；背面空白据原图确认并保留页锚"
+    },
+    {
+      "part": 2,
+      "file": "第二部分 文化大革命：接班之争，1969—1982年（中文）.md",
+      "source_pdf_pages": [
+        225,
+        226
+      ],
+      "printed_pages": [
+        303,
+        304
+      ],
+      "markdown_sha256": "da96dde20a6c30c47547a3be88d703805b0d1b6ecade28036f4a4154d5ab36e6",
+      "status": "题名已译；背面空白据原图确认并保留页锚"
+    },
+    {
+      "part": 3,
+      "file": "第三部分 文化大革命及其余波（中文）.md",
+      "source_pdf_pages": [
+        395,
+        396
+      ],
+      "printed_pages": [
+        473,
+        474
+      ],
+      "markdown_sha256": "16d10195e9f91b5e9971903fb62aab22cc37eda63797292dd856035f9e8814a0",
+      "status": "题名已译；背面空白据原图确认并保留页锚"
+    },
+    {
+      "part": 4,
+      "file": "第四部分 共产主义体制下的生活与文学（中文）.md",
+      "source_pdf_pages": [
+        539,
+        540
+      ],
+      "printed_pages": [
+        617,
+        618
+      ],
+      "markdown_sha256": "3cd2e2c78337cfc4d19d05e9cf34593022c792da87474cc7114ebf9fad529cd0",
+      "status": "题名已译；背面空白据原图确认并保留页锚"
+    },
+    {
       "part": 5,
       "file": "第五部分 分离的省份（中文）.md",
       "source_pdf_pages": [
@@ -307,7 +363,8 @@
         813,
         814
       ],
-      "status": "分部题名已译，736空白已实际看图确认；其余分部题名待卷首整理时统一补齐"
+      "markdown_sha256": "f07451d87a97075db638480f3f3a60611cc85fb1d53576e9fbdf90941337c431",
+      "status": "题名已译；背面空白据原图确认并保留页锚"
     }
   ],
   "back_matter": {
@@ -451,9 +508,27 @@
     }
   },
   "active_work": {
-    "kind": "back_matter",
-    "id": "bibliography",
-    "file": "参考书目（中文）.md",
-    "next": "转卷首和分部页，随后开展全卷校订和排版。"
+    "kind": "whole_volume_review",
+    "id": "consolidation",
+    "next": "定向核对卷末书目与章节姓名、书名和术语；合订稿与待核验PDF按顺序生成。"
+  },
+  "front_matter": {
+    "file": "卷首（中文）.md",
+    "source_pdf_pages": [
+      1,
+      26
+    ],
+    "original_printed_pages": [
+      "i",
+      "xxvi"
+    ],
+    "markdown_sha256": "3c8d44eec7b3e9a2d6713a977ec0c98e084214a4738e03487cce255f5d446b5a",
+    "report": "reports/volume15/卷首与分部校核.json",
+    "report_sha256": "3a2380ad1063c330013fa78a343ec7439d3007879743b6f801333e6b32924f05",
+    "translation_complete": true,
+    "map_directory_entries": 12,
+    "table_directory_entries": 35,
+    "abbreviations": 62,
+    "index_recovered": false
   }
 }
