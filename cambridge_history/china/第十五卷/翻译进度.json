@@ -66,7 +66,7 @@
     12
   ],
   "front_matter_status": "尚未翻译",
-  "back_matter_status": "尾声可得全文、附录、十二篇书目述评已译并核对，待合并PDF；尾声注4缺释文明示。已核对五段编者说明及1071条参考文献，完成原书第939—992页（源PDF第861—914页）。主源索引缺失，出版社候选未取得可核副本。",
+  "back_matter_status": "尾声可得全文、附录、十二篇书目述评已译并核对，待合并PDF；尾声注4缺释文明示。已核对五段编者说明及1244条参考文献，完成原书第939—1000页（源PDF第861—922页）。主源索引缺失，出版社候选未取得可核副本。",
   "professional_independent_review": false,
   "unresolved": [
     "补译与第15卷同版原章的逐句差异未知",
@@ -423,13 +423,13 @@
       ],
       "translated_full_pdf_pages": [
         861,
-        914
+        922
       ],
-      "completed_entries": 1071,
-      "status": "已核对五段编者说明及1071条参考文献，完成原书第939—992页（源PDF第861—914页）。",
-      "markdown_sha256": "f7565f4551e2d6d8a7cae66a5355fbf09d96d584c9b4ed5cf70d14b149bc6288",
+      "completed_entries": 1244,
+      "status": "已核对五段编者说明及1244条参考文献，完成原书第939—1000页（源PDF第861—922页）。",
+      "markdown_sha256": "6bc07d8eef2f3d3a82a79a066c613ffdd2776924c66ff807841cd9d94548117a",
       "review_record": "reports/volume15/参考书目阶段校核.json",
-      "next": "主卷915／原书993页首继续。",
+      "next": "主卷923／原书1001页首继续。",
       "translated_partial_pdf_page": null,
       "range_exceptions": [
         "Bell条原卷期与两季度并列、Bradsher卷期5.3照原图保留。",
@@ -441,6 +441,7 @@
         "893—898页原印 documentay、Chian、Bundoor、Standford、高皐与嚴家其、Kim卷期13.4等，照录并说明。",
         "901页龚育之篇题的傳代和案語、905页原印張明謝、906页Lieberthal页码293—395照录并说明。",
         "912页汉口会议日期1957年4月、914页McDougall题名独见后引号，均照印保留。",
+        "916页Harrision E. Salisbury、917页內部文告均照原印，另说明题释差异。",
         "作者、题名、刊名及出版定位原文照录；实质性说明及题释已译。",
         "未恢复缺失索引，未导出全卷PDF。"
       ]
@@ -450,6 +451,6 @@
     "kind": "back_matter",
     "id": "bibliography",
     "file": "参考书目（中文）.md",
-    "next": "主卷915／原书993页首继续。"
+    "next": "主卷923／原书1001页首继续。"
   }
 }
