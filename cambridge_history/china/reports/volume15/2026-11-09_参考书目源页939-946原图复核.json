@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-09",
+  "section": "bibliography",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    939,
+    940,
+    941,
+    942,
+    943,
+    944,
+    945,
+    946
+  ],
+  "source_pdf_printed_pages": [
+    1017,
+    1024
+  ],
+  "source_images": {
+    "939": {
+      "path": "tmp/volume15/backmatter-native/p-939.png",
+      "sha256": "a7ad5ea9e1c073b836220a30da89ba38598895db4bce3b2a1e8447cf7fcfab5d"
+    },
+    "940": {
+      "path": "tmp/volume15/backmatter-native/p-940.png",
+      "sha256": "893aead85d5b7ed1ad5522e62e8a7fea945fe392084b539e4b0ab4668ad46384"
+    },
+    "941": {
+      "path": "tmp/volume15/backmatter-native/p-941.png",
+      "sha256": "cc1c0e8c43a6454e1c477f758d70150ddb93bdd4e95865d1c8545b87f0b953a4"
+    },
+    "942": {
+      "path": "tmp/volume15/backmatter-native/p-942.png",
+      "sha256": "3e1c8734fdc06ab45012ee95ecfdb4c718ca452ad8456ade3c7dff7f78b88b83"
+    },
+    "943": {
+      "path": "tmp/volume15/backmatter-native/p-943.png",
+      "sha256": "0f754f9fe13df8dc58bba852f50b2122c75bedbb2d9635cd7b29b1c943a19a13"
+    },
+    "944": {
+      "path": "tmp/volume15/backmatter-native/p-944.png",
+      "sha256": "3993e8e0cada4ca1fbd5b1aee2b301bc37ee0320b7821c9e82b0f498e53815c4"
+    },
+    "945": {
+      "path": "tmp/volume15/backmatter-native/p-945.png",
+      "sha256": "ae7a17ed3594a753babcef2b94427ea7d61a02c73125e57c3d8128705f7b4401"
+    },
+    "946": {
+      "path": "tmp/volume15/backmatter-native/p-946.png",
+      "sha256": "74a5372cf3cc82b2e628cee51bf005834e392e24fbfc3a5f079e24dfbb33d2ff"
+    }
+  },
+  "extra_images_actually_viewed": [
+    "p-939-names.png",
+    "p-943-urban.png",
+    "p-944-yao.png",
+    "p-945-names.png",
+    "p-946-titles.png"
+  ],
+  "source_pages_json_sha256": "f19d5f7b32f1d995186af2bca9f6d574c4e08f6fe082210c222162ab91c73997",
+  "source_raw_layer_changed": false,
+  "complete_entries_including_previous_page_continuation": 145,
+  "joined_entries": [
+    {
+      "id": "bib-939-18",
+      "pdf_page": 939,
+      "continues_on_pdf_page": 940
+    },
+    {
+      "id": "bib-943-20",
+      "pdf_page": 943,
+      "continues_on_pdf_page": 944
+    }
+  ],
+  "source_repairs": [
+    "939–940：核对 Varg 1890–1952、Walder 2000、王若水及王灵书汉字、文汇报原字、期刊出版频率；王年一的丛书范围1949–1989按印本保留，与印第安纳大学目录所载1988年原版相符。王年一论文续页接回939。",
+    "941–942：恢复 West 1916–1952、Wong 卷1页394–418，保留 Wilson Quarterly 每年5期；译出 Wills 口述说明、世界银行会议说明和参见项。",
+    "943–944：吴晗神话剧一条恢复提取漏掉的 (1961), 9–11；核对武汉城市规划资料、Wylie 1935–1945；杨超条目续页接回943；姚雪〔垠〕空格明确标补；核对姚文元、叶剑英书目和 And Mao makes 5。",
+    "945–946：保留余光中印本字形于光中并标明；《萦思录》按印本繁体，CiNii BA56558770佐证。末页恢复 Zhou Jin 17–27；Zhelokhovtsev 德文题名 Chinesishe 依印本，俄语转写依印本，译出连载与英译版本说明。"
+  ],
+  "manuscript_sha256": "7da39b75e06d89e03da1016c7eb57dd73aab58b608bb43b437768027df750ec2",
+  "scope": "以逐条清单保留原始提取段及核图后的中文维护稿；核对字形、数字、书刊定位和跨页接续。原始提取层保持不变。译注由当前翻译代理对照原图和原段整理。",
+  "independent_professional_review": false,
+  "complete_manuscript_sha256_after_p868_followup": "c497321e1e8cad92f12b48249812f4381c1558c71f69a9179080d05db2af548a",
+  "corroborating_records": {
+    "bibliography_868": {
+      "entry_id": "bib-868-16",
+      "original_printed_title_ambiguous_preserved": true,
+      "library_source": "https://books.google.com/books/about/%E8%82%87%E5%98%89%E6%B5%9C%E7%9A%84%E5%A4%89%E8%BF%81.html?id=v9gjAAAAMAAJ",
+      "holding_institution": "University of Michigan",
+      "verified_publication": "Shanghai Renmin, 1976"
+    },
+    "Wang Nien-i": "https://iucat.iu.edu/iub/8522537",
+    "Yao Hsueh-yin": "https://www.chinawriter.com.cn/tjb/2015/1104/1015.html",
+    "Ying-ssu lu": "https://ci.nii.ac.jp/ncid/BA56558770"
+  }
+}
