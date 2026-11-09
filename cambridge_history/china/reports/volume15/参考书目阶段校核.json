@@ -11,10 +11,10 @@
   ],
   "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
   "markdown": "第十五卷/参考书目（中文）.md",
-  "markdown_sha256": "16e8317e33a1061551747c3b5737598bfc6a34d690f54c87974058d5696fba38",
+  "markdown_sha256": "52fcd440d40ab5c3e0c8b8ebacbdc3a88bacb9e3f2bddecc1b6867aa82df6d31",
   "translated_full_pdf_pages": [
     861,
-    930
+    938
   ],
   "entry_counts_by_source_page": {
     "861": 3,
@@ -86,9 +86,17 @@
     "927": 22,
     "928": 19,
     "929": 22,
-    "930": 20
+    "930": 20,
+    "931": 19,
+    "932": 20,
+    "933": 18,
+    "934": 23,
+    "935": 20,
+    "936": 21,
+    "937": 18,
+    "938": 20
   },
-  "completed_entries": 1410,
+  "completed_entries": 1569,
   "original_intro_paragraphs_translated": 5,
   "original_notes": 0,
   "source_pages_actually_read_and_viewed_for_translation": [
@@ -161,7 +169,15 @@
     927,
     928,
     929,
-    930
+    930,
+    931,
+    932,
+    933,
+    934,
+    935,
+    936,
+    937,
+    938
   ],
   "layout_only_extra_pages_actually_viewed": [
     904,
@@ -170,7 +186,7 @@
   ],
   "layout_finding": "已处理页为单栏悬挂缩进书目。末页946原印1024；主源索引仍缺。",
   "source_ocr_corrections_in_first_four_pages": 21,
-  "chinese_review": "现有条目及译注对照原图与提取文本。871—930的修复记在逐条清单中，原始页提取层未改写。",
+  "chinese_review": "现有条目及译注对照原图与提取文本；宋健条及美国国会第99届条跨页接全。871—938的修复记在逐条清单中，原始页提取层未改写。",
   "range_exceptions": [
     "Bell条原卷期与两季度并列、Bradsher卷期5.3照原图保留。",
     "868页Chao-chia-pang题名第三字原图墨迹密集，尚待核读。",
@@ -183,14 +199,15 @@
     "912页汉口会议日期1957年4月、914页McDougall题名独见后引号，均照印保留。",
     "916页Harrision E. Salisbury、917页內部文告均照原印，另说明题释差异。",
     "924、925页两条题名仅见后引号，928页Snow书伦敦版出版者原印Godancz，照录。",
+    "931页孫敦番、936页祖國新形城市及《祖国》英文题释的问号照原印。",
     "作者、题名、刊名及出版定位原文照录；实质性说明及题释已译。",
     "未恢复缺失索引，未导出全卷PDF。"
   ],
   "inventory": "data/volume15/bibliography-entry-inventory.json",
-  "inventory_sha256": "32fa5dffdc611fb09f7be9b850929758c0653842719091627e3b4300993eb9d0",
+  "inventory_sha256": "dec6a3aa13da322c74766082a5a6edd68657c4cf505b157924f5f83f48dbb955",
   "independent_professional_review": false,
   "pdf_verified": false,
-  "next": "主卷931／原书1009页首继续。",
+  "next": "主卷939／原书1017页首继续。",
   "history": [
     {
       "markdown_sha256": "093811afd0a11953b37d2587557fb5f2fe61708cb756744ae39336ae7b207cf5",
@@ -281,6 +298,16 @@
       ],
       "completed_entries": 1244,
       "next": "主卷923／原书1001页首继续。"
+    },
+    {
+      "markdown_sha256": "16e8317e33a1061551747c3b5737598bfc6a34d690f54c87974058d5696fba38",
+      "inventory_sha256": "32fa5dffdc611fb09f7be9b850929758c0653842719091627e3b4300993eb9d0",
+      "translated_full_pdf_pages": [
+        861,
+        930
+      ],
+      "completed_entries": 1410,
+      "next": "主卷931／原书1009页首继续。"
     }
   ],
   "translated_partial_pdf_page": null,
@@ -295,6 +322,7 @@
     "reports/volume15/2026-11-09_参考书目源页899-906原图复核.json",
     "reports/volume15/2026-11-09_参考书目源页907-914原图复核.json",
     "reports/volume15/2026-11-09_参考书目源页915-922原图复核.json",
-    "reports/volume15/2026-11-09_参考书目源页923-930原图复核.json"
+    "reports/volume15/2026-11-09_参考书目源页923-930原图复核.json",
+    "reports/volume15/2026-11-09_参考书目源页931-938原图复核.json"
   ]
 }

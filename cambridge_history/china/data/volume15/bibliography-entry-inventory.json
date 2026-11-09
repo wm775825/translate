@@ -2,11 +2,11 @@
   "date": "2026-11-09",
   "source_pdf_pages": [
     861,
-    930
+    938
   ],
   "original_printed_pages": [
     939,
-    1008
+    1016
   ],
   "single_column_original_pages_actually_viewed": [
     861,
@@ -78,11 +78,19 @@
     927,
     928,
     929,
-    930
+    930,
+    931,
+    932,
+    933,
+    934,
+    935,
+    936,
+    937,
+    938
   ],
   "layout_strategy": "据实际原图校核单栏悬挂缩进，按原页及条目次序维护；跨页条目挂在起始源页，续页单列定位。所看样本不代表其余页已核验。",
   "translated_intro_paragraphs": 5,
-  "entry_count": 1410,
+  "entry_count": 1569,
   "entries": [
     {
       "id": "bib-861-01",
@@ -11379,10 +11387,1284 @@
       "page_entry_order": 20,
       "source_layout_entry": "Statistical yearbook ofChina. See State Statistical Bureau.",
       "manuscript_entry": "Statistical yearbook of China. 参见 State Statistical Bureau。"
+    },
+    {
+      "id": "bib-931-01",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 1,
+      "source_layout_entry": "Statisticalyearbook of the Republic of China. Annual. Taiwan: Directorate-General\n   of Budget, Accounting and Statistics, Executive Yuan, 1975- .",
+      "manuscript_entry": "Statistical yearbook of the Republic of China. 年刊。 Taiwan: Directorate-General of Budget, Accounting and Statistics, Executive Yuan, 1975- ."
+    },
+    {
+      "id": "bib-931-02",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 2,
+      "source_layout_entry": "Stavis, Benedict. The politics of agricultural mechanisation in China. Ithaca, N.Y.:\n   Cornell University Press, 1978.",
+      "manuscript_entry": "Stavis, Benedict. The politics of agricultural mechanization in China. Ithaca, N.Y.: Cornell University Press, 1978."
+    },
+    {
+      "id": "bib-931-03",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 3,
+      "source_layout_entry": "Stevenson, William. Theyellow wind, an excursion in and around Red China with a trav-\n   eller in theyellow wind. London: Cassell; Boston: Houghton Mifflin, 1959.",
+      "manuscript_entry": "Stevenson, William. The yellow wind, an excursion in and around Red China with a traveller in the yellow wind. London: Cassell; Boston: Houghton Mifflin, 1959."
+    },
+    {
+      "id": "bib-931-04",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 4,
+      "source_layout_entry": "Stolper, Thomas E. China, Taiwan and the offshore islands, together with an implication\n  forOuter Mongolia and Sino-Sovietrelations. Armonk, N.Y.: M. E. Sharpe, 1985.",
+      "manuscript_entry": "Stolper, Thomas E. China, Taiwan and the offshore islands, together with an implication for Outer Mongolia and Sino-Soviet relations. Armonk, N.Y.: M. E. Sharpe, 1985."
+    },
+    {
+      "id": "bib-931-05",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 5,
+      "source_layout_entry": "Strategic Survey. Annual. London: International Institute for Strategic Studies,\n   1967- .",
+      "manuscript_entry": "Strategic Survey. 年刊。 London: International Institute for Strategic Studies, 1967- ."
+    },
+    {
+      "id": "bib-931-06",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 6,
+      "source_layout_entry": "Strategic Survey 1966. London: International Institute for Strategic Studies, 1966.",
+      "manuscript_entry": "Strategic Survey 1966. London: International Institute for Strategic Studies, 1966."
+    },
+    {
+      "id": "bib-931-07",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 7,
+      "source_layout_entry": "\"Strive to create the brilliant images of proletarian heroes: appreciations in\n   creating the heroic images of Yang Tzu-jung and others,\" by the Taking Tiger\n   Mountain by Strategy Group of the Peking Opera Troupe of Shanghai.\n   Chinese Literature, 1 (January 1970), 58-75.",
+      "manuscript_entry": "\"Strive to create the brilliant images of proletarian heroes: appreciations in creating the heroic images of Yang Tzu-jung and others,\" 上海京剧团《智取威虎山》组。 Chinese Literature, 1 (January 1970), 58-75."
+    },
+    {
+      "id": "bib-931-08",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 8,
+      "source_layout_entry": "Strong, Anna Louise. \"Three interviews with Chairman Mao Zedong.\" CQ, 103\n   (September 1985), 489-509.",
+      "manuscript_entry": "Strong, Anna Louise. \"Three interviews with Chairman Mao Zedong.\" CQ, 103 (September 1985), 489-509."
+    },
+    {
+      "id": "bib-931-09",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 9,
+      "source_layout_entry": "Stuart, Douglas T., and Tow, William T., eds. China, the Soviet Union, and the\n   West: strategic and political dimensions in the 1980s. Boulder, Colo.: Westview\n   Press, 1982.",
+      "manuscript_entry": "Stuart, Douglas T., and Tow, William T., eds. China, the Soviet Union, and the West: strategic and political dimensions in the 1980s. Boulder, Colo.: Westview Press, 1982."
+    },
+    {
+      "id": "bib-931-10",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 10,
+      "source_layout_entry": "Study and Criticism. See Hsueh-hsiy'up'i-p'an.",
+      "manuscript_entry": "Study and Criticism. 参见 Hsueh-hsi yü p'i-p'an。"
+    },
+    {
+      "id": "bib-931-11",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 11,
+      "source_layout_entry": "Su Chi. \"Soviet image of and policy toward China, 1969-1979.\" Columbia\n   University, Ph.D. dissertation, 1983.",
+      "manuscript_entry": "Su Chi. \"Soviet image of and policy toward China, 1969-1979.\" 哥伦比亚大学博士论文，1983年。"
+    },
+    {
+      "id": "bib-931-12",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 12,
+      "source_layout_entry": "Su Shao-chih SSffl®. Tentative views on the class situation and class struggle in China at\n  the present stage. Peking: Institute of Marxism-Leninism-Mao Zedong\n  Thought, Chinese Academy of Social Sciences, 1981.",
+      "manuscript_entry": "Su Shao-chih 蘇紹智. Tentative views on the class situation and class struggle in China at the present stage. Peking: Institute of Marxism-Leninism-Mao Zedong Thought, Chinese Academy of Social Sciences, 1981."
+    },
+    {
+      "id": "bib-931-13",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 13,
+      "source_layout_entry": "Su Shao-chih, ed. Ma-k'o-ssu-chu-iyen-chiu BjSSifSBf^E (Research on Marxism).\n  Peking: Institute of Marxism-Leninism-Mao Zedong Thought, Chinese Acad-\n  emy of Social Sciences, 1984.",
+      "manuscript_entry": "Su Shao-chih, ed. Ma-k'o-ssu-chu-i yen-chiu 馬克思主義研究（马克思主义研究）. Peking: Institute of Marxism-Leninism–Mao Zedong Thought, Chinese Academy of Social Sciences, 1984."
+    },
+    {
+      "id": "bib-931-14",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 14,
+      "source_layout_entry": "\"Summary of Chairman Mao's talks to responsible local comrades during his\n  tour of inspection (mid-August to September iz, 1971).\" CLG, 5.3-4 (Fall-\n  Winter 1972-73), 31-42.",
+      "manuscript_entry": "\"Summary of Chairman Mao's talks to responsible local comrades during his tour of inspection (mid-August to September 12, 1971).\" CLG, 5.3-4 (Fall–Winter 1972-73), 31-42."
+    },
+    {
+      "id": "bib-931-15",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 15,
+      "source_layout_entry": "Summary of the Forum on the Work in Literature and Art in the Armed Forces with\n  which Comrade Lin Piao entrusted Comrade Chiang Ch'ing. Peking: FLP, 1968.",
+      "manuscript_entry": "Summary of the Forum on the Work in Literature and Art in the Armed Forces with which Comrade Lin Piao entrusted Comrade Chiang Ch'ing. Peking: FLP, 1968."
+    },
+    {
+      "id": "bib-931-16",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 16,
+      "source_layout_entry": "\"Summary of the Forum on the Work in Literature and Art in the Armed Forces\n  with which Comrade Lin Piao entrusted Comrade Chiang Ch'ing,\" in Impor-\n  tant documents on the Great Proletarian Cultural Revolution in China, 201-38.",
+      "manuscript_entry": "\"Summary of the Forum on the Work in Literature and Art in the Armed Forces with which Comrade Lin Piao entrusted Comrade Chiang Ch'ing,\" in Important documents on the Great Proletarian Cultural Revolution in China, 201-38."
+    },
+    {
+      "id": "bib-931-17",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 17,
+      "source_layout_entry": "Summary of World Broadcasts. Daily and weekly reports. Caversham Park, Read-\n  ing: British Broadcasting Corporation, Monitoring Service, 1963- . Cited as\n  SWB.",
+      "manuscript_entry": "Summary of World Broadcasts. 每日及每周报告。Caversham Park, Reading: British Broadcasting Corporation, Monitoring Service, 1963– . 引文中简称SWB。"
+    },
+    {
+      "id": "bib-931-18",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 18,
+      "source_layout_entry": "Sun Tun-fan SStS, et al., eds. Chung-kuo kung-ch'an-tang li-shih chiang-i 'pm&B.IKM\n  £918 (Teaching materials on the history of the Chinese Communist Party). 2\n  vols. Tsinan: Shan-tung jen-min, 1983.",
+      "manuscript_entry": "Sun Tun-fan 孫敦番, et al., eds. Chung-kuo kung-ch'an-tang li-shih chiang-i 中國共產黨歷史講義（中国共产党历史讲义）. 2卷。Tsinan: Shan-tung jen-min, 1983."
+    },
+    {
+      "id": "bib-931-19",
+      "pdf_page": 931,
+      "printed_page": 1009,
+      "page_entry_order": 19,
+      "source_layout_entry": "Sung Chien 5R(I. \"Jen-K'ou yii chiao-yii\" A D i S f (Population and education).\n  Tzu-jan pien-cheng-fa t'ung-hsun S^S^SfeaiR (Journal of the dialectics of\n  nature), 3 (June 1980). Trans, in JPRS. 77745 China report: Political, sociological,\n  and military affairs, 178, 3 April 1981, 43-47.",
+      "manuscript_entry": "Sung Chien 宋健. \"Jen-K'ou yü chiao-yü\" 人口與教育（人口与教育）. Tzu-jan pien-cheng-fa t'ung-hsun 自然辯證法通訊（自然辩证法通讯）, 3 (June 1980). 译载JPRS 77745, China report: Political, sociological, and military affairs, 178, 3 April 1981, 43–47.",
+      "continues_on_pdf_page": 932
+    },
+    {
+      "id": "bib-932-01",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 1,
+      "source_layout_entry": "Sung-ko hsien-kei Mao Cbu-hsi sast*4&^±JS (Odes to Chairman Mao). Shanghai:\n  Shanghai jen-min, 1970.",
+      "manuscript_entry": "Sung-ko hsien-kei Mao Chu-hsi 頌歌獻給毛主席（颂歌献给毛主席）. Shanghai: Shanghai jen-min, 1970."
+    },
+    {
+      "id": "bib-932-02",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 2,
+      "source_layout_entry": "Survey. 1957, 1962-1989. London and Paris: various publishers. Formerly Soviet\n  survey (1956-57 and 1958-61) and Soviet culture (1956). Bimonthly 1961-62;\n  quarterly 1963-82; irregular, 1983, 1989.",
+      "manuscript_entry": "Survey. 1957, 1962–1989. London and Paris: 出版机构不一。原名 Soviet survey（1956—57年及1958—61年）和 Soviet culture（1956年）。1961—62年为双月刊，1963—82年为季刊，1983年和1989年不定期。"
+    },
+    {
+      "id": "bib-932-03",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 3,
+      "source_layout_entry": "Survey: a journal of East and West studies. London: Institute for Defence and Stra-\n  tegic Studies, 1959- .",
+      "manuscript_entry": "Survey: a journal of East and West studies. London: Institute for Defence and Strategic Studies, 1959- ."
+    },
+    {
+      "id": "bib-932-04",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 4,
+      "source_layout_entry": "Sutter, Robert G. Chinese foreign policy after the Cultural Revolution, 1966-1977.\n  Boulder, Colo.: Westview Press, 1978.",
+      "manuscript_entry": "Sutter, Robert G. Chinese foreign policy after the Cultural Revolution, 1966-1977. Boulder, Colo.: Westview Press, 1978."
+    },
+    {
+      "id": "bib-932-05",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 5,
+      "source_layout_entry": "Sutter, Robert G. Chinese foreign policy: developments after Mao. New York: Praeger,\n  1985.",
+      "manuscript_entry": "Sutter, Robert G. Chinese foreign policy: developments after Mao. New York: Praeger, 1985."
+    },
+    {
+      "id": "bib-932-06",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 6,
+      "source_layout_entry": "Suttmeier, Richard P. Science, technology and China's drive for modernisation. Stan-\n  ford, Calif.: Hoover Institution Press, 1980.",
+      "manuscript_entry": "Suttmeier, Richard P. Science, technology and China's drive for modernization. Stanford, Calif.: Hoover Institution Press, 1980."
+    },
+    {
+      "id": "bib-932-07",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 7,
+      "source_layout_entry": "SWB. Summary of World Broadcasts.",
+      "manuscript_entry": "SWB. Summary of World Broadcasts."
+    },
+    {
+      "id": "bib-932-08",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 8,
+      "source_layout_entry": "Swearingen, Rodger. The Soviet Union and postwar Japan. Stanford, Calif.: Hoover\n  Institution Press, 1978.",
+      "manuscript_entry": "Swearingen, Rodger. The Soviet Union and postwar Japan. Stanford, Calif.: Hoover Institution Press, 1978."
+    },
+    {
+      "id": "bib-932-09",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 9,
+      "source_layout_entry": "Swetz, Frank. Mathematics education in China: its growth and development. Cambridge,\n  Mass.: MIT Press, 1974.",
+      "manuscript_entry": "Swetz, Frank. Mathematics education in China: its growth and development. Cambridge, Mass.: MIT Press, 1974."
+    },
+    {
+      "id": "bib-932-10",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 10,
+      "source_layout_entry": "Ta-kungpao ±am. (\"L'Impartial\"). Hong Kong.",
+      "manuscript_entry": "Ta-kung pao 大公報（大公报；“L'Impartial”）. Hong Kong."
+    },
+    {
+      "id": "bib-932-11",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 11,
+      "source_layout_entry": "Ta-Iu ti-hsia k'an-wu hui-pien ^KifcTfy^ilSS (Collection of the mainland under-\n  ground publications). Taipei: Institute for the Study of Chinese Communist\n  Problems, 1980- .",
+      "manuscript_entry": "Ta-lu ti-hsia k'an-wu hui-pien 大陸地下刊物匯編（大陆地下刊物汇编）. Taipei: Institute for the Study of Chinese Communist Problems, 1980– ."
+    },
+    {
+      "id": "bib-932-12",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 12,
+      "source_layout_entry": "Tachai. See Hsin Hua-wen.",
+      "manuscript_entry": "Tachai. 参见 Hsin Hua-wen。"
+    },
+    {
+      "id": "bib-932-13",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 13,
+      "source_layout_entry": "Tai-wan wen-i KflSXE (Taiwanese literature and art). Bimonthly. Taipei:\n   1953- •",
+      "manuscript_entry": "T'ai-wan wen-i 臺灣文藝（台湾文艺）. 双月刊。Taipei: 1953– ."
+    },
+    {
+      "id": "bib-932-14",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 14,
+      "source_layout_entry": "\"Taiwan briefing.\" Special section on Taiwan. CQ, 99 (September 1984),\n  462-568.",
+      "manuscript_entry": "\"Taiwan briefing.\" 台湾专题。 CQ, 99 (September 1984), 462-568."
+    },
+    {
+      "id": "bib-932-15",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 15,
+      "source_layout_entry": "Taiwan statistical data book. Taipei: Council for Economic Planning and Develop-\n  ment, Executive Yuan, 1971- .",
+      "manuscript_entry": "Taiwan statistical data book. Taipei: Council for Economic Planning and Development, Executive Yuan, 1971- ."
+    },
+    {
+      "id": "bib-932-16",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 16,
+      "source_layout_entry": "Taiwan kingendaishi kenkyu (Historical studies of Taiwan in modern times), 3\n  (1980).",
+      "manuscript_entry": "Taiwan kingendaishi kenkyū（台湾近现代史研究）, 3 (1980)."
+    },
+    {
+      "id": "bib-932-17",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 17,
+      "source_layout_entry": "Takeuchi Minoru ttft U, ed. Mao Tse-tung chi ^ S S i (Collected writings of Mao\n  Tse-tung). 10 vols. Tokyo: Hokuboshe, 1970-72; 2nd ed., Tokyo: Sososha,\n   1983.",
+      "manuscript_entry": "Takeuchi Minoru 竹內實, ed. Mao Tse-tung chi 毛澤東集（毛泽东集）. 10卷。Tokyo: Hokuboshe, 1970–72；第2版，Tokyo: Sososha, 1983."
+    },
+    {
+      "id": "bib-932-18",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 18,
+      "source_layout_entry": "Takeuchi Minoru, ed. Mao Tse-tung chipu ch'uan 3=j?Kftfi# (Supplements to the\n  collected writings of Mao Tse-tung). 10 vols. Tokyo: Sososha, 1983-86.",
+      "manuscript_entry": "Takeuchi Minoru, ed. Mao Tse-tung chi pu chüan 毛澤東集補卷（毛泽东集补卷）. 10卷。Tokyo: Sososha, 1983–86."
+    },
+    {
+      "id": "bib-932-19",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 19,
+      "source_layout_entry": "Tamkang Review. Semi-annual 1970-77: Quarterly 1978- . Taipei: Graduate\n  Institute of Western Languages and Literature, Tamkang College of Arts and\n   Sciences, 1970- .",
+      "manuscript_entry": "Tamkang Review. 1970—77年为半年刊，1978年起为季刊。 Taipei: Graduate Institute of Western Languages and Literature, Tamkang College of Arts and Sciences, 1970- ."
+    },
+    {
+      "id": "bib-932-20",
+      "pdf_page": 932,
+      "printed_page": 1010,
+      "page_entry_order": 20,
+      "source_layout_entry": "T'an Tsung-chi !S8.*a. \"Lin Piao fan-ko-ming chi-t'uan ti chueh-ch'i chi-ch'i fu-\n  mieh\"tti&&'&$imm&im&%.nm®i.(The sudden rise of the Lin Piao counter-\n   revolutionary clique and its destruction), in Chiao-hsueh ts'an-k'ao, hsia, 38-57.",
+      "manuscript_entry": "T'an Tsung-chi 譚宗級. \"Lin Piao fan-ko-ming chi-t'uan ti chueh-ch'i chi-ch'i fu-mieh\" 林彪反革命集團的崛起及其覆滅（林彪反革命集团的崛起及其覆灭）, in Chiao-hsueh ts'an-k'ao, hsia, 38–57."
+    },
+    {
+      "id": "bib-933-01",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 1,
+      "source_layout_entry": "T'an Tsung-chi and Cheng Ch'ien 9?flit,eds. Shih-nien-hou-ti p'ing-shuo - \"Wen-\n  hua ta-ko-ming\" shih lun-chi. + ^&WSFSft-\":fcft;*apfr\"5&i&$)l (Appraisals and\n  explanations after one decade: a collection of essays on the history of the\n  \"Great Cultural Revolution\"). Peking: Chung-kung tang-shih tzu-liao, 1987.",
+      "manuscript_entry": "T'an Tsung-chi and Cheng Ch'ien 鄭謙, eds. Shih-nien-hou-ti p'ing-shuo – \"Wen-hua ta-ko-ming\" shih lun-chi. 十年後的評說—“文化大革命”史論集（十年后的评说——“文化大革命”史论集）. Peking: Chung-kung tang-shih tzu-liao, 1987."
+    },
+    {
+      "id": "bib-933-02",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 2,
+      "source_layout_entry": "Tang, Raymond N., S S 5 : and Ma, Wei-yi .Rit—. Source materials on Red Guards\n  and the Great Proletarian Cultural Revolution. Ann Arbor: Asian Library, Univer-\n  sity Library, University of Michigan, 1969.",
+      "manuscript_entry": "Tang, Raymond N., 湯廼文 and Ma, Wei-yi 馬惟一. Source materials on Red Guards and the Great Proletarian Cultural Revolution. Ann Arbor: Asian Library, University Library, University of Michigan, 1969."
+    },
+    {
+      "id": "bib-933-03",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 3,
+      "source_layout_entry": "Tang-shih hui-jipao-kao-chi ft£#8&8-g* (Collected reports from the Conference\n  on Party History). Ch'iian-kuo tang-shih tzu-liao cheng-chi kung-tso hui-yi ho\n  chi-nien Chung-kuo kung-ch'an-tang liu-shih chou-nien hsueh-shu t'ao-lun-\n  hui mi-shu-ch'u £H*5£S«® JSlftti8W.£&4'H#ilK7'v+«*i0*t}Si#$»5g\n  Secretariat of the National Work Conference on Collecting Party Historical\n  Materials and the Academic Conference in Commemoration of the Sixtieth\n  Anniversary of the Chinese Communist Party), eds. Peking: Chung-kung\n  chung-yang tang-hsiao, 1982.",
+      "manuscript_entry": "Tang-shih hui-yi pao-kao-chi 黨史會議報告集（党史会议报告集）. Ch'üan-kuo tang-shih tzu-liao cheng-chi kung-tso hui-yi ho chi-nien Chung-kuo kung-ch'an-tang liu-shih chou-nien hsueh-shu t'ao-lun-hui mi-shu-ch'u 全國黨史資料徵集工作會議和紀念中國共產黨六十週年學術討論會秘書處（全国党史资料征集工作会议和纪念中国共产党六十周年学术讨论会秘书处），编。Peking: Chung-kung chung-yang tang-hsiao, 1982."
+    },
+    {
+      "id": "bib-933-04",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 4,
+      "source_layout_entry": "Tang-shih t'ung-hsun itfislsR (Party history newsletter). Bimonthly 1980-84;\n  monthly 1984-88. Biweekly 1989- . Title changed to Chung-Kung tang-shih\n  t'unghsun. Peking.",
+      "manuscript_entry": "Tang-shih t'ung-hsun 黨史通訊（党史通讯）. 1980—84年为双月刊，1984—88年为月刊，1989年起为双周刊。后更名为 Chung-Kung tang-shih t'ung hsun。Peking."
+    },
+    {
+      "id": "bib-933-05",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 5,
+      "source_layout_entry": "Tang-shih t^u-liao cheng-chi t'ung-hsun XtiK^ili^ilfR (Newsletter on the collection\n  of materials on Party history). Peking: Chung-kung tang-shih tzu-liao,\n   1984- .",
+      "manuscript_entry": "Tang-shih tzu-liao cheng-chi t'ung-hsun 黨史資料徵集通訊（党史资料征集通讯）. Peking: Chung-kung tang-shih tzu-liao, 1984– ."
+    },
+    {
+      "id": "bib-933-06",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 6,
+      "source_layout_entry": "Tang-shih yen-cbiu lt£W?£ (Research on Party history). Peking: Chung-kung\n  chung-yang tang-hsiao, 1980— . Also see Chung-kung tang-shihyen-chiu.",
+      "manuscript_entry": "Tang-shih yen-chiu 黨史研究（党史研究）. Peking: Chung-kung chung-yang tang-hsiao, 1980– . 另见 Chung-kung tang-shih yen-chiu。"
+    },
+    {
+      "id": "bib-933-07",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 7,
+      "source_layout_entry": "Tang-shih yen-chiu t^u-liao K$.Wi9c'£%i (Research materials on Party history).\n  Chengtu: Szechwan jen-min (for the Museum on the History of the Chinese\n  Revolution), 1980- .",
+      "manuscript_entry": "Tang-shih yen-chiu tzu-liao 黨史研究資料（党史研究资料）. Chengtu: Szechwan jen-min（为中国革命历史博物馆出版）, 1980– ."
+    },
+    {
+      "id": "bib-933-08",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 8,
+      "source_layout_entry": "Tang-taiH K (Contemporary). Bimonthly. Peking: 1979- .",
+      "manuscript_entry": "Tang-tai 當代（当代）. 双月刊。Peking: 1979– ."
+    },
+    {
+      "id": "bib-933-09",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 9,
+      "source_layout_entry": "Tang-tai Chung-kuo wai-chiao 'SK'PM^H (Diplomacy of contemporary China).\n  Peking: Chung-kuo she-hui k'o-hsueh, 1987.",
+      "manuscript_entry": "Tang-tai Chung-kuo wai-chiao 當代中國外交（当代中国外交）. Peking: Chung-kuo she-hui k'o-hsueh, 1987."
+    },
+    {
+      "id": "bib-933-10",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 10,
+      "source_layout_entry": "Tang-tiwen-hsien KtWXfR (Party documents). Bimonthly. Peking: 1988- .",
+      "manuscript_entry": "Tang-ti wen-hsien 黨的文獻（党的文献）. 双月刊。Peking: 1988– ."
+    },
+    {
+      "id": "bib-933-11",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 11,
+      "source_layout_entry": "T'ao K'ai WS1. \"K'ai-shih ch'iian-mien chien-she she-hui-chu-i ti shih-nien\" Bfl&!\n  S:ffliljga:*±8W+^ (The ten years which saw the beginning of the all-round\n  construction of socialism), in Chung-kung tang-shih yen-chiu-hui, ed.,\n  Hsueb-hsi li-shih chueh-i chuan-chi.",
+      "manuscript_entry": "T'ao K'ai 陶凱. \"K'ai-shih ch'üan-mien chien-she she-hui-chu-i ti shih-nien\" 開始全面建設社會主義的十年（开始全面建设社会主义的十年）, in Chung-kung tang-shih yen-chiu-hui, ed., Hsueh-hsi li-shih chueh-i chuan-chi."
+    },
+    {
+      "id": "bib-933-12",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 12,
+      "source_layout_entry": "TASS News Agency.",
+      "manuscript_entry": "TASS News Agency."
+    },
+    {
+      "id": "bib-933-13",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 13,
+      "source_layout_entry": "Tatu, Michael. The great power triangle: Washington, Moscow, Peking. Paris: Atlantic\n  Institute, 1970.",
+      "manuscript_entry": "Tatu, Michael. The great power triangle: Washington, Moscow, Peking. Paris: Atlantic Institute, 1970."
+    },
+    {
+      "id": "bib-933-14",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 14,
+      "source_layout_entry": "Taylor, Robert. Education and university enrolment policies in China, 1949—19J1.\n  Canberra: Australian National University Press, 1973.",
+      "manuscript_entry": "Taylor, Robert. Education and university enrolment policies in China, 1949–1971. Canberra: Australian National University Press, 1973."
+    },
+    {
+      "id": "bib-933-15",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 15,
+      "source_layout_entry": "Taylor, Robert. China's intellectual dilemma: politics and university enrolment, 1949-\n  1978. Vancouver: University of British Columbia Press, 1981.",
+      "manuscript_entry": "Taylor, Robert. China's intellectual dilemma: politics and university enrolment, 1949–1978. Vancouver: University of British Columbia Press, 1981."
+    },
+    {
+      "id": "bib-933-16",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 16,
+      "source_layout_entry": "Taylor, Robert. The Sino-Japanese axis: a new force in Asia? New York: St. Mar-\n  tin's Press, 1985.",
+      "manuscript_entry": "Taylor, Robert. The Sino-Japanese axis: a new force in Asia? New York: St. Martin's Press, 1985."
+    },
+    {
+      "id": "bib-933-17",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 17,
+      "source_layout_entry": "Teachers' News. See Chiao-shih poo.",
+      "manuscript_entry": "Teachers' News. 参见 Chiao-shih pao。"
+    },
+    {
+      "id": "bib-933-18",
+      "pdf_page": 933,
+      "printed_page": 1011,
+      "page_entry_order": 18,
+      "source_layout_entry": "Teaching and Research. See Chiao-hsuehy'uyen-chiu.",
+      "manuscript_entry": "Teaching and Research. 参见 Chiao-hsueh yü yen-chiu。"
+    },
+    {
+      "id": "bib-934-01",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 1,
+      "source_layout_entry": "Teaching and Research Office on CCP History of the [PLA] Political Academy.\n  See Chung-kuo kung-chan-tang liu-shih-nien ta-shih chien-chieh.",
+      "manuscript_entry": "Teaching and Research Office on CCP History of the [PLA] Political Academy. 参见 Chung-kuo kung-chan-tang liu-shih-nien ta-shih chien-chieh."
+    },
+    {
+      "id": "bib-934-02",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 2,
+      "source_layout_entry": "Teaching Bulletin. See Chiao-bsueh tung-hsun.",
+      "manuscript_entry": "Teaching Bulletin. 参见 Chiao-hsueh tung-hsun。"
+    },
+    {
+      "id": "bib-934-03",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 3,
+      "source_layout_entry": "Teiwes, Frederick C. Provincial leadership in China: the Cultural Revolution and its\n  aftermath. Ithaca, N.Y.: China-Japan Program, Cornell University, 1974.",
+      "manuscript_entry": "Teiwes, Frederick C. Provincial leadership in China: the Cultural Revolution and its aftermath. Ithaca, N.Y.: China-Japan Program, Cornell University, 1974."
+    },
+    {
+      "id": "bib-934-04",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 4,
+      "source_layout_entry": "Teiwes, Frederick C. Elite discipline in China: coercive and persuasive approaches\n  to rectification, ipjo-ipjj.    Canberra: Contemporary China Centre, Research\n  School of Pacific Studies, Australian National University, 1978.",
+      "manuscript_entry": "Teiwes, Frederick C. Elite discipline in China: coercive and persuasive approaches to rectification, 1950–1953. Canberra: Contemporary China Centre, Research School of Pacific Studies, Australian National University, 1978."
+    },
+    {
+      "id": "bib-934-05",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 5,
+      "source_layout_entry": "Teiwes, Frederick C. Politics and purges in China: rectification and the decline of Party\n  norms, ip;o-/p6f. White Plains, N.Y.: M. E. Sharpe, 1979.",
+      "manuscript_entry": "Teiwes, Frederick C. Politics and purges in China: rectification and the decline of Party norms, 1950–1965. White Plains, N.Y.: M. E. Sharpe, 1979."
+    },
+    {
+      "id": "bib-934-06",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 6,
+      "source_layout_entry": "Teiwes, Frederick C. Leadership, legitimacy and conflict in China: from a charismatic\n  Mao to the politics of succession. Armonk, N.Y.: M. E. Sharpe, 1984.",
+      "manuscript_entry": "Teiwes, Frederick C. Leadership, legitimacy and conflict in China: from a charismatic Mao to the politics of succession. Armonk, N.Y.: M. E. Sharpe, 1984."
+    },
+    {
+      "id": "bib-934-07",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 7,
+      "source_layout_entry": "Ten greatyears. See State Statistical Bureau.",
+      "manuscript_entry": "Ten great years. 参见 State Statistical Bureau。"
+    },
+    {
+      "id": "bib-934-08",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 8,
+      "source_layout_entry": "Teng Hsiao-p'ing g|S^¥. Teng-Hsiao-p'ing wen-hsuan ip/j-/pi2. {Si'bW-'XM')\n  (Selected works of Teng Hsiao-p'ing). Peking: Jen-min, 1983.",
+      "manuscript_entry": "Teng Hsiao-p'ing 鄧小平. Teng-Hsiao-p'ing wen-hsuan 1975–1982. 《鄧小平文選》（邓小平文选）. Peking: Jen-min, 1983."
+    },
+    {
+      "id": "bib-934-09",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 9,
+      "source_layout_entry": "Teng Hsiao-p'ing. Selected works of Deng Xiaoping (197J-1982), Peking: FLP,\n  1984.",
+      "manuscript_entry": "Teng Hsiao-p'ing. Selected works of Deng Xiaoping (1975–1982). Peking: FLP, 1984."
+    },
+    {
+      "id": "bib-934-10",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 10,
+      "source_layout_entry": "Teng Hsiao-p'ing. Fundamental issues in present-day China. Peking: FLP, 1987.",
+      "manuscript_entry": "Teng Hsiao-p'ing. Fundamental issues in present-day China. Peking: FLP, 1987."
+    },
+    {
+      "id": "bib-934-11",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 11,
+      "source_layout_entry": "Teng Hsiao-p'ing. \"Memorial speech for Chou En-lai,\" in \"Quarterly Chronicle\n  and Documentation.\" CQ, 66 (June 1976), 420-24.",
+      "manuscript_entry": "Teng Hsiao-p'ing. \"Memorial speech for Chou En-lai,\" in \"Quarterly Chronicle and Documentation.\" CQ, 66 (June 1976), 420-24."
+    },
+    {
+      "id": "bib-934-12",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 12,
+      "source_layout_entry": "Teng Hsiao-p'ing. \"Answers to the Italian journalist Oriana Fallaci,\" in Selected\n  works ofDeng Xiaoping [Teng Hsiao-p'ing] (197J-1982), 326-34.",
+      "manuscript_entry": "Teng Hsiao-p'ing. \"Answers to the Italian journalist Oriana Fallaci,\" in Selected works of Deng Xiaoping [Teng Hsiao-p'ing] (1975–1982), 326-34."
+    },
+    {
+      "id": "bib-934-13",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 13,
+      "source_layout_entry": "Teng Hsiao-p'ing. \"Uphold the four cardinal principles,\" in Teng Hsiao-p'ing,\n  Selected works, 166-91.",
+      "manuscript_entry": "Teng Hsiao-p'ing. \"Uphold the four cardinal principles,\" in Teng Hsiao-p'ing, Selected works, 166-91."
+    },
+    {
+      "id": "bib-934-14",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 14,
+      "source_layout_entry": "Teng Hsiao-p'ing. \"On the reform of the system of Party and state leadership,\"\n  in Teng Hsiao-p'ing, Selected works, 302-25.",
+      "manuscript_entry": "Teng Hsiao-p'ing. \"On the reform of the system of Party and state leadership,\" in Teng Hsiao-p'ing, Selected works, 302-25."
+    },
+    {
+      "id": "bib-934-15",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 15,
+      "source_layout_entry": "Teng Hsiao-p'ing. \"Conversation of 26 April 1987 with Lubomir Strougal,\" in\n  Teng Hsiao-p'ing, Fundamental issues in present-day China, 174-79.",
+      "manuscript_entry": "Teng Hsiao-p'ing. \"Conversation of 26 April 1987 with Lubomir Strougal,\" in Teng Hsiao-p'ing, Fundamental issues in present-day China, 174-79."
+    },
+    {
+      "id": "bib-934-16",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 16,
+      "source_layout_entry": "Teng Li-ch'iin KftS. \"Hsueh-hsi 'Kuan-yii chien-kuo-i-lai tang-ti jo-kan li-shih\n  wen-t'i ti chueh-i' ti wen-t'i ho hui-ta\" * g <BSJR-38BJil*;tW;g:Fffi£Hffl«ft»»\n  WPSfflSiiElS (Questions and answers in studying the \"Resolution on certain\n  historical questions since the founding of the state\"), in Tang-shih hui-i\n  pao-kao-chi, 74-174.",
+      "manuscript_entry": "Teng Li-ch'ün 鄧力羣. \"Hsueh-hsi 'Kuan-yü chien-kuo-i-lai tang-ti jo-kan li-shih wen-t'i ti chueh-i' ti wen-t'i ho hui-ta\" 學習《關於建國以來黨的若干歷史問題的決議》的問題和回答（学习《关于建国以来党的若干历史问题的决议》的问题和回答）, in Tang-shih hui-i pao-kao-chi, 74–174."
+    },
+    {
+      "id": "bib-934-17",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 17,
+      "source_layout_entry": "Teng Li-ch'iin. \"Comments of 11-12 August 1981 on the Resolution of 27 June\n   1981,\" in Tang-shih hui-i pao-kao-chi.",
+      "manuscript_entry": "Teng Li-ch'ün. \"Comments of 11-12 August 1981 on the Resolution of 27 June 1981,\" in Tang-shih hui-i pao-kao-chi."
+    },
+    {
+      "id": "bib-934-18",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 18,
+      "source_layout_entry": "Tennien, Mark. No secret is safe. New York: Farrar, Straus, & Young, 1952.",
+      "manuscript_entry": "Tennien, Mark. No secret is safe. New York: Farrar, Straus, & Young, 1952."
+    },
+    {
+      "id": "bib-934-19",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 19,
+      "source_layout_entry": "The Tenth National Congress of the Communist Party of China (documents). Peking:\n  FLP, 1973.",
+      "manuscript_entry": "The Tenth National Congress of the Communist Party of China (documents). Peking: FLP, 1973."
+    },
+    {
+      "id": "bib-934-20",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 20,
+      "source_layout_entry": "Terrill, Ross. Flowers on an iron tree:fivecities of China. Boston: Little, Brown,\n   1975-",
+      "manuscript_entry": "Terrill, Ross. Flowers on an iron tree: five cities of China. Boston: Little, Brown, 1975."
+    },
+    {
+      "id": "bib-934-21",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 21,
+      "source_layout_entry": "Terrill, Ross. Mao: a biography. New York: Harper Colophon Books, 1981.",
+      "manuscript_entry": "Terrill, Ross. Mao: a biography. New York: Harper Colophon Books, 1981."
+    },
+    {
+      "id": "bib-934-22",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 22,
+      "source_layout_entry": "Terrill, Ross. The white-boned demon: a biography of Madame Mao Zedong. New York:\n  William Morrow, 1984.",
+      "manuscript_entry": "Terrill, Ross. The white-boned demon: a biography of Madame Mao Zedong. New York: William Morrow, 1984."
+    },
+    {
+      "id": "bib-934-23",
+      "pdf_page": 934,
+      "printed_page": 1012,
+      "page_entry_order": 23,
+      "source_layout_entry": "Thomson, James C , Jr. While China faced west: American reformers in Nationalist\n  China, 1928-1937. Cambridge, Mass.: Harvard University Press, 1969.",
+      "manuscript_entry": "Thomson, James C., Jr. While China faced west: American reformers in Nationalist China, 1928-1937. Cambridge, Mass.: Harvard University Press, 1969."
+    },
+    {
+      "id": "bib-935-01",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 1,
+      "source_layout_entry": "Thurston, Anne F. Enemies of the people: the ordeal of the intellectuals in China's Great\n  Cultural Revolution. New York: Knopf, 1987.",
+      "manuscript_entry": "Thurston, Anne F. Enemies of the people: the ordeal of the intellectuals in China's Great Cultural Revolution. New York: Knopf, 1987."
+    },
+    {
+      "id": "bib-935-02",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 2,
+      "source_layout_entry": "Thurston, Anne. \"Victims of China's Cultural Revolution: the invisible wounds.\"\n  Pacific Affairs, Part I, 57.4 (Winter 1984-85), 599-620; and Part II, 58.1\n  (Spring 1985), 5-27.",
+      "manuscript_entry": "Thurston, Anne. \"Victims of China's Cultural Revolution: the invisible wounds.\" Pacific Affairs, 第I部分， 57.4 (Winter 1984-85), 599-620; 及第II部分， 58.1 (Spring 1985), 5-27."
+    },
+    {
+      "id": "bib-935-03",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 3,
+      "source_layout_entry": "Tidrick, Gene, and Chen Jiyuan, eds. China's industrial reform. London: Oxford\n  University Press, 1987.",
+      "manuscript_entry": "Tidrick, Gene, and Chen Jiyuan, eds. China's industrial reform. London: Oxford University Press, 1987."
+    },
+    {
+      "id": "bib-935-04",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 4,
+      "source_layout_entry": "Tieh Tzu-wei a&ttffi. \"Ch'en I tsai 'wen-hua ta-ko-ming' chung\" i S f t ' ^ f t * ? * 1 1\n  <p (Ch'en I during the Great Cultural Revolution). Kun-lun, 5 (September\n  1985), 121-43.",
+      "manuscript_entry": "Tieh Tzu-wei 鐵竹偉. \"Ch'en I tsai 'wen-hua ta-ko-ming' chung\" 陳毅在“文化大革命”中（陈毅在“文化大革命”中）. Kun-lun, 5 (September 1985), 121–43."
+    },
+    {
+      "id": "bib-935-05",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 5,
+      "source_layout_entry": "Tien, H. Yuan H<L'K. China's population struggle: demographic decisions of the People's\n   Republic, 1949-1969. Columbus: Ohio State University Press, 1973.",
+      "manuscript_entry": "Tien, H. Yuan 田心源. China's population struggle: demographic decisions of the People's Republic, 1949-1969. Columbus: Ohio State University Press, 1973."
+    },
+    {
+      "id": "bib-935-06",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 6,
+      "source_layout_entry": "Tien An Men shih-wen chi ^SF^stX* (Collection of T'ien An Men poems).\n   Peking: Peking ch'u-pan-she, 1979.",
+      "manuscript_entry": "T'ien An Men shih-wen chi 天安門詩文集（天安门诗文集）. Peking: Peking ch'u-pan-she, 1979."
+    },
+    {
+      "id": "bib-935-07",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 7,
+      "source_layout_entry": "T'ien Chien HM. Kan ch'e chuan g<(!| (The carter's story). Peking: Chung-kuo\n   jen-min wen-i ts'ung-shu, 1949.",
+      "manuscript_entry": "T'ien Chien 田間. Kan ch'e chuan 趕車傳（赶车传）. Peking: Chung-kuo jen-min wen-i ts'ung-shu, 1949."
+    },
+    {
+      "id": "bib-935-08",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 8,
+      "source_layout_entry": "T'ien Chien. \"T'ieh-ta-jen\" SR^cA (Big iron man). Shih-k'an, 7 (1964), 4-7.",
+      "manuscript_entry": "T'ien Chien. \"T'ieh-ta-jen\" 鐵大人（铁大人）. Shih-k'an, 7 (1964), 4–7."
+    },
+    {
+      "id": "bib-935-09",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 9,
+      "source_layout_entry": "Tikhvinskii, S. L. Istoriia Kitaia i sovremennost' (The history of China and the pres-\n   ent). Moscow: Nauka, 1976.",
+      "manuscript_entry": "Tikhvinskii, S. L. Istoriia Kitaia i sovremennost' （中国历史与现状）. Moscow: Nauka, 1976."
+    },
+    {
+      "id": "bib-935-10",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 10,
+      "source_layout_entry": "Times [London]. Daily. London: 1785- .",
+      "manuscript_entry": "Times [London]. 日报。 London: 1785- ."
+    },
+    {
+      "id": "bib-935-11",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 11,
+      "source_layout_entry": "Ting Wang T S . Chairman Hua: leader of the Chinese Communists. Montreal: Mc-\n   Gill-Queen's University Press, 1980.",
+      "manuscript_entry": "Ting Wang 丁望. Chairman Hua: leader of the Chinese Communists. Montreal: McGill-Queen's University Press, 1980."
+    },
+    {
+      "id": "bib-935-12",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 12,
+      "source_layout_entry": "Ting Wang. Wang Hung-wen, Chang Cb'tm-ch'iao p'ing-chuan £ $ : £ . S#tSStS\n   (Biographies of Wang Hung-wen and Chang Ch'un-ch'iao). Hong Kong:\n   Ming-paoyueh-k'an, 1977.",
+      "manuscript_entry": "Ting Wang. Wang Hung-wen, Chang Ch'un-ch'iao p'ing-chuan 王洪文、張春橋評傳（王洪文、张春桥评传）. Hong Kong: Ming-pao yueh-k'an, 1977."
+    },
+    {
+      "id": "bib-935-13",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 13,
+      "source_layout_entry": "Ting Wei-chih TfSSc and Shih Chung-ch'iian 5M\"#. \"Ch'iin-chung lu-hsien shih\n   wo-men tang ti li-shih ching-yen ti tsung-chieh\" SSKaftSITIilSWESSKttS\n   SJ (The mass line is the summation of the historical experience of our Party).\n  Wen-hsien ho yen-chin, 1983, 420—28.",
+      "manuscript_entry": "Ting Wei-chih 丁偉志 and Shih Chung-ch'üan 石仲泉. \"Ch'ün-chung lu-hsien shih wo-men tang ti li-shih ching-yen ti tsung-chieh\" 群眾路綫是我們黨的歷史經驗的總結（群众路线是我们党的历史经验的总结）. Wen-hsien ho yen-chiu, 1983, 420–28."
+    },
+    {
+      "id": "bib-935-14",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 14,
+      "source_layout_entry": "Tong, Hollington K. tM%. Chiang Kai-shek. Taipei: China Publishing Co.,\n  •953-",
+      "manuscript_entry": "Tong, Hollington K. 董顯光. Chiang Kai-shek. Taipei: China Publishing Co., 1953."
+    },
+    {
+      "id": "bib-935-15",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 15,
+      "source_layout_entry": "Townsend, James R. The revolutioniqation of Chinese youth: a study of Chung-kuo\n  Ch'ing-nien. Berkeley: Center for Chinese Studies, University of California,\n  1967.",
+      "manuscript_entry": "Townsend, James R. The revolutionization of Chinese youth: a study of Chung-kuo Ch'ing-nien. Berkeley: Center for Chinese Studies, University of California, 1967."
+    },
+    {
+      "id": "bib-935-16",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 16,
+      "source_layout_entry": "Trager, Frank N. \"Sino-Burmese relations: the end of the Pauk Phaw era.\" Orbis,\n  11.4 (Winter 1968), 1034-54.",
+      "manuscript_entry": "Trager, Frank N. \"Sino-Burmese relations: the end of the Pauk Phaw era.\" Orbis, 11.4 (Winter 1968), 1034-54."
+    },
+    {
+      "id": "bib-935-17",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 17,
+      "source_layout_entry": "Treadgold, Donald W., ed. Soviet and Chinese communism: similarities and differences.\n  Seattle: University of Washington Press, 1967.",
+      "manuscript_entry": "Treadgold, Donald W., ed. Soviet and Chinese communism: similarities and differences. Seattle: University of Washington Press, 1967."
+    },
+    {
+      "id": "bib-935-18",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 18,
+      "source_layout_entry": "Tretiak, Daniel. \"The Sino-Japanese Treaty of 1978: the Senkaku incident pre-\n  lude.\" Asian Survey, 18.12 (December 1978), 1235-49.",
+      "manuscript_entry": "Tretiak, Daniel. \"The Sino-Japanese Treaty of 1978: the Senkaku incident prelude.\" Asian Survey, 18.12 (December 1978), 1235-49."
+    },
+    {
+      "id": "bib-935-19",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 19,
+      "source_layout_entry": "Truman, Harry S. Memoirs. Vol. 1: Year of decisions. Vol. 2: Years of trial and hope.\n  Garden City, N.Y.: Doubleday, 195 5-56.",
+      "manuscript_entry": "Truman, Harry S. Memoirs. 第1卷：Year of decisions；第2卷：Years of trial and hope。Garden City, N.Y.: Doubleday, 1955–56."
+    },
+    {
+      "id": "bib-935-20",
+      "pdf_page": 935,
+      "printed_page": 1013,
+      "page_entry_order": 20,
+      "source_layout_entry": "The truth about Vietnam-China relations over the last )0 years. Hanoi: Ministry of\n  Foreign Affairs, 4 October 1979. In FBIS Daily Report: Asia and Pacific,\n  supplement, 19 October 1979.",
+      "manuscript_entry": "The truth about Vietnam-China relations over the last 30 years. Hanoi: Ministry of Foreign Affairs, 4 October 1979. 载FBIS Daily Report: Asia and Pacific，1979年10月19日增刊。"
+    },
+    {
+      "id": "bib-936-01",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 1,
+      "source_layout_entry": "Tsai Mei-hsi. Contemporary Chinese novels and short stories, 1949—74: an annotated\n  bibliography. Cambridge, Mass.: Harvard University Press, 1979.",
+      "manuscript_entry": "Tsai Mei-hsi. Contemporary Chinese novels and short stories, 1949—74: an annotated bibliography. Cambridge, Mass.: Harvard University Press, 1979."
+    },
+    {
+      "id": "bib-936-02",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 2,
+      "source_layout_entry": "Tsedenbal, Yu[mjagin]. \"K Sotsialisticheskomu Obshchestvennomu Stroiu\n  Minuya Kapitalizm\" (Toward a socialist social order, by-passing capitalism).\n  Problemy Dal'nego Vostoka, 4 (1974), 6-29.",
+      "manuscript_entry": "Tsedenbal, Yu[mjagin]. \"K Sotsialisticheskomu Obshchestvennomu Stroiu Minuya Kapitalizm\" （越过资本主义，走向社会主义社会制度）. Problemy Dal'nego Vostoka, 4 (1974), 6-29."
+    },
+    {
+      "id": "bib-936-03",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 3,
+      "source_layout_entry": "Tso-chuan. Legge's translation. The Ch'un Tseu with The Tso Chuen, in The Chinese\n  Classics, V.",
+      "manuscript_entry": "Tso-chuan. 理雅各译。The Ch'un Tseu with The Tso Chuen, in The Chinese Classics, V."
+    },
+    {
+      "id": "bib-936-04",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 4,
+      "source_layout_entry": "Tso-p'in ft& (Literary works). Monthly. Canton: 1954- .",
+      "manuscript_entry": "Tso-p'in 作品. 月刊。Canton: 1954– ."
+    },
+    {
+      "id": "bib-936-05",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 5,
+      "source_layout_entry": "Tsou, Tang t$g|. Embroilment over Quemoy: Mao, Chiang and Dulles. Salt Lake City:\n  University of Utah Press, 1959.",
+      "manuscript_entry": "Tsou, Tang 鄒讜. Embroilment over Quemoy: Mao, Chiang and Dulles. Salt Lake City: University of Utah Press, 1959."
+    },
+    {
+      "id": "bib-936-06",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 6,
+      "source_layout_entry": "Tsou, Tang, ed. China in crisis. Vol. 2: China's policies in Asia and America's\n  alternatives. Foreword by Charles U. Daly. Chicago: University of Chicago\n  Press, 1968.",
+      "manuscript_entry": "Tsou, Tang, ed. China in crisis. 第2卷： China's policies in Asia and America's alternatives. Charles U. Daly作序。 Chicago: University of Chicago Press, 1968."
+    },
+    {
+      "id": "bib-936-07",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 7,
+      "source_layout_entry": "Tsou, Tang. The Cultural Revolution and post-Mao reforms: a historical perspective.\n  Chicago: University of Chicago Press, 1986.",
+      "manuscript_entry": "Tsou, Tang. The Cultural Revolution and post-Mao reforms: a historical perspective. Chicago: University of Chicago Press, 1986."
+    },
+    {
+      "id": "bib-936-08",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 8,
+      "source_layout_entry": "Tsou, Tang. \"The Cultural Revolution and the Chinese political system.\" CQ, 38\n  (April—June 1969), 63-91.",
+      "manuscript_entry": "Tsou, Tang. \"The Cultural Revolution and the Chinese political system.\" CQ, 38 (April—June 1969), 63-91."
+    },
+    {
+      "id": "bib-936-09",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 9,
+      "source_layout_entry": "Tsou, Tang. \"Marxism, the Leninist party, the masses and the citizens in the\n  rebuilding of the Chinese state,\" in Stuart R. Schram, ed., Foundations and\n  limits of state power in China, z 5 7-89.",
+      "manuscript_entry": "Tsou, Tang. \"Marxism, the Leninist party, the masses and the citizens in the rebuilding of the Chinese state,\" in Stuart R. Schram, ed., Foundations and limits of state power in China, 257–89."
+    },
+    {
+      "id": "bib-936-10",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 10,
+      "source_layout_entry": "Tsu-kuofflH(The fatherland [China monthly?]). Monthly. Taipei: 1964- .",
+      "manuscript_entry": "Tsu-kuo 祖國（祖国〔China monthly？〕）. 月刊。Taipei: 1964– ."
+    },
+    {
+      "id": "bib-936-11",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 11,
+      "source_layout_entry": "Tsu-kuo chou-k'an fiiifl (China weekly). Weekly. Taipei: 1953- .",
+      "manuscript_entry": "Tsu-kuo chou-k'an 祖國週刊（祖国周刊）. 周刊。Taipei: 1953– ."
+    },
+    {
+      "id": "bib-936-12",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 12,
+      "source_layout_entry": "Tsu-kuo hsin-hsing ch'eng-shih fflHSf^iSrti (The motherland's new type cities).\n  Shanghai People's Press Editorial Group. Shanghai: Shanghai Jen-min, 1974.",
+      "manuscript_entry": "Tsu-kuo hsin-hsing ch'eng-shih 祖國新形城市（祖国的新型城市）. 上海人民出版社编辑组。Shanghai: Shanghai Jen-min, 1974."
+    },
+    {
+      "id": "bib-936-13",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 13,
+      "source_layout_entry": "Tsurumi, Patricia. Japanese colonial education in Taiwan 189J-194;.             Cambridge,\n  Mass.: Harvard University Press, 1977.",
+      "manuscript_entry": "Tsurumi, Patricia. Japanese colonial education in Taiwan 1895–1945. Cambridge, Mass.: Harvard University Press, 1977."
+    },
+    {
+      "id": "bib-936-14",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 14,
+      "source_layout_entry": "Tu P'eng-ch'eng ttJSg. Tsai ho-p'ing tijih-t^u li ftW¥WH?» (In days of peace).\n  Sian: Tung-feng wen-i, 1958.",
+      "manuscript_entry": "Tu P'eng-ch'eng 杜鵬程. Tsai ho-p'ing ti jih-tzu li 在和平的日子裏（在和平的日子里）. Sian: Tung-feng wen-i, 1958."
+    },
+    {
+      "id": "bib-936-15",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 15,
+      "source_layout_entry": "Tu-shu t&9 (Reading). Monthly. Peking: 1979- .",
+      "manuscript_entry": "Tu-shu 讀書（读书）. 月刊。Peking: 1979– ."
+    },
+    {
+      "id": "bib-936-16",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 16,
+      "source_layout_entry": "\"T'uan-chieh jen-min chan-sheng ti-jen ti ch'iang-ta wu-chi: hsueh-hsi 'Lun\n  cheng-t'se'\" HSAS«B»AWa*H:S:«!S\"llJS«' 1 (A powerful weapon to\n  unite the people and defeat the enemy: a study of \"On policy\"). Writing\n  Group of the CCP Hopei Provincial Committee. HC, 9 (2 August 1971), 10—\n  17-",
+      "manuscript_entry": "\"T'uan-chieh jen-min chan-sheng ti-jen ti ch'iang-ta wu-chi: hsueh-hsi 'Lun cheng-t'se'\" 團結人民戰勝敵人的強大武器：學習“論政策”（团结人民战胜敌人的强大武器：学习《论政策》）. 中共河北省委写作组。HC, 9 (2 August 1971), 10–17."
+    },
+    {
+      "id": "bib-936-17",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 17,
+      "source_layout_entry": "Tung, Chi-ping, and Evans, Humphrey. The thought revolution. London: Leslie\n  Frewin, 1967; New York: Coward-McCann, 1966.",
+      "manuscript_entry": "Tung, Chi-ping, and Evans, Humphrey. The thought revolution. London: Leslie Frewin, 1967; New York: Coward-McCann, 1966."
+    },
+    {
+      "id": "bib-936-18",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 18,
+      "source_layout_entry": "Tttng-hsiangWifa (The trend). Monthly. Hong Kong: 1978- .",
+      "manuscript_entry": "Tung-hsiang 動向（动向）. 月刊。Hong Kong: 1978– ."
+    },
+    {
+      "id": "bib-936-19",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 19,
+      "source_layout_entry": "Tung-pei shih-ta hsueh-pao SfdtSC;*;*® (Northeast Normal University Journal).\n  Bimonthly. Changchun: 1955\" • Formerly Chi-lin shih-ta hsueh-pao WttSSA\"\n  mm.",
+      "manuscript_entry": "Tung-pei shih-ta hsueh-pao 東北師大學報（东北师大学报）. 双月刊。Changchun: 1955– . 原名 Chi-lin shih-ta hsueh-pao 吉林師大學報（吉林师大学报）。"
+    },
+    {
+      "id": "bib-936-20",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 20,
+      "source_layout_entry": "T'ung Huai-chou Kit! Si [pseud.], ed. T'ien-an-men shih-wen chi ^$P3s#&ft (Poems\n  from the Gate of Heavenly Peace). Peking: Jen-min wen-hsueh, 1978.",
+      "manuscript_entry": "T'ung Huai-chou 童懷周〔笔名〕, ed. T'ien-an-men shih-wen chi 天安門詩文集（天安门诗文集）. Peking: Jen-min wen-hsueh, 1978."
+    },
+    {
+      "id": "bib-936-21",
+      "pdf_page": 936,
+      "printed_page": 1014,
+      "page_entry_order": 21,
+      "source_layout_entry": "Turkmenskaya Iskra. Daily. Ashkhabad: Turkmenistan CPCC, Supreme Soviet,\n  and Council of Ministers of Turkmen SSR.",
+      "manuscript_entry": "Turkmenskaya Iskra. 日报。 Ashkhabad: Turkmenistan CPCC, Supreme Soviet, and Council of Ministers of Turkmen SSR."
+    },
+    {
+      "id": "bib-937-01",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 1,
+      "source_layout_entry": "Twelfth National Congress of the CPC (September 1982). Peking: FLP, 1982.",
+      "manuscript_entry": "Twelfth National Congress of the CPC (September 1982). Peking: FLP, 1982."
+    },
+    {
+      "id": "bib-937-02",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 2,
+      "source_layout_entry": "T^ti-liao bsuan-pien SI4SS (Selected materials). Peking: n.p., January 1967.",
+      "manuscript_entry": "Tzu-liao hsuan-pien 資料選編（资料选编）. Peking: n.p., January 1967."
+    },
+    {
+      "id": "bib-937-03",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 3,
+      "source_layout_entry": "Ullman, Morris. Cities of mainland China: 19 jj and 19 ;8. [Washington, D.C.]:\n   Foreign Manpower Research Office, Bureau of the Census, U.S. Department\n   of Commerce, 1961.",
+      "manuscript_entry": "Ullman, Morris. Cities of mainland China: 1953 and 1958. [Washington, D.C.]: Foreign Manpower Research Office, Bureau of the Census, U.S. Department of Commerce, 1961."
+    },
+    {
+      "id": "bib-937-04",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 4,
+      "source_layout_entry": "Ullman, Morris B. \"Cities of mainland China: 195 3-1959,\" in Gerald Breese, ed.,\n   The city in newly developing countries, 81-103.",
+      "manuscript_entry": "Ullman, Morris B. \"Cities of mainland China: 1953–1959,\" in Gerald Breese, ed., The city in newly developing countries, 81-103."
+    },
+    {
+      "id": "bib-937-05",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 5,
+      "source_layout_entry": "Unger, Jonathan. Education under Mao: class and competition in Canton schools, 1960-\n   1980. New York: Columbia University Press, 1982.",
+      "manuscript_entry": "Unger, Jonathan. Education under Mao: class and competition in Canton schools, 1960–1980. New York: Columbia University Press, 1982."
+    },
+    {
+      "id": "bib-937-06",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 6,
+      "source_layout_entry": "Union Research Institute [URI]. CCP documents of the Great Proletarian Cultural\n   Revolution, 1966-1967. Hong Kong: Union Research Institute, 1968.",
+      "manuscript_entry": "Union Research Institute [URI]. CCP documents of the Great Proletarian Cultural Revolution, 1966-1967. Hong Kong: Union Research Institute, 1968."
+    },
+    {
+      "id": "bib-937-07",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 7,
+      "source_layout_entry": "Union Research Institute [URI]. Catalogue of Red Guard publications held by URI.\n   Hong Kong: Union Research Institute, 1970.",
+      "manuscript_entry": "Union Research Institute [URI]. Catalogue of Red Guard publications held by URI. Hong Kong: Union Research Institute, 1970."
+    },
+    {
+      "id": "bib-937-08",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 8,
+      "source_layout_entry": "Union Research Institute [URI]. Documents of the Chinese Communist Party Central\n   Committee, September 19j6~April 1969. Hong Kong: Union Research Institute,\n   1971.",
+      "manuscript_entry": "Union Research Institute [URI]. Documents of the Chinese Communist Party Central Committee, September 1956–April 1969. Hong Kong: Union Research Institute, 1971."
+    },
+    {
+      "id": "bib-937-09",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 9,
+      "source_layout_entry": "Union Research Service. Hong Kong: Union Research Institute, 1955- .",
+      "manuscript_entry": "Union Research Service. Hong Kong: Union Research Institute, 1955- ."
+    },
+    {
+      "id": "bib-937-10",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 10,
+      "source_layout_entry": "United Kingdom Regional Information Office for Southeast Asia. Hong Kong\n   Branch. News from Chinese provincial radio stations. Hong Kong. 1960s. Irreg-\n   ular.",
+      "manuscript_entry": "United Kingdom Regional Information Office for Southeast Asia. Hong Kong Branch. News from Chinese provincial radio stations. Hong Kong. 1960s. 不定期。"
+    },
+    {
+      "id": "bib-937-11",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 11,
+      "source_layout_entry": "United Nations. Economic and Social Commission for Asia and the Pacific. Stat-\n   isticalyearbook for Asia and the Pacific. Annual. Bangkok: Economic and Social\n   Commission for Asia and the Pacific, 1973- . Continues Statisticalyearbook\n  for Asia and the Far East.",
+      "manuscript_entry": "United Nations. Economic and Social Commission for Asia and the Pacific. Statistical yearbook for Asia and the Pacific. 年刊。 Bangkok: Economic and Social Commission for Asia and the Pacific, 1973- . 接续 Statistical yearbook for Asia and the Far East。"
+    },
+    {
+      "id": "bib-937-12",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 12,
+      "source_layout_entry": "United States. Central Intelligence Agency. People's Republic of China: international\n   trade handbook. Washington, D.C: Central Intelligence Agency, December\n    1972.",
+      "manuscript_entry": "United States. Central Intelligence Agency. People's Republic of China: international trade handbook. Washington, D.C.: Central Intelligence Agency, December 1972."
+    },
+    {
+      "id": "bib-937-13",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 13,
+      "source_layout_entry": "United States. [Central Intelligence Agency]. National Foreign Assessment\n   Center. China: the steel industry in the 1970s and 1980s. Washington, D.C:\n   Central Intelligence Agency, May 1979.",
+      "manuscript_entry": "United States. [Central Intelligence Agency]. National Foreign Assessment Center. China: the steel industry in the 1970s and 1980s. Washington, D.C.: Central Intelligence Agency, May 1979."
+    },
+    {
+      "id": "bib-937-14",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 14,
+      "source_layout_entry": "United States. Central Intelligence Agency. National Foreign Assessment Center.\n   Chinese defense spending, 196J-79. Washington, D.C: Central Intelligence\n   Agency, July 1980.",
+      "manuscript_entry": "United States. Central Intelligence Agency. National Foreign Assessment Center. Chinese defense spending, 1965–79. Washington, D.C.: Central Intelligence Agency, July 1980."
+    },
+    {
+      "id": "bib-937-15",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 15,
+      "source_layout_entry": "United States Congress [92nd]. Joint Economic Committee. People's Republic of\n   China: an economic assessment. Washington, D.C: U.S. Government Printing\n   Office, 1972.",
+      "manuscript_entry": "United States Congress [92nd]. Joint Economic Committee. People's Republic of China: an economic assessment. Washington, D.C.: U.S. Government Printing Office, 1972."
+    },
+    {
+      "id": "bib-937-16",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 16,
+      "source_layout_entry": "United States Congress [95 th]. Joint Economic Committee. The Chinese economy\n  post-Mao. Vol. 1: Policy and performance. Washington, D.C: U.S. Government\n   Printing Office, 1978.",
+      "manuscript_entry": "United States Congress [95th]. Joint Economic Committee. The Chinese economy post-Mao. 第1卷： Policy and performance. Washington, D.C.: U.S. Government Printing Office, 1978."
+    },
+    {
+      "id": "bib-937-17",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 17,
+      "source_layout_entry": "United States Congress [97th]. Joint Economic Committee. China under the four\n   modernisations. 2 vols. Washington, D.C: U.S. Government Printing Office,\n    1982.",
+      "manuscript_entry": "United States Congress [97th]. Joint Economic Committee. China under the four modernizations. 2卷。 Washington, D.C.: U.S. Government Printing Office, 1982."
+    },
+    {
+      "id": "bib-937-18",
+      "pdf_page": 937,
+      "printed_page": 1015,
+      "page_entry_order": 18,
+      "source_layout_entry": "United States Congress [99th]. Joint Economic Committee. China's economy looks\n   toward the year 2000. Vol. 1: The four modernisations. Vol. 2: Economic openness\n   in modernising China. Washington, D.C.: U.S. Government Printing Office,\n    1986.",
+      "manuscript_entry": "United States Congress [99th]. Joint Economic Committee. China's economy looks toward the year 2000. 第1卷：The four modernizations；第2卷：Economic openness in modernizing China。Washington, D.C.: U.S. Government Printing Office, 1986.",
+      "continues_on_pdf_page": 938
+    },
+    {
+      "id": "bib-938-01",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 1,
+      "source_layout_entry": "U.S. Consulate General. Hong Kong. Current Background. Weekly (approx.).\n    r\n      95°~77- Cited as CB.",
+      "manuscript_entry": "U.S. Consulate General. Hong Kong. Current Background. 约每周一期。1950–77. 引文中简称CB。"
+    },
+    {
+      "id": "bib-938-02",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 2,
+      "source_layout_entry": "U.S. Consulate General. Hong Kong. 'Extracts from China Mainland Magazines.\n   1955—60. Cited as ECMM. Title changed to Selections from China Mainland\n   Magazines, 1960-77.",
+      "manuscript_entry": "U.S. Consulate General. Hong Kong. Extracts from China Mainland Magazines. 1955–60. 引文中简称ECMM。1960—77年改名 Selections from China Mainland Magazines。"
+    },
+    {
+      "id": "bib-938-03",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 3,
+      "source_layout_entry": "U.S. Consulate General. Hong Kong. Selections from China Mainland Magazines.\n   1960-77. Cited as SCMM. Formerly Extractsfrom China Mainland Magazines.",
+      "manuscript_entry": "U.S. Consulate General. Hong Kong. Selections from China Mainland Magazines. 1960–77. 引文中简称SCMM。原名 Extracts from China Mainland Magazines。"
+    },
+    {
+      "id": "bib-938-04",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 4,
+      "source_layout_entry": "U.S. Consulate General. Hong Kong. Survey of China Mainland Press. Daily\n   (approx.). 1950-77. Cited as SCMP.",
+      "manuscript_entry": "U.S. Consulate General. Hong Kong. Survey of China Mainland Press. 约每日一期。1950–77. 引文中简称SCMP。"
+    },
+    {
+      "id": "bib-938-05",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 5,
+      "source_layout_entry": "U.S. Consulate General. Hong Kong. Survey of China Mainland Press, Supplement.\n    1960-73.",
+      "manuscript_entry": "U.S. Consulate General. Hong Kong. Survey of China Mainland Press, Supplement. 1960-73."
+    },
+    {
+      "id": "bib-938-06",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 6,
+      "source_layout_entry": "U.S. Department of State. State Department Bulletin. Monthly. Washington, D.C.:\n    1922-   .",
+      "manuscript_entry": "U.S. Department of State. State Department Bulletin. 月刊。 Washington, D.C.: 1922- ."
+    },
+    {
+      "id": "bib-938-07",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 7,
+      "source_layout_entry": "U.S. Department of State. United States relations with China, with special reference to\n   the period 1944-1949. Washington, D.C.: 1949. Reissued with intro. and index\n   by Lyman Van Slyke as China white paper. 2 vols. Stanford, Calif.: Stanford\n   University Press, 1967.",
+      "manuscript_entry": "U.S. Department of State. United States relations with China, with special reference to the period 1944-1949. Washington, D.C.: 1949. 后以 China white paper 为题再版，增收Lyman Van Slyke撰写的导论和编制的索引。2卷。 Stanford, Calif.: Stanford University Press, 1967."
+    },
+    {
+      "id": "bib-938-08",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 8,
+      "source_layout_entry": "United States Government. Joint Publications Research Service. See Joint\n   Publications Research Service.",
+      "manuscript_entry": "United States Government. Joint Publications Research Service. 参见 Joint Publications Research Service。"
+    },
+    {
+      "id": "bib-938-09",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 9,
+      "source_layout_entry": "United States. National Foreign Assessment Center. See United States. Central\n   Intelligence Agency.",
+      "manuscript_entry": "United States. National Foreign Assessment Center. 参见 United States. Central Intelligence Agency。"
+    },
+    {
+      "id": "bib-938-10",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 10,
+      "source_layout_entry": "University of Chicago Center for Policy Studies. China briefing. Chicago: Center\n   for Policy Studies, University of Chicago, 1968.",
+      "manuscript_entry": "University of Chicago Center for Policy Studies. China briefing. Chicago: Center for Policy Studies, University of Chicago, 1968."
+    },
+    {
+      "id": "bib-938-11",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 11,
+      "source_layout_entry": "Urban, George, ed. and intro. The miracles of Chairman Mao: a compendium of\n   devotional literature, 1966—1970. London: Tom Stacey, 1971.",
+      "manuscript_entry": "Urban, George, 编并作导论。 The miracles of Chairman Mao: a compendium of devotional literature, 1966—1970. London: Tom Stacey, 1971."
+    },
+    {
+      "id": "bib-938-12",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 12,
+      "source_layout_entry": "URI. Union Research Institute. Hong Kong.",
+      "manuscript_entry": "URI. Union Research Institute. Hong Kong."
+    },
+    {
+      "id": "bib-938-13",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 13,
+      "source_layout_entry": "Usack, A. H., and Batsavage, R. E. \"The international trade of the People's\n   Republic of China,\" in United States Congress [92nd], Joint Economic\n  C o m m i t t e e , People's   Republic   of China: an economic assessment,   335 — 70.",
+      "manuscript_entry": "Usack, A. H., and Batsavage, R. E. \"The international trade of the People's Republic of China,\" in United States Congress [92nd], Joint Economic Committee , People's Republic of China: an economic assessment, 335–70."
+    },
+    {
+      "id": "bib-938-14",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 14,
+      "source_layout_entry": "Van der Kroef, Justus M. \"The Sino-Indonesian partnership.\" Orbis, 8.2\n  (Summer 1964), 332-56.",
+      "manuscript_entry": "Van der Kroef, Justus M. \"The Sino-Indonesian partnership.\" Orbis, 8.2 (Summer 1964), 332-56."
+    },
+    {
+      "id": "bib-938-15",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 15,
+      "source_layout_entry": "Van der Kroef, Justus M. \"Chinese subversion in Burma.\" Indian Communist, 3\n  (March-June 1970), 6-13.",
+      "manuscript_entry": "Van der Kroef, Justus M. \"Chinese subversion in Burma.\" Indian Communist, 3 (March-June 1970), 6-13."
+    },
+    {
+      "id": "bib-938-16",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 16,
+      "source_layout_entry": "van der Sprenkel, Otto; Guillain, Robert; and Lindsay, Michael. New China: three\n  views. London: Turnstile Press, 1950.",
+      "manuscript_entry": "van der Sprenkel, Otto; Guillain, Robert; and Lindsay, Michael. New China: three views. London: Turnstile Press, 1950."
+    },
+    {
+      "id": "bib-938-17",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 17,
+      "source_layout_entry": "van Ginneken, Jaap. The rise and fall of Lin Piao. Harmondsworth: Penguin\n  Books, 1976.",
+      "manuscript_entry": "van Ginneken, Jaap. The rise and fall of Lin Piao. Harmondsworth: Penguin Books, 1976."
+    },
+    {
+      "id": "bib-938-18",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 18,
+      "source_layout_entry": "Van Ness, Peter. Revolution and Chinese foreign policy: Peking's support for wars of\n  national liberation. Berkeley: University of California Press, 1970.",
+      "manuscript_entry": "Van Ness, Peter. Revolution and Chinese foreign policy: Peking's support for wars of national liberation. Berkeley: University of California Press, 1970."
+    },
+    {
+      "id": "bib-938-19",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 19,
+      "source_layout_entry": "Van Slyke, Lyman. See U.S. Department of State.",
+      "manuscript_entry": "Van Slyke, Lyman. 参见 U.S. Department of State。"
+    },
+    {
+      "id": "bib-938-20",
+      "pdf_page": 938,
+      "printed_page": 1016,
+      "page_entry_order": 20,
+      "source_layout_entry": "Vance, Cyrus. Hard choices. New York: Simon & Schuster, 1983.",
+      "manuscript_entry": "Vance, Cyrus. Hard choices. New York: Simon & Schuster, 1983."
     }
   ],
   "markdown": "第十五卷/参考书目（中文）.md",
-  "markdown_sha256": "16e8317e33a1061551747c3b5737598bfc6a34d690f54c87974058d5696fba38",
+  "markdown_sha256": "52fcd440d40ab5c3e0c8b8ebacbdc3a88bacb9e3f2bddecc1b6867aa82df6d31",
   "independent_professional_review": false,
   "manuscript_repairs": {
     "861": [
@@ -11709,7 +12991,7 @@
   "maintenance_source": "Chinese Markdown; inventory is evidence and QA, not a source for overwriting revised Markdown",
   "translated_full_pdf_pages": [
     861,
-    930
+    938
   ],
   "translated_partial_pdf_page": null,
   "native_transcription_batches": [
@@ -11905,6 +13187,31 @@
         "930：原图补齐苏联称霸世界的军事战略题名和11 January；恢复国家统计局三条汉字题名，核正1895–1980、1950–1985、1960。"
       ],
       "untranslated_next": "主卷931／原书1009页首继续。"
+    },
+    {
+      "pages_actually_viewed": [
+        931,
+        932,
+        933,
+        934,
+        935,
+        936,
+        937,
+        938
+      ],
+      "new_complete_entries": 159,
+      "inventory_records_source_layout_and_verified_manuscript": true,
+      "source_image_repairs": [
+        "931：恢复蘇紹智、馬克思主義研究、孫敦番及原题名；核正September 12和断词，宋健条续至932。",
+        "932：补齐宋健题名、原刊与译刊；恢复頌歌、大公報、臺灣文藝、竹內實、譚宗級等；期刊沿革及卷次说明全译。",
+        "933：恢复鄭謙、湯廼文、馬惟一、陶凱及党史书刊原题名；核正1971、断词。",
+        "934：恢复鄧小平、鄧力羣及原题名；核正1950–1953、1950–1965、1975–1982等。",
+        "935：恢复鐵竹偉、田心源、田間、丁望、丁偉志、石仲泉、董顯光及题名；核正1953、30、1955–56与断词。",
+        "936：恢复鄒讜、杜鵬程、童懷周及书刊题名；核正1895–1945和257–89，原印新形保留。",
+        "937：恢复資料選編；核正1953、1958、1956、1965、95th、modernizations、断词；国会第99届条跨至938。",
+        "938：接全美国国会书目；核正1950—77、1960—77等刊期、委员会名称及断词；英译缩写与改名说明译入。"
+      ],
+      "untranslated_next": "主卷939／原书1017页首继续。"
     }
   ],
   "layout_splits_by_page": {

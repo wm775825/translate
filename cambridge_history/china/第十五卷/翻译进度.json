@@ -66,7 +66,7 @@
     12
   ],
   "front_matter_status": "尚未翻译",
-  "back_matter_status": "尾声可得全文、附录、十二篇书目述评已译并核对，待合并PDF；尾声注4缺释文明示。已核对五段编者说明及1410条参考文献，完成原书第939—1008页（源PDF第861—930页）。主源索引缺失，出版社候选未取得可核副本。",
+  "back_matter_status": "尾声可得全文、附录、十二篇书目述评已译并核对，待合并PDF；尾声注4缺释文明示。已核对五段编者说明及1569条参考文献，完成原书第939—1016页（源PDF第861—938页）。主源索引缺失，出版社候选未取得可核副本。",
   "professional_independent_review": false,
   "unresolved": [
     "补译与第15卷同版原章的逐句差异未知",
@@ -423,13 +423,13 @@
       ],
       "translated_full_pdf_pages": [
         861,
-        930
+        938
       ],
-      "completed_entries": 1410,
-      "status": "已核对五段编者说明及1410条参考文献，完成原书第939—1008页（源PDF第861—930页）。",
-      "markdown_sha256": "16e8317e33a1061551747c3b5737598bfc6a34d690f54c87974058d5696fba38",
+      "completed_entries": 1569,
+      "status": "已核对五段编者说明及1569条参考文献，完成原书第939—1016页（源PDF第861—938页）。",
+      "markdown_sha256": "52fcd440d40ab5c3e0c8b8ebacbdc3a88bacb9e3f2bddecc1b6867aa82df6d31",
       "review_record": "reports/volume15/参考书目阶段校核.json",
-      "next": "主卷931／原书1009页首继续。",
+      "next": "主卷939／原书1017页首继续。",
       "translated_partial_pdf_page": null,
       "range_exceptions": [
         "Bell条原卷期与两季度并列、Bradsher卷期5.3照原图保留。",
@@ -443,6 +443,7 @@
         "912页汉口会议日期1957年4月、914页McDougall题名独见后引号，均照印保留。",
         "916页Harrision E. Salisbury、917页內部文告均照原印，另说明题释差异。",
         "924、925页两条题名仅见后引号，928页Snow书伦敦版出版者原印Godancz，照录。",
+        "931页孫敦番、936页祖國新形城市及《祖国》英文题释的问号照原印。",
         "作者、题名、刊名及出版定位原文照录；实质性说明及题释已译。",
         "未恢复缺失索引，未导出全卷PDF。"
       ]
@@ -452,6 +453,6 @@
     "kind": "back_matter",
     "id": "bibliography",
     "file": "参考书目（中文）.md",
-    "next": "主卷931／原书1009页首继续。"
+    "next": "主卷939／原书1017页首继续。"
   }
 }
