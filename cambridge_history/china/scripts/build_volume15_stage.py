@@ -39,6 +39,7 @@ from reportlab.platypus import (
 from reportlab.platypus.tableofcontents import TableOfContents
 
 import volume15_typography  # noqa: F401; install the project's CJK line breaker
+from volume15_edition import EDITION_LABEL, MISSING, SCOPE, assemble, volume_inputs
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE_ROOT = ROOT / "tmp/volume15"
@@ -169,12 +170,13 @@ class NamedCanvas(Canvas):
 
 
 class StageBook(BaseDocTemplate):
-    def __init__(self, output, title):
+    def __init__(self, output, title, label="阶段译稿"):
+        self.label = label
         super().__init__(
             str(output), pagesize=(W, H), leftMargin=M, rightMargin=M,
             topMargin=M + 3 * mm, bottomMargin=BODY_BOTTOM,
             title=title, author="Roderick MacFarquhar; John K. Fairbank (eds.)",
-            subject="阶段译稿；范围及缺失状态见封面和阅读说明", pageCompression=1,
+            subject=f"{label}；范围及缺失状态见封面和阅读说明", pageCompression=1,
         )
         frame = Frame(
             M, BODY_BOTTOM, BODY_WIDTH, BODY_TOP - BODY_BOTTOM, id="body",
@@ -184,7 +186,7 @@ class StageBook(BaseDocTemplate):
         self.pass_no = 0
 
     def beforeDocument(self):
-        self.current = "剑桥中国史 第15卷 · 阶段译稿"
+        self.current = f"剑桥中国史 第15卷 · {self.label}"
         self.headings = []
         self.outline_level = 0
         self.pass_no += 1
@@ -220,6 +222,8 @@ class StageBook(BaseDocTemplate):
         if flowable.level == 0:
             self.current = flowable.title_text
         toc_level = min(flowable.level, 1)
+        if self.label == EDITION_LABEL and flowable.level > 1:
+            return
         toc_text = html.escape(flowable.title_text)
         # Long thematic headings read more clearly as a title and subtitle than
         # as one dense line. The second line uses the TOC's hanging indentation;
@@ -341,16 +345,27 @@ class Renderer:
         self.units.append(plain(title))
         return Heading(self.inline(title, bold=True, base="Hei"), plain(title), f"heading-{self.heading_no:03d}", level, self.styles)
 
-    def table(self, block):
-        lines = [line.strip() for line in strip_meta(block).splitlines() if line.strip()]
+    def table(self, block, *, inline_anchors=False):
+        visible = COMMENT_RE.sub("", block) if inline_anchors else strip_meta(block)
+        lines = [line.strip() for line in visible.splitlines() if line.strip()]
         data = [[cell.strip() for cell in line.strip("|").split("|")] for line in lines]
         if len(data) > 1 and all(re.fullmatch(r":?-{3,}:?", cell.replace(" ", "")) for cell in data[1]):
             data.pop(1)
         ncol = max(map(len, data))
         data = [row + [""] * (ncol - len(row)) for row in data]
-        rows = [[self.paragraph(cell, "table", bold=i == 0) for cell in row] for i, row in enumerate(data)]
         headers = [plain(cell) for cell in data[0]]
-        if ncol == 3 and headers[-1] == "中文" and all("原文" in cell for cell in headers[:2]):
+        conversion = ncol == 8 and set(headers) == {"汉语拼音", "威妥玛式"}
+        if conversion:
+            self.styles.setdefault("conversion", style("conversion", fontSize=8, leading=10, spaceAfter=0, alignment=TA_LEFT))
+        rows = [[self.paragraph(cell, "conversion" if conversion else "table", bold=i == 0)
+                 for cell in row] for i, row in enumerate(data)]
+        if ncol == 2 and headers == ["项目", "原书页码"]:
+            widths = [BODY_WIDTH * ratio for ratio in [.86, .14]]
+        elif ncol == 3 and headers == ["缩略语", "原文", "中文"]:
+            widths = [BODY_WIDTH * ratio for ratio in [.15, .49, .36]]
+        elif ncol == 3 and headers[-1] == "原书页码" and headers[0] in {"图号", "表号"}:
+            widths = [BODY_WIDTH * ratio for ratio in [.11, .75, .14]]
+        elif ncol == 3 and headers[-1] == "中文" and all("原文" in cell for cell in headers[:2]):
             widths = [BODY_WIDTH * ratio for ratio in [.37, .37, .26]]
         elif ncol == 4 and headers[1] == headers[3] == "中文":
             widths = [BODY_WIDTH * ratio for ratio in [.28, .22, .28, .22]]
@@ -368,7 +383,12 @@ class Renderer:
                 ("NOSPLIT", (0, 0), (-1, 2)),
                 ("NOSPLIT", (0, -3), (-1, -1)),
             ]))
-        vertical_padding = 3 if ncol == 4 and headers[1] == headers[3] == "中文" else 3.5
+        if conversion:
+            vertical_padding = 1
+        elif headers == ["缩略语", "原文", "中文"]:
+            vertical_padding = 2
+        else:
+            vertical_padding = 3 if ncol == 4 and headers[1] == headers[3] == "中文" else 3.5
         result.setStyle(TableStyle([
             ("VALIGN", (0, 0), (-1, -1), "TOP"),
             ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#edf1f4")),
@@ -451,7 +471,10 @@ class Renderer:
                     raise ValueError(f"图像必须在本书目录内：{path}")
                 with PILImage.open(path) as source:
                     width, height = source.size
-                scale = min(BODY_WIDTH / width, 154 * mm / height)
+                if path.name == "front-title-publisher-emblem.png":
+                    scale = min(65 * mm / width, 40 * mm / height)
+                else:
+                    scale = min(BODY_WIDTH / width, 154 * mm / height)
                 picture = Image(str(path), width=width * scale, height=height * scale)
                 picture.hAlign = "LEFT"
                 group = preceding_title + inline_image_anchors + image_anchor_prefixes.pop(block_index, []) + [picture, Spacer(1, 3 * mm)]
@@ -483,7 +506,29 @@ class Renderer:
                 continue
             if visible.startswith("|"):
                 story.extend(self.anchor_block(block))
-                story.append(self.table(block))
+                if input_path.name == "卷首（中文）.md":
+                    # The printed book repeats headers at source-page breaks.
+                    # Treat consecutive segments of the same table as one so a
+                    # short final segment need not consume a separate PDF page.
+                    table_lines = visible.splitlines()
+                    next_index = block_index + 1
+                    while next_index + 1 < len(blocks):
+                        marker, follow = blocks[next_index:next_index + 2]
+                        if strip_meta(marker) or not ANCHOR_RE.search(marker):
+                            break
+                        more = strip_meta(follow).splitlines()
+                        if len(more) < 3 or more[:2] != table_lines[:2]:
+                            break
+                        marker_anchors = "".join(m.group() for m in ANCHOR_RE.finditer(marker))
+                        # Anchor the first row of the continuation, even if a
+                        # table split moves that row to a different PDF page.
+                        more[2] = more[2].replace("| ", "| " + marker_anchors, 1)
+                        table_lines.extend(more[2:])
+                        consumed.update((next_index, next_index + 1))
+                        next_index += 2
+                    story.append(self.table("\n".join(table_lines), inline_anchors=True))
+                else:
+                    story.append(self.table(block))
                 story.append(Spacer(1, 4 * mm))
                 continue
             if visible.startswith(">"):
@@ -509,7 +554,17 @@ class Renderer:
                 for line in visible.splitlines():
                     story.append(self.paragraph(line.strip(), "body"))
                 continue
-            paragraph = self.paragraph(block)
+            if input_path.name == "参考书目（中文）.md":
+                self.styles.setdefault(
+                    "bibliography",
+                    style("bibliography", fontSize=9.5, leading=14, spaceAfter=4, leftIndent=10, firstLineIndent=-10, alignment=TA_LEFT),
+                )
+                paragraph = self.paragraph(block, "bibliography")
+            elif input_path.name == "卷首（中文）.md":
+                self.styles.setdefault("front_prose", style("front_prose", fontSize=10, leading=15.5, spaceAfter=5))
+                paragraph = self.paragraph(block, "front_prose")
+            else:
+                paragraph = self.paragraph(block)
             if re.fullmatch(r"\*\*[^\n]+\*\*", visible) or (
                 block_index + 1 < len(blocks)
                 and strip_meta(blocks[block_index + 1]).startswith("|")
@@ -533,16 +588,21 @@ def progress_scope(progress):
 
 
 def build(args):
-    inputs = [project_path(p) for p in args.input] if args.input else sorted((ROOT / "第十五卷").glob("*中文）.md"))
+    progress_path = project_path(args.progress) if args.progress else ROOT / "第十五卷/翻译进度.json"
+    progress_payload = progress_path.read_bytes() if progress_path.is_file() else None
+    progress = json.loads(progress_payload.decode("utf-8")) if progress_payload is not None else None
+    if args.edition:
+        if args.input or args.scope:
+            raise ValueError("全卷校订版使用进度记录的维护源和范围")
+        inputs = volume_inputs(ROOT, progress or {})
+    else:
+        inputs = [project_path(p) for p in args.input] if args.input else sorted((ROOT / "第十五卷").glob("*中文）.md"))
     if not inputs:
         raise ValueError("未找到中文输入；请使用 --input 指定本轮实际编辑源")
     for path in inputs:
         if not path.is_relative_to(ROOT) or path.suffix.lower() != ".md" or not path.is_file():
             raise ValueError(f"输入须为本书目录中存在的 Markdown：{path}")
-    progress_path = project_path(args.progress) if args.progress else ROOT / "第十五卷/翻译进度.json"
-    progress_payload = progress_path.read_bytes() if progress_path.is_file() else None
-    progress = json.loads(progress_payload.decode("utf-8")) if progress_payload is not None else None
-    scope = args.scope or progress_scope(progress)
+    scope = SCOPE if args.edition else args.scope or progress_scope(progress)
     if not scope:
         raise ValueError("须在进度中记录 stage_scope，或使用 --scope 明确阶段范围")
     output = stage_output(args.output)
@@ -551,16 +611,26 @@ def build(args):
     manifest_path = stage_output(args.manifest) if args.manifest else output.with_suffix(".build.json")
     renderer = Renderer()
     title = "剑桥中国史 第15卷"
+    label = EDITION_LABEL if args.edition else "阶段译稿"
+    missing_notice = MISSING if args.edition else args.missing_notice
     story = [
         Spacer(1, 30 * mm), renderer.paragraph(title, "cover"),
         renderer.paragraph("中华人民共和国下册", "coverSmall"),
         renderer.paragraph("1966—1982", "coverSmall"),
-        Spacer(1, 9 * mm), renderer.paragraph("阶段译稿", "coverSmall"),
+        Spacer(1, 9 * mm), renderer.paragraph(label, "coverSmall"),
         renderer.paragraph(scope, "body"), Spacer(1, 12 * mm),
-        renderer.paragraph(args.missing_notice, "meta"),
-        renderer.paragraph("本文件只收录注明范围；未完成全卷校订和正式版核验。", "meta"),
-        renderer.paragraph(f"更新日期：{args.date}", "meta"), PageBreak(),
+        renderer.paragraph(missing_notice, "meta"),
     ]
+    if args.edition:
+        for para in (
+            "主源为剑桥大学出版社1991年纸本版的在线文件。补译据施拉姆《毛泽东思想》第二部分，作者曾作编辑修改。",
+            "第5章和第11章的局部印本缺文、图7的低清补源及尾声原注4缺释文，均在相应位置说明。中文史料引文未核中文原典时依英文回译。",
+            "阅读目录页码指向本PDF；卷首译出的原书目录仍使用英文纸本页码。正文中的原注可点击，注号可返回正文。",
+        ):
+            story.append(renderer.paragraph(para, "meta"))
+    else:
+        story.append(renderer.paragraph("本文件只收录注明范围；未完成全卷校订和正式版核验。", "meta"))
+    story.extend([renderer.paragraph(f"更新日期：{args.date}", "meta"), PageBreak()])
     story.append(renderer.heading("阅读目录", 0))
     toc = TableOfContents()
     toc.levelStyles = [
@@ -590,7 +660,7 @@ def build(args):
     if expected_anchors != renderer.anchors:
         raise ValueError(f"页锚渲染不一致：{expected_anchors - renderer.anchors}")
     output.parent.mkdir(parents=True, exist_ok=True)
-    doc = StageBook(output, title + "（阶段译稿）")
+    doc = StageBook(output, f"{title}（{label}）", label)
     # The generated reading-contents title is not an entry in its own table.
     original_after = doc.afterFlowable
     def after_flowable(flowable):
@@ -603,9 +673,17 @@ def build(args):
     doc.afterFlowable = after_flowable
     doc.multiBuild(story, maxPasses=6, canvasmaker=NamedCanvas)
     reader = PdfReader(output)
+    collection = None
+    if args.edition:
+        merged_path = output.with_suffix(".合订稿.md")
+        merged = assemble(inputs)
+        # Images are relative to the maintenance directory in the final manuscript.
+        # Preserve that same content here while marking where those images resolve.
+        merged_path.write_text(merged, encoding="utf-8", newline="\n")
+        collection = {"path": relative(merged_path), "sha256": digest(merged_path), "asset_base": "第十五卷/"}
     manifest = {
         "schema": 1, "stage_only": True, "date": args.date, "scope": scope,
-        "missing_notice": args.missing_notice,
+        "edition_label": label, "whole_available_volume": args.edition, "missing_notice": missing_notice,
         "pdf": relative(output), "sha256": digest(output), "bytes": output.stat().st_size,
         "pages": len(reader.pages), "inputs": sources,
         "progress": {"path": relative(progress_path), "sha256": hashlib.sha256(progress_payload).hexdigest()} if progress_payload is not None else None,
@@ -621,6 +699,9 @@ def build(args):
         "body_rect_points": [M, H - BODY_TOP, W - M, H - BODY_BOTTOM],
         "verification": "构建结果；须运行自动检查并实际查看渲染图片后才能交付",
     }
+    if collection:
+        manifest["collection"] = collection
+        manifest["build_tools"]["scripts/volume15_edition.py"] = digest(ROOT / "scripts/volume15_edition.py")
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({key: manifest[key] for key in ["pdf", "sha256", "pages", "scope"]}, ensure_ascii=False, indent=2))
@@ -629,6 +710,7 @@ def build(args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--edition", action="store_true", help="以本卷已核对的全体维护源生成待核验中文校订版")
     parser.add_argument("--input", action="append", help="相对于本书目录的中文稿；可重复")
     parser.add_argument("--output", default="tmp/volume15/pdfs/15-阶段译稿.pdf")
     parser.add_argument("--manifest", help="默认与 PDF 同目录的 .build.json")

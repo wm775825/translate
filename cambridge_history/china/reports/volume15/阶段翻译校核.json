@@ -396,7 +396,7 @@
   },
   "bibliographical_essays_review_record": {
     "path": "reports/volume15/书目述评阶段校核.json",
-    "sha256": "28f4255cc2c329ecbe5a7aa77e4adf52e09b16bd824e6212c2816b408a966f14"
+    "sha256": "78a1d269517ce7bc3237fd74bdd2e5159900f19c6d79dfd3f9f207d42601a98f"
   },
   "bibliography_review_record": {
     "path": "reports/volume15/参考书目阶段校核.json",
@@ -407,5 +407,10 @@
     "sha256": "3a2380ad1063c330013fa78a343ec7439d3007879743b6f801333e6b32924f05",
     "bytes": 8112
   },
-  "whole_volume_review_status": "定向核对卷末书目与章节姓名、书名和术语；合订稿与待核验PDF按顺序生成。"
+  "whole_volume_review_status": "按原书顺序合订22份维护稿并导出待核验阅读版。",
+  "whole_volume_review_record": {
+    "path": "reports/volume15/全卷术语及合订前校订.json",
+    "sha256": "fc74353b28caf46d7fcd1f7b986ee1b476a623b0d29b3149ffbf5219dd0679aa",
+    "bytes": 11530
+  }
 }

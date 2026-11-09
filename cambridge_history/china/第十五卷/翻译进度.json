@@ -246,7 +246,8 @@
         734
       ],
       "translation_status": "665—734可得正文及58原注译齐；304中文单元和全部原注通读、44项语言修订、结构复核完成；707原印局部遮损明示，待合并阶段PDF",
-      "same_edition_original_status": "present, not semantically audited"
+      "same_edition_original_status": "present, not semantically audited",
+      "current_markdown_sha256": "f723af954bd7e17dece4ce85c3de4c793728cca5f88a68e86f0c4866561e18bc"
     },
     {
       "number": 12,
@@ -461,7 +462,7 @@
       ],
       "current_numbered_essay": null,
       "status": "十二篇书目述评可得全文译齐，146中文单元通读、380项语言整理与结构复核完成；待合并PDF",
-      "markdown_sha256": "d1148a7623c2ae1cd869e9f89b30cd7a7003a56a33e814c2501d00e0e31be34a",
+      "markdown_sha256": "c935df8810dec08c49d460068686fb8427a4d35e5de79cd2512ae9c529517403",
       "notes_in_current_range": 0,
       "next": "主卷861／原书939，参考书目审计及整理；随后卷首、分部页与全卷校订、PDF。",
       "language_review": "146中文单元全文通读，120单元380项定向修订；外文文献在翻译分块已逐项对照，非独立专业逐句复审",
@@ -510,7 +511,7 @@
   "active_work": {
     "kind": "whole_volume_review",
     "id": "consolidation",
-    "next": "定向核对卷末书目与章节姓名、书名和术语；合订稿与待核验PDF按顺序生成。"
+    "next": "按原书顺序合订22份维护稿并导出待核验阅读版。"
   },
   "front_matter": {
     "file": "卷首（中文）.md",
@@ -530,5 +531,9 @@
     "table_directory_entries": 35,
     "abbreviations": 62,
     "index_recovered": false
+  },
+  "whole_volume_text_review": {
+    "path": "reports/volume15/全卷术语及合订前校订.json",
+    "sha256": "fc74353b28caf46d7fcd1f7b986ee1b476a623b0d29b3149ffbf5219dd0679aa"
   }
 }

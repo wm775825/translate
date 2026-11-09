@@ -13,7 +13,7 @@
     "pages_reported": 84
   },
   "printed_page_range": "尚待实际文件与首末页核验；原卷目录范围1025—1108为84页",
-  "next": "章节翻译继续；后续再尝试公开出版社文件，取得后审计、提取及逐项翻译，不以搜索片段冒充全文。",
+  "next": "保留缺索引状态。若取得可核同版索引原件，另行审计原书1025—1108页后逐项翻译并链接对应源页。",
   "additional_retrieval_attempts": [
     {
       "method": "curl original public URL",
@@ -51,6 +51,14 @@
           "direct_https": "HTTP 503"
         }
       ],
+      "valid_pdf_saved": false
+    },
+    {
+      "date": "2026-11-09",
+      "method": "再次核对出版社缓存页和公开PDF访问",
+      "official_pdf_cached_text": "搜索缓存定位到词汇索引正文及原书1108末页，确认其属于ISBN 978-0-521-24337-7；缓存未作为可供逐页核对的PDF原件。",
+      "head_status": "HTTP 503 Service Unavailable: Back-end server is at capacity",
+      "first_and_last_page_image_status": "抓取首页和末页截图均超时。",
       "valid_pdf_saved": false
     }
   ]

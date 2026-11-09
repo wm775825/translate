@@ -93,6 +93,17 @@ def check(args):
         issue("pdf_hash_changed", expected=manifest["sha256"], actual=actual_hash)
     if not manifest.get("stage_only"):
         issue("not_a_stage_manifest")
+    if manifest.get("whole_available_volume"):
+        collection = manifest.get("collection", {})
+        collection_path = task_path(collection["path"]) if "path" in collection else None
+        if not collection_path or not collection_path.is_file() or digest(collection_path) != collection.get("sha256"):
+            issue("collection_identity_changed")
+        if len(manifest["inputs"]) != 22:
+            issue("edition_input_count", actual=len(manifest["inputs"]))
+        main_pages = sorted(int(k[4:]) for k in manifest["source_anchors"] if re.fullmatch(r"pdf-\d+", k))
+        supplement_pages = sorted(int(k[11:]) for k in manifest["source_anchors"] if re.fullmatch(r"schram-pdf-\d+", k))
+        if main_pages != list(range(1, 947)) or supplement_pages != list(range(105, 204)):
+            issue("edition_page_coverage", main_count=len(main_pages), supplement_count=len(supplement_pages))
     for item in manifest["inputs"]:
         path = task_path(item["path"])
         if not path.is_file():
@@ -257,8 +268,9 @@ def check(args):
     if "\ufffd" in joined:
         issue("replacement_character_in_pdf_text")
     pdf_metadata = {"title": reader.metadata.title, "author": reader.metadata.author}
-    if "阶段译稿" not in (reader.metadata.title or ""):
-        issue("stage_label_missing_in_metadata")
+    expected_label = "中文校订版" if manifest.get("whole_available_volume") else "阶段译稿"
+    if expected_label not in (reader.metadata.title or ""):
+        issue("edition_label_missing_in_metadata", expected=expected_label)
     result = {
         "schema": 1, "pdf": manifest["pdf"], "sha256": actual_hash,
         "bytes": pdf_path.stat().st_size, "pages": len(reader.pages),

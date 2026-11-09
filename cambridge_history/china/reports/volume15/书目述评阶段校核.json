@@ -3,7 +3,7 @@
   "section": "bibliographical_essays",
   "status": "十二篇书目述评可得全文译齐，146中文单元通读、380项语言整理与结构复核完成；待合并PDF",
   "markdown": "第十五卷/书目述评（中文）.md",
-  "markdown_sha256": "d1148a7623c2ae1cd869e9f89b30cd7a7003a56a33e814c2501d00e0e31be34a",
+  "markdown_sha256": "c935df8810dec08c49d460068686fb8427a4d35e5de79cd2512ae9c529517403",
   "full_pdf_pages": [
     811,
     860
@@ -382,5 +382,11 @@
   ],
   "source_ocr_corrections_in_section": 196,
   "language_review_record": "data/volume15/bibliographical-essays-language-edits.json",
-  "root_structure_review": "reports/volume15/2026-11-09_书目述评根代理结构复核.json"
+  "root_structure_review": "reports/volume15/2026-11-09_书目述评根代理结构复核.json",
+  "previous_markdown_sha256": "d1148a7623c2ae1cd869e9f89b30cd7a7003a56a33e814c2501d00e0e31be34a",
+  "whole_volume_revision": {
+    "path": "reports/volume15/全卷术语及合订前校订.json",
+    "changed_spans": 11,
+    "chapter_structure_unchanged": true
+  }
 }
