@@ -2,7 +2,7 @@
   "date": "2026-11-08",
   "status": "第5章阶段译稿，原章未完成",
   "markdown": "第十五卷/第05章 向美国开放（中文）.md",
-  "markdown_sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7",
+  "markdown_sha256": "c10ed769bd8585c0c8956b8d13345d84725d89c590ca55bf8fdd49b8f1222cb8",
   "full_pdf_pages": [
     324,
     394
@@ -322,5 +322,6 @@
       383,
       384
     ]
-  }
+  },
+  "previous_newline_sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7"
 }

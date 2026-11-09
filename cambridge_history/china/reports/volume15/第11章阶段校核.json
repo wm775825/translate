@@ -2,7 +2,7 @@
   "date": "2026-11-08",
   "status": "第11章可得正文及58原注译齐，中文整理与结构复核完成；707局部源文遮损保留，待合并PDF",
   "markdown": "第十五卷/第11章 共产主义体制下的文学（中文）.md",
-  "markdown_sha256": "f723af954bd7e17dece4ce85c3de4c793728cca5f88a68e86f0c4866561e18bc",
+  "markdown_sha256": "864cb9dda7533fa1e973e5f353b9e723dc5dd38f7faa2b68f4849c0e4b3df5da",
   "full_pdf_pages": [
     665,
     734
@@ -168,5 +168,12 @@
     "path": "reports/volume15/全卷术语及合订前校订.json",
     "changed_spans": 3,
     "chapter_structure_unchanged": true
-  }
+  },
+  "publication_notice_history": [
+    {
+      "markdown_sha256": "f723af954bd7e17dece4ce85c3de4c793728cca5f88a68e86f0c4866561e18bc",
+      "report_sha256": "9463728558a68cc60d13bdf21f38d327e3d0b5f39d038b87fabfe3a5113a13fe"
+    }
+  ],
+  "publication_notice_revision": "仅更新章首译校说明；正文、页锚、原注、图表完全相同。此稿与之前阶段PDF的哈希不同。"
 }

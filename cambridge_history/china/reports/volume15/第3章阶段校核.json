@@ -2,7 +2,7 @@
   "date": "2026-11-08",
   "status": "第3章内容译齐，阶段PDF自动及实际视觉检查通过",
   "markdown": "第十五卷/第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md",
-  "markdown_sha256": "34115770d029ca2cd6f37ab7d3ccf929f324f66675d582eca6fa0a9ff01809f5",
+  "markdown_sha256": "0de0f7a3526cbe8c1255b867e8d2ef8d85d45d2f6a0745c554283eb0a809707a",
   "full_pdf_pages": [
     140,
     224
@@ -376,5 +376,6 @@
     "translation_current": true,
     "note": "第1章另版补译及第2—3章同版全文；当前第4章未收录。"
   },
-  "stage_pdf_review_record": "reports/volume15/第1—3章阶段PDF校核.json"
+  "stage_pdf_review_record": "reports/volume15/第1—3章阶段PDF校核.json",
+  "previous_newline_sha256": "34115770d029ca2cd6f37ab7d3ccf929f324f66675d582eca6fa0a9ff01809f5"
 }

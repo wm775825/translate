@@ -2,7 +2,7 @@
   "date": "2026-11-08",
   "status": "第8章可得全文与原注译齐，中文通读和定向语言整理、520页阶段PDF自动及实际视觉核验完成",
   "markdown": "第十五卷/第08章 创作与政治（中文）.md",
-  "markdown_sha256": "6cab4d6cb244690d1a6ec27e1e8eaa1106e9b33ea9f0b0ea9fdc9bf310218afa",
+  "markdown_sha256": "4883e195af0830ea99ede6a420e981ae307b395953971ad8ddfd6f8523d15094",
   "full_pdf_pages": [
     516,
     538
@@ -128,5 +128,13 @@
     "pdf_sha256": "5bd64fd701b94ea0c4c2a8b02b37bd5e5ce9a0a64e8a33a0fe28c7c28d91b6fd",
     "report": "reports/volume15/第1—8章阶段PDF校核.json",
     "passed": true
-  }
+  },
+  "publication_notice_history": [
+    {
+      "markdown_sha256": "6cab4d6cb244690d1a6ec27e1e8eaa1106e9b33ea9f0b0ea9fdc9bf310218afa",
+      "report_sha256": "5a306a420e4e6830644fd06518f47ac5835bc0fb67d64f5b36348dcdb3b2bfc8"
+    }
+  ],
+  "publication_notice_revision": "仅更新章首译校说明；正文、页锚、原注、图表完全相同。此稿与之前阶段PDF的哈希不同。",
+  "previous_newline_sha256": "d8489dff49bd5a11784f7419164b8be7c4e52ce936b557a8a0f9ce70726d58a7"
 }

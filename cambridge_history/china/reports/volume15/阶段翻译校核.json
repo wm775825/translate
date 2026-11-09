@@ -1,6 +1,6 @@
 {
   "date": "2026-11-08",
-  "status": "第1章另版补译及第2—8章通过520页阶段PDF；第9—11章可得全文、中文整理与结构复核完成待合并PDF；当前翻译第12章，全卷未完成",
+  "status": "已交付873页中文校订版。第2—12章及原卷现存卷首、分部、尾声、附录、书目述评与参考书目均已译校；第1章另版补译。同版第1章（原书1—104页）及词汇索引（1025—1108页）仍缺。",
   "source": {
     "file": "../15 中华人民共和国下册（英文原书·缺第1章）.pdf",
     "pages": 946,
@@ -383,8 +383,8 @@
   "chapter11_review_record": "reports/volume15/第11章阶段校核.json",
   "chapter12_review_record": {
     "path": "reports/volume15/第12章阶段校核.json",
-    "sha256": "7054fa9a620d62ec2724629d1fa835f9ea3816007735bd82923f801ce30e7c7f",
-    "bytes": 10812
+    "sha256": "f5811b8e9602777a5ad3865e40e5b768e7f66bcf2f940d3b264897eaec2139b9",
+    "bytes": 11203
   },
   "epilogue_review_record": {
     "path": "reports/volume15/尾声阶段校核.json",
@@ -400,17 +400,23 @@
   },
   "bibliography_review_record": {
     "path": "reports/volume15/参考书目阶段校核.json",
-    "sha256": "cdaa31e4b9f6737cd356797fd553be0baca6792bb1d3eaa9baacc4f371e2f06e"
+    "sha256": "57d78728919f775a9a7562a0433c9a29c7c890cd663fa29227a9e7137958ee76"
   },
   "front_matter_review_record": {
     "path": "reports/volume15/卷首与分部校核.json",
     "sha256": "3a2380ad1063c330013fa78a343ec7439d3007879743b6f801333e6b32924f05",
     "bytes": 8112
   },
-  "whole_volume_review_status": "按原书顺序合订22份维护稿并导出待核验阅读版。",
+  "whole_volume_review_status": "按原书顺序合订22份维护稿，正式PDF通过自动检查及全卷缩略图和重点页目视校核。",
   "whole_volume_review_record": {
     "path": "reports/volume15/全卷术语及合订前校订.json",
-    "sha256": "fc74353b28caf46d7fcd1f7b986ee1b476a623b0d29b3149ffbf5219dd0679aa",
-    "bytes": 11530
+    "sha256": "4d816ba94fd987d42e8ab498bbc46fa048c498471c0f7177f4f61e08b7827a40",
+    "bytes": 16066
+  },
+  "historical_status_2026_11_08": "第1章另版补译及第2—8章通过520页阶段PDF；第9—11章可得全文、中文整理与结构复核完成待合并PDF；当前翻译第12章，全卷未完成",
+  "formal_pdf_review_record": {
+    "path": "reports/volume15/第15卷中文校订版PDF校核.json",
+    "sha256": "0769ddce5a07da6234fdb007a30f5c5122b4608e9223a8f7c848d2520f806ab1",
+    "bytes": 21109
   }
 }

@@ -164,7 +164,7 @@
       "definitions": 0
     },
     "参考书目（中文）.md": {
-      "sha256": "c497321e1e8cad92f12b48249812f4381c1558c71f69a9179080d05db2af548a",
+      "sha256": "394aa76caa7c24af77d540be2bdda04b2fc549b95e1d5d1ecda952036ad4a31b",
       "pdf_page_anchors": 86,
       "references": 0,
       "definitions": 0
@@ -188,37 +188,37 @@
       "definitions": 170
     },
     "第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md": {
-      "sha256": "34115770d029ca2cd6f37ab7d3ccf929f324f66675d582eca6fa0a9ff01809f5",
+      "sha256": "0de0f7a3526cbe8c1255b867e8d2ef8d85d45d2f6a0745c554283eb0a809707a",
       "pdf_page_anchors": 85,
       "references": 253,
       "definitions": 253
     },
     "第04章 毛泽东的接班问题与毛主义的终结（中文）.md": {
-      "sha256": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74",
+      "sha256": "fd4cc6638882fdf02ee32c2c4a8299b7d868b3829f3fa1b0fcc58f3213251fe4",
       "pdf_page_anchors": 97,
       "references": 337,
       "definitions": 337
     },
     "第05章 向美国开放（中文）.md": {
-      "sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7",
+      "sha256": "c10ed769bd8585c0c8956b8d13345d84725d89c590ca55bf8fdd49b8f1222cb8",
       "pdf_page_anchors": 71,
       "references": 125,
       "definitions": 125
     },
     "第06章 中国经济政策及其成效（中文）.md": {
-      "sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c",
+      "sha256": "3c5a5b75e021c6e1ce4c024658273ed04e8386e0309b6678189bea7fec265ed7",
       "pdf_page_anchors": 65,
       "references": 66,
       "definitions": 66
     },
     "第07章 教育（中文）.md": {
-      "sha256": "98fad93d6de2682455c20a7a1c80ce5ce64b772bc10a0dae04c778dde522b136",
+      "sha256": "8efaa89d8a60482ef7c234f9dc5f20bc7cf2a09d6db7ea69f972851df19076b2",
       "pdf_page_anchors": 54,
       "references": 54,
       "definitions": 54
     },
     "第08章 创作与政治（中文）.md": {
-      "sha256": "6cab4d6cb244690d1a6ec27e1e8eaa1106e9b33ea9f0b0ea9fdc9bf310218afa",
+      "sha256": "4883e195af0830ea99ede6a420e981ae307b395953971ad8ddfd6f8523d15094",
       "pdf_page_anchors": 23,
       "references": 29,
       "definitions": 29
@@ -236,13 +236,13 @@
       "definitions": 78
     },
     "第11章 共产主义体制下的文学（中文）.md": {
-      "sha256": "f723af954bd7e17dece4ce85c3de4c793728cca5f88a68e86f0c4866561e18bc",
+      "sha256": "864cb9dda7533fa1e973e5f353b9e723dc5dd38f7faa2b68f4849c0e4b3df5da",
       "pdf_page_anchors": 70,
       "references": 58,
       "definitions": 58
     },
     "第12章 国民党统治下的台湾：1949—1982年（中文）.md": {
-      "sha256": "f2d1209a6dcc03cf6b8309275af2d12aa66264e7bf8851a104eb1bedb32d21b2",
+      "sha256": "feae3296f479faf5edc589c028553d6ae6669a26e2dc3105c9c9fd427d4a8713",
       "pdf_page_anchors": 60,
       "references": 37,
       "definitions": 37
@@ -291,5 +291,85 @@
     "translated_placeholder": [
       "epi-4"
     ]
-  }
+  },
+  "publication_notice_updates": [
+    {
+      "file": "第十五卷/第07章 教育（中文）.md",
+      "previous_markdown_sha256": "98fad93d6de2682455c20a7a1c80ce5ce64b772bc10a0dae04c778dde522b136",
+      "markdown_sha256": "1d8ad78e0c38b0a38743f27bbbd82c3a047d4f06964b55f762ea14527c963974",
+      "previous_report_sha256": "5c7f26b3306158275e25516f18c6bd10802fa5c3b55494625dc028e4b6e520e5",
+      "from": "当前为分块续译的维护稿，实际完成范围见翻译进度。",
+      "to": "本章包括原书正文、三张统计表及五十四条原注。"
+    },
+    {
+      "file": "第十五卷/第08章 创作与政治（中文）.md",
+      "previous_markdown_sha256": "6cab4d6cb244690d1a6ec27e1e8eaa1106e9b33ea9f0b0ea9fdc9bf310218afa",
+      "markdown_sha256": "d8489dff49bd5a11784f7419164b8be7c4e52ce936b557a8a0f9ce70726d58a7",
+      "previous_report_sha256": "5a306a420e4e6830644fd06518f47ac5835bc0fb67d64f5b36348dcdb3b2bfc8",
+      "from": "当前为分块续译的维护稿，实际完成范围见翻译进度。",
+      "to": "本章包括原书正文及二十九条原注，均按原次序排印。"
+    },
+    {
+      "file": "第十五卷/第11章 共产主义体制下的文学（中文）.md",
+      "previous_markdown_sha256": "f723af954bd7e17dece4ce85c3de4c793728cca5f88a68e86f0c4866561e18bc",
+      "markdown_sha256": "864cb9dda7533fa1e973e5f353b9e723dc5dd38f7faa2b68f4849c0e4b3df5da",
+      "previous_report_sha256": "9463728558a68cc60d13bdf21f38d327e3d0b5f39d038b87fabfe3a5113a13fe",
+      "from": "，尚待合并PDF核验。",
+      "to": "，原注可由正文点击查阅。"
+    },
+    {
+      "file": "第十五卷/第12章 国民党统治下的台湾：1949—1982年（中文）.md",
+      "previous_markdown_sha256": "f2d1209a6dcc03cf6b8309275af2d12aa66264e7bf8851a104eb1bedb32d21b2",
+      "markdown_sha256": "feae3296f479faf5edc589c028553d6ae6669a26e2dc3105c9c9fd427d4a8713",
+      "previous_report_sha256": "7054fa9a620d62ec2724629d1fa835f9ea3816007735bd82923f801ce30e7c7f",
+      "from": "，尚待合并PDF核验。",
+      "to": "，原注可由正文点击查阅。"
+    },
+    {
+      "id": "bib-945-21",
+      "before_markdown_sha256": "c497321e1e8cad92f12b48249812f4381c1558c71f69a9179080d05db2af548a",
+      "after_markdown_sha256": "394aa76caa7c24af77d540be2bdda04b2fc549b95e1d5d1ecda952036ad4a31b",
+      "previous_inventory_sha256": "0fac8da3002cff637cf127fa4211def5855e8261dde0a5cf9c9a2feaa68ff0df",
+      "previous_report_sha256": "cdaa31e4b9f6737cd356797fd553be0baca6792bb1d3eaa9baacc4f371e2f06e",
+      "change": "回看末页书目及945源图，补校俄文书名的中译题释和末位作者首字母。"
+    }
+  ],
+  "lf_normalization": [
+    {
+      "file": "第十五卷/第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md",
+      "old_sha256": "34115770d029ca2cd6f37ab7d3ccf929f324f66675d582eca6fa0a9ff01809f5",
+      "new_sha256": "0de0f7a3526cbe8c1255b867e8d2ef8d85d45d2f6a0745c554283eb0a809707a",
+      "only_line_endings": true
+    },
+    {
+      "file": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
+      "old_sha256": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74",
+      "new_sha256": "fd4cc6638882fdf02ee32c2c4a8299b7d868b3829f3fa1b0fcc58f3213251fe4",
+      "only_line_endings": true
+    },
+    {
+      "file": "第十五卷/第05章 向美国开放（中文）.md",
+      "old_sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7",
+      "new_sha256": "c10ed769bd8585c0c8956b8d13345d84725d89c590ca55bf8fdd49b8f1222cb8",
+      "only_line_endings": true
+    },
+    {
+      "file": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
+      "old_sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c",
+      "new_sha256": "3c5a5b75e021c6e1ce4c024658273ed04e8386e0309b6678189bea7fec265ed7",
+      "only_line_endings": true
+    },
+    {
+      "file": "第十五卷/第07章 教育（中文）.md",
+      "old_sha256": "1d8ad78e0c38b0a38743f27bbbd82c3a047d4f06964b55f762ea14527c963974",
+      "new_sha256": "8efaa89d8a60482ef7c234f9dc5f20bc7cf2a09d6db7ea69f972851df19076b2",
+      "only_line_endings": true
+    },
+    {
+      "file": "第十五卷/第08章 创作与政治（中文）.md",
+      "old_sha256": "d8489dff49bd5a11784f7419164b8be7c4e52ce936b557a8a0f9ce70726d58a7",
+      "new_sha256": "4883e195af0830ea99ede6a420e981ae307b395953971ad8ddfd6f8523d15094",
+      "only_line_endings": true
+    }
+  ]
 }

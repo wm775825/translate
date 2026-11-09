@@ -7,7 +7,7 @@
 | 系列／作者 | 主题／书籍 | 内容 |
 |---|---|---|
 | [剑桥历史系列](<cambridge_history/README.md>) | [基督教史](<cambridge_history/christianity/README.md>) | 九卷中文PDF、原书和中文校订稿 |
-| [剑桥历史系列](<cambridge_history/README.md>) | [中国史](<cambridge_history/china/README.md>) | 英文原书、卷册清单及补充来源；从第15卷开始倒序翻译，现有第1章阶段补译稿 |
+| [剑桥历史系列](<cambridge_history/README.md>) | [中国史](<cambridge_history/china/README.md>) | 英文原书、卷册清单及补充来源；从第15卷开始倒序翻译，第15卷中文校订版已交付（缺索引，第1章另附补译） |
 | [马克斯·韦伯](<max_weber/README.md>) | [新教伦理与资本主义精神](<max_weber/protestant_ethic/README.md>) | 德文原书、既有中文终校稿、历次底稿及工具 |
 | [托马斯·索维尔](<thomas_sowell/README.md>) | [知识与决策](<thomas_sowell/knowledge_and_decisions/README.md>) | 原书、完整中文校订稿及376页中文PDF |
 

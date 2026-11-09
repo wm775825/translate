@@ -269,6 +269,8 @@ def progress_checks(check, progress, manuscripts):
 def stage_checks(check, progress):
     stage = progress.get("stage_pdf")
     if not isinstance(stage, dict) or not stage.get("pdf"):
+        if progress.get("formal_pdf"):
+            return None
         check.finding("info", "no_stage_pdf_recorded", "进度尚无阶段PDF；不影响继续翻译")
         return None
     path = path_from(stage["path_from_progress"], BOOK) if stage.get("path_from_progress") else path_from(stage["pdf"])
@@ -320,6 +322,42 @@ def stage_checks(check, progress):
         elif isinstance(qa, dict) and not qa.get("passed"):
             check.finding("error", "stage_qa_failed", "当前阶段PDF的自动检查报告未通过")
     return {"path": relative(path), "sha256": actual["sha256"], "manifest": relative(manifest_path), "freshness": "outdated" if stale else "input_hashes_current", "changed_inputs": stale, "includes_current_chapter": includes_current, "stage_input_files": sorted(input_names), "scope": manifest.get("scope")}
+
+
+def formal_checks(check, progress, manuscripts):
+    formal = progress.get("formal_pdf")
+    if not isinstance(formal, dict):
+        return None
+    pdf = path_from(formal["path"])
+    if not pdf.is_relative_to(ROOT / "output/pdf"):
+        check.finding("error", "formal_pdf_path", "正式阅读版须位于本书output/pdf", path=relative(pdf))
+    actual = check.bind(pdf, "formal_pdf")
+    if not actual:
+        return None
+    if any(formal.get(k) != actual[k] for k in ("sha256", "bytes")):
+        check.finding("error", "formal_pdf_identity", "正式PDF已改变，须重新核验", recorded=formal.get("sha256"), actual=actual["sha256"])
+    report_path = path_from(formal["review_record"])
+    report = check.json(report_path, "formal_pdf_review")
+    if not isinstance(report, dict):
+        return actual
+    if check.bound[relative(report_path)]["sha256"] != formal.get("review_record_sha256"):
+        check.finding("error", "formal_pdf_review_changed", "正式PDF校核记录与进度身份不符")
+    if (report.get("formal_pdf") != {k: formal[k] for k in ("path", "pages", "bytes", "sha256")}
+        or not report.get("automatic", {}).get("passed")
+        or not report.get("visual", {}).get("passed")):
+        check.finding("error", "formal_pdf_review_incomplete", "正式PDF的自动和视觉校核须绑定当前同一成品")
+    for item in report.get("inputs", []):
+        bound = check.bound.get(item["path"])
+        if not bound or bound["sha256"] != item["sha256"]:
+            check.finding("error", "formal_pdf_input_changed", "正式PDF的中文维护稿已改变，须重新构建核验", path=item["path"])
+    if {item["path"] for item in report.get("inputs", [])} != {item["path"] for item in manuscripts}:
+        check.finding("error", "formal_pdf_input_scope", "正式PDF的构建来源与本卷维护稿范围不一致")
+    for key in ("collection", "reading_page_map"):
+        item = report[key]
+        bound = check.bind(path_from(item["path"]), key)
+        if bound and bound["sha256"] != item["sha256"]:
+            check.finding("error", "formal_pdf_related_identity", "正式PDF的合订稿或阅读页映射身份不符", path=item["path"])
+    return {**actual, "pages": formal["pages"], "review_record": relative(report_path)}
 
 
 def readme_checks(check, progress, manuscripts):
@@ -375,6 +413,7 @@ def main():
     manuscripts = manuscript_checks(check, progress, sources)
     current = progress_checks(check, progress, manuscripts)
     stage = stage_checks(check, progress)
+    formal = formal_checks(check, progress, manuscripts)
     readme_checks(check, progress, manuscripts)
     check.bind(Path(__file__), "checker_script")
     check.bind(ROOT / "scripts/volume15_io.py", "checker_helpers")
@@ -392,7 +431,7 @@ def main():
         "current_chapter": {key: progress.get("current_chapter", {}).get(key) for key in ["number", "file", "translated_full_pdf_pages", "translated_partial_pdf_page", "notes_translated", "next_source"]},
         "source_pdfs": sources, "chinese_manuscripts": manuscripts,
         "completion_categories": {"completed_same_edition_chapters": progress.get("completed_chapters", []), "completed_supplements": progress.get("completed_supplements", [])},
-        "stage_pdf": stage, "counts": dict(counts), "findings": check.findings,
+        "stage_pdf": stage, "formal_pdf": formal, "counts": dict(counts), "findings": check.findings,
         "bound_files": list(check.bound.values()),
         "limits": [
             "结构与身份检查不证明语义完整、准确或中文自然。",

@@ -2,7 +2,7 @@
   "date": "2026-11-08",
   "status": "第12章可得全文、全章中文通读及结构复核完成，待合并PDF",
   "markdown": "第十五卷/第12章 国民党统治下的台湾：1949—1982年（中文）.md",
-  "markdown_sha256": "f2d1209a6dcc03cf6b8309275af2d12aa66264e7bf8851a104eb1bedb32d21b2",
+  "markdown_sha256": "feae3296f479faf5edc589c028553d6ae6669a26e2dc3105c9c9fd427d4a8713",
   "full_pdf_pages": [
     737,
     796
@@ -167,5 +167,12 @@
     "bytes": 3934
   },
   "note33_bibliography_items": 8,
-  "note33_previous_block_count_correction": "此前七项为说明计数错误，实际八项文献自初译即完整。"
+  "note33_previous_block_count_correction": "此前七项为说明计数错误，实际八项文献自初译即完整。",
+  "publication_notice_history": [
+    {
+      "markdown_sha256": "f2d1209a6dcc03cf6b8309275af2d12aa66264e7bf8851a104eb1bedb32d21b2",
+      "report_sha256": "7054fa9a620d62ec2724629d1fa835f9ea3816007735bd82923f801ce30e7c7f"
+    }
+  ],
+  "publication_notice_revision": "仅更新章首译校说明；正文、页锚、原注、图表完全相同。此稿与之前阶段PDF的哈希不同。"
 }

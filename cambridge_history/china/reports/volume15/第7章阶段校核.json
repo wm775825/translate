@@ -2,7 +2,7 @@
   "date": "2026-11-08",
   "status": "第7章可得全文与原注译齐，中文通读和定向语言整理、520页阶段PDF自动及实际视觉核验完成",
   "markdown": "第十五卷/第07章 教育（中文）.md",
-  "markdown_sha256": "98fad93d6de2682455c20a7a1c80ce5ce64b772bc10a0dae04c778dde522b136",
+  "markdown_sha256": "8efaa89d8a60482ef7c234f9dc5f20bc7cf2a09d6db7ea69f972851df19076b2",
   "full_pdf_pages": [
     462,
     515
@@ -213,5 +213,13 @@
     "pdf_sha256": "5bd64fd701b94ea0c4c2a8b02b37bd5e5ce9a0a64e8a33a0fe28c7c28d91b6fd",
     "report": "reports/volume15/第1—8章阶段PDF校核.json",
     "passed": true
-  }
+  },
+  "publication_notice_history": [
+    {
+      "markdown_sha256": "98fad93d6de2682455c20a7a1c80ce5ce64b772bc10a0dae04c778dde522b136",
+      "report_sha256": "5c7f26b3306158275e25516f18c6bd10802fa5c3b55494625dc028e4b6e520e5"
+    }
+  ],
+  "publication_notice_revision": "仅更新章首译校说明；正文、页锚、原注、图表完全相同。此稿与之前阶段PDF的哈希不同。",
+  "previous_newline_sha256": "1d8ad78e0c38b0a38743f27bbbd82c3a047d4f06964b55f762ea14527c963974"
 }

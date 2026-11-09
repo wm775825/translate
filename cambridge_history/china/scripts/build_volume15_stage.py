@@ -343,7 +343,12 @@ class Renderer:
     def heading(self, title, level):
         self.heading_no += 1
         self.units.append(plain(title))
-        return Heading(self.inline(title, bold=True, base="Hei"), plain(title), f"heading-{self.heading_no:03d}", level, self.styles)
+        xml = self.inline(title, bold=True, base="Hei")
+        year_range = re.fullmatch(r"(.+：)(\d{4}—\d{4}年)", title)
+        if level == 0 and year_range and pdfmetrics.stringWidth(title, "Hei", self.styles["h1"].fontSize) > BODY_WIDTH - 4:
+            # Keep the date together when a long chapter title needs two lines.
+            xml = "<br/>".join(self.inline(line, bold=True, base="Hei") for line in year_range.groups())
+        return Heading(xml, plain(title), f"heading-{self.heading_no:03d}", level, self.styles)
 
     def table(self, block, *, inline_anchors=False):
         visible = COMMENT_RE.sub("", block) if inline_anchors else strip_meta(block)
@@ -386,7 +391,7 @@ class Renderer:
         if conversion:
             vertical_padding = 1
         elif headers == ["缩略语", "原文", "中文"]:
-            vertical_padding = 2
+            vertical_padding = 1.35
         else:
             vertical_padding = 3 if ncol == 4 and headers[1] == headers[3] == "中文" else 3.5
         result.setStyle(TableStyle([

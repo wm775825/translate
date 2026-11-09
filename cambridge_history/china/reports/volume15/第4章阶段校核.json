@@ -2,7 +2,7 @@
   "date": "2026-11-08",
   "status": "第4章内容译齐，53项定向语言整理及核名完成，PDF待核验",
   "markdown": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
-  "markdown_sha256": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74",
+  "markdown_sha256": "fd4cc6638882fdf02ee32c2c4a8299b7d868b3829f3fa1b0fcc58f3213251fe4",
   "full_pdf_pages": [
     227,
     323
@@ -410,5 +410,6 @@
       309,
       329
     ]
-  }
+  },
+  "previous_newline_sha256": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74"
 }

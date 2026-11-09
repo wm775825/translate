@@ -2,7 +2,7 @@
   "date": "2026-11-08",
   "status": "第6章可得正文、66原注与21表译齐；201项语言整理、结构及阶段PDF自动与实际视觉核验完成",
   "markdown": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
-  "markdown_sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c",
+  "markdown_sha256": "3c5a5b75e021c6e1ce4c024658273ed04e8386e0309b6678189bea7fec265ed7",
   "full_pdf_pages": [
     397,
     461
@@ -511,5 +511,6 @@
       "bytes": 19875
     },
     "included": true
-  }
+  },
+  "previous_newline_sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c"
 }
