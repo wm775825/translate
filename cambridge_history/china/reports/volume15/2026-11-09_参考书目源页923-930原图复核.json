@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-09",
+  "section": "bibliography",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    923,
+    924,
+    925,
+    926,
+    927,
+    928,
+    929,
+    930
+  ],
+  "source_pdf_printed_pages": [
+    1001,
+    1008
+  ],
+  "source_images": {
+    "923": {
+      "path": "tmp/volume15/backmatter-native/p-923.png",
+      "sha256": "e971103ffa705eaab25c3299fc9dc653a7e7f84d2bc6cf7933d98a7d233d923a"
+    },
+    "924": {
+      "path": "tmp/volume15/backmatter-native/p-924.png",
+      "sha256": "fc01fcc23eba7fdac1aced11637ec8635f24211f653ef013ecd57e440a2ec9c7"
+    },
+    "925": {
+      "path": "tmp/volume15/backmatter-native/p-925.png",
+      "sha256": "caaf8385c5f4f07479c2821d4ff6779f97a9ad736f1b6dcd8a5a54512d0a8c11"
+    },
+    "926": {
+      "path": "tmp/volume15/backmatter-native/p-926.png",
+      "sha256": "9ea9a46f7265370adab1432505cad6cd8f741cb122f11b17b426c43f0a20e2df"
+    },
+    "927": {
+      "path": "tmp/volume15/backmatter-native/p-927.png",
+      "sha256": "b3259cf34ef6fe437e3d996976887ba49a036c27c8c2abfb507ce20edb0cac5f"
+    },
+    "928": {
+      "path": "tmp/volume15/backmatter-native/p-928.png",
+      "sha256": "5f0f888d7119d7da6be4a9a17625cbe4dab36cb9ee0448db37c6572be67e2e7c"
+    },
+    "929": {
+      "path": "tmp/volume15/backmatter-native/p-929.png",
+      "sha256": "619113a79f78f98a641a987a7f44b3e00adad512e539148d0d3236325254178c"
+    },
+    "930": {
+      "path": "tmp/volume15/backmatter-native/p-930.png",
+      "sha256": "01cb0a7ba737c5f483298ce2af70d6e08444632e0d0857867099c8715b89b448"
+    }
+  },
+  "extra_images_actually_viewed": [],
+  "source_pages_json_sha256": "f19d5f7b32f1d995186af2bca9f6d574c4e08f6fe082210c222162ab91c73997",
+  "source_raw_layer_changed": false,
+  "complete_entries_including_previous_page_continuation": 166,
+  "joined_entries": [
+    {
+      "id": "bib-929-22",
+      "pdf_page": 929,
+      "continues_on_pdf_page": 930
+    }
+  ],
+  "source_repairs": [
+    "923：核正11 February、RM-6171-PR、1175–1202、Della、134–71与断词。",
+    "924：核正8.1、1975–1979、1796–1895、1978–85等；Rowe原印出版年保留。",
+    "925：核正法文重音、施拉姆谈话书两版题名年代与断词。",
+    "926：核正organization、1975–1982及断词，恢复上海戲劇。",
+    "927：恢复邵華澤、邵燕祥、林荳荳、石仲泉与各书刊汉字题名及Della。",
+    "928：恢复收穫和薛光前，核正1949–1956、1981–1985和断词；Godancz照原印。",
+    "929：核正1950–1980、17–23、俄文转写与断词；特约评论员条跨页。",
+    "930：原图补齐苏联称霸世界的军事战略题名和11 January；恢复国家统计局三条汉字题名，核正1895–1980、1950–1985、1960。"
+  ],
+  "manuscript_sha256": "16e8317e33a1061551747c3b5737598bfc6a34d690f54c87974058d5696fba38",
+  "scope": "以逐条清单保留原始提取段及核图后的中文维护稿；核对字形、数字、书刊定位和跨页接续。原始提取层保持不变。译注由当前翻译代理对照原图和原段整理。",
+  "independent_professional_review": false
+}
