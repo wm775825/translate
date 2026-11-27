@@ -1,0 +1,848 @@
+{
+  "checked_at": "2026-11-27T22:02:37+08:00",
+  "status": "已核验发布",
+  "previous_output": {
+    "commit": "1b3716beef6a7e4b5e42f4e6ca910f23db41928f",
+    "file": "../output/pdf/02 君士坦丁至600年（中文校订版）.pdf",
+    "pages": 735,
+    "bytes": 9305450,
+    "sha256": "40cb6ee65f2f6682094da3b30e6342e09e12f03bc60e119500915586ed079c75"
+  },
+  "previous_review": "volume2-p0.json",
+  "source": {
+    "file": "02 君士坦丁至600年.pdf",
+    "sha256": "8f0b7bd1d7bd20c4a288a75b0a814386b37e06f451ad3f7d6f8f1ddd2f3a9484",
+    "pages": 781,
+    "publication_year": 2007
+  },
+  "scope": "阶段4对照英文修订第10、16—18、20、25、26章，重点复核哲学与教义论证、礼仪次序、释经例证及长句中的引文归属。",
+  "chapter_review": {
+    "10": {
+      "title": "基督徒与异教徒之间的思想论争",
+      "source_physical_pages": [
+        269,
+        299
+      ],
+      "review": "厘清柏拉图主义者与基督教作者各自的论点，核对本体、分有、创造及争论所指的时代。"
+    },
+    "16": {
+      "title": "教会法的发展",
+      "source_physical_pages": [
+        407,
+        423
+      ],
+      "review": "校理会议立法、主教权限与平信徒同意的关系，保留塔拉戈纳与萨拉戈萨的原书疑点。"
+    },
+    "17": {
+      "title": "教会、社会与政治权力",
+      "source_physical_pages": [
+        424,
+        449
+      ],
+      "review": "分清优西比乌、阿加佩图斯的政治主张与作者对人口变化的解释，保留推算的前提。"
+    },
+    "18": {
+      "title": "论三一",
+      "source_physical_pages": [
+        452,
+        480
+      ],
+      "review": "按各派和各时期区分实体、本质、位格等术语，保留君士坦提乌斯卒年异文及诗歌。"
+    },
+    "20": {
+      "title": "罪与救恩：经验与反思",
+      "source_physical_pages": [
+        522,
+        551
+      ],
+      "review": "疏通受洗前后各项仪节及围绕罪、恩典、意志和神化的争论，保留经文归属与注57疑点。"
+    },
+    "25": {
+      "title": "礼仪与教会年的发展",
+      "source_physical_pages": [
+        622,
+        638
+      ],
+      "review": "按地点厘清入教礼、圣餐祷文、节期和教会年的次序，保留旅行者、讲道者与后世研究者各自的判断。"
+    },
+    "26": {
+      "title": "圣经诠释",
+      "source_physical_pages": [
+        639,
+        657
+      ],
+      "review": "复核释经的经文例证、希腊语和拉丁语异读、赞美诗及戏剧性对话，补清作者如何由例证得出结论。"
+    }
+  },
+  "metrics": {
+    "10": {
+      "before": {
+        "han": 13342,
+        "english_words": 9633,
+        "clauses": 1324,
+        "commas": 881,
+        "periods": 355,
+        "short_clauses": 291,
+        "ratio": 1.385,
+        "chars_clause": 10.08,
+        "commas_period": 2.48,
+        "short_pct": 22.0
+      },
+      "after": {
+        "han": 14801,
+        "english_words": 9633,
+        "clauses": 1174,
+        "commas": 703,
+        "periods": 470,
+        "short_clauses": 152,
+        "ratio": 1.536,
+        "chars_clause": 12.61,
+        "commas_period": 1.5,
+        "short_pct": 12.9
+      }
+    },
+    "16": {
+      "before": {
+        "han": 8395,
+        "english_words": 5697,
+        "clauses": 768,
+        "commas": 474,
+        "periods": 249,
+        "short_clauses": 123,
+        "ratio": 1.474,
+        "chars_clause": 10.93,
+        "commas_period": 1.9,
+        "short_pct": 16.0
+      },
+      "after": {
+        "han": 8627,
+        "english_words": 5697,
+        "clauses": 672,
+        "commas": 383,
+        "periods": 268,
+        "short_clauses": 79,
+        "ratio": 1.514,
+        "chars_clause": 12.84,
+        "commas_period": 1.43,
+        "short_pct": 11.8
+      }
+    },
+    "17": {
+      "before": {
+        "han": 13160,
+        "english_words": 8861,
+        "clauses": 1205,
+        "commas": 806,
+        "periods": 312,
+        "short_clauses": 194,
+        "ratio": 1.485,
+        "chars_clause": 10.92,
+        "commas_period": 2.58,
+        "short_pct": 16.1
+      },
+      "after": {
+        "han": 13459,
+        "english_words": 8861,
+        "clauses": 1122,
+        "commas": 711,
+        "periods": 366,
+        "short_clauses": 160,
+        "ratio": 1.519,
+        "chars_clause": 12.0,
+        "commas_period": 1.94,
+        "short_pct": 14.3
+      }
+    },
+    "18": {
+      "before": {
+        "han": 14880,
+        "english_words": 10494,
+        "clauses": 1451,
+        "commas": 998,
+        "periods": 349,
+        "short_clauses": 283,
+        "ratio": 1.418,
+        "chars_clause": 10.25,
+        "commas_period": 2.86,
+        "short_pct": 19.5
+      },
+      "after": {
+        "han": 15560,
+        "english_words": 10494,
+        "clauses": 1344,
+        "commas": 873,
+        "periods": 412,
+        "short_clauses": 211,
+        "ratio": 1.483,
+        "chars_clause": 11.58,
+        "commas_period": 2.12,
+        "short_pct": 15.7
+      }
+    },
+    "20": {
+      "before": {
+        "han": 11983,
+        "english_words": 8406,
+        "clauses": 1424,
+        "commas": 1025,
+        "periods": 316,
+        "short_clauses": 393,
+        "ratio": 1.426,
+        "chars_clause": 8.42,
+        "commas_period": 3.24,
+        "short_pct": 27.6
+      },
+      "after": {
+        "han": 13310,
+        "english_words": 8406,
+        "clauses": 1028,
+        "commas": 614,
+        "periods": 404,
+        "short_clauses": 118,
+        "ratio": 1.583,
+        "chars_clause": 12.95,
+        "commas_period": 1.52,
+        "short_pct": 11.5
+      }
+    },
+    "25": {
+      "before": {
+        "han": 8408,
+        "english_words": 6322,
+        "clauses": 1269,
+        "commas": 902,
+        "periods": 295,
+        "short_clauses": 588,
+        "ratio": 1.33,
+        "chars_clause": 6.63,
+        "commas_period": 3.06,
+        "short_pct": 46.3
+      },
+      "after": {
+        "han": 10110,
+        "english_words": 6322,
+        "clauses": 785,
+        "commas": 434,
+        "periods": 346,
+        "short_clauses": 100,
+        "ratio": 1.599,
+        "chars_clause": 12.88,
+        "commas_period": 1.25,
+        "short_pct": 12.7
+      }
+    },
+    "26": {
+      "before": {
+        "han": 8778,
+        "english_words": 5982,
+        "clauses": 1227,
+        "commas": 935,
+        "periods": 215,
+        "short_clauses": 510,
+        "ratio": 1.467,
+        "chars_clause": 7.15,
+        "commas_period": 4.35,
+        "short_pct": 41.6
+      },
+      "after": {
+        "han": 10888,
+        "english_words": 5982,
+        "clauses": 846,
+        "commas": 507,
+        "periods": 316,
+        "short_clauses": 101,
+        "ratio": 1.82,
+        "chars_clause": 12.87,
+        "commas_period": 1.6,
+        "short_pct": 11.9
+      }
+    },
+    "combined": {
+      "before": {
+        "han": 78946,
+        "english_words": 55395,
+        "clauses": 8668,
+        "commas": 6021,
+        "periods": 2091,
+        "short_clauses": 2382,
+        "ratio": 1.425,
+        "chars_clause": 9.11,
+        "commas_period": 2.88,
+        "short_pct": 27.5
+      },
+      "after": {
+        "han": 86755,
+        "english_words": 55395,
+        "clauses": 6971,
+        "commas": 4225,
+        "periods": 2582,
+        "short_clauses": 921,
+        "ratio": 1.566,
+        "chars_clause": 12.45,
+        "commas_period": 1.64,
+        "short_pct": 13.2
+      }
+    }
+  },
+  "metric_method": "以七章英文正文至书目前为界。中文剔除标题、作者、页定位、译校说明及注释定义，正文引语计入。正文比按汉字数除以英文词数。小句以中文逗号、分号、句号切分，只统计含汉字者。",
+  "trial_pdf": "tmp/build-output/02 君士坦丁至600年（中文校订版）.pdf",
+  "published_pdf": "output/pdf/02 君士坦丁至600年（中文校订版）.pdf",
+  "pdf": {
+    "pages": 741,
+    "bytes": 9333730,
+    "sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4"
+  },
+  "markdown": {
+    "bytes": 1995261,
+    "sha256": "886bbd17946b26371e941c70c9eff825eae51ebdb10eebdd32e9e8eb73771f77",
+    "han_characters": 438466
+  },
+  "automatic_qa": {
+    "pages": 741,
+    "sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4",
+    "text_fragments_checked": 9956,
+    "links": 10869,
+    "missing_paragraphs": [],
+    "broken_internal_links": [],
+    "link_rectangles_outside_page": [],
+    "words_outside_page": [],
+    "words_outside_margins": [],
+    "outline_roots": 71,
+    "font_preflight": {}
+  },
+  "visual_review": {
+    "checked_at": "2026-11-27T22:02:37+08:00",
+    "pdf_sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4",
+    "contact_sheets_rendered": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png",
+      "contact-12.png"
+    ],
+    "enlarged_pages_rendered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      13,
+      18,
+      29,
+      34,
+      39,
+      42,
+      46,
+      47,
+      86,
+      100,
+      143,
+      170,
+      171,
+      189,
+      203,
+      222,
+      240,
+      256,
+      258,
+      270,
+      283,
+      285,
+      286,
+      301,
+      318,
+      319,
+      343,
+      362,
+      379,
+      381,
+      385,
+      390,
+      392,
+      393,
+      395,
+      403,
+      412,
+      414,
+      415,
+      416,
+      418,
+      428,
+      439,
+      441,
+      442,
+      478,
+      480,
+      491,
+      503,
+      505,
+      506,
+      523,
+      542,
+      559,
+      574,
+      576,
+      582,
+      588,
+      590,
+      591,
+      593,
+      601,
+      609,
+      611,
+      612,
+      643,
+      661,
+      687,
+      741
+    ],
+    "contact_sheets_actually_viewed": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png",
+      "contact-12.png"
+    ],
+    "thumbnail_pages_viewed": 741,
+    "enlarged_pages_actually_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      13,
+      18,
+      29,
+      34,
+      39,
+      42,
+      46,
+      47,
+      86,
+      100,
+      143,
+      170,
+      171,
+      189,
+      203,
+      222,
+      240,
+      256,
+      258,
+      270,
+      283,
+      285,
+      286,
+      301,
+      318,
+      319,
+      343,
+      362,
+      379,
+      381,
+      385,
+      390,
+      392,
+      393,
+      395,
+      403,
+      412,
+      414,
+      415,
+      416,
+      418,
+      428,
+      439,
+      441,
+      442,
+      478,
+      480,
+      491,
+      503,
+      505,
+      506,
+      523,
+      542,
+      559,
+      574,
+      576,
+      582,
+      588,
+      590,
+      591,
+      593,
+      601,
+      609,
+      611,
+      612,
+      643,
+      661,
+      687,
+      741
+    ],
+    "observations": "查看12张联系表及75个放大页。目录所列七章起始与实页相符。第18、29、34、39页地图、中文图题和图例清楚；第258页希腊文和第395页引文完整。第441、611页各只排章末最后一注，随后另页开章。第687页开始的双栏索引及第741页末项位置正常。"
+  },
+  "structure": {
+    "project_check": "通过",
+    "footnotes": 1706,
+    "original_page_locators": 725,
+    "embedded_images": [
+      "pdf-001.png",
+      "pdf-006.png",
+      "pdf-018.png",
+      "pdf-019.png",
+      "pdf-020.png",
+      "pdf-021.png"
+    ],
+    "unchanged_pdf_sections": {
+      "s00": {
+        "title": "卷首资料",
+        "old": [
+          5,
+          12
+        ],
+        "new": [
+          5,
+          12
+        ]
+      },
+      "s01": {
+        "title": "缩写表与地图",
+        "old": [
+          13,
+          41
+        ],
+        "new": [
+          13,
+          41
+        ]
+      },
+      "s02": {
+        "title": "引言",
+        "old": [
+          42,
+          45
+        ],
+        "new": [
+          42,
+          45
+        ]
+      },
+      "s03": {
+        "title": "第1部分 基督教：地域发展",
+        "old": [
+          46,
+          46
+        ],
+        "new": [
+          46,
+          46
+        ]
+      },
+      "s04": {
+        "title": "第1章 西方的基督教诸形态",
+        "old": [
+          47,
+          85
+        ],
+        "new": [
+          47,
+          85
+        ]
+      },
+      "s05": {
+        "title": "第2章 日耳曼与凯尔特的基督教诸形态",
+        "old": [
+          86,
+          99
+        ],
+        "new": [
+          86,
+          99
+        ]
+      },
+      "s06": {
+        "title": "第3章 希腊世界的基督教诸形态",
+        "old": [
+          100,
+          142
+        ],
+        "new": [
+          100,
+          142
+        ]
+      },
+      "s07": {
+        "title": "第4章 早期亚洲与东非的基督教诸形态",
+        "old": [
+          143,
+          169
+        ],
+        "new": [
+          143,
+          169
+        ]
+      },
+      "s08": {
+        "title": "第2部分 基督教面对争论",
+        "old": [
+          170,
+          170
+        ],
+        "new": [
+          170,
+          170
+        ]
+      },
+      "s09": {
+        "title": "第5章 古代晚期基督徒与犹太人之间的宗教互动（312—640年）",
+        "old": [
+          171,
+          188
+        ],
+        "new": [
+          171,
+          188
+        ]
+      },
+      "s10": {
+        "title": "第6章 基督教与异教之一：埃及",
+        "old": [
+          189,
+          202
+        ],
+        "new": [
+          189,
+          202
+        ]
+      },
+      "s11": {
+        "title": "第7章 基督教与异教之二：小亚细亚",
+        "old": [
+          203,
+          221
+        ],
+        "new": [
+          203,
+          221
+        ]
+      },
+      "s12": {
+        "title": "第8章 基督教与异教之三：意大利",
+        "old": [
+          222,
+          239
+        ],
+        "new": [
+          222,
+          239
+        ]
+      },
+      "s13": {
+        "title": "第9章 基督教与异教之四：北非",
+        "old": [
+          240,
+          255
+        ],
+        "new": [
+          240,
+          255
+        ]
+      },
+      "s15": {
+        "title": "第11章 基督教与摩尼教",
+        "old": [
+          285,
+          299
+        ],
+        "new": [
+          286,
+          300
+        ]
+      },
+      "s16": {
+        "title": "第12章 异端学：“异端”与“分裂”的发明",
+        "old": [
+          300,
+          316
+        ],
+        "new": [
+          301,
+          317
+        ]
+      },
+      "s17": {
+        "title": "第3部分 基督教文化与社会",
+        "old": [
+          317,
+          317
+        ],
+        "new": [
+          318,
+          318
+        ]
+      },
+      "s18": {
+        "title": "第13章 走向基督教文化的界定：古典文学的基督教转化",
+        "old": [
+          318,
+          341
+        ],
+        "new": [
+          319,
+          342
+        ]
+      },
+      "s19": {
+        "title": "第14章 主教与社会",
+        "old": [
+          342,
+          360
+        ],
+        "new": [
+          343,
+          361
+        ]
+      },
+      "s20": {
+        "title": "第15章 主教会议与大公会议",
+        "old": [
+          361,
+          377
+        ],
+        "new": [
+          362,
+          378
+        ]
+      },
+      "s23": {
+        "title": "第4部分 基督教信仰与实践",
+        "old": [
+          414,
+          414
+        ],
+        "new": [
+          415,
+          415
+        ]
+      },
+      "s25": {
+        "title": "第19章 七世纪以前的基督论史",
+        "old": [
+          440,
+          475
+        ],
+        "new": [
+          442,
+          477
+        ]
+      },
+      "s27": {
+        "title": "第21章 从安提阿到阿尔勒：处境中的平信徒虔敬",
+        "old": [
+          503,
+          519
+        ],
+        "new": [
+          506,
+          522
+        ]
+      },
+      "s28": {
+        "title": "第22章 圣徒与圣人",
+        "old": [
+          520,
+          538
+        ],
+        "new": [
+          523,
+          541
+        ]
+      },
+      "s29": {
+        "title": "第23章 牧养与纪律",
+        "old": [
+          539,
+          555
+        ],
+        "new": [
+          542,
+          558
+        ]
+      },
+      "s30": {
+        "title": "第24章 性、婚姻与家庭",
+        "old": [
+          556,
+          570
+        ],
+        "new": [
+          559,
+          573
+        ]
+      },
+      "s33": {
+        "title": "第27章 禁欲与修道生活之一：东方",
+        "old": [
+          606,
+          636
+        ],
+        "new": [
+          612,
+          642
+        ]
+      },
+      "s34": {
+        "title": "第28章 禁欲与修道生活之二：西方",
+        "old": [
+          637,
+          654
+        ],
+        "new": [
+          643,
+          660
+        ]
+      },
+      "s35": {
+        "title": "第29章 艺术与信仰传播：300—600年的基督教艺术与建筑",
+        "old": [
+          655,
+          680
+        ],
+        "new": [
+          661,
+          686
+        ]
+      },
+      "s36": {
+        "title": "索引",
+        "old": [
+          681,
+          735
+        ],
+        "new": [
+          687,
+          741
+        ]
+      }
+    },
+    "comparison": "按书签重定位后比较新旧PDF；阅读说明、目录及七个修订章以外的30个部分逐页文字一致，剔除页脚页码。"
+  },
+  "professional_proofreading_complete": false
+}
