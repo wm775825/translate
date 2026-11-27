@@ -6,5 +6,11 @@
   "issues": [],
   "status": "全卷结构校核通过",
   "scope": "译文页码覆盖、原注覆盖、注释配对、合并顺序及缺字标记；译名与版面校核另见最终校核记录。",
-  "remaining": "无未译章节或卷首卷末资料。"
+  "remaining": "无未译章节或卷首卷末资料。",
+  "subsequent_review": {
+    "date": "2026-11-27T18:16:54+08:00",
+    "record": "../reports/optimization/volume3-p0.json",
+    "pdf_sha256": "41a6fa30a29bde70420735c3aba84e886472dc461f1c6c5cf1e5f11dd3fcc385",
+    "scope": "逐段对照英文修订第17—19章并通读三章中文，覆盖51个源PDF页（含第409页空白）和156条原注。"
+  }
 }

@@ -327,7 +327,12 @@
       },
       "translated_source_pages": 18,
       "translated_notes": 28,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T18:16:54+08:00",
+        "record": "../reports/optimization/volume3-p0.json"
+      }
     },
     {
       "chapter": 18,
@@ -346,7 +351,12 @@
       },
       "translated_source_pages": 16,
       "translated_notes": 54,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T18:16:54+08:00",
+        "record": "../reports/optimization/volume3-p0.json"
+      }
     },
     {
       "chapter": 19,
@@ -365,7 +375,12 @@
       },
       "translated_source_pages": 17,
       "translated_notes": 74,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T18:16:54+08:00",
+        "record": "../reports/optimization/volume3-p0.json"
+      }
     },
     {
       "chapter": 20,
@@ -803,7 +818,7 @@
     "tail"
   ],
   "translated_notes": 2004,
-  "updated_at": "2026-10-29T02:02:09",
+  "updated_at": "2026-11-27T18:16:54+08:00",
   "preface_standalone": {
     "key": "preface",
     "title_zh": "序言",
@@ -828,8 +843,8 @@
   "proofreading_status": "consistency_and_targeted_source_review_complete",
   "pdf_status": "complete",
   "pdf_file": "../output/pdf/03 中世纪早期基督教（中文校订版）.pdf",
-  "pdf_pages": 771,
-  "pdf_sha256": "ebaa3b8f6a3bb93ca3399cf7a31aa81e676aa704fd8237b9a346c0b1577c5914",
+  "pdf_pages": 779,
+  "pdf_sha256": "41a6fa30a29bde70420735c3aba84e886472dc461f1c6c5cf1e5f11dd3fcc385",
   "revision_alignment_complete": true,
   "version_label": "中文校订版",
   "common_review_scope": "本套“中文校订版”表示已完成译文整理、主要术语一致性检查、重点原文复核以及结构和版面校核；未进行全卷独立专业逐句精校，也未据其他史料逐项核定原书事实。",
@@ -837,18 +852,21 @@
   "comprehensive_independent_sentence_review": false,
   "alignment_record": "版本对齐记录.json",
   "current_pdf": "../output/pdf/03 中世纪早期基督教（中文校订版）.pdf",
-  "current_pdf_pages": 771,
-  "current_pdf_sha256": "ebaa3b8f6a3bb93ca3399cf7a31aa81e676aa704fd8237b9a346c0b1577c5914",
+  "current_pdf_pages": 779,
+  "current_pdf_sha256": "41a6fa30a29bde70420735c3aba84e886472dc461f1c6c5cf1e5f11dd3fcc385",
   "final_pdf_verified": true,
-  "current_stage": "中文校订版：一致性校订、重点原文复核及版面校核完成。",
-  "next_work": "本轮对齐已完成；校订范围见版本对齐记录。",
-  "last_alignment_checked_at": "2026-10-31T23:20:54+08:00",
+  "current_stage": "阶段1第三卷第17—19章已修订并核验发布。",
+  "next_work": "阶段1转入第四卷。阶段4再复核本卷第13—16、22、23章。",
+  "last_alignment_checked_at": "2026-11-27T18:16:54+08:00",
   "pdf_export": {
     "status": "complete",
     "file": "../output/pdf/03 中世纪早期基督教（中文校订版）.pdf",
-    "pages": 771,
-    "bytes": 16989293,
-    "sha256": "ebaa3b8f6a3bb93ca3399cf7a31aa81e676aa704fd8237b9a346c0b1577c5914"
+    "pages": 779,
+    "bytes": 17027556,
+    "sha256": "41a6fa30a29bde70420735c3aba84e886472dc461f1c6c5cf1e5f11dd3fcc385",
+    "checked_at": "2026-11-27T18:16:54+08:00",
+    "record": "../reports/optimization/volume3-p0.json"
   },
-  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。"
+  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。",
+  "current_round_report": "../reports/optimization/volume3-p0.json"
 }

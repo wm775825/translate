@@ -1,27 +1,32 @@
 {
-  "aligned_at": "2026-10-31T23:20:54+08:00",
+  "aligned_at": "2026-11-27T18:16:54+08:00",
   "version_label": "中文校订版",
   "scope": "本套“中文校订版”表示已完成译文整理、主要术语一致性检查、重点原文复核以及结构和版面校核；未进行全卷独立专业逐句精校，也未据其他史料逐项核定原书事实。",
   "translation_status": "complete",
   "professional_proofreading_complete": false,
   "comprehensive_independent_sentence_review": false,
-  "current_round": "主要跨卷术语检索与上下文复核；沿用原有逐章译校、重点复核与版面校核记录；统一版本状态。",
-  "source_language_revision_chapters": [],
+  "current_round": "逐段对照英文修订第17—19章并通读三章中文，覆盖51个源PDF页（含第409页空白）和156条原注。",
+  "source_language_revision_chapters": [
+    17,
+    18,
+    19
+  ],
   "pdf_verification_pending": false,
   "translation_scope_notice": "",
   "pdf": {
     "file": "../output/pdf/03 中世纪早期基督教（中文校订版）.pdf",
-    "pages": 771,
-    "bytes": 16989293,
-    "sha256": "ebaa3b8f6a3bb93ca3399cf7a31aa81e676aa704fd8237b9a346c0b1577c5914"
+    "pages": 779,
+    "bytes": 17027556,
+    "sha256": "41a6fa30a29bde70420735c3aba84e886472dc461f1c6c5cf1e5f11dd3fcc385"
   },
-  "current_round_pdf_regenerated": false,
+  "current_round_pdf_regenerated": true,
   "source_language_revision_pending_chapters": [],
-  "pdf_verification": "PDF保持此前已核验版本，本轮逐文件校验与对齐前SHA256完全一致。",
+  "pdf_verification": "已试排、按产物哈希核对全卷自动检查、实际查看全书联系表与74个放大页，正式文件哈希与试排相同。",
   "current_markdown": {
     "file": "03 中世纪早期基督教（中文全译）.md",
-    "bytes": 2208233,
-    "sha256": "3edd773a6cd932ebc5d7a8bc3afeec2370f9c54558bb6320b79775cfab45e917",
-    "han_characters": 392282
-  }
+    "bytes": 2217625,
+    "sha256": "cd4804650dead366f9ab9d4156a5cc2e118c4d808471d0aa66a8b4ca9841f095",
+    "han_characters": 402642
+  },
+  "current_round_report": "../reports/optimization/volume3-p0.json"
 }
