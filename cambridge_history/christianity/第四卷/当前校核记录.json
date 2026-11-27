@@ -991,5 +991,11 @@
     "unmatched_references": [],
     "unmatched_definitions": []
   },
-  "external_translation_service_used": false
+  "external_translation_service_used": false,
+  "subsequent_review": {
+    "date": "2026-11-27T18:48:02+08:00",
+    "record": "../reports/optimization/volume4-p0.json",
+    "pdf_sha256": "fbfec5f5fe55013571b736d2cc45b3badb895e217ec172ff89afc1e5a11e1183",
+    "scope": "逐段对照英文修订第15—18、30章，覆盖92个源PDF页，核对247条原注的归属及两例多声部歌词。"
+  }
 }

@@ -1,27 +1,34 @@
 {
-  "aligned_at": "2026-10-31T23:20:54+08:00",
+  "aligned_at": "2026-11-27T18:48:02+08:00",
   "version_label": "中文校订版",
   "scope": "本套“中文校订版”表示已完成译文整理、主要术语一致性检查、重点原文复核以及结构和版面校核；未进行全卷独立专业逐句精校，也未据其他史料逐项核定原书事实。",
   "translation_status": "complete",
   "professional_proofreading_complete": false,
   "comprehensive_independent_sentence_review": false,
-  "current_round": "主要跨卷术语检索与上下文复核；沿用原有逐章译校、重点复核与版面校核记录；统一版本状态。",
-  "source_language_revision_chapters": [],
+  "current_round": "逐段对照英文修订第15—18、30章，覆盖92个源PDF页，核对247条原注的归属及两例多声部歌词。",
+  "source_language_revision_chapters": [
+    15,
+    16,
+    17,
+    18,
+    30
+  ],
   "pdf_verification_pending": false,
   "translation_scope_notice": "",
   "pdf": {
     "file": "../output/pdf/04 西欧基督教（中文校订版）.pdf",
-    "pages": 515,
-    "bytes": 25870229,
-    "sha256": "79615907f2921c3c495bc6780f389035846e887c1fb34d6874399473183a2326"
+    "pages": 529,
+    "bytes": 25937715,
+    "sha256": "fbfec5f5fe55013571b736d2cc45b3badb895e217ec172ff89afc1e5a11e1183"
   },
-  "current_round_pdf_regenerated": false,
+  "current_round_pdf_regenerated": true,
   "source_language_revision_pending_chapters": [],
-  "pdf_verification": "PDF保持此前已核验版本，本轮逐文件校验与对齐前SHA256完全一致。",
+  "pdf_verification": "试排与正式文件哈希一致。通过自动检查，实际核看529页缩略图及95个放大页。",
   "current_markdown": {
     "file": "04 西欧基督教（中文全译）.md",
-    "bytes": 1452779,
-    "sha256": "2f41957dd9c7bf504eefb57c15d596468831c68b67890536e4f63434d578a4cf",
-    "han_characters": 256180
-  }
+    "bytes": 1490454,
+    "sha256": "bff7dfd89eaba3b87c3a1b54ad32b8e0d64d3f7f887899fd73d55ea04e2d8cf0",
+    "han_characters": 272567
+  },
+  "current_round_report": "../reports/optimization/volume4-p0.json"
 }

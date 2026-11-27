@@ -289,7 +289,12 @@
       },
       "translated_source_pages": 19,
       "translated_notes": 51,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T18:48:02+08:00",
+        "record": "../reports/optimization/volume4-p0.json"
+      }
     },
     {
       "chapter": 16,
@@ -308,7 +313,12 @@
       },
       "translated_source_pages": 16,
       "translated_notes": 45,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T18:48:02+08:00",
+        "record": "../reports/optimization/volume4-p0.json"
+      }
     },
     {
       "chapter": 17,
@@ -327,7 +337,12 @@
       },
       "translated_source_pages": 29,
       "translated_notes": 83,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T18:48:02+08:00",
+        "record": "../reports/optimization/volume4-p0.json"
+      }
     },
     {
       "chapter": 18,
@@ -346,7 +361,12 @@
       },
       "translated_source_pages": 14,
       "translated_notes": 41,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T18:48:02+08:00",
+        "record": "../reports/optimization/volume4-p0.json"
+      }
     },
     {
       "chapter": 19,
@@ -574,7 +594,12 @@
       },
       "translated_source_pages": 14,
       "translated_notes": 27,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T18:48:02+08:00",
+        "record": "../reports/optimization/volume4-p0.json"
+      }
     },
     {
       "chapter": 31,
@@ -857,13 +882,13 @@
     "index"
   ],
   "translated_notes": 1086,
-  "updated_at": "2026-10-29T14:07:43",
+  "updated_at": "2026-11-27T18:48:02+08:00",
   "complete_chinese_file": "04 西欧基督教（中文全译）.md",
   "proofreading_status": "consistency_and_targeted_source_review_complete",
   "proofreading_scope": "逐章对照翻译、术语一致性校订、重点引文与原书疑点复核、结构及版面校核",
   "pdf_status": "complete",
   "pdf_file": "../output/pdf/04 西欧基督教（中文校订版）.pdf",
-  "pdf_pages": 515,
+  "pdf_pages": 529,
   "final_verification_file": "最终校核记录.json",
   "revision_alignment_complete": true,
   "version_label": "中文校订版",
@@ -872,18 +897,21 @@
   "comprehensive_independent_sentence_review": false,
   "alignment_record": "版本对齐记录.json",
   "current_pdf": "../output/pdf/04 西欧基督教（中文校订版）.pdf",
-  "current_pdf_pages": 515,
-  "current_pdf_sha256": "79615907f2921c3c495bc6780f389035846e887c1fb34d6874399473183a2326",
+  "current_pdf_pages": 529,
+  "current_pdf_sha256": "fbfec5f5fe55013571b736d2cc45b3badb895e217ec172ff89afc1e5a11e1183",
   "final_pdf_verified": true,
-  "current_stage": "中文校订版：一致性校订、重点原文复核及版面校核完成。",
-  "next_work": "本轮对齐已完成；校订范围见版本对齐记录。",
-  "last_alignment_checked_at": "2026-10-31T23:20:54+08:00",
+  "current_stage": "阶段1第四卷五章修订并核验发布。",
+  "next_work": "阶段1转入第六卷。阶段4再复核本卷第7、8、10、13、23—27、29、31章。",
+  "last_alignment_checked_at": "2026-11-27T18:48:02+08:00",
   "pdf_export": {
     "status": "complete",
     "file": "../output/pdf/04 西欧基督教（中文校订版）.pdf",
-    "pages": 515,
-    "bytes": 25870229,
-    "sha256": "79615907f2921c3c495bc6780f389035846e887c1fb34d6874399473183a2326"
+    "pages": 529,
+    "bytes": 25937715,
+    "sha256": "fbfec5f5fe55013571b736d2cc45b3badb895e217ec172ff89afc1e5a11e1183",
+    "checked_at": "2026-11-27T18:48:02+08:00",
+    "record": "../reports/optimization/volume4-p0.json"
   },
-  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。"
+  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。",
+  "current_round_report": "../reports/optimization/volume4-p0.json"
 }
