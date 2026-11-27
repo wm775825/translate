@@ -1,0 +1,831 @@
+{
+  "checked_at": "2026-11-27T19:19:01+08:00",
+  "status": "已核验发布",
+  "scope": "逐页对照英文修订第12、13、14、29章，共77个源PDF页，核对183条原注。",
+  "source": {
+    "file": "06 改革与扩张.pdf",
+    "pages": 774,
+    "sha256": "afaf2be935a22b1c3c257ae823cab4e6e71b111606c69f3d1a5b2642e7d01893",
+    "unchanged": true,
+    "publication_year": 2007
+  },
+  "previous_output": {
+    "commit": "58c1a4ef4c1c1e562acdbcaa2bc0de2669b3f984",
+    "file": "../output/pdf/06 改革与扩张（中文校订版）.pdf",
+    "pages": 639,
+    "bytes": 7593096,
+    "sha256": "20df8095d48a312facd843995c2082582493f64f294f2601fe1d65ddd33480c3"
+  },
+  "chapters": {
+    "12": {
+      "title": "特伦托改革后的敬拜与圣徒崇敬",
+      "source_physical_pages": [
+        224,
+        247
+      ],
+      "printed_pages": [
+        201,
+        224
+      ],
+      "notes": 54,
+      "review": "厘清日课改革及地方敬礼、列真福与封圣的程序和效力；核对圣徒在地方社会的不同用途与原注中的书目、统计和引文。"
+    },
+    "13": {
+      "title": "没有和谐的和平：宗教宽容的理论与实践",
+      "source_physical_pages": [
+        250,
+        266
+      ],
+      "printed_pages": [
+        227,
+        243
+      ],
+      "notes": 63,
+      "review": "区分良心、私人和公开礼拜的自由，复核伊拉斯谟、加尔文的引语及各国和约、敕令分别给予哪些人何种权利。"
+    },
+    "14": {
+      "title": "推行教会与社会纪律",
+      "source_physical_pages": [
+        267,
+        283
+      ],
+      "printed_pages": [
+        244,
+        260
+      ],
+      "notes": 29,
+      "review": "按原文比较天主教、路德宗、加尔文宗等教会的纪律制度与世俗权力的关系；保留原文称四个方面却只列三项的说明。"
+    },
+    "29": {
+      "title": "由中国人塑造的基督教",
+      "source_physical_pages": [
+        581,
+        599
+      ],
+      "printed_pages": [
+        558,
+        576
+      ],
+      "notes": 37,
+      "review": "复核士人调任、信徒邀请传教士和基层结社的先后。保留1636年统计及其分母、原书人物年代和“当今”的叙述时间。"
+    }
+  },
+  "metric_method": "正文汉字数除以英文正文分词数；去除章题、作者行、标题、原注、表格、页锚及章末译校说明。以逗号、句号、分号分句，计算汉字数、逗号与句号数之比及不超过五字的分句占比。四章按原始总数合算。",
+  "metrics": {
+    "12": {
+      "before": {
+        "han": 9861,
+        "english_words": 9320,
+        "clauses": 881,
+        "commas": 602,
+        "periods": 234,
+        "short_clauses": 180,
+        "ratio": 1.058,
+        "chars_clause": 11.19,
+        "commas_period": 2.57,
+        "short_pct": 20.4
+      },
+      "after": {
+        "han": 14208,
+        "english_words": 9320,
+        "clauses": 1015,
+        "commas": 637,
+        "periods": 375,
+        "short_clauses": 135,
+        "ratio": 1.524,
+        "chars_clause": 14.0,
+        "commas_period": 1.7,
+        "short_pct": 13.3
+      }
+    },
+    "13": {
+      "before": {
+        "han": 8231,
+        "english_words": 6761,
+        "clauses": 1052,
+        "commas": 768,
+        "periods": 238,
+        "short_clauses": 315,
+        "ratio": 1.217,
+        "chars_clause": 7.82,
+        "commas_period": 3.23,
+        "short_pct": 29.9
+      },
+      "after": {
+        "han": 11537,
+        "english_words": 6761,
+        "clauses": 873,
+        "commas": 548,
+        "periods": 312,
+        "short_clauses": 108,
+        "ratio": 1.706,
+        "chars_clause": 13.22,
+        "commas_period": 1.76,
+        "short_pct": 12.4
+      }
+    },
+    "14": {
+      "before": {
+        "han": 6357,
+        "english_words": 5912,
+        "clauses": 810,
+        "commas": 582,
+        "periods": 190,
+        "short_clauses": 245,
+        "ratio": 1.075,
+        "chars_clause": 7.85,
+        "commas_period": 3.06,
+        "short_pct": 30.2
+      },
+      "after": {
+        "han": 9164,
+        "english_words": 5912,
+        "clauses": 694,
+        "commas": 428,
+        "periods": 251,
+        "short_clauses": 93,
+        "ratio": 1.55,
+        "chars_clause": 13.2,
+        "commas_period": 1.71,
+        "short_pct": 13.4
+      }
+    },
+    "29": {
+      "before": {
+        "han": 8070,
+        "english_words": 7150,
+        "clauses": 746,
+        "commas": 467,
+        "periods": 222,
+        "short_clauses": 137,
+        "ratio": 1.129,
+        "chars_clause": 10.82,
+        "commas_period": 2.1,
+        "short_pct": 18.4
+      },
+      "after": {
+        "han": 10886,
+        "english_words": 7150,
+        "clauses": 883,
+        "commas": 529,
+        "periods": 353,
+        "short_clauses": 113,
+        "ratio": 1.523,
+        "chars_clause": 12.33,
+        "commas_period": 1.5,
+        "short_pct": 12.8
+      }
+    },
+    "combined": {
+      "before": {
+        "han": 32519,
+        "english_words": 29143,
+        "clauses": 3489,
+        "commas": 2419,
+        "periods": 884,
+        "short_clauses": 877,
+        "ratio": 1.116,
+        "chars_clause": 9.32,
+        "commas_period": 2.74,
+        "short_pct": 25.1
+      },
+      "after": {
+        "han": 45795,
+        "english_words": 29143,
+        "clauses": 3465,
+        "commas": 2142,
+        "periods": 1291,
+        "short_clauses": 449,
+        "ratio": 1.571,
+        "chars_clause": 13.22,
+        "commas_period": 1.66,
+        "short_pct": 13.0
+      }
+    }
+  },
+  "trial_pdf": "tmp/build-output/06 改革与扩张（中文校订版）.pdf",
+  "published_pdf": "output/pdf/06 改革与扩张（中文校订版）.pdf",
+  "pdf": {
+    "pages": 650,
+    "bytes": 7647905,
+    "sha256": "7c8545efc8f558a7fddf27ec4ba047926a0269c340d96dc30ba7320adc20ecd2"
+  },
+  "markdown": {
+    "bytes": 1826876,
+    "sha256": "70a4f96b4092d75abd6cb50975da4b4f3f592050e24df5e45cfb3064cda0df40",
+    "han_characters": 359780
+  },
+  "automatic_qa": {
+    "pages": 650,
+    "sha256": "7c8545efc8f558a7fddf27ec4ba047926a0269c340d96dc30ba7320adc20ecd2",
+    "text_fragments_checked": 8095,
+    "links": 7533,
+    "missing_paragraphs": [],
+    "broken_internal_links": [],
+    "link_rectangles_outside_page": [],
+    "words_outside_page": [],
+    "words_outside_margins": [],
+    "outline_roots": 43,
+    "font_preflight": {}
+  },
+  "visual_review": {
+    "checked_at": "2026-11-27T19:19:01+08:00",
+    "pdf_sha256": "7c8545efc8f558a7fddf27ec4ba047926a0269c340d96dc30ba7320adc20ecd2",
+    "rendered": {
+      "contact_sheets": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png",
+        "contact-10.png",
+        "contact-11.png"
+      ],
+      "enlarged_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        16,
+        17,
+        24,
+        25,
+        40,
+        55,
+        71,
+        82,
+        83,
+        94,
+        104,
+        120,
+        132,
+        133,
+        145,
+        157,
+        161,
+        172,
+        174,
+        182,
+        190,
+        191,
+        192,
+        193,
+        195,
+        201,
+        207,
+        208,
+        209,
+        211,
+        216,
+        221,
+        222,
+        223,
+        239,
+        254,
+        268,
+        286,
+        287,
+        296,
+        297,
+        299,
+        301,
+        302,
+        304,
+        305,
+        306,
+        309,
+        312,
+        324,
+        340,
+        355,
+        371,
+        387,
+        401,
+        402,
+        417,
+        441,
+        456,
+        458,
+        463,
+        469,
+        470,
+        471,
+        486,
+        531,
+        602,
+        610,
+        626,
+        650
+      ]
+    },
+    "contact_sheets_actually_viewed": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png"
+    ],
+    "all_pages_contact_reviewed": true,
+    "thumbnail_pages_viewed": 650,
+    "enlarged_pages_actually_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      16,
+      17,
+      24,
+      25,
+      40,
+      55,
+      71,
+      82,
+      83,
+      94,
+      104,
+      120,
+      132,
+      133,
+      145,
+      157,
+      161,
+      172,
+      174,
+      182,
+      190,
+      191,
+      192,
+      193,
+      195,
+      201,
+      207,
+      208,
+      209,
+      211,
+      216,
+      221,
+      222,
+      223,
+      239,
+      254,
+      268,
+      286,
+      287,
+      296,
+      297,
+      299,
+      301,
+      302,
+      304,
+      305,
+      306,
+      309,
+      312,
+      324,
+      340,
+      355,
+      371,
+      387,
+      401,
+      402,
+      417,
+      441,
+      456,
+      458,
+      463,
+      469,
+      470,
+      471,
+      486,
+      531,
+      602,
+      610,
+      626,
+      650
+    ],
+    "method": "逐张查看全卷11张缩略联系表，并在19张放大拼图中检查76页。首次看页发现卷首仍称10月修订为“本轮”，由排版源修正两处版本文字，重新导出、自动校核及渲染。重看有变化的首张联系表和第1—4页拼图；其余联系表和放大拼图与已核看图像逐一比对，文件哈希一致。",
+    "result": "第1—2页已区分10月和11月的修订范围。第208页和222页是前章末注续页。第296、297页是一组木刻，九幅插图与说明相邻。双栏索引完整，实际查看范围未见裁切或遮盖。"
+  },
+  "structure": {
+    "project_check": "通过",
+    "anchors": 774,
+    "notes": 1197,
+    "original_visible_note_calls": 1196,
+    "editorial_call": "p210-27",
+    "embedded_images": [
+      "pdf-001.png",
+      "figure-01a.jpg",
+      "figure-01b.jpg",
+      "figure-02.jpg",
+      "figure-03.jpg",
+      "figure-04.jpg",
+      "figure-05.jpg",
+      "figure-06.jpg",
+      "figure-07.jpg",
+      "figure-08.jpg"
+    ],
+    "index_entries": 3107,
+    "unchanged_pdf_sections": {
+      "s00": {
+        "old": [
+          5,
+          15
+        ],
+        "new": [
+          5,
+          15
+        ]
+      },
+      "s01": {
+        "old": [
+          16,
+          16
+        ],
+        "new": [
+          16,
+          16
+        ]
+      },
+      "s02": {
+        "old": [
+          17,
+          23
+        ],
+        "new": [
+          17,
+          23
+        ]
+      },
+      "s03": {
+        "old": [
+          24,
+          24
+        ],
+        "new": [
+          24,
+          24
+        ]
+      },
+      "s04": {
+        "old": [
+          25,
+          39
+        ],
+        "new": [
+          25,
+          39
+        ]
+      },
+      "s05": {
+        "old": [
+          40,
+          54
+        ],
+        "new": [
+          40,
+          54
+        ]
+      },
+      "s06": {
+        "old": [
+          55,
+          70
+        ],
+        "new": [
+          55,
+          70
+        ]
+      },
+      "s07": {
+        "old": [
+          71,
+          81
+        ],
+        "new": [
+          71,
+          81
+        ]
+      },
+      "s08": {
+        "old": [
+          82,
+          82
+        ],
+        "new": [
+          82,
+          82
+        ]
+      },
+      "s09": {
+        "old": [
+          83,
+          93
+        ],
+        "new": [
+          83,
+          93
+        ]
+      },
+      "s10": {
+        "old": [
+          94,
+          103
+        ],
+        "new": [
+          94,
+          103
+        ]
+      },
+      "s11": {
+        "old": [
+          104,
+          119
+        ],
+        "new": [
+          104,
+          119
+        ]
+      },
+      "s12": {
+        "old": [
+          120,
+          131
+        ],
+        "new": [
+          120,
+          131
+        ]
+      },
+      "s13": {
+        "old": [
+          132,
+          132
+        ],
+        "new": [
+          132,
+          132
+        ]
+      },
+      "s14": {
+        "old": [
+          133,
+          144
+        ],
+        "new": [
+          133,
+          144
+        ]
+      },
+      "s15": {
+        "old": [
+          145,
+          156
+        ],
+        "new": [
+          145,
+          156
+        ]
+      },
+      "s16": {
+        "old": [
+          157,
+          171
+        ],
+        "new": [
+          157,
+          171
+        ]
+      },
+      "s18": {
+        "old": [
+          188,
+          188
+        ],
+        "new": [
+          192,
+          192
+        ]
+      },
+      "s21": {
+        "old": [
+          214,
+          229
+        ],
+        "new": [
+          223,
+          238
+        ]
+      },
+      "s22": {
+        "old": [
+          230,
+          244
+        ],
+        "new": [
+          239,
+          253
+        ]
+      },
+      "s23": {
+        "old": [
+          245,
+          258
+        ],
+        "new": [
+          254,
+          267
+        ]
+      },
+      "s24": {
+        "old": [
+          259,
+          276
+        ],
+        "new": [
+          268,
+          285
+        ]
+      },
+      "s25": {
+        "old": [
+          277,
+          277
+        ],
+        "new": [
+          286,
+          286
+        ]
+      },
+      "s26": {
+        "old": [
+          278,
+          302
+        ],
+        "new": [
+          287,
+          311
+        ]
+      },
+      "s27": {
+        "old": [
+          303,
+          314
+        ],
+        "new": [
+          312,
+          323
+        ]
+      },
+      "s28": {
+        "old": [
+          315,
+          330
+        ],
+        "new": [
+          324,
+          339
+        ]
+      },
+      "s29": {
+        "old": [
+          331,
+          345
+        ],
+        "new": [
+          340,
+          354
+        ]
+      },
+      "s30": {
+        "old": [
+          346,
+          361
+        ],
+        "new": [
+          355,
+          370
+        ]
+      },
+      "s31": {
+        "old": [
+          362,
+          377
+        ],
+        "new": [
+          371,
+          386
+        ]
+      },
+      "s32": {
+        "old": [
+          378,
+          391
+        ],
+        "new": [
+          387,
+          400
+        ]
+      },
+      "s33": {
+        "old": [
+          392,
+          392
+        ],
+        "new": [
+          401,
+          401
+        ]
+      },
+      "s34": {
+        "old": [
+          393,
+          407
+        ],
+        "new": [
+          402,
+          416
+        ]
+      },
+      "s35": {
+        "old": [
+          408,
+          431
+        ],
+        "new": [
+          417,
+          440
+        ]
+      },
+      "s36": {
+        "old": [
+          432,
+          446
+        ],
+        "new": [
+          441,
+          455
+        ]
+      },
+      "s38": {
+        "old": [
+          460,
+          474
+        ],
+        "new": [
+          471,
+          485
+        ]
+      },
+      "s39": {
+        "old": [
+          475,
+          590
+        ],
+        "new": [
+          486,
+          601
+        ]
+      },
+      "s40": {
+        "old": [
+          591,
+          639
+        ],
+        "new": [
+          602,
+          650
+        ]
+      }
+    },
+    "comparison_method": "剔除页末页码后逐页核对，除封面、阅读说明、目录及四个修订章外，37个未修订部分与旧版文字一致。章节页锚、原注ID和译校说明已逐项比对。"
+  },
+  "stage4_chapters": [
+    6,
+    9,
+    10,
+    11,
+    15,
+    16,
+    17,
+    18,
+    22,
+    25,
+    28,
+    30
+  ],
+  "professional_proofreading_complete": false
+}

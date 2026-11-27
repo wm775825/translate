@@ -487,13 +487,13 @@ def build():
               P('THE CAMBRIDGE HISTORY OF CHRISTIANITY','meta'),
               P('VOLUME VI · REFORM AND EXPANSION','meta'),Spacer(1,14*mm),
               P('夏伯嘉　主编','coverSmall'),
-              Spacer(1,18*mm),P('中文校订版 · 2026年10月','meta'),
+              Spacer(1,18*mm),P('中文校订版 · 2026年11月','meta'),
               NextPageTemplate('body'),PageBreak()]
     story += [Title('阅读说明','reading','reading'),
         P(f'本译稿依据2007年英文原书。全卷已译30章，包含{EXPECTED_NOTES}条原书注释；所收篇目见目录。保留原PDF第{min(EXPECTED_SOURCE_PAGES)}-{max(EXPECTED_SOURCE_PAGES)}页的定位，空白页也保留来源标记。'),
         P('正文、引文及解释性脚注译为中文。参考文献的作者、原文题名、刊名与出版定位保留原文，方便检索。原书的相对时间与学术判断，保持2007年的语境；纪年和姓名等疑点，另列译校说明。'),
         P('目录与侧栏书签可跳转。正文注号可跳转至章末注，注释编号可返回正文。原书目录、年表和译校说明中的页码，供对照英文原书，与本PDF重新排版后的页码不同。'),
-        P('全书六编30章、卷首资料、注释、参考书目与索引均已收入，保留774个原PDF页面的来源标记。索引主题词译为中文，人名保留原文；数字页码可跳转至对应内容。本轮已对第13—26章逐页对照原文，恢复完整句子、论证与例证；本卷与其余各卷统一采用一致性校订、重点复核及版面校核标准，尚未经独立专业逐句精校。由当前代理逐章翻译，未调用外部翻译服务。'),
+        P('全书六编30章、卷首资料、注释、参考书目与索引均已收入，保留774个原PDF页面的来源标记。索引主题词译为中文，人名保留原文；数字页码可跳转至对应内容。2026年10月逐页对照了第13—26章，11月又对照原文修订了第12—14、29章。本卷与其余各卷统一采用一致性校订、重点复核及版面校核标准，尚未经独立专业逐句精校。由当前代理逐章翻译，未调用外部翻译服务。'),
         PageBreak(),Title('目录','contents','contents')]
     toc=TableOfContents();toc.levelStyles=[style('toc',fontSize=9.3,leading=13,spaceBefore=0,spaceAfter=.5,leftIndent=0,rightIndent=23,alignment=TA_LEFT)]
     toc.dotsMinLevel=0;story.append(toc)
