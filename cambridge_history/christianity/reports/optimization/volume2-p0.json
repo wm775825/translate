@@ -1,0 +1,841 @@
+{
+  "checked_at": "2026-11-27T17:53:18+08:00",
+  "status": "已核验发布",
+  "source": {
+    "file": "02 君士坦丁至600年.pdf",
+    "sha256": "8f0b7bd1d7bd20c4a288a75b0a814386b37e06f451ad3f7d6f8f1ddd2f3a9484",
+    "pages": 781
+  },
+  "previous_output": {
+    "commit": "ae8aa0b6d11283a7965bfe7d458a01265ac9fc77",
+    "file": "../output/pdf/02 君士坦丁至600年（中文校订版）.pdf",
+    "pages": 726,
+    "bytes": 9250207,
+    "sha256": "0d2c51194f8176e1bd303ec6e63ac4ef59c48a4583d42647f3734380206d1c54"
+  },
+  "scope": "逐段对照英文，修订第7、9、21、22、23、24、27章并通读七章中文。七章覆盖140个源页（含书目）、360条原注。",
+  "maintenance": "第二卷分章中文Markdown",
+  "chapters": {
+    "7": {
+      "title": "基督教与异教之二：小亚细亚",
+      "source_physical_pages": [
+        210,
+        230
+      ],
+      "last_body_page": 226,
+      "notes": 110,
+      "review": "复核小亚细亚的立法、地方官员与考古证据，保留哈德良在位年数的原书写法及译校说明。"
+    },
+    "9": {
+      "title": "基督教与异教之四：北非",
+      "source_physical_pages": [
+        252,
+        268
+      ],
+      "last_body_page": 265,
+      "notes": 80,
+      "review": "复核北非基督教化的城市与农村证据、地产关系及政治变迁，保留原书年序。"
+    },
+    "21": {
+      "title": "从安提阿到阿尔勒：处境中的平信徒虔敬",
+      "source_physical_pages": [
+        552,
+        568
+      ],
+      "last_body_page": 566,
+      "notes": 29,
+      "review": "恢复家庭、教堂、墓地和朝圣地的具体虔敬行为，交代作者判断所据的材料。"
+    },
+    "22": {
+      "title": "圣徒与圣人",
+      "source_physical_pages": [
+        569,
+        587
+      ],
+      "last_body_page": 584,
+      "notes": 52,
+      "review": "恢复敬礼、代祷、圣物及圣人形象的论证，保留达玛苏斯与西缅纪年的原书差异。"
+    },
+    "23": {
+      "title": "牧养与纪律",
+      "source_physical_pages": [
+        588,
+        605
+      ],
+      "last_body_page": 603,
+      "notes": 5,
+      "review": "复核牧养、悔罪与教会纪律的实践，区分教士、平信徒和不同地区的规范与处境。"
+    },
+    "24": {
+      "title": "性、婚姻与家庭",
+      "source_physical_pages": [
+        606,
+        621
+      ],
+      "last_body_page": 619,
+      "notes": 15,
+      "review": "恢复对婚姻、家庭、法律、补赎及奥古斯丁观点的限定与引述。"
+    },
+    "27": {
+      "title": "禁欲与修道生活之一：东方",
+      "source_physical_pages": [
+        658,
+        689
+      ],
+      "last_body_page": 686,
+      "notes": 69,
+      "review": "逐段核对埃及、巴勒斯坦、叙利亚等地的修道传统、传记材料及作者对不同证据的取舍，保留西缅卒年异文。"
+    }
+  },
+  "metrics_method": "排除标题、作者、注释、地图及对照表、译校说明和标记。中文正文统一按 U+3400—U+9FFF 计字，英文按 Unicode 单词计数（含数字及词内连字号、撇号）。以逗号、分号、句号分小句，仅计含汉字的小句。合计按原始计数加权。指标用于定位和复查，未据阈值改写标点。 英文以各章Bibliography为正文终点，即使该词接在末段之后也单独划界；同一口径重算修订前后。",
+  "metrics": {
+    "7": {
+      "before": {
+        "han": 9107,
+        "english_words": 5966,
+        "clauses": 773,
+        "commas": 458,
+        "periods": 254,
+        "short_clauses": 113,
+        "ratio": 1.526,
+        "chars_clause": 11.78,
+        "commas_period": 1.8,
+        "short_pct": 14.6
+      },
+      "after": {
+        "han": 9734,
+        "english_words": 5966,
+        "clauses": 683,
+        "commas": 365,
+        "periods": 316,
+        "short_clauses": 66,
+        "ratio": 1.632,
+        "chars_clause": 14.25,
+        "commas_period": 1.16,
+        "short_pct": 9.7
+      }
+    },
+    "9": {
+      "before": {
+        "han": 5979,
+        "english_words": 4092,
+        "clauses": 559,
+        "commas": 347,
+        "periods": 196,
+        "short_clauses": 102,
+        "ratio": 1.461,
+        "chars_clause": 10.7,
+        "commas_period": 1.77,
+        "short_pct": 18.2
+      },
+      "after": {
+        "han": 6710,
+        "english_words": 4092,
+        "clauses": 505,
+        "commas": 278,
+        "periods": 227,
+        "short_clauses": 60,
+        "ratio": 1.64,
+        "chars_clause": 13.29,
+        "commas_period": 1.22,
+        "short_pct": 11.9
+      }
+    },
+    "21": {
+      "before": {
+        "han": 8055,
+        "english_words": 5709,
+        "clauses": 1032,
+        "commas": 736,
+        "periods": 259,
+        "short_clauses": 310,
+        "ratio": 1.411,
+        "chars_clause": 7.81,
+        "commas_period": 2.84,
+        "short_pct": 30.0
+      },
+      "after": {
+        "han": 9808,
+        "english_words": 5709,
+        "clauses": 736,
+        "commas": 433,
+        "periods": 303,
+        "short_clauses": 67,
+        "ratio": 1.718,
+        "chars_clause": 13.33,
+        "commas_period": 1.43,
+        "short_pct": 9.1
+      }
+    },
+    "22": {
+      "before": {
+        "han": 8396,
+        "english_words": 6262,
+        "clauses": 1057,
+        "commas": 748,
+        "periods": 254,
+        "short_clauses": 326,
+        "ratio": 1.341,
+        "chars_clause": 7.94,
+        "commas_period": 2.94,
+        "short_pct": 30.8
+      },
+      "after": {
+        "han": 10324,
+        "english_words": 6262,
+        "clauses": 768,
+        "commas": 444,
+        "periods": 323,
+        "short_clauses": 70,
+        "ratio": 1.649,
+        "chars_clause": 13.44,
+        "commas_period": 1.37,
+        "short_pct": 9.1
+      }
+    },
+    "23": {
+      "before": {
+        "han": 9546,
+        "english_words": 7267,
+        "clauses": 1313,
+        "commas": 926,
+        "periods": 313,
+        "short_clauses": 490,
+        "ratio": 1.314,
+        "chars_clause": 7.27,
+        "commas_period": 2.96,
+        "short_pct": 37.3
+      },
+      "after": {
+        "han": 11555,
+        "english_words": 7267,
+        "clauses": 860,
+        "commas": 495,
+        "periods": 357,
+        "short_clauses": 104,
+        "ratio": 1.59,
+        "chars_clause": 13.44,
+        "commas_period": 1.39,
+        "short_pct": 12.1
+      }
+    },
+    "24": {
+      "before": {
+        "han": 6856,
+        "english_words": 5360,
+        "clauses": 944,
+        "commas": 718,
+        "periods": 197,
+        "short_clauses": 352,
+        "ratio": 1.279,
+        "chars_clause": 7.26,
+        "commas_period": 3.64,
+        "short_pct": 37.3
+      },
+      "after": {
+        "han": 8270,
+        "english_words": 5360,
+        "clauses": 598,
+        "commas": 358,
+        "periods": 236,
+        "short_clauses": 77,
+        "ratio": 1.543,
+        "chars_clause": 13.83,
+        "commas_period": 1.52,
+        "short_pct": 12.9
+      }
+    },
+    "27": {
+      "before": {
+        "han": 14660,
+        "english_words": 11340,
+        "clauses": 2064,
+        "commas": 1536,
+        "periods": 424,
+        "short_clauses": 818,
+        "ratio": 1.293,
+        "chars_clause": 7.1,
+        "commas_period": 3.62,
+        "short_pct": 39.6
+      },
+      "after": {
+        "han": 19159,
+        "english_words": 11340,
+        "clauses": 1360,
+        "commas": 822,
+        "periods": 534,
+        "short_clauses": 122,
+        "ratio": 1.69,
+        "chars_clause": 14.09,
+        "commas_period": 1.54,
+        "short_pct": 9.0
+      }
+    },
+    "combined": {
+      "before": {
+        "han": 62599,
+        "english_words": 45996,
+        "clauses": 7742,
+        "commas": 5469,
+        "periods": 1897,
+        "short_clauses": 2511,
+        "ratio": 1.361,
+        "chars_clause": 8.09,
+        "commas_period": 2.88,
+        "short_pct": 32.4
+      },
+      "after": {
+        "han": 75560,
+        "english_words": 45996,
+        "clauses": 5510,
+        "commas": 3195,
+        "periods": 2296,
+        "short_clauses": 566,
+        "ratio": 1.643,
+        "chars_clause": 13.71,
+        "commas_period": 1.39,
+        "short_pct": 10.3
+      }
+    }
+  },
+  "trial_pdf": "tmp/build-output/02 君士坦丁至600年（中文校订版）.pdf",
+  "published_pdf": "output/pdf/02 君士坦丁至600年（中文校订版）.pdf",
+  "pdf": {
+    "pages": 735,
+    "bytes": 9305450,
+    "sha256": "40cb6ee65f2f6682094da3b30e6342e09e12f03bc60e119500915586ed079c75"
+  },
+  "markdown": {
+    "bytes": 1977763,
+    "sha256": "f270e87b014e4301fafeb97e18dc65b726fb382388f6847a0c2da2207b0eb5d6",
+    "han_characters": 430657
+  },
+  "automatic_qa": {
+    "pages": 735,
+    "sha256": "40cb6ee65f2f6682094da3b30e6342e09e12f03bc60e119500915586ed079c75",
+    "text_fragments_checked": 9956,
+    "links": 10869,
+    "missing_paragraphs": [],
+    "broken_internal_links": [],
+    "link_rectangles_outside_page": [],
+    "words_outside_page": [],
+    "words_outside_margins": [],
+    "outline_roots": 71,
+    "font_preflight": {}
+  },
+  "structure": {
+    "project_check": "通过",
+    "collection_check": "对照上一提交，仅七个修订章在合订稿中的对应文字变化。页锚、原注标识、原书书目及译校说明核对通过。",
+    "physical_source_pages": 781,
+    "source_printed_page_locators": 725,
+    "original_notes": 1706,
+    "facsimile_images": 6,
+    "maps": 4,
+    "translated_map_labels": 459,
+    "index_entries_and_subentries": 3141,
+    "unchanged_pdf_sections": {
+      "reading": {
+        "old": [
+          2,
+          2
+        ],
+        "new": [
+          2,
+          2
+        ]
+      },
+      "s00": {
+        "old": [
+          5,
+          12
+        ],
+        "new": [
+          5,
+          12
+        ]
+      },
+      "s01": {
+        "old": [
+          13,
+          41
+        ],
+        "new": [
+          13,
+          41
+        ]
+      },
+      "s02": {
+        "old": [
+          42,
+          45
+        ],
+        "new": [
+          42,
+          45
+        ]
+      },
+      "s03": {
+        "old": [
+          46,
+          46
+        ],
+        "new": [
+          46,
+          46
+        ]
+      },
+      "s04": {
+        "old": [
+          47,
+          85
+        ],
+        "new": [
+          47,
+          85
+        ]
+      },
+      "s05": {
+        "old": [
+          86,
+          99
+        ],
+        "new": [
+          86,
+          99
+        ]
+      },
+      "s06": {
+        "old": [
+          100,
+          142
+        ],
+        "new": [
+          100,
+          142
+        ]
+      },
+      "s07": {
+        "old": [
+          143,
+          169
+        ],
+        "new": [
+          143,
+          169
+        ]
+      },
+      "s08": {
+        "old": [
+          170,
+          170
+        ],
+        "new": [
+          170,
+          170
+        ]
+      },
+      "s09": {
+        "old": [
+          171,
+          188
+        ],
+        "new": [
+          171,
+          188
+        ]
+      },
+      "s10": {
+        "old": [
+          189,
+          202
+        ],
+        "new": [
+          189,
+          202
+        ]
+      },
+      "s12": {
+        "old": [
+          222,
+          239
+        ],
+        "new": [
+          222,
+          239
+        ]
+      },
+      "s14": {
+        "old": [
+          256,
+          284
+        ],
+        "new": [
+          256,
+          284
+        ]
+      },
+      "s15": {
+        "old": [
+          285,
+          299
+        ],
+        "new": [
+          285,
+          299
+        ]
+      },
+      "s16": {
+        "old": [
+          300,
+          316
+        ],
+        "new": [
+          300,
+          316
+        ]
+      },
+      "s17": {
+        "old": [
+          317,
+          317
+        ],
+        "new": [
+          317,
+          317
+        ]
+      },
+      "s18": {
+        "old": [
+          318,
+          341
+        ],
+        "new": [
+          318,
+          341
+        ]
+      },
+      "s19": {
+        "old": [
+          342,
+          360
+        ],
+        "new": [
+          342,
+          360
+        ]
+      },
+      "s20": {
+        "old": [
+          361,
+          377
+        ],
+        "new": [
+          361,
+          377
+        ]
+      },
+      "s21": {
+        "old": [
+          378,
+          391
+        ],
+        "new": [
+          378,
+          391
+        ]
+      },
+      "s22": {
+        "old": [
+          392,
+          413
+        ],
+        "new": [
+          392,
+          413
+        ]
+      },
+      "s23": {
+        "old": [
+          414,
+          414
+        ],
+        "new": [
+          414,
+          414
+        ]
+      },
+      "s24": {
+        "old": [
+          415,
+          439
+        ],
+        "new": [
+          415,
+          439
+        ]
+      },
+      "s25": {
+        "old": [
+          440,
+          475
+        ],
+        "new": [
+          440,
+          475
+        ]
+      },
+      "s26": {
+        "old": [
+          476,
+          502
+        ],
+        "new": [
+          476,
+          502
+        ]
+      },
+      "s31": {
+        "old": [
+          565,
+          580
+        ],
+        "new": [
+          571,
+          586
+        ]
+      },
+      "s32": {
+        "old": [
+          581,
+          599
+        ],
+        "new": [
+          587,
+          605
+        ]
+      },
+      "s34": {
+        "old": [
+          628,
+          645
+        ],
+        "new": [
+          637,
+          654
+        ]
+      },
+      "s35": {
+        "old": [
+          646,
+          671
+        ],
+        "new": [
+          655,
+          680
+        ]
+      },
+      "s36": {
+        "old": [
+          672,
+          726
+        ],
+        "new": [
+          681,
+          735
+        ]
+      }
+    },
+    "comparison_method": "按书签对照新旧PDF，仅忽略各页页末独立排版页码。封面和31个未修订部分提取文字一致。"
+  },
+  "visual_review": {
+    "checked_at": "2026-11-27T17:53:18+08:00",
+    "pdf_sha256": "40cb6ee65f2f6682094da3b30e6342e09e12f03bc60e119500915586ed079c75",
+    "rendered": {
+      "contact_sheets": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png",
+        "contact-10.png",
+        "contact-11.png",
+        "contact-12.png"
+      ],
+      "enlarged_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        18,
+        19,
+        29,
+        30,
+        34,
+        39,
+        42,
+        46,
+        47,
+        86,
+        100,
+        143,
+        170,
+        171,
+        189,
+        203,
+        206,
+        213,
+        220,
+        222,
+        240,
+        244,
+        247,
+        254,
+        256,
+        285,
+        300,
+        317,
+        318,
+        342,
+        361,
+        378,
+        392,
+        414,
+        415,
+        440,
+        476,
+        503,
+        507,
+        514,
+        519,
+        520,
+        525,
+        532,
+        538,
+        539,
+        544,
+        553,
+        555,
+        556,
+        561,
+        567,
+        570,
+        571,
+        587,
+        606,
+        610,
+        616,
+        622,
+        630,
+        636,
+        637,
+        655,
+        681,
+        707,
+        735
+      ]
+    },
+    "contact_sheets_actually_viewed": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png",
+      "contact-12.png"
+    ],
+    "all_pages_contact_reviewed": true,
+    "thumbnail_pages_viewed": 735,
+    "enlarged_pages_actually_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      13,
+      18,
+      19,
+      29,
+      30,
+      34,
+      39,
+      42,
+      46,
+      47,
+      86,
+      100,
+      143,
+      170,
+      171,
+      189,
+      203,
+      206,
+      213,
+      220,
+      222,
+      240,
+      244,
+      247,
+      254,
+      256,
+      285,
+      300,
+      317,
+      318,
+      342,
+      361,
+      378,
+      392,
+      414,
+      415,
+      440,
+      476,
+      503,
+      507,
+      514,
+      519,
+      520,
+      525,
+      532,
+      538,
+      539,
+      544,
+      553,
+      555,
+      556,
+      561,
+      567,
+      570,
+      571,
+      587,
+      606,
+      610,
+      616,
+      622,
+      630,
+      636,
+      637,
+      655,
+      681,
+      707,
+      735
+    ],
+    "method": "查看全书12张联系表，再查看73个放大页，覆盖29个编号章的章首、修订正文、注释、四幅地图、表格、书目和索引。",
+    "result": "文字、图题、表格及双栏索引均可辨读。第46、170、317、414页为分部扉页；第538页为第22章末两条章末注所占的续页。未见裁切、重叠或意外整页留白。",
+    "issues_remaining": []
+  },
+  "remaining": "本卷第10、16、17、18、20、25、26章在阶段4复核。 封面沿用本版初版月份2026年10月。",
+  "professional_proofreading_complete": false
+}

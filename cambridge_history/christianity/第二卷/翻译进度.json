@@ -507,6 +507,11 @@
         "body_source_pages": "210-226",
         "bibliography_source_pages": "226-230",
         "source_caveats": "哈德良在位年份117–36保留原文并列说明；chorepiskopoi依本章作者释义处理。"
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -602,6 +607,11 @@
         "bibliography_source_pages": "265-268",
         "source_caveats": "本章第38注balneum与正文villa分别译浴场、别墅；第57注Valentinian II，以及439 and 477 until 523原文时间表达，均保留并列说明。",
         "latin_quotations": "正文及注释中的实质性拉丁引文已译出，包括第3、17、29、36、38、44注。"
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -1069,6 +1079,11 @@
           "原书De sacerdotio 13.69及会议年代360等均未静默更改",
           "正文和注释无未恢复CID字形，参考文献分类及粘连数字已初校"
         ]
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -1105,6 +1120,11 @@
           "五项网络资源的说明已译出，历史地址的排印波浪号规范为URL半角符号，未另查当前网站",
           "正文及注释无未恢复CID字形"
         ]
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -1141,6 +1161,11 @@
           "第605页Vőőbus的双锐音按原PDF恢复，未改成另一个拼法",
           "无未恢复CID字形，脚注数字与原书完全一致"
         ]
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -1178,6 +1203,11 @@
           "书目Joannou与Ioannou两种拼法、Musonius版本年1990、Brown此书年1989及Pheasont拼法依原书",
           "原书无未恢复CID字形，脚注数字初校通过"
         ]
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -1289,6 +1319,11 @@
           "六处CID在第665–667页图像确认均为实心圆点，页面缓存及两份英文底稿恢复Markdown无序列表；无其他CID遗留",
           "学术研究状态和论文待刊叙述均保留2007年视角"
         ]
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -1496,7 +1531,7 @@
   ],
   "translated_chapters": 29,
   "next_chapter": null,
-  "last_updated": "2026-10-28",
+  "last_updated": "2026-11-27T17:53:18+08:00",
   "complete_chinese_file": "02 君士坦丁至600年（中文全译）.md",
   "working_chinese_file": "02 君士坦丁至600年（中文全译）.md",
   "source_sha256_verified": true,
@@ -1577,9 +1612,9 @@
   },
   "pdf_export": {
     "status": "complete",
-    "date": "2026-10-31",
+    "date": "2026-11-27",
     "file": "../output/pdf/02 君士坦丁至600年（中文校订版）.pdf",
-    "pages": 726,
+    "pages": 735,
     "paper": "B5",
     "footnotes": 1706,
     "additional_author_acknowledgements": 1,
@@ -1589,28 +1624,196 @@
     "index_entries_and_subentries": 3141,
     "source_page_locators": 725,
     "internal_links": 10869,
-    "sha256": "0d2c51194f8176e1bd303ec6e63ac4ef59c48a4583d42647f3734380206d1c54",
-    "qa": "全文文字覆盖、注释及内部链接、字体和页边界检查通过；本轮视觉范围见版本对齐记录。",
-    "bytes": 9250207,
+    "sha256": "40cb6ee65f2f6682094da3b30e6342e09e12f03bc60e119500915586ed079c75",
+    "qa": "全卷文字片段、链接、字形及页边界检查通过。",
+    "bytes": 9305450,
     "visual_review": {
-      "checked_at": "2026-10-31T23:20:54+08:00",
-      "pdf_sha256": "0d2c51194f8176e1bd303ec6e63ac4ef59c48a4583d42647f3734380206d1c54",
-      "contact_sheets_actually_viewed": [],
-      "all_pages_contact_reviewed": false,
-      "thumbnail_pages_viewed": 0,
+      "checked_at": "2026-11-27T17:53:18+08:00",
+      "pdf_sha256": "40cb6ee65f2f6682094da3b30e6342e09e12f03bc60e119500915586ed079c75",
+      "rendered": {
+        "contact_sheets": [
+          "contact-01.png",
+          "contact-02.png",
+          "contact-03.png",
+          "contact-04.png",
+          "contact-05.png",
+          "contact-06.png",
+          "contact-07.png",
+          "contact-08.png",
+          "contact-09.png",
+          "contact-10.png",
+          "contact-11.png",
+          "contact-12.png"
+        ],
+        "enlarged_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          13,
+          18,
+          19,
+          29,
+          30,
+          34,
+          39,
+          42,
+          46,
+          47,
+          86,
+          100,
+          143,
+          170,
+          171,
+          189,
+          203,
+          206,
+          213,
+          220,
+          222,
+          240,
+          244,
+          247,
+          254,
+          256,
+          285,
+          300,
+          317,
+          318,
+          342,
+          361,
+          378,
+          392,
+          414,
+          415,
+          440,
+          476,
+          503,
+          507,
+          514,
+          519,
+          520,
+          525,
+          532,
+          538,
+          539,
+          544,
+          553,
+          555,
+          556,
+          561,
+          567,
+          570,
+          571,
+          587,
+          606,
+          610,
+          616,
+          622,
+          630,
+          636,
+          637,
+          655,
+          681,
+          707,
+          735
+        ]
+      },
+      "contact_sheets_actually_viewed": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png",
+        "contact-10.png",
+        "contact-11.png",
+        "contact-12.png"
+      ],
+      "all_pages_contact_reviewed": true,
+      "thumbnail_pages_viewed": 735,
       "enlarged_pages_actually_viewed": [
         1,
         2,
         3,
-        536,
-        546,
-        551,
-        602,
-        726
+        4,
+        5,
+        6,
+        13,
+        18,
+        19,
+        29,
+        30,
+        34,
+        39,
+        42,
+        46,
+        47,
+        86,
+        100,
+        143,
+        170,
+        171,
+        189,
+        203,
+        206,
+        213,
+        220,
+        222,
+        240,
+        244,
+        247,
+        254,
+        256,
+        285,
+        300,
+        317,
+        318,
+        342,
+        361,
+        378,
+        392,
+        414,
+        415,
+        440,
+        476,
+        503,
+        507,
+        514,
+        519,
+        520,
+        525,
+        532,
+        538,
+        539,
+        544,
+        553,
+        555,
+        556,
+        561,
+        567,
+        570,
+        571,
+        587,
+        606,
+        610,
+        616,
+        622,
+        630,
+        636,
+        637,
+        655,
+        681,
+        707,
+        735
       ],
-      "all_changed_text_pages_enlarged": true,
-      "method": "新旧PDF逐页比较提取文字；实际放大检查全部文字变化页及封面、阅读说明、目录、卷末等代表页；页数及书签定位与旧版一致。",
-      "result": "未见裁切、重叠、缺字、图注脱离或异常空白。",
+      "method": "查看全书12张联系表，再查看73个放大页，覆盖29个编号章的章首、修订正文、注释、四幅地图、表格、书目和索引。",
+      "result": "文字、图题、表格及双栏索引均可辨读。第46、170、317、414页为分部扉页；第538页为第22章末两条章末注所占的续页。未见裁切、重叠或意外整页留白。",
       "issues_remaining": []
     }
   },
@@ -1625,11 +1828,12 @@
   "final_pdf_verified": true,
   "pdf_status": "complete",
   "current_pdf": "../output/pdf/02 君士坦丁至600年（中文校订版）.pdf",
-  "current_pdf_pages": 726,
-  "current_pdf_sha256": "0d2c51194f8176e1bd303ec6e63ac4ef59c48a4583d42647f3734380206d1c54",
-  "current_stage": "中文校订版：一致性校订、重点原文复核及版面校核完成。",
-  "next_work": "本轮对齐已完成；校订范围见版本对齐记录。",
-  "last_alignment_checked_at": "2026-10-31T23:20:54+08:00",
-  "final_checked_at": "2026-10-31T23:20:54+08:00",
-  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。"
+  "current_pdf_pages": 735,
+  "current_pdf_sha256": "40cb6ee65f2f6682094da3b30e6342e09e12f03bc60e119500915586ed079c75",
+  "current_stage": "阶段1第二卷七个P0章已修订并核验发布。",
+  "next_work": "阶段1转入第三卷。本卷第10、16、17、18、20、25、26章在阶段4复核。",
+  "last_alignment_checked_at": "2026-11-27T17:53:18+08:00",
+  "final_checked_at": "2026-11-27T17:53:18+08:00",
+  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。",
+  "current_round_report": "../reports/optimization/volume2-p0.json"
 }
