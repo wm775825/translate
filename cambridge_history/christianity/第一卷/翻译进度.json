@@ -142,7 +142,15 @@
       "english_words_approx": 6074,
       "english_file": "第十三章 真理与传统：爱任纽（英文）.md",
       "chinese_file": "第十三章 真理与传统：爱任纽（中文）.md",
-      "status": "translated"
+      "status": "translated",
+      "optimization_review": {
+        "date": "2026-11-27T19:30:19+08:00",
+        "scope": "第13章《真理与传统：爱任纽》逐页对照英文修订，覆盖原书第261—273页（源PDF第310—322页）和23条原注。",
+        "source_language_revision_chapters": [
+          13
+        ],
+        "current_round_report": "../reports/optimization/volume1-p0.json"
+      }
     },
     {
       "chapter": 14,
@@ -153,7 +161,15 @@
       "english_words_approx": 8301,
       "english_file": "第十四章 发展中的教会如何通过实践界定自身（英文）.md",
       "chinese_file": "第十四章 发展中的教会如何通过实践界定自身（中文）.md",
-      "status": "translated"
+      "status": "translated",
+      "optimization_review": {
+        "date": "2026-11-27T21:18:15+08:00",
+        "scope": "核对家产、婚约、奴隶与慈善的论证，厘清习俗规范同生活证据的区别。",
+        "source_language_revision_chapters": [
+          14
+        ],
+        "current_round_report": "../reports/optimization/volume1-p1.json"
+      }
     },
     {
       "chapter": 15,
@@ -164,7 +180,15 @@
       "english_words_approx": 3082,
       "english_file": "第十五章 从耶路撒冷直到地极（英文）.md",
       "chinese_file": "第十五章 从耶路撒冷直到地极（中文）.md",
-      "status": "translated"
+      "status": "translated",
+      "optimization_review": {
+        "date": "2026-11-27T21:18:15+08:00",
+        "scope": "区分保罗书信及《使徒行传》的证词，恢复对雅各、彼得立场的不确定判断。",
+        "source_language_revision_chapters": [
+          15
+        ],
+        "current_round_report": "../reports/optimization/volume1-p1.json"
+      }
     },
     {
       "chapter": 16,
@@ -175,7 +199,15 @@
       "english_words_approx": 4712,
       "english_file": "第十六章 概览：基督教的地理扩展（英文）.md",
       "chinese_file": "第十六章 概览：基督教的地理扩展（中文）.md",
-      "status": "translated"
+      "status": "translated",
+      "optimization_review": {
+        "date": "2026-11-27T21:18:15+08:00",
+        "scope": "核对具体人口估计、其推算条件、碑铭年代与皇帝驻地。",
+        "source_language_revision_chapters": [
+          16
+        ],
+        "current_round_report": "../reports/optimization/volume1-p1.json"
+      }
     },
     {
       "chapter": 17,
@@ -186,7 +218,15 @@
       "english_words_approx": 6043,
       "english_file": "第十七章 小亚细亚与亚该亚（英文）.md",
       "chinese_file": "第十七章 小亚细亚与亚该亚（中文）.md",
-      "status": "translated"
+      "status": "translated",
+      "optimization_review": {
+        "date": "2026-11-27T21:18:15+08:00",
+        "scope": "校理铭文、地方教会、十四日派及诺埃图斯等教义争议的证据归属。",
+        "source_language_revision_chapters": [
+          17
+        ],
+        "current_round_report": "../reports/optimization/volume1-p1.json"
+      }
     },
     {
       "chapter": 18,
@@ -296,7 +336,15 @@
       "english_words_approx": 7056,
       "english_file": "第二十七章 走向基督教的教养（英文）.md",
       "chinese_file": "第二十七章 走向基督教的教养（中文）.md",
-      "status": "translated"
+      "status": "translated",
+      "optimization_review": {
+        "date": "2026-11-27T21:18:15+08:00",
+        "scope": "贯通奥利金的课程、古典语文学和圣经诠释，保留对学校性质的疑问。",
+        "source_language_revision_chapters": [
+          27
+        ],
+        "current_round_report": "../reports/optimization/volume1-p1.json"
+      }
     },
     {
       "chapter": 28,
@@ -307,7 +355,15 @@
       "english_words_approx": 9335,
       "english_file": "第二十八章 迫害：起源与遗产（英文）.md",
       "chinese_file": "第二十八章 迫害：起源与遗产（中文）.md",
-      "status": "translated"
+      "status": "translated",
+      "optimization_review": {
+        "date": "2026-11-27T21:18:15+08:00",
+        "scope": "对照行省与皇帝的权限、迫害措施的变动、当事人引语及纪年。",
+        "source_language_revision_chapters": [
+          28
+        ],
+        "current_round_report": "../reports/optimization/volume1-p1.json"
+      }
     },
     {
       "chapter": 29,
@@ -318,7 +374,15 @@
       "english_words_approx": 5952,
       "english_file": "第二十九章 公元300年以前的教会与国家（英文）.md",
       "chinese_file": "第二十九章 公元300年以前的教会与国家（中文）.md",
-      "status": "translated"
+      "status": "translated",
+      "optimization_review": {
+        "date": "2026-11-27T21:18:15+08:00",
+        "scope": "区分服兵役的保留态度与拒服兵役，梳理有关罗马权力和末世的不同主张。",
+        "source_language_revision_chapters": [
+          29
+        ],
+        "current_round_report": "../reports/optimization/volume1-p1.json"
+      }
     },
     {
       "chapter": 30,
@@ -329,7 +393,15 @@
       "english_words_approx": 6248,
       "english_file": "第三十章 君士坦丁与“教会的和平”（英文）.md",
       "chinese_file": "第三十章 君士坦丁与“教会的和平”（中文）.md",
-      "status": "translated"
+      "status": "translated",
+      "optimization_review": {
+        "date": "2026-11-27T21:18:15+08:00",
+        "scope": "交代基督教受庇护后教会的法律地位及内部分歧，保留优西比乌卒年与米涅尔维娜的原书归属。",
+        "source_language_revision_chapters": [
+          30
+        ],
+        "current_round_report": "../reports/optimization/volume1-p1.json"
+      }
     },
     {
       "chapter": 31,
@@ -516,21 +588,286 @@
     "comprehensive_independent_sentence_review": false,
     "edited_sections": 25,
     "logged_edits": 181,
-    "name_occurrences": 172
+    "name_occurrences": 172,
+    "subsequent_review": {
+      "date": "2026-11-27T21:18:15+08:00",
+      "scope": "对照英文修订第14—17、27—30章，复核作者引述、统计估计、证据限度及有关政治与宗教的论证。",
+      "source_language_revision_chapters": [
+        14,
+        15,
+        16,
+        17,
+        27,
+        28,
+        29,
+        30
+      ],
+      "current_round_report": "../reports/optimization/volume1-p1.json"
+    }
   },
   "pdf_export": {
     "status": "complete",
-    "date": "2026-10-28",
+    "date": "2026-11-27T21:18:15+08:00",
     "file": "../output/pdf/01 起源至君士坦丁（中文校订版）.pdf",
-    "pages": 731,
+    "pages": 743,
     "paper": "B5",
     "footnotes": 2212,
     "illustration_images": 23,
     "internal_links": 11485,
     "source_page_locators": 589,
-    "sha256": "06c79b138e15423e559e620aef1987cc4202968bde0685e2300b5534e177df86",
-    "qa": "段落文字覆盖、内部链接、字体覆盖和页面文字边界检查通过；全页缩略图巡检与代表页放大检查",
-    "bytes": 21084733
+    "sha256": "25a075b172733a771b024e1d671517f5923ed46707a391b5ea0c036fe59946ef",
+    "qa": {
+      "pages": 743,
+      "sha256": "25a075b172733a771b024e1d671517f5923ed46707a391b5ea0c036fe59946ef",
+      "text_fragments_checked": 11679,
+      "links": 11485,
+      "missing_paragraphs": [],
+      "broken_internal_links": [],
+      "link_rectangles_outside_page": [],
+      "words_outside_page": [],
+      "words_outside_margins": [],
+      "outline_roots": 85,
+      "font_preflight": {}
+    },
+    "bytes": 21153831,
+    "visual_review": {
+      "checked_at": "2026-11-27T21:18:15+08:00",
+      "pdf_sha256": "25a075b172733a771b024e1d671517f5923ed46707a391b5ea0c036fe59946ef",
+      "contact_sheets_rendered": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png",
+        "contact-10.png",
+        "contact-11.png",
+        "contact-12.png"
+      ],
+      "enlarged_pages_rendered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        18,
+        23,
+        24,
+        27,
+        30,
+        31,
+        32,
+        59,
+        60,
+        61,
+        88,
+        89,
+        103,
+        114,
+        118,
+        131,
+        132,
+        145,
+        164,
+        174,
+        181,
+        201,
+        205,
+        206,
+        223,
+        238,
+        251,
+        263,
+        276,
+        288,
+        290,
+        295,
+        300,
+        302,
+        303,
+        304,
+        306,
+        307,
+        309,
+        310,
+        312,
+        315,
+        318,
+        320,
+        321,
+        323,
+        328,
+        334,
+        336,
+        337,
+        359,
+        372,
+        384,
+        398,
+        412,
+        413,
+        430,
+        446,
+        461,
+        473,
+        475,
+        479,
+        484,
+        486,
+        487,
+        488,
+        490,
+        497,
+        504,
+        506,
+        507,
+        509,
+        513,
+        517,
+        519,
+        520,
+        522,
+        526,
+        530,
+        532,
+        533,
+        548,
+        551,
+        556,
+        557,
+        560,
+        563,
+        564,
+        567,
+        612,
+        666,
+        683,
+        743
+      ],
+      "contact_sheets_actually_viewed": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png",
+        "contact-10.png",
+        "contact-11.png",
+        "contact-12.png"
+      ],
+      "thumbnail_pages_viewed": 743,
+      "enlarged_pages_actually_viewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        18,
+        23,
+        24,
+        27,
+        30,
+        31,
+        32,
+        59,
+        60,
+        61,
+        88,
+        89,
+        103,
+        114,
+        118,
+        131,
+        132,
+        145,
+        164,
+        174,
+        181,
+        201,
+        205,
+        206,
+        223,
+        238,
+        251,
+        263,
+        276,
+        288,
+        290,
+        295,
+        300,
+        302,
+        303,
+        304,
+        306,
+        307,
+        309,
+        310,
+        312,
+        315,
+        318,
+        320,
+        321,
+        323,
+        328,
+        334,
+        336,
+        337,
+        359,
+        372,
+        384,
+        398,
+        412,
+        413,
+        430,
+        446,
+        461,
+        473,
+        475,
+        479,
+        484,
+        486,
+        487,
+        488,
+        490,
+        497,
+        504,
+        506,
+        507,
+        509,
+        513,
+        517,
+        519,
+        520,
+        522,
+        526,
+        530,
+        532,
+        533,
+        548,
+        551,
+        556,
+        557,
+        560,
+        563,
+        564,
+        567,
+        612,
+        666,
+        683,
+        743
+      ],
+      "observations": "全卷12张联系表逐张查看，100个抽查页按四页一组查看。目录第4—5页页码与实页相符，第303页地图、473页壁画、488页神庙照片均与图注同页，第334页和506页章末注行距稳定，第666、683、743页双栏索引未见串栏。第88页既有地图底部英文图题裁去下半行，地图及其图例、汉语图题完整。"
+    }
   },
   "revision_alignment_complete": true,
   "version_label": "中文校订版",
@@ -541,11 +878,14 @@
   "alignment_record": "版本对齐记录.json",
   "pdf_status": "complete",
   "current_pdf": "../output/pdf/01 起源至君士坦丁（中文校订版）.pdf",
-  "current_pdf_pages": 731,
-  "current_pdf_sha256": "06c79b138e15423e559e620aef1987cc4202968bde0685e2300b5534e177df86",
+  "current_pdf_pages": 743,
+  "current_pdf_sha256": "25a075b172733a771b024e1d671517f5923ed46707a391b5ea0c036fe59946ef",
   "final_pdf_verified": true,
-  "current_stage": "中文校订版：一致性校订、重点原文复核及版面校核完成。",
-  "next_work": "本轮对齐已完成；校订范围见版本对齐记录。",
-  "last_alignment_checked_at": "2026-10-31T23:20:54+08:00",
-  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。"
+  "current_stage": "对照英文修订第14—17、27—30章，复核作者引述、统计估计、证据限度及有关政治与宗教的论证。",
+  "next_work": "本卷指南所列P0、P1章均已完成。",
+  "last_alignment_checked_at": "2026-11-27T21:18:15+08:00",
+  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。",
+  "source_pdf": "01 起源至君士坦丁.pdf",
+  "source_sha256": "c0fa626a4751278a17cc14fc96f223bcb7b11f8c653fa87acf29cf9d449dec11",
+  "current_round_report": "../reports/optimization/volume1-p1.json"
 }

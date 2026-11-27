@@ -1,0 +1,769 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 6,
+  "scope": "English source-image technical transcription only; source numbers, printed dashes, groups, units, notes and known source anomaly preserved. Candidates are not applied to shared extraction or manuscripts.",
+  "pdf_page_range": [
+    397,
+    411
+  ],
+  "tables": [
+    {
+      "table_number": 8,
+      "pdf_page": 403,
+      "printed_page": 481,
+      "caption": "Indexes of industrial output during the Cultural Revolution (1966 = 100)",
+      "caption_style": "italic",
+      "years": [
+        "1957",
+        "1962",
+        "1965",
+        "1966",
+        "1967",
+        "1968",
+        "1969",
+        "1970",
+        "1975"
+      ],
+      "left_column_header": null,
+      "units": "Index: 1966 = 100",
+      "rows": [
+        {
+          "label": "Electric power",
+          "values": [
+            "23",
+            "56",
+            "82",
+            "100",
+            "94",
+            "87",
+            "114",
+            "140",
+            "237"
+          ]
+        },
+        {
+          "label": "Steel",
+          "values": [
+            "35",
+            "44",
+            "80",
+            "100",
+            "67",
+            "59",
+            "87",
+            "116",
+            "156"
+          ]
+        },
+        {
+          "label": "Coal",
+          "values": [
+            "52",
+            "87",
+            "92",
+            "100",
+            "82",
+            "87",
+            "106",
+            "140",
+            "191"
+          ]
+        },
+        {
+          "label": "Petroleum",
+          "values": [
+            "10",
+            "40",
+            "78",
+            "100",
+            "95",
+            "110",
+            "149",
+            "211",
+            "530"
+          ]
+        },
+        {
+          "label": "Cement",
+          "values": [
+            "34",
+            "50",
+            "81",
+            "100",
+            "75",
+            "63",
+            "91",
+            "128",
+            "230"
+          ]
+        },
+        {
+          "label": "Chemical fertilizer",
+          "values": [
+            "6",
+            "19",
+            "72",
+            "100",
+            "68",
+            "46",
+            "75",
+            "101",
+            "218"
+          ]
+        },
+        {
+          "label": "Machine tools",
+          "values": [
+            "51",
+            "41",
+            "74",
+            "100",
+            "74",
+            "85",
+            "156",
+            "253",
+            "319"
+          ]
+        },
+        {
+          "label": "Cloth",
+          "values": [
+            "69",
+            "55",
+            "86",
+            "100",
+            "90",
+            "88",
+            "112",
+            "125",
+            "129"
+          ]
+        },
+        {
+          "label": "Bicycles",
+          "values": [
+            "39",
+            "67",
+            "90",
+            "100",
+            "86",
+            "97",
+            "142",
+            "180",
+            "304"
+          ]
+        }
+      ],
+      "notes": [],
+      "source_note": "Source: State Statistical Bureau, Statistical yearbook of China, 1981, 225–31.",
+      "source_note_italic_segments": [
+        "Source:",
+        "Statistical yearbook of China, 1981"
+      ],
+      "row_label_style": "ordinary"
+    },
+    {
+      "table_number": 9,
+      "pdf_page": 403,
+      "printed_page": 481,
+      "caption": "Agricultural outputs and inputs during the Cultural Revolution (m. = million)",
+      "caption_style": "italic",
+      "years": [
+        "1957",
+        "1962",
+        "1965",
+        "1966",
+        "1967",
+        "1968",
+        "1969",
+        "1970",
+        "1975"
+      ],
+      "left_column_header": null,
+      "group_headers": [
+        {
+          "text": "Grain",
+          "style": "italic"
+        },
+        {
+          "text": "Cotton",
+          "style": "italic"
+        },
+        {
+          "text": "Hogs",
+          "style": "italic"
+        },
+        {
+          "text": "Chemical Fertilizer",
+          "style": "italic"
+        }
+      ],
+      "units": "m. = million; individual quantity units shown in rows; index rows have no printed base-year sentence.",
+      "rows": [
+        {
+          "label": "(m. tons)",
+          "values": [
+            "195",
+            "160",
+            "194.5",
+            "214",
+            "218",
+            "209",
+            "211",
+            "240",
+            "284.5"
+          ],
+          "unit_as_printed": "m. tons",
+          "group": "Grain"
+        },
+        {
+          "label": "index",
+          "values": [
+            "91",
+            "75",
+            "91",
+            "100",
+            "102",
+            "98",
+            "99",
+            "112",
+            "133"
+          ],
+          "group": "Grain"
+        },
+        {
+          "label": "(m.tons)",
+          "values": [
+            "1.64",
+            ".75",
+            "2.10",
+            "2.34",
+            "2.35",
+            "2.35",
+            "2.08",
+            "2.28",
+            "2.38"
+          ],
+          "unit_as_printed": "m.tons",
+          "group": "Cotton"
+        },
+        {
+          "label": "index",
+          "values": [
+            "70",
+            "52",
+            "90",
+            "100",
+            "101",
+            "101",
+            "89",
+            "97",
+            "102"
+          ],
+          "group": "Cotton"
+        },
+        {
+          "label": "(m. head)",
+          "values": [
+            "145.9",
+            "100.0",
+            "166.9",
+            "193.4",
+            "190.1",
+            "178.6",
+            "172.5",
+            "206.1",
+            "281.2"
+          ],
+          "unit_as_printed": "m. head",
+          "group": "Hogs"
+        },
+        {
+          "label": "index",
+          "values": [
+            "75",
+            "52",
+            "86",
+            "100",
+            "98",
+            "92",
+            "89",
+            "107",
+            "145"
+          ],
+          "group": "Hogs"
+        },
+        {
+          "label": "production",
+          "values": [
+            ".15",
+            ".46",
+            "1.73",
+            "2.41",
+            "1.64",
+            "1.11",
+            "1.75",
+            "2.44",
+            "5.25"
+          ],
+          "unit_as_printed": "m. tons",
+          "group": "Chemical Fertilizer"
+        },
+        {
+          "label": "imports",
+          "values": [
+            "1.22",
+            "1.24",
+            "2.73",
+            "3.15",
+            "4.88",
+            "5.21",
+            "5.55",
+            "6.42",
+            "4.94"
+          ],
+          "unit_as_printed": "m. tons",
+          "group": "Chemical Fertilizer"
+        },
+        {
+          "label": "supplied to farmers",
+          "values": [
+            "1.79",
+            "3.11",
+            "8.81",
+            "12.58",
+            "13.63",
+            "10.13",
+            "13.61",
+            "115.35",
+            "26.58"
+          ],
+          "unit_as_printed": "m. tons",
+          "group": "Chemical Fertilizer",
+          "note_marker": "a"
+        },
+        {
+          "label": "supply index",
+          "values": [
+            "14",
+            "25",
+            "70",
+            "100",
+            "108",
+            "81",
+            "108",
+            "122",
+            "211"
+          ],
+          "group": "Chemical Fertilizer"
+        }
+      ],
+      "notes": [
+        {
+          "marker": "a",
+          "marker_superscript": true,
+          "text": "These figures are given in terms of gross weight, whereas the production and import figures are in terms of nutrient.",
+          "anchor": "Chemical Fertilizer / supplied to farmers",
+          "body_style": "ordinary"
+        }
+      ],
+      "source_note": "Sources: State Statistical Bureau, Statistical yearbook of China, 1981, 229, 386; Chung-kuo nung-yeh nien-chien, 1980, 34, 40.",
+      "source_note_italic_segments": [
+        "Sources:",
+        "Statistical yearbook of China, 1981",
+        "Chung-kuo nung-yeh nien-chien, 1980"
+      ],
+      "original_print_cautions": [
+        {
+          "cell": "Chemical Fertilizer / supplied to farmers / 1970",
+          "visible": "115.35",
+          "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png",
+          "handling": "源图明确115.35；不按同排相邻数或supply index推算改为15.35。"
+        }
+      ]
+    },
+    {
+      "table_number": 10,
+      "pdf_page": 404,
+      "printed_page": 482,
+      "caption": "Transport and commerce during the Cultural Revolution",
+      "caption_style": "italic",
+      "years": [
+        "1957",
+        "1962",
+        "1965",
+        "1966",
+        "1967",
+        "1968",
+        "1969",
+        "1970",
+        "1975"
+      ],
+      "left_column_header": null,
+      "group_headers": [
+        {
+          "text": "Retail sales",
+          "unit": "billion yuan",
+          "style": "ordinary"
+        },
+        {
+          "text": "Foreign trade",
+          "unit": "billion U.S. $",
+          "style": "ordinary"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Freight traffic",
+          "values": [
+            "181.0",
+            "223.6",
+            "346.3",
+            "390.1",
+            "305.0",
+            "310.9",
+            "375.3",
+            "456.5",
+            "729.7"
+          ],
+          "unit_as_printed": "billion ton/km"
+        },
+        {
+          "label": "Railroad traffic",
+          "values": [
+            "134.6",
+            "172.1",
+            "269.8",
+            "301.9",
+            "226.9",
+            "223.9",
+            "278.5",
+            "349.6",
+            "425.6"
+          ],
+          "unit_as_printed": "billion ton/km"
+        },
+        {
+          "label": "Urban",
+          "values": [
+            "23.84",
+            "31.85",
+            "33.89",
+            "36.28",
+            "38.20",
+            "37.32",
+            "39.35",
+            "40.00",
+            "60.69"
+          ],
+          "unit_as_printed": "billion yuan",
+          "group": "Retail sales"
+        },
+        {
+          "label": "Rural",
+          "values": [
+            "23.58",
+            "28.55",
+            "33.14",
+            "37.00",
+            "38.85",
+            "36.41",
+            "40.80",
+            "45.80",
+            "66.42"
+          ],
+          "unit_as_printed": "billion yuan",
+          "group": "Retail sales"
+        },
+        {
+          "label": "Farm products purchases",
+          "values": [
+            "21.75",
+            "21.11",
+            "30.71",
+            "34.59",
+            "34.48",
+            "33.82",
+            "32.40",
+            "34.78",
+            "47.86"
+          ],
+          "unit_as_printed": "billion yuan"
+        },
+        {
+          "label": "Grain purchases",
+          "values": [
+            "45.97",
+            "32.42",
+            "39.22",
+            "41.42",
+            "41.38",
+            "40.41",
+            "38.45",
+            "46.49",
+            "52.62"
+          ],
+          "unit_as_printed": "million tons"
+        },
+        {
+          "label": "Exports",
+          "values": [
+            "1.60",
+            "1.49",
+            "2.23",
+            "2.37",
+            "2.14",
+            "2.10",
+            "2.20",
+            "2.26",
+            "7.26"
+          ],
+          "unit_as_printed": "billion U.S. $",
+          "group": "Foreign trade"
+        },
+        {
+          "label": "Imports",
+          "values": [
+            "1.51",
+            "1.17",
+            "2.02",
+            "2.25",
+            "2.02",
+            "1.95",
+            "1.83",
+            "2.33",
+            "7.49"
+          ],
+          "unit_as_printed": "billion U.S. $",
+          "group": "Foreign trade"
+        }
+      ],
+      "notes": [],
+      "source_note": "Source: State Statistical Bureau, Statistical yearbook of China, 1981, 283, 333, 345, 357.",
+      "source_note_italic_segments": [
+        "Source:",
+        "Statistical yearbook of China, 1981"
+      ],
+      "source_cautions": [
+        "Freight and railroad units are literally printed billion ton/km; no inferred change to ton-km.",
+        "The source-note second page number is 333, not the raw OCR 353."
+      ],
+      "body_outside_table_begins": "flected policies started in the 1950s designed to relocate Chinese industry"
+    },
+    {
+      "table_number": 11,
+      "pdf_page": 409,
+      "printed_page": 487,
+      "caption": "Realization of plan targets (actual output as percentage of plan target)",
+      "caption_style": "italic",
+      "years": [
+        "1967",
+        "1969",
+        "1972",
+        "1977",
+        "1979",
+        "1980"
+      ],
+      "left_column_header": null,
+      "units": "Actual output as percentage of plan target; Gross value of industrial output carries the printed qualifier (% increase).",
+      "rows": [
+        {
+          "label": "Gross value of industrial output",
+          "values": [
+            "-",
+            "-",
+            "65.3",
+            "178.8",
+            "106.3",
+            "145.0"
+          ],
+          "label_style": "italic",
+          "qualifier": "(% increase)",
+          "qualifier_style": "ordinary"
+        },
+        {
+          "label": "Light industry",
+          "values": [
+            "-",
+            "-",
+            "-",
+            "-",
+            "115.7",
+            "-"
+          ],
+          "label_style": "ordinary"
+        },
+        {
+          "label": "Heavy industry",
+          "values": [
+            "-",
+            "-",
+            "-",
+            "-",
+            "101.3",
+            "-"
+          ],
+          "label_style": "ordinary"
+        },
+        {
+          "label": "Steel",
+          "values": [
+            "60.5",
+            "83.3",
+            "101.7",
+            "103.2",
+            "107.8",
+            "112.5"
+          ],
+          "label_style": "italic"
+        },
+        {
+          "label": "Coal",
+          "values": [
+            "76.3",
+            "96.7",
+            "106.2",
+            "112.2",
+            "102.4",
+            "93.9"
+          ],
+          "label_style": "italic"
+        },
+        {
+          "label": "Petroleum",
+          "values": [
+            "81.6",
+            "117.5",
+            "101.5",
+            "100.7",
+            "96.5",
+            "100.0"
+          ],
+          "label_style": "italic"
+        },
+        {
+          "label": "Electric power",
+          "values": [
+            "81.5",
+            "95.9",
+            "101.6",
+            "107.1",
+            "-",
+            "103.7"
+          ],
+          "label_style": "italic"
+        },
+        {
+          "label": "Cement",
+          "values": [
+            "67.1",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-"
+          ],
+          "label_style": "italic"
+        },
+        {
+          "label": "Chemical fertilizer",
+          "values": [
+            "99.5",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-"
+          ],
+          "label_style": "italic"
+        },
+        {
+          "label": "Cotton yarn",
+          "values": [
+            "76.9",
+            "75.9",
+            "103.9",
+            "106.9",
+            "-",
+            "110.5"
+          ],
+          "label_style": "italic"
+        },
+        {
+          "label": "Basic construction investment",
+          "values": [
+            "64.5",
+            "86.2",
+            "94.0",
+            "124.9",
+            "116.3",
+            "144.9"
+          ],
+          "label_style": "italic",
+          "qualifier": "(within budget)",
+          "qualifier_style": "ordinary"
+        }
+      ],
+      "notes": [],
+      "source_note": "Sources: The actual output data were taken from State Statistical Bureau, Statistical yearbook of China, 1981, 225–31, and ibid., 1986, 246–48. The plan data are from Fang Wei-chung, ed., Chung-hua jen-min kung-ho-kuo ching-chi ta-shih-chi (1949–1980) (A record of the major economic events of the Chinese People’s Republic [1949–1980]), 430–31, 451–52, 488–89, 578, 606, 624.",
+      "source_note_italic_segments": [
+        "Sources:",
+        "Statistical yearbook of China, 1981",
+        "1986",
+        "Chung-hua jen-min kung-ho-kuo ching-chi ta-shih-chi (1949–1980)"
+      ],
+      "blank_cell_convention": "All absent values in the source table are displayed dashes, not blank cells.",
+      "source_image": "tmp/volume15/chapter06-native/p-409.png",
+      "source_image_sha256": "b4f70f8666e8dad1f233f3184443e1818a381d8a6673b22d9a0492f84df14c7e",
+      "source_image_dimensions": [
+        1770,
+        2695
+      ],
+      "source_image_resampled": false,
+      "actual_viewed": [
+        "tmp/volume15/main-visual/detail-p-409.png",
+        "tmp/volume15/chapter06-native/p-409.png"
+      ],
+      "second_reader_check": {
+        "pdf_page": 409,
+        "scope": "Only seven specifically requested3/5 glyph checks; not a complete independent transcription of Table11.",
+        "cells": {
+          "Gross value of industrial output/1972": "65.3",
+          "Gross value of industrial output/1979": "106.3",
+          "Heavy industry/1979": "101.3",
+          "Steel/1977": "103.2",
+          "Coal/1967": "76.3",
+          "Coal/1980": "93.9",
+          "Cotton yarn/1972": "103.9"
+        },
+        "evidence": "tmp/volume15/main-visual/detail-p-409.png"
+      }
+    }
+  ],
+  "counts": {
+    "tables": 4,
+    "data_rows": 38,
+    "data_cells": 309
+  },
+  "applied": false,
+  "reviewers": {
+    "tables08_10_independent_reader": "tmp/volume15/chapter06-tables08-10-independent.json",
+    "tables08_10_supervisor_visual_crosscheck": [
+      "tmp/volume15/main-visual/detail-p-403.png",
+      "tmp/volume15/main-visual/detail-p-404.png"
+    ],
+    "table11_primary": "Current technical auditor; full native source PNG and 260dpi page actually viewed.",
+    "table11_seven_cells_second_reader": "See table11 second_reader_check."
+  },
+  "source_anomalies": [
+    {
+      "table_number": 9,
+      "cell": "Chemical Fertilizer/supplied to farmers/1970",
+      "visible": "115.35",
+      "handling": "Preserve source-image value; do not substitute 15.35 or recalculate from index."
+    }
+  ],
+  "shared_source_files_modified": false,
+  "permanent_assets_written": false
+}

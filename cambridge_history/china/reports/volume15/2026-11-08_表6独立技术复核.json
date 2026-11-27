@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "scope": "表6独立第二技术读者的逐行、逐格与字体标记复核；不涉及中文翻译或正文语义。",
+  "table_number": 6,
+  "pdf_page": 266,
+  "printed_page": 344,
+  "candidate_file": "data/volume15/chapter04-table06-candidate-english.json",
+  "candidate_file_sha256": "c57a10d0f6fa9050aa2a9c1b59018adcd3f297548e2d9766104c76dfa3551c5a",
+  "actually_viewed": {
+    "path": "tmp/volume15/main-visual/table-06-source-page-p266.png",
+    "sha256": "a899dac221adaf5b0a005796c42b0a09d1b5dccf9794b0108b8bda48ab38e52a",
+    "native_dimensions": [
+      1785,
+      2714
+    ],
+    "viewer_display_dimensions": [
+      1280,
+      1946
+    ],
+    "additional_260dpi_detail_review_by_primary": "tmp/volume15/main-visual/detail-p-266.png"
+  },
+  "result": "第二技术读者独立逐行比对，无姓名、位置、PSC/VC/(alt)/(f)、空白格、粗体新进或大写晋升标记差异。表题、说明、栏目名和Notes释义与原图相符。",
+  "entry_counts": {
+    "9th_Congress": 25,
+    "10th_Congress": 25,
+    "10th_boldface_new_entrants": 9,
+    "10th_capitalized_promotions": 7
+  },
+  "boldface_new_entrants": [
+    "Wang Hung-wen",
+    "Wei Kuo-ch'ing",
+    "Hua Kuo-feng",
+    "Wu Te",
+    "Ch'en Yung-kuei",
+    "Wu Kuei-hsien (f)",
+    "Su Chen-hua",
+    "Ni Chih-fu",
+    "Saifudin"
+  ],
+  "capitalized_promotions": [
+    "YEH CHIEN-YING",
+    "LI TE-SHENG",
+    "CHU TE",
+    "CHANG CH'UN-CH'IAO",
+    "TUNG PI-WU",
+    "CHI TENG-K'UEI",
+    "WANG TUNG-HSING"
+  ],
+  "applied": false,
+  "shared_source_files_modified": false,
+  "original_image_in_tmp_only": true
+}

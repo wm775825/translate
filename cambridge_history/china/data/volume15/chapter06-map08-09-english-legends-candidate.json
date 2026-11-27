@@ -1,0 +1,202 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "临时英文图题/图例候选，未应用。",
+  "scope": "只转录图题、图例、20个图9编号地区、比例尺；未逐项转录地图内全部地名，不翻译、不补造。",
+  "maps": [
+    {
+      "map_number": 8,
+      "pdf_page": 406,
+      "nominal_printed_page": 484,
+      "caption": "MAP 8. Railways",
+      "legend": [
+        {
+          "symbol": "solid line",
+          "text": "Railways built before 1960"
+        },
+        {
+          "symbol": "line with short transverse ticks",
+          "text": "Railways built after 1960"
+        }
+      ],
+      "source_identity": {
+        "pdf_page": 406,
+        "printed_page": 484,
+        "size": [
+          1965,
+          2533
+        ],
+        "stream_sha256": "810efbb174bb747f402c292d2fa6f5940c2cf78245f3cafc056368a9e847c4f2",
+        "tiff_sha256": "d78f256a65f7595d465ce8d0db930c7548e464ec5efa8a88316aae95bc5b8d67",
+        "png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+        "raw_strip_equal": true,
+        "resampled": false
+      },
+      "native_png": "tmp/volume15/chapter06-native/p-406.png",
+      "native_tiff": "tmp/volume15/chapter06-native/p-406.tiff",
+      "scale_km": {
+        "zero": "0",
+        "max_label": "500 km"
+      },
+      "scale_miles": {
+        "zero": "0",
+        "max_label": "300 miles"
+      },
+      "embedded_printed_page_number": null
+    },
+    {
+      "map_number": 9,
+      "pdf_page": 407,
+      "nominal_printed_page": 485,
+      "caption": "MAP 9. PRC: economic",
+      "legend": [
+        {
+          "symbol": "open square",
+          "text": "Industrial centre"
+        },
+        {
+          "symbol": "solid outline region",
+          "text": "Industrial region with power, fuel, and raw materials industries as its chief components",
+          "regions": [
+            {
+              "number": 1,
+              "text": "Eastern Heilungkiang"
+            },
+            {
+              "number": 2,
+              "text": "Western Heilungkiang and Eastern Inner Mongolia"
+            },
+            {
+              "number": 3,
+              "text": "Along the Tatung-T'ungkuan railway"
+            },
+            {
+              "number": 4,
+              "text": "Szechwan-Kweichow-Yunnan"
+            },
+            {
+              "number": 5,
+              "text": "Central Anhwei"
+            }
+          ]
+        },
+        {
+          "symbol": "dashed outline region",
+          "text": "Industrial region with manufacturing as its chief component",
+          "regions": [
+            {
+              "number": 6,
+              "text": "Yangtze delta"
+            },
+            {
+              "number": 7,
+              "text": "Chu delta"
+            },
+            {
+              "number": 8,
+              "text": "Central Heilungkiang and Kirin"
+            },
+            {
+              "number": 9,
+              "text": "Chengtu-Chungking"
+            },
+            {
+              "number": 10,
+              "text": "Western Hupei"
+            },
+            {
+              "number": 11,
+              "text": "Kwanchung"
+            }
+          ]
+        },
+        {
+          "symbol": "dotted outline region",
+          "text": "Industrial region well developed in raw materials and processing industries",
+          "regions": [
+            {
+              "number": 12,
+              "text": "Central and Southern Liaoning"
+            },
+            {
+              "number": 13,
+              "text": "Peking-Tientsin-T'angshan"
+            },
+            {
+              "number": 14,
+              "text": "Along the Chinan-Tsingtao railway"
+            },
+            {
+              "number": 15,
+              "text": "Lanchow, Tienshui, Yinchuan, Hsining"
+            },
+            {
+              "number": 16,
+              "text": "Wuhan-Tayeh"
+            },
+            {
+              "number": 17,
+              "text": "Central Hunan"
+            },
+            {
+              "number": 18,
+              "text": "Southern Hopei and Northern Honan"
+            },
+            {
+              "number": 19,
+              "text": "Western Honan"
+            },
+            {
+              "number": 20,
+              "text": "Huhehot-Paot'ou"
+            }
+          ]
+        }
+      ],
+      "source_identity": {
+        "pdf_page": 407,
+        "printed_page": 485,
+        "size": [
+          1906,
+          2533
+        ],
+        "stream_sha256": "7bf9826d021c94204829feac7948656116d548c79a6fa1bcc3086ab673d28d17",
+        "tiff_sha256": "05a49203a5e273b226fff009b2c4a1fe260d50df83218c9897029adc7b29c681",
+        "png_sha256": "c3336cfe7f8f54f74e08498a3cf9ef600a991adad62bb27872344dff507fa0a5",
+        "raw_strip_equal": true,
+        "resampled": false
+      },
+      "native_png": "tmp/volume15/chapter06-native/p-407.png",
+      "native_tiff": "tmp/volume15/chapter06-native/p-407.tiff",
+      "scale_km": {
+        "zero": "0",
+        "max_label": "500 km"
+      },
+      "scale_miles": {
+        "zero": "0",
+        "max_label": "300 miles"
+      },
+      "embedded_printed_page_number": null
+    }
+  ],
+  "actual_viewed": [
+    "tmp/volume15/chapter06-native/p-406.png",
+    "tmp/volume15/chapter06-native/p-407.png"
+  ],
+  "original_pixel_streams_preserved": true,
+  "resampled": false,
+  "permanent_assets_written": false,
+  "shared_source_files_modified": false,
+  "applied": false,
+  "unresolved_in_transcribed_legend": [],
+  "primary_additional_confirmation": {
+    "source_candidate_sha256": "30009b1485ab0942c5bf81eb6a802545621acf4d0ea57457fdadd578637de6fc",
+    "actual_viewed": [
+      "tmp/volume15/chapter06-native/p-406.png",
+      "tmp/volume15/chapter06-native/p-407.png",
+      "tmp/volume15/chapter06-native/p-407-legend.png"
+    ],
+    "scope": "Captions, two railway legend strings, three economic-region legend descriptions,20 numbered region names, scales; not all small geographic labels. Native whole-page previews were displayed downsized; left legend of Map9 additionally read as an unresampled crop.",
+    "no_permanent_assets_written": true
+  }
+}

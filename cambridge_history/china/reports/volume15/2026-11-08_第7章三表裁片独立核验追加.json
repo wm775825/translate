@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-08",
+  "scope": "第7章三表原像素资源独立检查追加；保留此前资源生成和技术候选报告。",
+  "independent_record": {
+    "path": "tmp/volume15/chapter07-table-assets-independent.json",
+    "sha256": "39aadd2560ba885606ba42c127fab12dd5e19d79503c02ba89874c872d0c4910"
+  },
+  "independent_result": {
+    "date": "2026-11-08",
+    "status": "pass",
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "applied": false,
+    "scope": "Independent visual inspection of all three formal cropped assets plus one contact sheet; formal English content compared exactly with previously image-verified candidates; original native pixels and TIFF strip identity verified. No new translation or external numerical fact check.",
+    "tables": [
+      {
+        "table_number": 29,
+        "pdf_page": 500,
+        "printed_page": 578,
+        "formal_crop": "第十五卷/assets/table-29-source-p500.png",
+        "formal_crop_dimensions": [
+          1440,
+          1790
+        ],
+        "caption_complete": true,
+        "headers_complete": true,
+        "all_body_rows_complete": true,
+        "table_a_note_complete": true,
+        "full_sources_complete": true,
+        "no_clipped_characters": true,
+        "no_neighboring_body_or_table_included": true,
+        "formal_english_content_keys_compared": [
+          "table_number",
+          "pdf_page",
+          "printed_page",
+          "title",
+          "columns",
+          "rows",
+          "cell_note_markers",
+          "notes",
+          "sources"
+        ],
+        "formal_english_matches_verified_candidate": true,
+        "content_differences": [],
+        "rows": 15,
+        "fields_per_main_row": 4,
+        "subrow_groups": 0,
+        "pixel_validation": {
+          "native_crop_equal_full_original_tiff_crop": true,
+          "no_resampling": true,
+          "crop_png_sha_matches_manifest": true,
+          "crop_pixel_sha_matches_manifest": true,
+          "tiff_strip_sha_and_bytes_match_original_stream_identity": true
+        }
+      },
+      {
+        "table_number": 30,
+        "pdf_page": 503,
+        "printed_page": 581,
+        "formal_crop": "第十五卷/assets/table-30-source-p503.png",
+        "formal_crop_dimensions": [
+          1440,
+          1460
+        ],
+        "caption_complete": true,
+        "headers_complete": true,
+        "all_body_rows_complete": true,
+        "table_a_note_complete": "not present in original",
+        "full_sources_complete": true,
+        "no_clipped_characters": true,
+        "no_neighboring_body_or_table_included": true,
+        "formal_english_content_keys_compared": [
+          "table_number",
+          "pdf_page",
+          "printed_page",
+          "title",
+          "columns",
+          "rows",
+          "student_subrows",
+          "student_subrow_layout",
+          "notes",
+          "sources"
+        ],
+        "formal_english_matches_verified_candidate": true,
+        "content_differences": [],
+        "rows": 15,
+        "fields_per_main_row": 3,
+        "subrow_groups": 4,
+        "pixel_validation": {
+          "native_crop_equal_full_original_tiff_crop": true,
+          "no_resampling": true,
+          "crop_png_sha_matches_manifest": true,
+          "crop_pixel_sha_matches_manifest": true,
+          "tiff_strip_sha_and_bytes_match_original_stream_identity": true
+        }
+      },
+      {
+        "table_number": 31,
+        "pdf_page": 504,
+        "printed_page": 582,
+        "formal_crop": "第十五卷/assets/table-31-source-p504.png",
+        "formal_crop_dimensions": [
+          1510,
+          1010
+        ],
+        "caption_complete": true,
+        "headers_complete": true,
+        "all_body_rows_complete": true,
+        "table_a_note_complete": "not present in original",
+        "full_sources_complete": true,
+        "no_clipped_characters": true,
+        "no_neighboring_body_or_table_included": true,
+        "formal_english_content_keys_compared": [
+          "table_number",
+          "pdf_page",
+          "printed_page",
+          "caption",
+          "column_groups",
+          "columns",
+          "rows",
+          "sources",
+          "source_blank_handling",
+          "source_cautions"
+        ],
+        "formal_english_matches_verified_candidate": true,
+        "content_differences": [],
+        "rows": 12,
+        "fields_per_main_row": 6,
+        "subrow_groups": 0,
+        "pixel_validation": {
+          "native_crop_equal_full_original_tiff_crop": true,
+          "no_resampling": true,
+          "crop_png_sha_matches_manifest": true,
+          "crop_pixel_sha_matches_manifest": true,
+          "tiff_strip_sha_and_bytes_match_original_stream_identity": true
+        }
+      }
+    ],
+    "actually_viewed_files": [
+      "tmp/volume15/chapter07-native/tables29-31-asset-contact.jpg",
+      "第十五卷/assets/table-29-source-p500.png",
+      "第十五卷/assets/table-30-source-p503.png",
+      "第十五卷/assets/table-31-source-p504.png"
+    ],
+    "bound_file_sha256": {
+      "data/volume15/table-29-source.json": "63a76bfabc87bca4937f68bf758d7be56d8aa165e4f3cb3ebf97e35d8f9beaf8",
+      "data/volume15/chapter07-table29-english.json": "4f063f827065c9d5f1f161e3f6c66e0f7ee0f6ae32c0f70abea769757a0b6ccc",
+      "第十五卷/assets/table-29-source-p500.png": "285f827cbeb25482e53dac8619c2eb5c05800a85b9354d96093b77746eec031e",
+      "第十五卷/assets/table-29-source-page-p500.tiff": "d1a01a4e5de619065a9aea34689501415e8d66e1fe7c3e2d6912aa76dd025f4f",
+      "data/volume15/table-30-source.json": "2ac1210b83ed3f9147856835007ef3ae1aea10b586f8eb29e74d8964939872c7",
+      "data/volume15/chapter07-table30-english.json": "5149a7411686ea5220f950e714bd05232e3b85f2fd9b13b89e15f483b5107939",
+      "第十五卷/assets/table-30-source-p503.png": "27b51067fb511b881975ada386cba01b6698a26efd67840d030c14e0c022b727",
+      "第十五卷/assets/table-30-source-page-p503.tiff": "7d8f88e0cababc2c7662b27a662c2edf50acd0768d7973eb8583e023de520036",
+      "data/volume15/table-31-source.json": "9069d1617970b107453c5175c8846c70edd60a743907466e65b818856afdba95",
+      "data/volume15/chapter07-table31-english.json": "cd563a222df9380f199f35844f2102dab50dda6a35ecbf7d5e38a1f39bbd4f76",
+      "第十五卷/assets/table-31-source-p504.png": "c801e6b816eea5de3ce6fbe35175c1d7cffa575d810071d37215e0549fe08fd5",
+      "第十五卷/assets/table-31-source-page-p504.tiff": "c8aacb9d150a644f495f2f06eb303f1c2c888183fa6717ef82f43d1ec88890da",
+      "data/volume15/chapter07-tables29-30-english-candidates.json": "3d2b8b3ece80f7e7d7ed1ac659c9bcb26051743a0a352f07cc411654bfd25a0e",
+      "data/volume15/chapter07-table31-english-candidate.json": "36dc8bc75094fbdd2562ff610049fd6ae64cb3f30f26885c106232b2c155e7de",
+      "tmp/volume15/chapter07-table31-and-literals-independent-followup.json": "82bef5f2f8601d6c506cd20a33d2b071b8530e012ad1e458739a75cf6ff2e86e",
+      "tmp/volume15/chapter07-native/tables29-31-asset-contact.jpg": "785c35153bfab5d0ba0fc2241d8c5c0f67ab7014a3c25d8d32f5e182dd3ed370"
+    },
+    "issue_count": 0,
+    "issues": [],
+    "shared_source_files_modified": false,
+    "history_reports_modified": false
+  },
+  "bound_resource_report": {
+    "path": "reports/volume15/2026-11-08_第7章表29-31原像素及英文资源.json",
+    "sha256": "2437410726cdc084c635f25576a0d04e9fd396e66e73caa96e602d0e25664d4b"
+  },
+  "bound_late_audit_bundle": {
+    "path": "reports/volume15/2026-11-08_第7章490-515技术审计及候选合并.json",
+    "sha256": "4d0802b2ada87605a5ef46982c9313eee056a8af348f44f27f7940d0fc594f0b"
+  },
+  "result": "pass",
+  "new_source_corrections_applied": false,
+  "shared_layer_count": 1412,
+  "limits": "只核资源裁切、像素、英文转录及来源身份，不作中文翻译或全章逐句语义结论。"
+}

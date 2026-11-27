@@ -1,0 +1,39 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_pdf_page": 413,
+  "nominal_printed_page": 491,
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/CCITTFaxDecode",
+  "pixel_dimensions": [
+    1771,
+    2706
+  ],
+  "bits_per_component": 1,
+  "original_xobject_stream_sha256": "d970948c499f80b7436e9cafd1e585b878f8af12ec77e2adc1b2dd46cce5a821",
+  "original_xobject_stream_bytes": 36074,
+  "tiff_strip_bytes_equal_original_stream": true,
+  "original_stream_preserved": true,
+  "pdf_rotate": 0,
+  "table_number": 13,
+  "full_original_page_asset": "第十五卷/assets/table-13-source-page-p413.tiff",
+  "full_asset_sha256": "370ac9fd6d840ff7a3a4fcd89d7fb9c621224c5064ec18a5cd8527b68b229a6c",
+  "cropped_table_asset": "第十五卷/assets/table-13-source-p413.png",
+  "cropped_table_asset_sha256": "9a4c180b90e56fd715e1383ec1db19378737e356912fea3a74c7e3da0d814168",
+  "crop_box_native_pixels": [
+    160,
+    280,
+    1650,
+    1330
+  ],
+  "crop_dimensions": [
+    1490,
+    1050
+  ],
+  "crop_pixels_sha256": "e0bd1cc21999315e7ea7bf876c5d2100fe8c8821ede82e64c237908170923e43",
+  "resampled": false,
+  "crop_png_lossless_roundtrip_verified": true,
+  "crop_equal_actually_reviewed_preview": true,
+  "english_transcription": "data/volume15/chapter06-table13-english.json",
+  "note": "完整页TIFF只包裹原CCITT流；PNG按明确原像素坐标裁取表号、图题、表体及全部表注/来源，不重采样、不改字形和原数值。"
+}

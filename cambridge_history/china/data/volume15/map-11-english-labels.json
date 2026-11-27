@@ -1,0 +1,124 @@
+{
+  "map_number": 11,
+  "pdf_page": 427,
+  "nominal_printed_page": 505,
+  "caption": "MAP 11. Coastal areas open to foreign investment, 1984",
+  "legend": [
+    {
+      "symbol": "filled circle",
+      "text": "The five Special Economic Zones"
+    },
+    {
+      "symbol": "filled square",
+      "text": "The fourteen Coastal Cities"
+    }
+  ],
+  "scale_km": {
+    "zero": "0",
+    "max_label": "1000 km"
+  },
+  "scale_miles": {
+    "zero": "0",
+    "max_label": "500 miles"
+  },
+  "embedded_printed_page_number": null,
+  "source_identity": {
+    "pdf_page": 427,
+    "printed_page": 505,
+    "size": [
+      1925,
+      2610
+    ],
+    "stream_sha256": "03e9c773194ce356bf1ad599003b4d019e5a418f650578422bd39b5ff53f3576",
+    "tiff_sha256": "58245b430ca8cae1950c121c1c6bf3e79f618349905a7fed1e5bcd6f7a3540a6",
+    "png_sha256": "b71e0582e7369b81cc0f8a2b483f84dfe4c1088610fcf87f06e7412fe64c9b9a",
+    "raw_strip_equal": true,
+    "resampled": false
+  },
+  "native_png": "tmp/volume15/chapter06-native/p-427.png",
+  "native_tiff": "tmp/volume15/chapter06-native/p-427.tiff",
+  "special_economic_zone_labels": [
+    "Hsiamen (Amoy)",
+    "Swatow",
+    "Shenchen",
+    "Chuhai",
+    "Hainan Island"
+  ],
+  "coastal_city_labels": [
+    "Chinwangtao",
+    "Tientsin",
+    "Luta",
+    "Yentai",
+    "Chingtao",
+    "Lienyunkang",
+    "Nantung",
+    "Shanghai",
+    "Ningpo",
+    "Wenchow",
+    "Foochow",
+    "Canton",
+    "Peihai (Pakhoi)",
+    "Chankiang"
+  ],
+  "other_clear_labels": [
+    "Peking",
+    "LIAONING",
+    "HOPEH",
+    "SHANTUNG",
+    "KIANGSU",
+    "CHEKIANG",
+    "FUKIEN",
+    "KWANGSI CHUANG AR",
+    "KWANGTUNG",
+    "TAIWAN",
+    "CHINA",
+    "U S S R",
+    "MONGOLIA",
+    "NORTH KOREA",
+    "SOUTH KOREA",
+    "JAPAN",
+    "BURMA",
+    "VIETNAM",
+    "LAOS",
+    "THAILAND",
+    "Hwang-ho",
+    "Yangtze",
+    "East China Sea",
+    "South China Sea"
+  ],
+  "status": "已核并授权采用的英文图题/图例及清晰分类地名；不含中文，不声称图10全部细地名均已转录。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 427,
+    "nominal_printed_page": 505,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1925,
+      2610
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "03e9c773194ce356bf1ad599003b4d019e5a418f650578422bd39b5ff53f3576",
+    "original_xobject_stream_bytes": 22799,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "native_pixels_equal_reviewed_candidate": true,
+    "pdf_rotate": 0,
+    "map_number": 11,
+    "asset_tiff": "第十五卷/assets/map-11-source-p427.tiff",
+    "asset_tiff_sha256": "58245b430ca8cae1950c121c1c6bf3e79f618349905a7fed1e5bcd6f7a3540a6",
+    "asset_png": "第十五卷/assets/map-11-source-p427.png",
+    "asset_png_sha256": "b71e0582e7369b81cc0f8a2b483f84dfe4c1088610fcf87f06e7412fe64c9b9a",
+    "decoded_pixels_sha256": "52b03588d68902248e74a08bc65f55b921fd59c5e30ae7b44f2f3ffa8fae7305",
+    "png_lossless_roundtrip_verified": true,
+    "resampled": false,
+    "cropped": false,
+    "visible_printed_page_number": false,
+    "english_labels": "data/volume15/map-11-english-labels.json",
+    "body_continuity": "425末grew from跨426/427两图接428首8.8 million tons in1978...，不割裂同一句。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-map10-11-english-legends-candidate.json",
+  "historical_candidate_sha256": "3083cefe2da53f829c99aa0084dee93cfee0966b59aa278e29ce7e205f89e929",
+  "source_caution": "Map11 caption prints 1984 and legend prints five Special Economic Zones including Hainan Island. These literal source labels are preserved without chronological correction."
+}

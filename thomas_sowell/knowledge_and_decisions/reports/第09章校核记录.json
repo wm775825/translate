@@ -7,8 +7,8 @@
     369
   ],
   "chinese_file": "chapters/第09章 法律领域的趋势（中文）.md",
-  "chinese_sha256": "cc8caa1997521a62c07a6f1a0ea3a94906fbd99b2bc0e520d3bd899e0bcc6003",
-  "chinese_characters": 45504,
+  "chinese_sha256": "2e226c113bb31222c96dd8f0c84c16ff3f12d5f9f206334ed07840dde27717e6",
+  "chinese_characters": 59311,
   "source_blocks_read_and_mapped": 285,
   "original_notes": 413,
   "translation_scope": "285个正文来源分块及全部413条原注，包括63a；说明性文字译出，纯书目保留原文。",
@@ -1998,5 +1998,23 @@
       "markdown_level": 2
     }
   ],
-  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。"
+  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。",
+  "本轮优化": {
+    "范围": "全章按来源块回核法律论证、判例和限定语。",
+    "指标": {
+      "before": {
+        "ratio": 1.291,
+        "chars_per_clause": 9.73,
+        "commas_per_period": 2.84,
+        "short_clause_percent": 20.9
+      },
+      "after": {
+        "ratio": 1.697,
+        "chars_per_clause": 14.0,
+        "commas_per_period": 1.67,
+        "short_clause_percent": 10.1
+      }
+    },
+    "总记录": "reports/本轮译文优化.json"
+  }
 }

@@ -1,0 +1,191 @@
+{
+  "date": "2026-11-08",
+  "chapter": 10,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "title": "Urban life in the People’s Republic",
+  "author": "Martin King Whyte",
+  "historical_affiliation": "Professor of Sociology, The University of Michigan, Ann Arbor",
+  "author_source": "TOC physical10/printedx",
+  "opening_pdf_page": 604,
+  "opening_printed_page": 682,
+  "opening_page_has_repeated_byline": false,
+  "actually_viewed_identity_images": [
+    {
+      "pdf_page": 10,
+      "printed_page": "x",
+      "image": "tmp/volume15/main-visual/detail-p-10.png",
+      "image_sha256": "1721fea5e67a466d51a2a1c244389e406de0db38589e4534294de7596cf7fe28",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "TOC identity only"
+    },
+    {
+      "pdf_page": 604,
+      "printed_page": 682,
+      "image": "tmp/volume15/main-visual/detail-p-604.png",
+      "image_sha256": "a1ff7d7a49781dc857b1508fcb4a71630e4cba2536c32e9e1cbae97acfba1e00",
+      "dpi": 260,
+      "actually_viewed": true,
+      "scope": "chapter opening identity only"
+    }
+  ],
+  "pdf_page_range": [
+    604,
+    664
+  ],
+  "printed_page_range": [
+    682,
+    742
+  ],
+  "headings": [
+    {
+      "pdf_page": 604,
+      "printed_page": 682,
+      "visible": "CHAPTER 10 / URBAN LIFE IN / THE PEOPLE'S REPUBLIC",
+      "text": "CHAPTER 10 / URBAN LIFE IN / THE PEOPLE'S REPUBLIC"
+    },
+    {
+      "pdf_page": 606,
+      "printed_page": 684,
+      "visible": "THE EARLY YEARS, 1949–1956",
+      "text": "THE EARLY YEARS, 1949–1956"
+    },
+    {
+      "pdf_page": 625,
+      "printed_page": 703,
+      "visible": "THE MIDDLE YEARS, 1957–1965",
+      "text": "THE MIDDLE YEARS, 1957–1965"
+    },
+    {
+      "pdf_page": 638,
+      "printed_page": 716,
+      "text": "THE CULTURAL REVOLUTION DECADE, 1966–1976",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 651,
+      "printed_page": 729,
+      "text": "POST-MAO CHINA, 1977 AND BEYOND",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 659,
+      "printed_page": 737,
+      "text": "CONCLUSIONS",
+      "style": "major centered"
+    }
+  ],
+  "actual_end": {
+    "actual_last_pdf_page": 664,
+    "actual_last_printed_page": 742,
+    "body_final_sentence": "The effort to do so will challenge the skills of China’s elite in the 1990s and beyond.",
+    "last_original_note": 78,
+    "last_note_complete_on_page": true,
+    "last_note_final_words": "were seen as substandard.",
+    "empty_area_after_last_note": true,
+    "blank_interchapter_leaf_present": false,
+    "next_page": {
+      "pdf_page": 665,
+      "printed_page": 743,
+      "chapter": 11,
+      "title": "LITERATURE UNDER COMMUNISM",
+      "original_note_numbers": [
+        1
+      ]
+    },
+    "following_page": {
+      "pdf_page": 666,
+      "printed_page": 744,
+      "chapter": 11,
+      "original_note_numbers": [
+        2
+      ]
+    },
+    "finding_basis": "664/665/666三张完整260dpi图均实际查看，非仅以目录或下一章页码反推。",
+    "full_chapter_boundary": [
+      604,
+      664
+    ],
+    "full_chapter_boundary_printed": [
+      682,
+      742
+    ],
+    "this_batch_does_not_claim_full_chapter_content_audit": true
+  },
+  "note_inventory": {
+    "path": "data/volume15/chapter10-note-inventory.json",
+    "sha256": "482d4557b1a9870b7f8f78ad6ffc2c7b42ef334ca7d2d63c196f18025e15f631"
+  },
+  "tables": [],
+  "maps": [],
+  "other_illustrations": [],
+  "complex_columns": false,
+  "complex_quotations_by_batch": [
+    {
+      "single_column_body": true,
+      "footnotes_at_page_bottom": true,
+      "table_count": 0,
+      "figure_count": 0,
+      "map_count": 0,
+      "multicolumn_count": 0,
+      "complex_quotations": "多处正文直接引语及脚注书目；核612丢失上标12、627源书引号不配对；不改引文内容或源书特殊拼写。"
+    },
+    [
+      {
+        "pdf_page": 644,
+        "note": 54,
+        "paragraph_count": 1,
+        "typeset_lines": 8,
+        "four_point_ellipses_after": [
+          "oil",
+          "achieve",
+          "time"
+        ],
+        "layout": "原文小字号一段独立引文；不是诗。raw保留achieve后四点，oil与time两处漏点候选恢复。"
+      }
+    ],
+    [
+      {
+        "pdf_page": 655,
+        "type": "inline prose quotations",
+        "items": [
+          "R. H. Tawney, quoted at original note68",
+          "Michael Lindsay, quoted at original note69"
+        ],
+        "note": "两处皆行内引文而非诗；Tawney引文raw原有省略号保留，Lindsay individual后的三点由候选恢复。"
+      },
+      {
+        "pdf_page": 660,
+        "type": "small-type block prose quotation",
+        "paragraph_count": 1,
+        "printed_line_count": 6,
+        "start": "The older people could compare the present with the past",
+        "end": "as if they had lost one of their own parents.",
+        "body_call": 74,
+        "note": "一段六行独立小字号实质性引文；Socialism的原大写S保留；原注74在页脚，不能并入引文本体或删去。"
+      },
+      {
+        "pdf_page": 661,
+        "type": "inline prose quotation",
+        "attribution": "1974 Li I-che wall poster",
+        "body_call": 76,
+        "note": "内嵌引文，非诗；原署名I-che与年份1974按图保留。"
+      }
+    ]
+  ],
+  "evidence_reports": [
+    {
+      "path": "reports/volume15/2026-11-08_第10章源页604-628技术审计.json",
+      "sha256": "b5b59f5e5b787827bf2e5e4a0a93de9b5bed1eab20b5ec33610814c3fd87b726"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第10章源页629-650技术审计.json",
+      "sha256": "864e9b0e38d26ce5b4cb629f7ffde8d7db6c52d84262a68a0011c15221a94f6d"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第10章源页651-664技术审计.json",
+      "sha256": "5cd0bec17613e586d0ed9591b84f54eb5e9b33306f3c9414e775de82ec3969a5"
+    }
+  ],
+  "limits": "作者署名根据目录x，章首未列；章末根据实际664末段及注78和665新章，不只按目录反推。"
+}

@@ -1,0 +1,661 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 6,
+  "pdf_page_range": [
+    426,
+    443
+  ],
+  "scope": "Independent English image transcription only; not applied. All five tables were viewed at native pixels. No numerical truth/recomputation audit.",
+  "row_count": 37,
+  "data_cell_count": 162,
+  "tables": [
+    {
+      "table_number": 21,
+      "pdf_page": 429,
+      "printed_page": 507,
+      "caption": "Industrial growth, 1981–1986",
+      "caption_style": "italic",
+      "columns": [
+        null,
+        "State industry",
+        "Rural collective industry",
+        "Urban collective industry and other",
+        "All industry"
+      ],
+      "groups": [
+        {
+          "heading": "(gross value of output) (billion yuan in 1980 prices)",
+          "rows": [
+            {
+              "label": "1981",
+              "values": [
+                "405.44",
+                "60.10",
+                "80.04",
+                "545.58"
+              ]
+            },
+            {
+              "label": "1982",
+              "values": [
+                "434.03",
+                "65.90",
+                "88.24",
+                "588.17"
+              ]
+            },
+            {
+              "label": "1983",
+              "values": [
+                "474.78",
+                "78.91",
+                "100.29",
+                "653.68"
+              ]
+            },
+            {
+              "label": "1984",
+              "values": [
+                "517.12",
+                "111.31",
+                "132.02",
+                "760.51"
+              ]
+            },
+            {
+              "label": "1985",
+              "values": [
+                "584.02",
+                "170.28",
+                "171.28",
+                "925.58"
+              ]
+            },
+            {
+              "label": "1986",
+              "values": [
+                "620.13",
+                "223.06",
+                "187.54",
+                "1,030.73"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "annual growth rates (in %)",
+          "rows": [
+            {
+              "label": "1982",
+              "values": [
+                "7.1",
+                "9.7",
+                "10.2",
+                "7.8"
+              ]
+            },
+            {
+              "label": "1983",
+              "values": [
+                "9.4",
+                "19.7",
+                "13.7",
+                "11.2"
+              ]
+            },
+            {
+              "label": "1984",
+              "values": [
+                "8.9",
+                "41.1",
+                "31.6",
+                "16.3"
+              ]
+            },
+            {
+              "label": "1985",
+              "values": [
+                "12.9",
+                "53.0",
+                "29.7",
+                "21.7"
+              ]
+            },
+            {
+              "label": "1986",
+              "values": [
+                "6.2",
+                "31.0",
+                "9.5",
+                "11.4"
+              ]
+            },
+            {
+              "label": "1982–86",
+              "values": [
+                "8.9",
+                "30.0",
+                "18.6",
+                "13.6"
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "marker": null,
+          "text": "The figures for “Rural collective industry” and for “Total industry” include “village-run industrial enterprise output.” Chinese data normally include village-run industrial output in gross agricultural output."
+        }
+      ],
+      "sources": "State Statistical Bureau, Chung-kuo t'ung-chi chai-yao, 1987, 24, 38; State Statistical Bureau, Statistical yearbook of China. 1986, 130, 227; ibid., 1984, 194–95; ibid., 1983, 215.",
+      "source_preserved": [
+        "The rightmost column reads All industry, but its explanatory note calls it Total industry. Neither was silently aligned.",
+        "The period after China in the second source is visible in the scan."
+      ],
+      "evidence": "tmp/volume15/chapter06-native/p-429.png",
+      "source_identity": {
+        "pdf_page": 429,
+        "printed_page": 507,
+        "size": [
+          1771,
+          2706
+        ],
+        "stream_sha256": "1fef84249cd12aca86fed49dc525227285670b36e19b1f77b4f897a6e406bcbd",
+        "tiff_sha256": "e353b1261ef5606d4e26466f7fe7bbcb7a471d73951e38c21bbe43ae4c733ac2",
+        "png_sha256": "7ebfdb3c123b683523bee6e22e05681536d97fe36ded56b71603a63c8e48d6cd",
+        "raw_strip_equal": true,
+        "resampled": false
+      },
+      "applied": false
+    },
+    {
+      "table_number": 22,
+      "pdf_page": 429,
+      "printed_page": 507,
+      "caption": "Heavy and light industry: output and investment (%)",
+      "caption_style": "italic",
+      "years": [
+        "1966–78",
+        "1979–81",
+        "1982–86"
+      ],
+      "left_column_header": null,
+      "units": "%",
+      "groups": [
+        {
+          "heading": null,
+          "rows": [
+            {
+              "label": "Gross value output of industry: total",
+              "values": [
+                "10.2",
+                "7.1",
+                "11.8"
+              ]
+            },
+            {
+              "label": "Heavy industry GVO",
+              "values": [
+                "11.8",
+                "1.3",
+                "12.5"
+              ]
+            },
+            {
+              "label": "Light industry",
+              "values": [
+                "8.3",
+                "14.0",
+                "9.1"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Share in capital construction:",
+          "rows": [
+            {
+              "label": "Heavy industry",
+              "values": [
+                "50.0",
+                "40.8",
+                "38.3"
+              ]
+            },
+            {
+              "label": "Light industry",
+              "values": [
+                "5.5",
+                "8.2",
+                "6.4"
+              ]
+            },
+            {
+              "label": "Housing",
+              "values": [
+                "5.7",
+                "19.7",
+                "19.3"
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "sources": "State Statistical Bureau, Statistical yearbook of China, 1986, 373, 375; and State Statistical Bureau, Chung-kuo t'ung-chi chai-yao, 1987, 65–66.",
+      "source_preserved": [
+        "The first row reads Gross value output of industry: total; no missing of was supplied."
+      ],
+      "evidence": "tmp/volume15/chapter06-native/p-429.png",
+      "source_identity": {
+        "pdf_page": 429,
+        "printed_page": 507,
+        "size": [
+          1771,
+          2706
+        ],
+        "stream_sha256": "1fef84249cd12aca86fed49dc525227285670b36e19b1f77b4f897a6e406bcbd",
+        "tiff_sha256": "e353b1261ef5606d4e26466f7fe7bbcb7a471d73951e38c21bbe43ae4c733ac2",
+        "png_sha256": "7ebfdb3c123b683523bee6e22e05681536d97fe36ded56b71603a63c8e48d6cd",
+        "raw_strip_equal": true,
+        "resampled": false
+      },
+      "applied": false
+    },
+    {
+      "table_number": 23,
+      "pdf_page": 439,
+      "printed_page": 517,
+      "caption": "Growth rates of agricultural output (in % per year)",
+      "caption_style": "italic",
+      "years": [
+        "1953–57",
+        "1958–65",
+        "1966–78",
+        "1979–82",
+        "1983–86"
+      ],
+      "left_column_header": null,
+      "units": "% per year",
+      "rows": [
+        {
+          "label": "Grain",
+          "values": [
+            "3.5",
+            "0",
+            "3.5",
+            "3.9",
+            "2.5"
+          ]
+        },
+        {
+          "label": "Cotton",
+          "values": [
+            "4.7",
+            "3.1",
+            "0.2",
+            "13.5",
+            "−0.4"
+          ]
+        },
+        {
+          "label": "Oil-bearing crops",
+          "values": [
+            "0",
+            "−1.8",
+            "2.8",
+            "22.7",
+            "5.7"
+          ]
+        },
+        {
+          "label": "Sugar cane",
+          "values": [
+            "7.9",
+            "3.2",
+            "3.6",
+            "15.0",
+            "8.1"
+          ]
+        },
+        {
+          "label": "Meat",
+          "values": [
+            "3.3",
+            "4.1",
+            "3.4",
+            "12.1",
+            "9.2"
+          ]
+        },
+        {
+          "label": "Gross value of agricultural output (minus sideline output)",
+          "values": [
+            "5.2",
+            "0.9",
+            "3.1",
+            "6.4",
+            "5.8"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "marker": null,
+          "text": "Sideline output, most of which is rural industry, was subtracted from total gross value of output and then all figures were converted into 1980 prices using price indexes derived from Chinese gross agricultural output figures in 1971 given in both 1957 and 1970 prices, and for 1980 given in both 1970 and 1980 prices."
+        }
+      ],
+      "sources": "State Statistical Bureau, Statistical yearbook of China, 1986, 130; and State Statistical Bureau, Chung-kuo t'ung-chi chai-yao, 1987, 28–31.",
+      "evidence": "tmp/volume15/chapter06-native/p-439.png",
+      "source_identity": {
+        "pdf_page": 439,
+        "printed_page": 517,
+        "size": [
+          1771,
+          2702
+        ],
+        "stream_sha256": "0f70d8393ab8c1326c95b2a361687ea4a63ed97c83ca75827eb492eb8409ced1",
+        "tiff_sha256": "e15af3d5e220d9e936a33f4791b4abf2e520b589c8b02ec868029988be3522bf",
+        "png_sha256": "bdfba64ec4ab18803d0de608c9cd02fd0c6036f0bf3f38a5b4c995de3e072466",
+        "raw_strip_equal": true,
+        "resampled": false
+      },
+      "applied": false
+    },
+    {
+      "table_number": 24,
+      "pdf_page": 440,
+      "printed_page": 518,
+      "caption": "Agricultural inputs",
+      "caption_style": "italic",
+      "years": [
+        "1957",
+        "1962",
+        "1965",
+        "1970",
+        "1978",
+        "1982",
+        "1986"
+      ],
+      "left_column_header": null,
+      "rows": [
+        {
+          "label": "Rural labor force",
+          "values": [
+            "205.7",
+            "213.7",
+            "233.3",
+            "281.2",
+            "303.4",
+            "332.8",
+            "379.9"
+          ],
+          "unit": "millions"
+        },
+        {
+          "label": "labor force in agriculture",
+          "values": [
+            "n.a.",
+            "n.a.",
+            "233.0",
+            "n.a.",
+            "294.2",
+            "320.1",
+            "313.1"
+          ],
+          "indent": 1,
+          "unit_inherited": "millions",
+          "label_note_markers": [
+            "a"
+          ]
+        },
+        {
+          "label": "Arable land",
+          "values": [
+            "112.0",
+            "102.3",
+            "103.9",
+            "101.2",
+            "99.4",
+            "99.6",
+            "96.85"
+          ],
+          "unit": "million ha",
+          "label_note_markers": [
+            "b"
+          ],
+          "cell_note_markers": {
+            "1986": [
+              "d"
+            ]
+          }
+        },
+        {
+          "label": "Irrigated area",
+          "values": [
+            "27.34",
+            "30.48",
+            "33.06",
+            "36.04",
+            "44.97",
+            "44.18",
+            "44.23"
+          ],
+          "unit": "million ha"
+        },
+        {
+          "label": "Power irrigated area",
+          "values": [
+            "1.20",
+            "6.07",
+            "8.09",
+            "14.99",
+            "24.90",
+            "25.15",
+            "25.03"
+          ],
+          "unit": "million ha"
+        },
+        {
+          "label": "Agriculture use machinery",
+          "values": [
+            "1.65",
+            "10.29",
+            "14.94",
+            "29.44",
+            "159.75",
+            "225.89",
+            "284.33"
+          ],
+          "unit": "million hp",
+          "cell_note_markers": {
+            "1986": [
+              "d"
+            ]
+          }
+        },
+        {
+          "label": "Rural use of electric power",
+          "values": [
+            "1.25",
+            "15.7",
+            "35.8",
+            "94.5",
+            "253.1",
+            "396.9",
+            "606.0"
+          ],
+          "unit": "kwh per ha"
+        },
+        {
+          "label": "Consumption of chemical fertilizer",
+          "values": [
+            ".373",
+            ".630",
+            "1.942",
+            "3.21",
+            "8.84",
+            "15.13",
+            "19.35"
+          ],
+          "unit": "million tons of nutrient",
+          "cell_note_markers": {
+            "1970": [
+              "c"
+            ]
+          }
+        }
+      ],
+      "notes": [
+        {
+          "marker": "a",
+          "text": "Figures are actually for the labor force in the primary sector and therefore include a small number of nonagricultural laborers."
+        },
+        {
+          "marker": "b",
+          "text": "Land data were derived in part from data on mechanically plowed or irrigated acreage and the percentage of mechanically plowed or irrigated to total. Land data are widely believed to be underreported."
+        },
+        {
+          "marker": "c",
+          "text": "Figures were derived from “standard weight” fertilizer assuming a nutrient content of .202 (the actual nutrient content in 1978)."
+        },
+        {
+          "marker": "d",
+          "text": "Figures are for the year 1985."
+        }
+      ],
+      "sources": "Chung-kuo nung-yeh nien-chien, 1980, 4.342–45; State Statistical Bureau, Statistical yearbook of China, 1981, 185; State Statistical Bureau, Chung-kuo t'ung-chi chai-yao, 1987, 17, 19, 36; State Statistical Bureau, Statistical yearbook of China, 1986, 4.111.",
+      "source_preserved": [
+        "n.a. is a printed textual value, not a blank or zero.",
+        "The column is 1986; two values bear d indicating 1985.",
+        "The printed label Agriculture use machinery and unit kwh per ha are retained."
+      ],
+      "evidence": "tmp/volume15/chapter06-native/p-440.png",
+      "source_identity": {
+        "pdf_page": 440,
+        "printed_page": 518,
+        "size": [
+          1795,
+          2714
+        ],
+        "stream_sha256": "9482e1e3fa7abf8d14b08a9a7c67b0181ec487fb8faa8b888d24b1359f1cb331",
+        "tiff_sha256": "004c17f7dc8a1255967cc1fe3796b005f640c3e6aa4a2964cc5b6a78cae82bc9",
+        "png_sha256": "e271e5e9259cee93a45829c229aace96cc2870cbe639fd75763f9db1a75c5df7",
+        "raw_strip_equal": true,
+        "resampled": false
+      },
+      "applied": false
+    },
+    {
+      "table_number": 25,
+      "pdf_page": 442,
+      "printed_page": 520,
+      "caption": "Accounting for China's agricultural growth (in billion 1970 yuan)",
+      "caption_style": "italic",
+      "years": [
+        "1965–75",
+        "1957–79"
+      ],
+      "left_column_header": "Contributing Inputs",
+      "units": "billion 1970 yuan",
+      "rows": [
+        {
+          "label": "Biological package (chemical fertilizer, improved plant varieties)",
+          "values": [
+            "8.35",
+            "22.7"
+          ],
+          "label_note_markers": [
+            "a"
+          ]
+        },
+        {
+          "label": "Labor and labor augmenting machinery used in raising crops",
+          "values": [
+            "3.9",
+            "6.6"
+          ],
+          "label_note_markers": [
+            "b"
+          ]
+        },
+        {
+          "label": "Expansion of irrigated acreage",
+          "values": [
+            "4.4",
+            "7.7"
+          ],
+          "label_note_markers": [
+            "c"
+          ]
+        },
+        {
+          "label": "Change in gross value of crop output (1970) prices",
+          "values": [
+            "22.0",
+            "35.2"
+          ],
+          "label_note_markers": [
+            "d"
+          ]
+        },
+        {
+          "label": "Residual-contribution of all other factors and increases in productivity [4 − (1 + 2 + 3)]",
+          "values": [
+            "5.35",
+            "−1.8"
+          ],
+          "label_note_markers": [
+            "e"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "marker": "a",
+          "text": "Although there are variations depending on local conditions, a ton of chemical fertilizer measured in terms of nutrient (NPK) usually produces about 10 tons of increases in grain output. The increases in fertilizer output were obtained from data in Table 24, were multiplied by 10 to obtain the increases in grain output, and further multiplied by 216.4 yuan, the average purchase price of grain in 1970 (Chung-kuo nung-yeh nien-chien, 1980, 381). If we had assumed that some of the fertilizer was used on cash crops, a slightly higher total would have been reached."
+        },
+        {
+          "marker": "b",
+          "text": "This labor estimate involves the most assumptions based on the least reliable data. The rural labor force figures are from Table 24. We have assumed that each laborer devoted 130 days a year to raising crops. This figure is for 1957 and is from T'ung-chi yen-chiu, 8 (23 August 1958), 8. The most difficult problem is to estimate the marginal product of that labor without first estimating an agricultural production function. One Chinese survey indicated that the average value (income) of collective labor per day was 0.56 yuan in 1976, down from 0.70 yuan in 1956 and 0.68 yuan in 1957 (KMJP 7, December 1978). These are average product figures, and since they are falling, the marginal product was presumably below the average. Used here is an estimate of 0.5 yuan for the marginal product of a day spent laboring to raise crops."
+        },
+        {
+          "marker": "c",
+          "text": "Data on the expansion of irrigated acreage are derived from Table 24. Irrigated land is assumed to produce two tons more grain per year than unirrigated land, and grain in 1970 prices is worth 216.4 yuan."
+        },
+        {
+          "marker": "d",
+          "text": "The gross value of agricultural output (GVAO) figures for 1957 and 1965 in 1957 prices and 1970, 1975, and 1979 in 1970 prices are from Chung-kuo nung-yeh nien-chien, 1980, 41. Data on 1980 crop output in 1970 and 1957 prices indicates a deflator for crop output of 1.35, which is roughly the same as the farm purchase price index for 1970 over 1957 of 1.33. I converted the 1957 data into 1970 prices using 1.35. The 1975 crop output figure was obtained by assuming that 70 percent of GVAO was accounted for by crops."
+        },
+        {
+          "marker": "e",
+          "text": "This figure is obtained by subtracting identified input contributions (1, 2, 3) from the change in gross value of crop output (4)."
+        }
+      ],
+      "sources": null,
+      "source_preserved": [
+        "No separate Sources line is printed; citations occur inside a, b and d.",
+        "KMJP 7, December 1978 is retained in the printed order, including its comma.",
+        "The printed grammar prices indicates and the parenthesized (1970) in the row label are retained.",
+        "Residuals are transcribed, not recomputed."
+      ],
+      "evidence": "tmp/volume15/chapter06-native/p-442.png",
+      "source_identity": {
+        "pdf_page": 442,
+        "printed_page": 520,
+        "size": [
+          1777,
+          2764
+        ],
+        "stream_sha256": "2f2bf70e3f8a11e2da89aef90dc57e29c1ad39b9d6b243b95655bdddc5bd3da9",
+        "tiff_sha256": "a0693c957d4d9e908c3adcb5cdb6da304740aca11b2d7ca65248eb21fa9b9658",
+        "png_sha256": "2361eb7689e2516acc707110bb1a1b003e0413613c863ecfc95c08774ae16c54",
+        "raw_strip_equal": true,
+        "resampled": false
+      },
+      "applied": false
+    }
+  ]
+}

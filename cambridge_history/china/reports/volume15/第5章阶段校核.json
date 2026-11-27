@@ -1,0 +1,327 @@
+{
+  "date": "2026-11-08",
+  "status": "第5章阶段译稿，原章未完成",
+  "markdown": "第十五卷/第05章 向美国开放（中文）.md",
+  "markdown_sha256": "c10ed769bd8585c0c8956b8d13345d84725d89c590ca55bf8fdd49b8f1222cb8",
+  "full_pdf_pages": [
+    324,
+    394
+  ],
+  "partial_pdf_page": null,
+  "partial_page_end": null,
+  "notes": {
+    "references": 125,
+    "definitions": 125,
+    "display_range": [
+      1,
+      125
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 71,
+    "range": [
+      324,
+      394
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "全章逐块原文回看及中文通读后，本轮63项定向语言/标点/指代与SALT术语整理（实际64处替换），记录data/volume15/chapter5-language-edits.json。71页锚、125原注、未编号作者声明及一原图保留；图6一个地名未核、380原印错行缺文及三处日期冲突明示，非独立专业逐句精校，PDF待核验。",
+  "next": "第5章已译齐，章节语言与术语定向整理完成；PDF待核验，继续主卷PDF397页第6章。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T19:45:33.271398+08:00",
+    "local_images": [
+      {
+        "target": "assets/map-06-source-p368.tiff",
+        "path": "第十五卷/assets/map-06-source-p368.tiff",
+        "sha256": "8a47ea1eefca636abd91bb24b8776853d7a1f3d99e462174fc30d2a2bbcb854f"
+      }
+    ],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "7476ae97fadde2a1c762fbc1dd2ec6a7feec82f342dc167ffcc69e0b96bb3f4f",
+      "full_pdf_pages": [
+        324,
+        328
+      ],
+      "partial_pdf_page": 329,
+      "partial_page_end": "To understand the interaction of these developments more fully, however, we must first review the events that prompted China's strategic reassessment in the aftermath of the Cultural Revolution.",
+      "content_review": "324章首至329政治过程小节末，逐段回看英文并通读中文；三层内部因素、各领导人的个人关系、机构资源竞争与派系论证完整。未编号作者声明单独保留；原注1—5齐，中文史料引文仍明确依英文回译，原作者时点未更新。",
+      "next": "主卷PDF329／原书407，THE ROAD TO PEKING, 1968–1972小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "1d5782231c2f7c572cb80043cc0e339a46f8220f5f63f323196fe1aa82ebf83e",
+      "full_pdf_pages": [
+        324,
+        332
+      ],
+      "partial_pdf_page": 333,
+      "partial_page_end": "It would still be more than a year before these discussions resumed.",
+      "content_review": "329新小节至333四元帅讨论组段，已逐段回看英文并通读中文。苏军威胁及中国三种反应、美国早期回应、十二中全会后短暂解冻与林周作用完整；原注6—9齐。333原印3月5日及一年多同其他页时序差异单列译校说明，不用常识静默改写。",
+      "next": "主卷PDF333／原书411，Leaders in Peking were nevertheless heartened…跨334。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "6a7b78d584c8f12e7916a1bb6018300f007910e7c8750ae02ac4b30f275d7799",
+      "full_pdf_pages": [
+        324,
+        336
+      ],
+      "partial_pdf_page": 337,
+      "partial_page_end": "Thus, Chou and Mao, but not Lin, seemed to recognize the potential dangers of remaining indefinitely on a war footing.",
+      "content_review": "333余段至337林的亲苏说讨论段，逐段回看英文并通读中文。美国政策对越/台/日的阻力、外交机构人力与政治约束、第一号令归属、林反接近证据及作者的保留判断全部译入；原注10—20齐。原书机场迎接表述和人物归因照录，未据其他史实静默改写。",
+      "next": "主卷PDF337／原书415，Lin’s larger problems concerned his standing with Mao…跨338。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c3bc41203b27b1f2903640d42957e1e89fb0513f31a6c0c052c5494fdedfc403",
+      "full_pdf_pages": [
+        324,
+        341
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "337余段至341页末，逐段回看英文并通读中文。林对资源与接班权力的利益、毛林关系与外交的互动、林批判长引及阿方文件均完整翻译，斯诺两段记录和毛选举时机判断未摘要化。21—32原注齐；30引文删节版本说明完整。原书341柬埔寨3月与前文5月冲突另注保留。",
+      "next": "主卷PDF342／原书420，This self-confidence was amply reflected…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "526b6f82c397441beaaca3818eb88ff227b6e27f3df6b90a3b0c1882c1634e9e",
+      "full_pdf_pages": [
+        324,
+        345
+      ],
+      "partial_pdf_page": 346,
+      "partial_page_end": "Although such a contingency was far more remote than Kissinger implied, it furnished additional evidence to Peking that Washington deemed China’s territorial integrity and inviolability a vital underpinning of U.S. foreign policy.",
+      "content_review": "342至346公报安全后果段，逐段回看英文并通读中文。中越白皮书长引两段及阮基石指控保留来源归属，台湾与越南优先排序不混同；激进派反周而非反接近本身的限定完整。《上海公报》四项及台湾全文回译，acknowledges/ren-shih tao与不异议/主权未混写成承认中国主张。33—47原注齐；原书November/第一晚照录未静改。",
+      "next": "主卷PDF346／原书424，The consequences of the rapprochement for regional security…跨347。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "a66a2bbd5664b77525270d4be398bb94247e924fbb48610748aa9000ee5a78e1",
+      "full_pdf_pages": [
+        324,
+        350
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "346余段至350末逐段回看英文并通读中文。日本防务与核化谈话保留真实性未定限定；地区关系得失、1973乐观与水门/周病变故、三项任务及毛的双重态度完整，48—60原注齐。所有引述依英文回译，1月23日/2月知癌等原书时间不凭记忆改动；全卷语言整理时统一检查术语。",
+      "next": "主卷PDF351／原书429，Quite apart from China’s political turmoil, the larger strategic design…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "cc84d786a200ceb588c025d546d6876ad8b0aca8f745d9a743f29c0149da6252",
+      "full_pdf_pages": [
+        324,
+        353
+      ],
+      "partial_pdf_page": 354,
+      "partial_page_end": "By abstaining (at least in declaratory terms) from the power rivalries that marked the superpower competition, Chou sought to deflect criticism from the left that a more activist foreign policy would besmirch China’s ideological principles.",
+      "content_review": "351至354周战略陈述小节，逐段回看英文并通读中文。美苏缓和与中国利益、邓基辛格个人冲突、茅台与伏特加比喻、欧洲年及周的三推论完整；百万苏军作者数字质疑和中国自外于大国竞争的宣示/实际区分保留。61—66原注齐。",
+      "next": "主卷PDF354／原书432，The antipathies and suspicions of the Gang of Four toward Chou and Teng…跨355。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "559b0d9a34d9e8ce787ad5c38afb8ac308aca0bba23262165b8bb9e0e46d0ce1",
+      "full_pdf_pages": [
+        324,
+        356
+      ],
+      "partial_pdf_page": 357,
+      "partial_page_end": "As the architects of rapprochement in both systems passed from the scene, the Sino-American relationship had entered a period of uncertainty and reassessment.",
+      "content_review": "354余段至357停滞动荡小节末，逐段回看英文并通读中文。四人帮的间接攻击、邓以安全推动现代化、中美贸易和对日石油贸易、毛的双重态度及两国接班约束全译；1976张春桥及华接班段不以概述替代。原注67完整；原作者推断年份及未证观点按归属保留。",
+      "next": "主卷PDF357／原书435，THE ROAD TO NORMALIZATION, 1977–1979小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "13f7d215b235c4670a9bde4b165feb869e459b2e1906e870cd8313835ce5ac51",
+      "full_pdf_pages": [
+        324,
+        359
+      ],
+      "partial_pdf_page": 360,
+      "partial_page_end": "As Soviet advances in the Third World continued, Brzezinski argued to President Carter that “the China relationship is useful in showing the Soviets that their assertiveness is counterproductive and not cost-free.”",
+      "content_review": "357正常化小节起至360布热津斯基对苏战略段，逐段回看英文并通读中文。华引列宁全部省略标记、万斯建交三条件与日本方式、邓不容灵活标签的政治背景、359—360绥靖长引及万斯/布布政策差异均完整。68—78原注齐，1979备忘录作为本段后出引据日期原样保留。",
+      "next": "主卷PDF360／原书438，The coalescence of the Chinese leadership around an exceedingly ambitious modernization agenda…跨361。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "626b6db32e00be3a70d54e2221af45a64d7de244ae9e642d35c61a923e600f98",
+      "full_pdf_pages": [
+        324,
+        364
+      ],
+      "partial_pdf_page": 365,
+      "partial_page_end": "The Carter administration’s overtures and concessions were crucial to accelerating the normalization process, but Teng’s consolidation of power at home gave him the authority without which the agreements could not have been reached and his highly successful tour of the United States in January 1979 could not have taken place.",
+      "content_review": "360余段至365正常化小节，逐段回看英文并通读中文。现代化投资6000/600—700/200亿美元按原billion逐项换算，中日条约/钓鱼岛/对台军售权与实际售出区分及建交公报全文论证完整。85两次acknowledges的作者转写差别另注保留，不冒充已核中文原典；79—88原注齐，邓权力与外交胜利因果方向保持原文。",
+      "next": "主卷PDF365／原书443，China’s Vietnam War小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "46ca3d339e958873333779b3714ba1950e76cffeb80967846f8684c68d0d8130",
+      "full_pdf_pages": [
+        324,
+        368
+      ],
+      "partial_pdf_page": 369,
+      "partial_page_end": "Equally important, Peking sought to mobilize international opposition to the Vietnamese occupation by working closely with those states within the Association of Southeast Asian Nations (ASEAN) most determined to resist Hanoi.",
+      "content_review": "365越战小节至369东盟段，逐段回看英文并通读中文。红色高棉暴行与约百万死亡原估、华及邓援柬背景、中越苏互相促成关系恶化的论证和代理战全球/地区解释完整。原注89—90齐。根代理实际查看图6原像素PNG，原图TIFF原样嵌入，17标签中16中文对应/1未核保留、四图例及两比例尺全列；跨整页地图的367—369句保持完整，图放该段之后。",
+      "next": "主卷PDF369／原书447，The international opprobrium that greeted Vietnamese actions in Cambodia…跨370。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c8bf43924ff4018aae4e65f566f1408e6658e3e4c94e917b6ee13453502a8968",
+      "full_pdf_pages": [
+        324,
+        373
+      ],
+      "partial_pdf_page": 374,
+      "partial_page_end": "Equally important, in mid-April 1979, China announced the posthumous rehabilitation of Foreign Ministry official Wang Chia-hsiang, who (along with Ch’en Yun) had advocated the reduction of tensions with China’s external enemies in 1962 so as to permit increased attention to the internal economic crisis.",
+      "content_review": "369末至374王稼祥平反段逐段回看英文并通读中文。东盟与柬埔寨统一战线、战争国内代价与预算约束、与台湾关系法、对苏谈判不同于边界谈判及陈云/邓不同动机推测完整，91—98原注齐；所有统计与作者评断按原归属保留。",
+      "next": "主卷PDF374／原书452，Given China’s willingness to negotiate in the absence of any prior conditions…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "3d7ad3ea483116635057a86ccdfd6115bb99d71465344bf6bcb4cc37389280d9",
+      "full_pdf_pages": [
+        324,
+        376
+      ],
+      "partial_pdf_page": 377,
+      "partial_page_end": "Expanded cooperation with the United States seemed imperative under the circumstances; hints of accommodation and flexibility toward the Soviet Union would send the wrong signals to both Washington and Moscow.",
+      "content_review": "374余段至377南亚小节前，逐段回看英文并通读中文。监测SALT/技术军售三建议及准盟友含义、美国官僚分歧、伊朗/阿富汗与两翼战略、101—103三篇评论长引及中苏谈判延期不同解释完整；99—103原注齐，未将论者对苏判断改成当前事实。",
+      "next": "主卷PDF377／原书455，China and South Asia小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "5766bc9e5334c9272cf82c9d9e45d8077b4e39dfd059d137185d96ee884cf399",
+      "full_pdf_pages": [
+        324,
+        379
+      ],
+      "partial_pdf_page": 380,
+      "partial_page_end": "Finally, Teng’s attention to Taiwan, although perfunctory, implied that the political future of the island might yet again become a contentious issue between Washington and Peking.",
+      "content_review": "377南亚小节至380三目标分析段，逐段回看英文并通读中文。中印巴苏脉络、瓦杰帕伊访问与边界谈判、阿富汗后美政策转变及中国谨慎均完整。104—107注齐。根代理实看380原图确认三目标错行/缺文，注107逐字记录可见英文，中文刊本仅另列参照概述、不倒推英语或静默补正文；其余讲话仍依英文回译。",
+      "next": "主卷PDF380／原书458，U.S. policy toward Taiwan compounded these uncertainties…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "e99444a882431c9e4a35357ec7569dfaf285d20b6bcdc93ce393c29cf71b46fb",
+      "full_pdf_pages": [
+        324,
+        383
+      ],
+      "partial_pdf_page": 384,
+      "partial_page_end": "Enhancing Chinese policy independence and initiative in the context of growing ties with the outside would remain the preeminent challenge for national policy, and for Teng Hsiao-p’ing.",
+      "content_review": "380余段至384晚清争论政策段，逐段回看英文并通读中文。里根竞选/布什安抚/军售双轨交易、国内借古讽今与1976攻击区别、邓改革受阻原因与对政策而非倒邓的限定完整；108—111原注齐。原书尼克松派里根/华辞任等时间按原文，未用外部事实静默改动。",
+      "next": "主卷PDF384／原书462，It was in the context of these heightened nationalistic sensitivities that Secretary of State Haig…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "3006ffe084008d0bee06d3403ba6be4015b979c9faa0c168dc42b997950b2ea5",
+      "full_pdf_pages": [
+        324,
+        387
+      ],
+      "partial_pdf_page": 388,
+      "partial_page_end": "But there had been undeniable damage to Sino-American relations that would take some time to repair.",
+      "content_review": "384余段至388八一七公报首段，逐段回看英文并通读中文。黑格访华、112—116引述、赵坎昆与不结盟政策、F5E/F5G区别及六个月军售谈判完整；公报引文数量/质量双限与渐减不省略，112—118原注齐。116香港作刊地不误称邓赴港，117区分峰会后对墨国会讲话与峰会本身。",
+      "next": "主卷PDF388／原书466，The prolonged uncertainties and diminished trust had led both countries…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "3db569f5722b623ac95a569479b2443b66f656bef05f0ff24d4b144e47c87dea",
+      "full_pdf_pages": [
+        324,
+        390
+      ],
+      "partial_pdf_page": 391,
+      "partial_page_end": "As 1982 drew to a close, Teng and other Chinese leaders had cause for quiet satisfaction, if not complacency: The outline of a credible long-term external course was finally discernible, if yet to be fully realized.",
+      "content_review": "388余段至391独立外交小节末，逐段回看英文并通读中文。经济连续性与政治距离双重政策、日教科书争论、威胁区分非等距离、黄华/胡长引及对苏磋商前提完整。119—123原注齐，外文人名原拼保留；未把作者对新路线的当时判断更新为后见结论。",
+      "next": "主卷PDF391／原书469，THE IMPLICATIONS OF SINO-AMERICAN RELATIONS小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "9555f02366fa0992e619819f982c7a05f7c9373b1de59e696c4c3ccca49a8dcc",
+      "full_pdf_pages": [
+        324,
+        394
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "391结论至394章末，逐段回看英文并通读中文。毛授权的必要性与不足、双方政治生存制约、三项国际后果及规范/实际行为的区分、国内开放长期争论均完整，未概述替代。原注124—125齐。全章324—394共71页锚、125注、一原图及17地名对照（1未核）已译齐；380错行缺文明确保留，PDF尚未收录本章。",
+      "next": "第5章可得正文、图6及125条原注译齐；进行章节语言/术语整理与PDF核验准备，随后主卷PDF397页第6章。"
+    }
+  ],
+  "map6_review": {
+    "source_pdf_page": 368,
+    "root_actually_viewed": "第十五卷/assets/map-06-source-p368.png",
+    "embedded_original": "第十五卷/assets/map-06-source-p368.tiff",
+    "labels": 17,
+    "chinese_correspondences": 16,
+    "unresolved_labels": [
+      "Ban Nam Coum"
+    ],
+    "legends": 4,
+    "scales": [
+      "0/100/200公里",
+      "0/100英里"
+    ],
+    "caption_date": "1979年2月17日至3月5日，按原书",
+    "handling": "图不改绘，地名对照紧随图后，图放在367—369跨页完整段之后。"
+  },
+  "source_p380_wrong_line": {
+    "actual_root_image": "tmp/volume15/main-visual/detail-p-380.png",
+    "physical_page": 380,
+    "printed_page": 458,
+    "status": "原印错行，目标1/2部分引文与编号2缺；非OCR",
+    "duplicate_wrong_line": "hegemonism still seemed very short on details. Finally, Teng’s attention to",
+    "chinese_reference": "https://news.12371.cn/2013/06/26/ARTI1372246738863609.shtml",
+    "handling": "正文标明可见碎片，注107保留可见英文及单列中文刊本参照概述；未倒推缺失英文；英文共有层不改。"
+  },
+  "language_review": {
+    "record": "data/volume15/chapter5-language-edits.json",
+    "items": 63,
+    "actual_replacements": 64,
+    "scope": "全章分块英文回看和中文通读后定向整理；非独立专业逐句精校"
+  },
+  "unresolved": [
+    "图6Ban Nam Coum汉字未核，保留原图拼写",
+    "原书333首冲突3月5日与第3章3月2日不同，照录另注",
+    "333会谈再过一年多与332的1970年1月时序不合，照录另注",
+    "341斯诺引述入侵柬埔寨作1970年3月，前文作5月，分别保留",
+    "380三目标原印错行与缺文详原注107，参照中文刊本另列未恢复英文",
+    "中文史料引文依英文回译，未作全章中文原典复核"
+  ],
+  "stage_pdf_review": {
+    "record": "reports/volume15/第1—5章阶段PDF校核.json",
+    "pdf": "tmp/volume15/pdfs/chapter1-5/15-阶段译稿.pdf",
+    "sha256": "a3b6044dfd6bcd462bf5cfa152bafd48d7aeedd14ae67e04aafa2b61072eb51b",
+    "bytes": 4223296,
+    "pages": 384,
+    "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）与第2—5章同版全文（第2章物理29—139页／原书107—217页；第3章物理140—224页／原书218—302页；第4章物理227—323页／原书305—401页；第5章物理324—394页／原书402—472页），共1149条原注、463个来源物理页锚。全卷其余内容仍在翻译。",
+    "path_from_progress": "../tmp/volume15/pdfs/chapter1-5/15-阶段译稿.pdf",
+    "automatic_check": "通过：4157独立Markdown文字单元、4255构建单元、1149原注、463物理来源页锚及17图表锚、2527内部/24外部链接；问题0",
+    "visual_check": "主技术读者全部32联系表与42放大页，独立读者第5章全部联系表及14放大页（合计49个不同放大页）；根代理另实际查看331、360、361、368、378、383、384页。六图原始RGB像素一致。",
+    "formal_full_volume": false,
+    "translation_current": true,
+    "note": "第1章另版补译及第2—5章可得同版全文；第5章380页原印缺文照录，当前第6章未收入。",
+    "root_actually_viewed_pages": [
+      331,
+      360,
+      361,
+      368,
+      378,
+      383,
+      384
+    ]
+  },
+  "previous_newline_sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7"
+}

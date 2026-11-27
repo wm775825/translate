@@ -1,0 +1,241 @@
+{
+  "date": "2026-11-08",
+  "status": "第6章426–461只读候选合并完成；139条待串行应用",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    426,
+    461
+  ],
+  "nominal_printed_page_range": [
+    504,
+    539
+  ],
+  "candidates": {
+    "file": "data/volume15/chapter06-corrections-candidates-p426-461-merged.json",
+    "sha256": "91ab8cdc3cb8ba62c66c595af0edf2ecd1b39911752467d5cfeb896b09aaba5c",
+    "count": 139,
+    "components": [
+      83,
+      56
+    ],
+    "raw_current_unique_and_nonoverlapping": true,
+    "applied": false
+  },
+  "table_inventory": [
+    {
+      "table": 21,
+      "pdf_page": 429,
+      "rows": 12,
+      "cells": 48
+    },
+    {
+      "table": 22,
+      "pdf_page": 429,
+      "rows": 6,
+      "cells": 18
+    },
+    {
+      "table": 23,
+      "pdf_page": 439,
+      "rows": 6,
+      "cells": 30
+    },
+    {
+      "table": 24,
+      "pdf_page": 440,
+      "rows": 8,
+      "cells": 56
+    },
+    {
+      "table": 25,
+      "pdf_page": 442,
+      "rows": 5,
+      "cells": 10
+    },
+    {
+      "table": 26,
+      "pdf_page": 445,
+      "rows": 11,
+      "cells": 33
+    },
+    {
+      "table": 27,
+      "pdf_page": 451,
+      "rows": 7,
+      "cells": 21
+    },
+    {
+      "table": 28,
+      "pdf_page": 456,
+      "rows": 7,
+      "cells": 21
+    }
+  ],
+  "english_table_files": [
+    {
+      "path": "data/volume15/chapter06-tables21-25-english-candidates.json",
+      "sha256": "8c55463235c6e9de675e8f778991a0715b1248acbb11faa52e16c4d31cfd81b2"
+    },
+    {
+      "path": "data/volume15/chapter06-tables26-28-english-candidates.json",
+      "sha256": "3c371bc66d6c0068232b7724821f5d74b8ee1612d13cdfea285f1a747beae631"
+    }
+  ],
+  "table_rows": 62,
+  "table_cells": 237,
+  "original_notes": {
+    "range": [
+      24,
+      66
+    ],
+    "count": 43,
+    "continuous": true,
+    "cross_page_definitions": [],
+    "full_chapter_inventory": "data/volume15/chapter06-note-inventory.json",
+    "full_chapter_count": 66
+  },
+  "end_boundary": {
+    "chapter": 6,
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "opening_pdf_page": 397,
+    "opening_printed_page": 475,
+    "last_body_pdf_page": 461,
+    "last_body_printed_page": 539,
+    "last_body_text": "and that was still in evidence in modified form in the early1970s.",
+    "last_original_note": {
+      "number": 66,
+      "pdf_page": 456,
+      "printed_page": 534
+    },
+    "following_page": {
+      "pdf_page": 462,
+      "printed_page": 540,
+      "heading": "CHAPTER7 EDUCATION",
+      "new_note_sequence_starts": 1
+    },
+    "blank_or_part_page_between": false,
+    "actual_viewed": [
+      "tmp/volume15/main-visual/detail-p-456.png",
+      "tmp/volume15/main-visual/detail-p-460.png",
+      "tmp/volume15/main-visual/detail-p-461.png",
+      "tmp/volume15/main-visual/detail-p-462.png"
+    ],
+    "conclusion": "正文与结尾句确在461终止，462已起第7章；章末不是靠目录相邻起页反推。"
+  },
+  "technical_reports": [
+    {
+      "path": "reports/volume15/2026-11-08_第6章源页426-443技术审计.json",
+      "sha256": "2227f71972b67ae8b43d85f23b81f15f142fc37eeb6f2f148000bed89c88a7b8"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第6章源页444-461技术审计.json",
+      "sha256": "00a67e66b75357ae577de49a1fd5316f26ee450095e4d614c76f54ba4e91b148"
+    }
+  ],
+  "source_cautions": [
+    {
+      "pdf_page": 429,
+      "item": "Table21",
+      "text": "Header All industry and note Total industry differ literally. Both retained."
+    },
+    {
+      "pdf_page": 435,
+      "item": "body",
+      "text": "Scan itself has a small dot between disturbed and by; no silent OCR repair is proposed for disturbed.by."
+    },
+    {
+      "pdf_page": 437,
+      "item": "body",
+      "text": "Scan itself has a dot at the left immediately before agriculture in item2; not a new list marker. Raw retained and source mark recorded."
+    },
+    {
+      "pdf_page": 441,
+      "item": "note41",
+      "text": "Derivative-looking equation is printed with ordinary slashes F/t, F/C, F/L and F/Ld. No mathematical modernization or correction is proposed."
+    },
+    {
+      "pdf_page": 442,
+      "item": "table25 note b",
+      "text": "KMJP 7, December 1978 is the literal source sequence and punctuation."
+    },
+    {
+      "pdf_page": 442,
+      "item": "table25 note d",
+      "text": "The source prints Data ... indicates. Grammar retained."
+    },
+    {
+      "pdf_page": 427,
+      "item": "map11",
+      "text": "Caption 1984 coexists with legend five Special Economic Zones and Hainan Island. No correction based on external chronology."
+    },
+    {
+      "pdf_page": 445,
+      "item": "Table26 source bibliography",
+      "visible": "Rural industrialization in China, 153:",
+      "handling": "The table source uses z and a colon. Note45 on444 instead uses industrialisation with s; preserve each as printed."
+    },
+    {
+      "pdf_page": 451,
+      "visible": "in the early1980.",
+      "handling": "原图确缺1980后的s；原样保留，不作为OCR静默补写。"
+    },
+    {
+      "pdf_page": 454,
+      "visible_body": ".227",
+      "visible_note63": ".277",
+      "handling": "正文与同页注63原数值不同，均据原图保留，不用另一处覆盖。"
+    }
+  ],
+  "unresolved": [
+    {
+      "pdf_page": 433,
+      "item": "note33 final syllable of hsuan-...",
+      "raw": "bsuan-t^ii",
+      "evidence": "tmp/volume15/chapter06-native/p-433-notes-2x.png",
+      "status": "h of hsuan clear and repaired by limited prefix candidate; final vowel/diacritic of tz... not confidently distinguished in native scan, not guessed from an external title. Raw suffix retained."
+    }
+  ],
+  "maps10_11": {
+    "candidate": "data/volume15/chapter06-map10-11-english-legends-candidate.json",
+    "source_pixels_temporary_only": true,
+    "no_permanent_assets_written": true
+  },
+  "formula41_double_read": {
+    "pdf_page": 441,
+    "text_as_visible": "dQ/dt = F/t + F/C × dC/dt + F/L × dL/dt + F/Ld × dLd/dt",
+    "evidence": "tmp/volume15/chapter06-native/p-441-notes-2x.png",
+    "original_slashes_preserved": true,
+    "no_replacement_with_partial_derivative_notation": true
+  },
+  "full_chapter_technical_preparation": {
+    "pdf_range": [
+      397,
+      461
+    ],
+    "printed_range": [
+      475,
+      539
+    ],
+    "visible_original_notes": 66,
+    "tables8_through28": 21,
+    "table_data_rows": 184,
+    "table_data_cells": 940,
+    "existing_applied397_425": 188,
+    "new_unapplied426_461": 139,
+    "maps7_to11": "图7原内容被出版方移除，8/9已正式保存，10/11仅临时候选。",
+    "qualification": "分段实际看图的英文提取/注与图表技术审计，不表示中文完成或逐句语义复审，缺失图7未补造。"
+  },
+  "shared_layer_identity_unchanged": {
+    "count": 1223,
+    "hashes": {
+      "data/volume15/volume15-pages.json": "41323bfe538f753ddc5e2030da758a0048a1b4f2378dd02b9a2c07cfe8f140c1",
+      "data/volume15/volume15-extraction-corrections.json": "4efb5fed60e35e337263017ad54f3b19aa31c0ddf174be57b877d7e636c3a443",
+      "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md": "16096f0ed5ac02d27d4a365dc84d6b3636845931085dc92608ce3bac5dea817f",
+      "data/volume15/extraction-manifest.json": "a73fa1161c7b6ce43e8015f6c4d77b514fd8eeea26168cb9428bcfdb0eff5c49"
+    }
+  },
+  "original_chinese_progress_readme_modified": false,
+  "historical_reports_rewritten": false
+}

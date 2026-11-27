@@ -1,0 +1,113 @@
+{
+  "map_number": 10,
+  "pdf_page": 426,
+  "nominal_printed_page": 504,
+  "caption": "MAP 10. Treaty ports under the unequal treaties to 1911",
+  "legend": [
+    {
+      "symbol": "legend heading",
+      "text": "The treaty ports"
+    },
+    {
+      "symbol": "filled circle",
+      "text": "Original five ports opened 1842–4"
+    },
+    {
+      "symbol": "filled square",
+      "text": "Nine additional ports opened 1858–60"
+    },
+    {
+      "symbol": "open square",
+      "text": "Other ports opened by 1911"
+    },
+    {
+      "symbol": "diagonal hatching",
+      "text": "Foreign leased territories (1898)",
+      "items": [
+        {
+          "number": 1,
+          "text": "Port Arthur and Liaotung Peninsula (Kwantung) (Russian to 1905, Japanese 1905–1911)"
+        },
+        {
+          "number": 2,
+          "text": "Weihaiwei (British)"
+        },
+        {
+          "number": 3,
+          "text": "Kiaochow (German)"
+        },
+        {
+          "number": 4,
+          "text": "Kowloon New Territories (British)"
+        },
+        {
+          "number": 5,
+          "text": "Kwangchowwan (French)"
+        }
+      ]
+    },
+    {
+      "symbol": "short dashed line",
+      "text": "Neutral zones"
+    }
+  ],
+  "scale_km": {
+    "zero": "0",
+    "max_label": "1000 km"
+  },
+  "scale_miles": {
+    "zero": "0",
+    "max_label": "500 miles"
+  },
+  "embedded_printed_page_number": null,
+  "source_identity": {
+    "pdf_page": 426,
+    "printed_page": 504,
+    "size": [
+      1941,
+      2603
+    ],
+    "stream_sha256": "7050dfe719b84215fd2ad536c10e27685c52cc7f17d635e26c1c39958e480a6b",
+    "tiff_sha256": "765b17832aba228208013da3d093a3da0f0246e952fd691c25adbe26fc0896e1",
+    "png_sha256": "c3a7a89b877a3614b5562398cce2d19a351244200832abaf9de6dd0639a561cd",
+    "raw_strip_equal": true,
+    "resampled": false
+  },
+  "native_png": "tmp/volume15/chapter06-native/p-426.png",
+  "native_tiff": "tmp/volume15/chapter06-native/p-426.tiff",
+  "status": "已核并授权采用的英文图题/图例及清晰分类地名；不含中文，不声称图10全部细地名均已转录。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 426,
+    "nominal_printed_page": 504,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1941,
+      2603
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "7050dfe719b84215fd2ad536c10e27685c52cc7f17d635e26c1c39958e480a6b",
+    "original_xobject_stream_bytes": 28048,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "native_pixels_equal_reviewed_candidate": true,
+    "pdf_rotate": 0,
+    "map_number": 10,
+    "asset_tiff": "第十五卷/assets/map-10-source-p426.tiff",
+    "asset_tiff_sha256": "765b17832aba228208013da3d093a3da0f0246e952fd691c25adbe26fc0896e1",
+    "asset_png": "第十五卷/assets/map-10-source-p426.png",
+    "asset_png_sha256": "c3a7a89b877a3614b5562398cce2d19a351244200832abaf9de6dd0639a561cd",
+    "decoded_pixels_sha256": "360730012c255b3b0b56c382d8d5f3d33156e90fd33053d1a44798678eb83413",
+    "png_lossless_roundtrip_verified": true,
+    "resampled": false,
+    "cropped": false,
+    "visible_printed_page_number": false,
+    "english_labels": "data/volume15/map-10-english-labels.json",
+    "body_continuity": "425末grew from跨426/427两图接428首8.8 million tons in1978...，不割裂同一句。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-map10-11-english-legends-candidate.json",
+  "historical_candidate_sha256": "3083cefe2da53f829c99aa0084dee93cfee0966b59aa278e29ce7e205f89e929",
+  "source_caution": "Map11 caption prints 1984 and legend prints five Special Economic Zones including Hainan Island. These literal source labels are preserved without chronological correction."
+}

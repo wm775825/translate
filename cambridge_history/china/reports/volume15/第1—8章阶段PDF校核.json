@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "date": "2026-11-08",
+  "status": "前八章阶段PDF自动与实际视觉核验通过",
+  "stage_only": true,
+  "pdf": {
+    "path": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.pdf",
+    "sha256": "5bd64fd701b94ea0c4c2a8b02b37bd5e5ce9a0a64e8a33a0fe28c7c28d91b6fd",
+    "bytes": 5639675
+  },
+  "pages": 520,
+  "scope": "收录第1章另版补译（施拉姆专著物理105—203／书95—193）及第2—8章可得同版全文。第7章物理462—515／原书540—593，54原注、表29—31；第8章物理516—537／原书594—615及538空白定位，29原注。共1298条原注；全卷其余内容仍在翻译。第6章图7仅附出版方低清网页预览。",
+  "build_manifest": {
+    "path": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.build.json",
+    "sha256": "473f09d7436f376546d83486ceaabd3d6ebef18024abd4fb9c418e861845c31e",
+    "bytes": 1520511
+  },
+  "frozen_inputs": [
+    {
+      "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·中文）.md",
+      "sha256": "78598df78a150f04a0e329586c3c50d02ab66d3aa3a06cf91df6555827e98268",
+      "bytes": 265154
+    },
+    {
+      "path": "第十五卷/第02章 危机中的中国政权（中文）.md",
+      "sha256": "f3a292f28bbbd4bef6e0cfc584ea885256600fded5a3c23f15c76682c0554267",
+      "bytes": 253782
+    },
+    {
+      "path": "第十五卷/第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md",
+      "sha256": "34115770d029ca2cd6f37ab7d3ccf929f324f66675d582eca6fa0a9ff01809f5",
+      "bytes": 225660
+    },
+    {
+      "path": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
+      "sha256": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74",
+      "bytes": 252136
+    },
+    {
+      "path": "第十五卷/第05章 向美国开放（中文）.md",
+      "sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7",
+      "bytes": 171785
+    },
+    {
+      "path": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
+      "sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c",
+      "bytes": 160642
+    },
+    {
+      "path": "第十五卷/第07章 教育（中文）.md",
+      "sha256": "98fad93d6de2682455c20a7a1c80ce5ce64b772bc10a0dae04c778dde522b136",
+      "bytes": 124997
+    },
+    {
+      "path": "第十五卷/第08章 创作与政治（中文）.md",
+      "sha256": "6cab4d6cb244690d1a6ec27e1e8eaa1106e9b33ea9f0b0ea9fdc9bf310218afa",
+      "bytes": 55037
+    }
+  ],
+  "all_frozen_inputs_unchanged": true,
+  "automatic_checks": {
+    "pdf_sha256": "5bd64fd701b94ea0c4c2a8b02b37bd5e5ce9a0a64e8a33a0fe28c7c28d91b6fd",
+    "report": {
+      "path": "tmp/volume15/pdfs/chapter1-8/15-阶段译稿.qa.json",
+      "sha256": "3c42dde5bbea441cff0863bc74ceee37223ed0281c45df1d96d3e8e54318b076",
+      "bytes": 7055
+    },
+    "passed": true,
+    "issues": [],
+    "text_units_checked": 7127,
+    "text_units_not_found": 0,
+    "source_markdown_units_checked": 6936,
+    "source_markdown_units_not_found": 0,
+    "notes": 1298,
+    "note_references": 1298,
+    "named_destinations": 3435,
+    "links": {
+      "total": 3004,
+      "internal": 2972,
+      "external": 32
+    },
+    "source_physical_page_anchors": 605,
+    "all_source_anchors_including_figures_tables": 654,
+    "embedded_images_verified": [
+      {
+        "pdf_page": 95,
+        "asset": "第十五卷/assets/map-01-source-p031.jpg",
+        "pixels": [
+          1710,
+          1429
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 124,
+        "asset": "第十五卷/assets/map-02-source-p077.tiff",
+        "pixels": [
+          3379,
+          2711
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 125,
+        "asset": "第十五卷/assets/map-03-source-p079.tiff",
+        "pixels": [
+          3335,
+          2697
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 204,
+        "asset": "第十五卷/assets/map-04-source-p180.tiff",
+        "pixels": [
+          2571,
+          1855
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 205,
+        "asset": "第十五卷/assets/map-05-source-p181.tiff",
+        "pixels": [
+          2570,
+          1879
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 362,
+        "asset": "第十五卷/assets/map-06-source-p368.tiff",
+        "pixels": [
+          2870,
+          1959
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 388,
+        "asset": "第十五卷/assets/map-07-publisher-preview.jpg",
+        "pixels": [
+          800,
+          626
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 396,
+        "asset": "第十五卷/assets/map-08-source-p406.tiff",
+        "pixels": [
+          1965,
+          2533
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 397,
+        "asset": "第十五卷/assets/map-09-source-p407.tiff",
+        "pixels": [
+          1906,
+          2533
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 417,
+        "asset": "第十五卷/assets/map-10-source-p426.tiff",
+        "pixels": [
+          1941,
+          2603
+        ],
+        "rgb_pixels_identical": true
+      },
+      {
+        "pdf_page": 419,
+        "asset": "第十五卷/assets/map-11-source-p427.tiff",
+        "pixels": [
+          1925,
+          2610
+        ],
+        "rgb_pixels_identical": true
+      }
+    ],
+    "missing_glyphs": {}
+  },
+  "visual_review": {
+    "pdf_sha256": "5bd64fd701b94ea0c4c2a8b02b37bd5e5ce9a0a64e8a33a0fe28c7c28d91b6fd",
+    "passed": true,
+    "reviewer": "当前翻译代理；无本轮独立专业译者或其他技术读者",
+    "baseline_pdf_sha256": "f39eccd204b10517fdf5f565fab19e953fe78aa99110149db75ca93de0917da6",
+    "baseline_contacts_actually_viewed": 44,
+    "baseline_scope": "前版全部44张联系表覆盖520页已实际查看，发现510字面换行标记而拒绝；不以该版为核验成品。",
+    "current_contacts_generated": 44,
+    "current_contacts_actually_viewed": [
+      "505—516"
+    ],
+    "current_enlarged_pages_actually_viewed": [
+      1,
+      8,
+      9,
+      94,
+      95,
+      124,
+      125,
+      179,
+      204,
+      205,
+      227,
+      229,
+      231,
+      251,
+      252,
+      265,
+      277,
+      286,
+      289,
+      301,
+      312,
+      315,
+      327,
+      328,
+      333,
+      362,
+      370,
+      385,
+      386,
+      387,
+      388,
+      396,
+      397,
+      405,
+      406,
+      417,
+      419,
+      430,
+      432,
+      433,
+      460,
+      461,
+      462,
+      463,
+      476,
+      487,
+      488,
+      490,
+      491,
+      492,
+      501,
+      504,
+      510,
+      514,
+      518,
+      519,
+      520
+    ],
+    "local_review_basis": "前后均520页，519页逐页全文完全相同，全部命名目标页位置相同，唯一510只去掉两处字面<br/>；新版改变页及57代表页已放大复查，改变页所属联系表已看。",
+    "result": "未见未解决的重叠、裁切、图题脱离、表格字段丢失或原注接续问题；图7低清限制保留。",
+    "render_record": {
+      "path": "tmp/volume15/pdfs/chapter1-8/review-final/render-manifest.json",
+      "sha256": "90a6d21b0a024694ff0263bf90551801648fcdf3c4faa8c073cfbe543dd2b14b",
+      "bytes": 33604
+    },
+    "actual_review_record": {
+      "path": "tmp/volume15/pdfs/chapter1-8/review-final/root-visual-progress.json",
+      "sha256": "2358694dc5ad4bc0f4071c5167b24029b95cfea7d4813711dee12a26d8549870",
+      "bytes": 3122
+    },
+    "comparison_record": {
+      "path": "tmp/volume15/pdfs/chapter1-8/layout-fix-comparison.json",
+      "sha256": "43e71c2cd2de7882e272f222589438205479c4b82534d89d4cc38cb85eb853e6",
+      "bytes": 6457
+    }
+  },
+  "layout_issue_found_and_resolved": {
+    "initial_rejected_pdf_sha256": "f39eccd204b10517fdf5f565fab19e953fe78aa99110149db75ca93de0917da6",
+    "issue": "第8章三行引诗的两处HTML换行标记被印出，首次520页版本拒绝。",
+    "fix": "中文维护稿去掉两处标记，保留原三行；重新构建、自动检查并实际看改变页及代表页。",
+    "audit": {
+      "path": "tmp/volume15/pdfs/chapter1-8/initial-build-rejected.json",
+      "sha256": "00af1d6aba9a89af04a7d80576c0cc3f0092a2aff05572099436484f2d770783",
+      "bytes": 1545099
+    }
+  },
+  "limitations": [
+    "尚非全卷成品，卷首/卷末和第9—12章待完成",
+    "第1章是1989年另版补译，未恢复原卷同版缺章；词汇索引仍缺",
+    "当前翻译代理的分块核对、语言通读与PDF核验，不称独立专业精校"
+  ],
+  "previous_stage_report": "reports/volume15/第1—6章阶段PDF校核.json"
+}

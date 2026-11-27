@@ -1,0 +1,40 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "table_number": 6,
+  "source_pdf_page": 266,
+  "nominal_printed_page": 344,
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/CCITTFaxDecode",
+  "pixel_dimensions": [
+    1785,
+    2714
+  ],
+  "full_original_page_asset": "第十五卷/assets/table-06-source-page-p266.tiff",
+  "full_asset_sha256": "5db1330909c761f61078b88f94c9b24634d65cccb204b11ee9c204c544ecf4f5",
+  "original_xobject_stream_sha256": "3d23cebb5686d04ca5ab3c5d18d7fb44eef916e0d62dcd25ea7feeeb08edf86f",
+  "original_xobject_stream_bytes": 27569,
+  "tiff_strip_bytes_equal_original_stream": true,
+  "original_stream_preserved": true,
+  "cropped_table_asset": "第十五卷/assets/table-06-source-p266.png",
+  "cropped_table_asset_sha256": "8afca27e12a32aae2d639e3cceae31ea4e2a97b4b297a644234da9032c18a4d2",
+  "crop_box_native_pixels": [
+    170,
+    280,
+    1640,
+    2240
+  ],
+  "crop_dimensions": [
+    1470,
+    1960
+  ],
+  "crop_pixels_sha256": "22f2f1cafc4f31ce0653d002e65fc3c43bf09ef6ae947e85b42e24aae5b5a30d",
+  "resampled": false,
+  "crop_png_lossless_roundtrip_verified": true,
+  "english_transcription": "data/volume15/chapter04-table06-english.json",
+  "font_semantics": {
+    "boldface": "new entrants into the Politburo",
+    "capitals": "promotions within the Politburo as of the Ninth Congress"
+  },
+  "note": "完整原始页XObject以不改CCITT压缩流的TIFF容器保留；PNG按列明原像素坐标裁去页眉和表外正文，不重采样、不改原字形、粗体或大写。主技术代理已查看裁片；候选转录另经独立第二技术读者逐项复核。"
+}

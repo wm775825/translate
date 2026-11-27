@@ -1,0 +1,504 @@
+{
+  "source_key": "volume15",
+  "source_pdf": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "date": "2026-11-08",
+  "scope_physical_pages": [
+    351,
+    375
+  ],
+  "nominal_original_pages": [
+    429,
+    453
+  ],
+  "snapshot": "tmp/volume15/ch5-source-audit-351-375/page-snapshot.json",
+  "snapshot_sha256": "5a0b88c3bcfb647a890be1e23f7aadcb4913004428727954d89e51c12e5f837f",
+  "shared_page_json": "data/volume15/volume15-pages.json",
+  "shared_page_json_sha256_at_freeze": "5678a09c81a741604abc16002a0debe8f2ec07e1a8d84f1a64c8ab4af23ef6fc",
+  "base_field": "layout_text_with_recorded_corrections",
+  "scope_field_sha256": {
+    "351": "98fbf0a064619b7a5e442466247f16bae5f1c6379c9fc68c933865a8000c7124",
+    "352": "cc1a12964bcb14a30d370a2fc1fa60fc862c296205d5ae768062428fdcc1987c",
+    "353": "54969fcdb851966ba80d6eac5120b584786b67c925cbaaf8c3ff05dc1b9fea67",
+    "354": "d1f6257be437db1c19a5d05e55434c013b6cfc4c2ea1e87d0db9d97c7876d551",
+    "355": "c6580f1c1f65a01110664b98cd5bac47afd4df9fa981ec00770731aebf82f86d",
+    "356": "c96755ef8d876d4c9a1bd9c563560de29642d9ee0dd233d3230e85e56d055698",
+    "357": "da4e8c993504fe90f712d5e55e5f3d10e6492f6c8680024147ee5244472f3aa4",
+    "358": "a467aaa46343665dd518aed3c78b1c8e88f31673124d4fa68bb177addcb08bf5",
+    "359": "a3ca7c7ad0ace45d4e6a9c056d7e2d8ba6191b9763c1b9bbda014a3f3771c397",
+    "360": "de06c3dc5b025e69c2e7164d652b703bfff182c102819aea6a54aa16181ede55",
+    "361": "f64339031812495e47de865b181853b4abb734bb72f9f5272d97d30833561e02",
+    "362": "afe6d2bf1ebffb61cf71e910ac410ea94db295f00a69a50484ff001dde6bd230",
+    "363": "fbc07042dfa96509c92c2997973893689ad61c842ff58b4965d40137d2793237",
+    "364": "2c5b04937930abdf796afbd714b30a6049f4d2551c12b3364e4380d1154e51d7",
+    "365": "8d4e28864df16fd9e1ae572e861a2e2ba3e66007c1caef30b44c5b71194ec324",
+    "366": "d9f04a5211ce2b057c5337d48a6f8f732b48844b66733b389473aab40f1c2eef",
+    "367": "96f4c9f5efd0545a06ea432cb4cc0770b4278727a965eee855265ffc87f2e155",
+    "368": "feecd60aeaa8f469bf2f8aac1a61292dfed42a17d932fcbd147c04a278383030",
+    "369": "6191f170ec5b7029b8392b8bf03825f45191f19f229b859fdae7c253bc4fdfdc",
+    "370": "af8d76cd2c7adeea8adb550223e39b0f243eb12c81b2f90340aaa25807ee6cf0",
+    "371": "f6b1a34b33b722c8663efc807a34adbbd04942a4314ce0458ddad4e4d1e80ae8",
+    "372": "63bec3330fded169b0803e6d0fbe7ffe117d805e13780b45039099f8702bd6af",
+    "373": "5a677a9ca132bf4c80e0fb44476ba11f8ebe21d18578b64417adb2c5032dccb4",
+    "374": "512079a7e730afb894b2a6b247c17e3affa99d70c5edac0a3ab898d392e6d30d",
+    "375": "2fda8412af367449964577d8df360157c280d2b904d0df33f33ca9f714c7760f"
+  },
+  "created_utc": "2026-11-08T10:00:15.360503+00:00",
+  "status": "第5章351—375独立只读技术审计；49候选未应用。",
+  "candidate_file": "data/volume15/chapter5-source-candidates-351-375.json",
+  "candidate_sha256": "a37488531039bd5e1b732eebf964bc0cb598c82ec11bc07d135292c1b49f5d54",
+  "candidate_count": 49,
+  "map6_english_candidate_file": "data/volume15/chapter05-map06-candidate-english.json",
+  "map6_english_candidate_sha256": "d49bdc80faa316dfe06eb134dda5e3d7eeba75c1f167f0396f13f62df1ac0973",
+  "render_manifest": "tmp/volume15/ch5-source-audit-351-375/render-manifest.json",
+  "render_manifest_sha256": "2b9849c575127fe5f91651553316751140ffbe88176408742535f1a21f112db2",
+  "actual_visual_review": {
+    "full_pages": [
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375
+    ],
+    "full_page_count": 25,
+    "contact_sheets": [
+      "tmp/volume15/ch5-source-audit-351-375/contacts-351-362.jpg",
+      "tmp/volume15/ch5-source-audit-351-375/contacts-363-374.jpg",
+      "tmp/volume15/ch5-source-audit-351-375/contacts-375-375.jpg"
+    ],
+    "native_footer_crops": [
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p353-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p358-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p359-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p360-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p361-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p362-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p366-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p371-native-footer.png",
+      "tmp/volume15/ch5-source-audit-351-375/native-details/p373-native-footer.png"
+    ],
+    "map_native_crops": [
+      "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-west-native.png",
+      "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-east-native.png",
+      "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-legend-caption-native.png"
+    ],
+    "distinction": "生成的内嵌整图TIFF只作像素来源；实际看页为25张整页、3张联系表、9张原像素页脚及3张地图局部。"
+  },
+  "page_mapping": "本范围普通正文印429—453；368为无可见页码的整幅横向地图，446只是名义定位，未称印刷号码已见。",
+  "headings": [
+    {
+      "pdf_page": 357,
+      "level": "section",
+      "text": "THE ROAD TO NORMALIZATION, 1977–1979"
+    },
+    {
+      "pdf_page": 365,
+      "level": "subsection",
+      "text": "China's Vietnam War"
+    },
+    {
+      "pdf_page": 371,
+      "level": "subsection",
+      "text": "Twists and turns in Sino-Soviet relations"
+    }
+  ],
+  "notes": {
+    "definition_range": [
+      61,
+      100
+    ],
+    "definition_count": 40,
+    "definition_starts_by_page": {
+      "351": [
+        61
+      ],
+      "352": [
+        62,
+        63
+      ],
+      "353": [
+        64,
+        65
+      ],
+      "354": [
+        66
+      ],
+      "355": [
+        67
+      ],
+      "356": [],
+      "357": [],
+      "358": [
+        68,
+        69,
+        70,
+        71
+      ],
+      "359": [
+        72,
+        73,
+        74
+      ],
+      "360": [
+        75,
+        76,
+        77,
+        78
+      ],
+      "361": [
+        79,
+        80,
+        81
+      ],
+      "362": [
+        82,
+        83
+      ],
+      "363": [
+        84
+      ],
+      "364": [
+        85,
+        86,
+        87,
+        88
+      ],
+      "365": [],
+      "366": [
+        89
+      ],
+      "367": [],
+      "368": [],
+      "369": [
+        90
+      ],
+      "370": [
+        91
+      ],
+      "371": [
+        92
+      ],
+      "372": [
+        93,
+        94,
+        95,
+        96
+      ],
+      "373": [
+        97,
+        98
+      ],
+      "374": [
+        99
+      ],
+      "375": [
+        100
+      ]
+    },
+    "cross_page_notes_observed": [],
+    "all_numbers_visually_present_once_as_definitions": true,
+    "important_ocr": [
+      {
+        "pdf_page": 352,
+        "note": 63,
+        "error": "label65"
+      },
+      {
+        "pdf_page": 353,
+        "note": 65,
+        "error": "label6j/date1975,source1973"
+      },
+      {
+        "pdf_page": 374,
+        "note": 99,
+        "error": "bodycallreadasquote"
+      }
+    ],
+    "packed_definition_lines": [
+      [
+        352,
+        62,
+        63
+      ],
+      [
+        358,
+        70,
+        71
+      ],
+      [
+        364,
+        85,
+        86
+      ],
+      [
+        372,
+        94,
+        95
+      ]
+    ],
+    "last_note100_complete_on375": true
+  },
+  "cross_page_body_context": [
+    {
+      "from": 351,
+      "to": 352,
+      "end": "1972, when",
+      "start": "Mao understood",
+      "across_map6": false
+    },
+    {
+      "from": 352,
+      "to": 353,
+      "end": "various regions",
+      "start": "and countries",
+      "across_map6": false
+    },
+    {
+      "from": 353,
+      "to": 354,
+      "end": "officials had spoken",
+      "start": "ominously",
+      "across_map6": false
+    },
+    {
+      "from": 354,
+      "to": 355,
+      "end": "in the web of",
+      "start": "\"great power politics,\"",
+      "across_map6": false
+    },
+    {
+      "from": 355,
+      "to": 356,
+      "end": "In January 1975, Mao",
+      "start": "pointedly abstained",
+      "across_map6": false
+    },
+    {
+      "from": 356,
+      "to": 357,
+      "end": "harsh denunci-",
+      "start": "ation of U.S. policy",
+      "across_map6": false
+    },
+    {
+      "from": 357,
+      "to": 358,
+      "end": "the laborious",
+      "start": "process of cultivating",
+      "across_map6": false
+    },
+    {
+      "from": 358,
+      "to": 359,
+      "end": "The three",
+      "start": "conditions were",
+      "across_map6": false
+    },
+    {
+      "from": 359,
+      "to": 360,
+      "end": "in 20 years or",
+      "start": "so \"",
+      "across_map6": false
+    },
+    {
+      "from": 360,
+      "to": 361,
+      "end": "Hua Kuo-feng pro-",
+      "start": "posed a ten-year",
+      "across_map6": false
+    },
+    {
+      "from": 361,
+      "to": 362,
+      "end": "Taiwan issue, sig-",
+      "start": "naling U.S. readiness",
+      "across_map6": false
+    },
+    {
+      "from": 362,
+      "to": 363,
+      "end": "had seemingly been",
+      "start": "able to persuade",
+      "across_map6": false
+    },
+    {
+      "from": 364,
+      "to": 365,
+      "end": "American decision",
+      "start": "making was",
+      "across_map6": false
+    },
+    {
+      "from": 365,
+      "to": 366,
+      "end": "time of Kis-",
+      "start": "singer's secret trip",
+      "across_map6": false
+    },
+    {
+      "from": 366,
+      "to": 367,
+      "end": "unambiguous or irrev-",
+      "start": "ocable until",
+      "across_map6": false
+    },
+    {
+      "from": 367,
+      "to": 369,
+      "end": "first \"proxy war\"",
+      "start": "between the Soviet Union and China",
+      "across_map6": true
+    },
+    {
+      "from": 369,
+      "to": 370,
+      "end": "actions in Cam-",
+      "start": "bodia presented China",
+      "across_map6": false
+    },
+    {
+      "from": 370,
+      "to": 371,
+      "end": "substantially. Thus,",
+      "start": "the punitive war",
+      "across_map6": false
+    },
+    {
+      "from": 371,
+      "to": 372,
+      "end": "the Chinese had",
+      "start": "anticipated.93",
+      "across_map6": false
+    },
+    {
+      "from": 373,
+      "to": 374,
+      "end": "along with Ch'en Yun)",
+      "start": "had advocated",
+      "across_map6": false
+    },
+    {
+      "from": 374,
+      "to": 375,
+      "end": "Washington - could",
+      "start": "afford to appear",
+      "across_map6": false
+    }
+  ],
+  "quotation_notes": [
+    {
+      "pages": [
+        359,
+        360
+      ],
+      "ends_at_note": 75,
+      "finding": "跨页缩进引文；West、so后的4点省略标记及frighten[ing]左括号恢复。"
+    },
+    {
+      "pages": [
+        361
+      ],
+      "notes": [
+        80,
+        81
+      ],
+      "finding": "行内及缩进引文有3处4点省略号漏提，不能删去或当句间普通空格。"
+    },
+    {
+      "pages": [
+        375,
+        376
+      ],
+      "finding": "375页末引语between the未完；376不在本轮实际看页范围，接续前须读。"
+    }
+  ],
+  "source_wording_to_preserve": [
+    {
+      "pdf_page": 358,
+      "location": "note68 title",
+      "source_reading": "Communist Party to China",
+      "handling": "原像素确印to，不按标准书名静默改of。"
+    },
+    {
+      "pdf_page": 369,
+      "location": "body first paragraph",
+      "source_reading": "global rather then a regional context",
+      "handling": "原图确印then，保留原书措辞，不当OCR修than。"
+    }
+  ],
+  "map6": {
+    "physical_page": 368,
+    "nominal_original_page": 446,
+    "printed_page_number_visible": false,
+    "native_pixels": [
+      2870,
+      1959
+    ],
+    "native_image_sha256": "f22933c27bbba494b7e2001974f8a90e2c6c481a4be79d01fbd202c37c0e64e2",
+    "legend_and_caption_read": true,
+    "geographic_label_count": 17,
+    "not_translated": true
+  },
+  "numeric_readbacks": {
+    "353_note65_report_date": "24 August1973",
+    "360_note78_memo_date": "5 October1979",
+    "361_body_projects": 120,
+    "361_body_capital_investment": "$600billion",
+    "361_body_imports": "$60–70billion",
+    "361_body_Japan_agreement": "$20billion",
+    "362_note83": "1235–49",
+    "366_note89_years": "1975–1979",
+    "371_note92": "CQ105(March1986),23",
+    "373_note97_locator": 39
+  },
+  "validation": {
+    "source_hash_verified": true,
+    "49_find_spans_unique_in_original_and_current_fields": true,
+    "49_can_apply_sequentially_in_memory": true,
+    "audited_scope_unchanged_when_saved": true,
+    "shared_page_json_sha256_when_saved": "5678a09c81a741604abc16002a0debe8f2ec07e1a8d84f1a64c8ab4af23ef6fc",
+    "shared_applied_count_when_saved": 878,
+    "shared_sources_written": false
+  },
+  "machine_glyph_screen": {
+    "replacement_character_count": 0,
+    "CID_placeholders": [],
+    "limit": "这些扫描不证明无OCR或无漏译。"
+  },
+  "limits": [
+    "未翻译或修改中文、进度、README、共有源数据、英文底稿或阅读PDF。",
+    "未看350或376，不认定本范围两端之外的接续已核。",
+    "无跨页原注仅说明本轮61—100；不泛化全章。",
+    "地图只保存英文图题/图例/17标签及像素身份；没有恢复中文地名或历史边界解释。",
+    "不把页锚/注号连续当语义完整性证明。"
+  ],
+  "written_paths": [
+    "data/volume15/chapter5-source-candidates-351-375.json",
+    "data/volume15/chapter05-map06-candidate-english.json",
+    "reports/volume15/2026-11-08_第5章源页351-375技术审计.json",
+    "tmp/volume15/ch5-source-audit-351-375/render-manifest.json",
+    "tmp/volume15/ch5-source-audit-351-375/details-manifest.json"
+  ]
+}

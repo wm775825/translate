@@ -1,0 +1,246 @@
+{
+  "date": "2026-11-08",
+  "status": "第6章444–461只读技术审计完成，56候选未应用",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    444,
+    461
+  ],
+  "nominal_printed_page_range": [
+    522,
+    539
+  ],
+  "scope": "实际看原图核英文提取/原注/三表与结尾边界；不是全段逐句语义审计。",
+  "candidate_file": "data/volume15/chapter06-corrections-candidates-p444-461.json",
+  "candidate_sha256": "81ab37c1ed860665682c01cd4f91e8323d572526094cc16c50efc79382ca8e34",
+  "candidate_count": 56,
+  "applied": false,
+  "tables": {
+    "file": "data/volume15/chapter06-tables26-28-english-candidates.json",
+    "sha256": "3c371bc66d6c0068232b7724821f5d74b8ee1612d13cdfea285f1a747beae631",
+    "tables": [
+      26,
+      27,
+      28
+    ],
+    "rows": 25,
+    "data_cells": 75,
+    "independent_reading": {
+      "record": "tmp/volume15/chapter06-tables26-28-independent-matrix.json",
+      "sha256": "e2b227bb40aaec972f14113bd629f2d74b47ad7c16e75b965a2dceaa71fc8bcb",
+      "all75_cells_and25_year_labels_equal": true,
+      "scope": "Second technical reader did not read the primary matrix or correction JSON. Suspect cells had been identified beforehand; this is independent source-image re-reading, not a claim of completely cue-free blind review."
+    }
+  },
+  "original_notes": {
+    "range": [
+      44,
+      66
+    ],
+    "count": 23,
+    "cross_page_definitions": [],
+    "inventory": "data/volume15/chapter06-note-inventory-p444-461.json"
+  },
+  "headings": [
+    {
+      "pdf_page": 446,
+      "printed_page": 524,
+      "text": "RURAL POLICY CHANGES AFTER1979"
+    },
+    {
+      "pdf_page": 453,
+      "printed_page": 531,
+      "text": "Income distribution"
+    },
+    {
+      "pdf_page": 456,
+      "printed_page": 534,
+      "text": "CONCLUSIONS"
+    }
+  ],
+  "source_cautions": [
+    {
+      "pdf_page": 445,
+      "item": "Table26 source bibliography",
+      "visible": "Rural industrialization in China, 153:",
+      "handling": "The table source uses z and a colon. Note45 on444 instead uses industrialisation with s; preserve each as printed."
+    },
+    {
+      "pdf_page": 451,
+      "visible": "in the early1980.",
+      "handling": "原图确缺1980后的s；原样保留，不作为OCR静默补写。"
+    },
+    {
+      "pdf_page": 454,
+      "visible_body": ".227",
+      "visible_note63": ".277",
+      "handling": "正文与同页注63原数值不同，均据原图保留，不用另一处覆盖。"
+    }
+  ],
+  "end_boundary": {
+    "chapter": 6,
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "opening_pdf_page": 397,
+    "opening_printed_page": 475,
+    "last_body_pdf_page": 461,
+    "last_body_printed_page": 539,
+    "last_body_text": "and that was still in evidence in modified form in the early1970s.",
+    "last_original_note": {
+      "number": 66,
+      "pdf_page": 456,
+      "printed_page": 534
+    },
+    "following_page": {
+      "pdf_page": 462,
+      "printed_page": 540,
+      "heading": "CHAPTER7 EDUCATION",
+      "new_note_sequence_starts": 1
+    },
+    "blank_or_part_page_between": false,
+    "actual_viewed": [
+      "tmp/volume15/main-visual/detail-p-456.png",
+      "tmp/volume15/main-visual/detail-p-460.png",
+      "tmp/volume15/main-visual/detail-p-461.png",
+      "tmp/volume15/main-visual/detail-p-462.png"
+    ],
+    "conclusion": "正文与结尾句确在461终止，462已起第7章；章末不是靠目录相邻起页反推。"
+  },
+  "actual_viewed": [
+    {
+      "path": "tmp/volume15/main-visual/detail-p-444.png",
+      "sha256": "efaa7d5f0190ab3c71dc1d461f84234339deeb2852f5dee44fd76d77fcae9c63"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-445.png",
+      "sha256": "3890d43496dbc5dd76691628c6e2a773eac66ad30bb7dc95c179f345cfdff6c3"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-446.png",
+      "sha256": "5f7befeade3805b647e72aac03622827ed29cc509cc0eea1a83c7f07c6be4a5b"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-447.png",
+      "sha256": "9e14fdbecfc1087b8771035b0d0f598891f756c206d7edd2bc82a5ce527d1c4a"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-448.png",
+      "sha256": "b0060d1fa7f4e0dc5a1862f5093d3cfbe9761bdab30fb1811b26c63554c21e4d"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-449.png",
+      "sha256": "5b0a00cd034bf7331a3f4191d901312f9f06daa31ca6c92d7f05a282a86300e0"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-450.png",
+      "sha256": "7394ba20b56e5c3c8b94f22ff0e722a7d9a583003e4d894e6398c971813aa0bc"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-451.png",
+      "sha256": "520937075ed6066c8515e97c8cd5ccb3ca76532319ce9e5fc00b2df93706f0e8"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-452.png",
+      "sha256": "04e8ef3d4dfd35efead12342b8603bb6c01730979913ec31a849b03df4892d88"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-453.png",
+      "sha256": "03c1a0f7ab98020d5a71e3cf20520b93f87578added7578e48fa4d9e064dd19e"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-454.png",
+      "sha256": "80214486199fe6e9f2168af683e34f13269b08d38227d4b30177acbcee864434"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-455.png",
+      "sha256": "e56316aa9b7702d51dc63ef42cae368cb93559fa6c472d2b623be5595bdd7589"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-456.png",
+      "sha256": "beacc11b1f114c046cea48819822cb23acaa12f1fab4037a7d3a9094a8175792"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-457.png",
+      "sha256": "8eab69e0ff165ec2ac1a97e5d47a0a81f491d684121c4df722a9228844ac4d60"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-458.png",
+      "sha256": "e600d8d9d64ac96d429ff3f117db7dc1c0375013f30730433c303a534d01884a"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-459.png",
+      "sha256": "ac1ab0aa6e4f1c71b4227b20a1fb93162d409565ed5ae189d977b5e0b59e45de"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-460.png",
+      "sha256": "a419dcc44d934266492b790befb7857c5fb8d8b2df151bc16f3b4780af14db67"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-461.png",
+      "sha256": "a2896520175329b315f116101746c8ea1d0a8cf3eece9e9c1165978fb108a433"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-462.png",
+      "sha256": "68253be2399277b6f32382febf2d995ac44a43d990371950e6ebd92e677836c1"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-445-table.png",
+      "sha256": "5aeb30dbf87808eee9564b5fa4afad27b30b32fd761577880fa127d1db734ccd"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-451-table.png",
+      "sha256": "32e9e54adec48ab5f29ff9e073393097074ab89b0d3de9a3dda98106bd8d65a6"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-456-table.png",
+      "sha256": "37a249a88faf75515db5d73ce4c35904d30547eb0b52756d95b9970980a1834f"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-445-notes.png",
+      "sha256": "7c93f91b007038be137fd7d6a2dc50972c0cc91375ce4004eacfee26b8c2af0d"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-447-notes.png",
+      "sha256": "ba1a2800e21663c9a1ac86311ea272a44706809e7bfecc249cdc947c3c5daa76"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-448-notes.png",
+      "sha256": "ffa55761afd778de594bbab3c9098bc77ebf9160e37d0f29807248a08fe96eae"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-452-notes.png",
+      "sha256": "dfcfe2fe5f811d5a5c588f83c3e9f5ea0ac79c83d8128d210751f4e932659825"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-454-notes.png",
+      "sha256": "25cbc732b4e28d2edf2495746f76e8d3110e2e5b79d4455ae0684345ef92a2b2"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-441-notes-2x.png",
+      "sha256": "2a8b46e7a1104ca9ff2f66522ac1c720dfdfa18a9071b808a3751b4473fe28d3"
+    },
+    {
+      "path": "tmp/volume15/chapter06-native/p-433-notes-2x.png",
+      "sha256": "2c666af3b14b3d842104c82fedeccf3bb085afd2fa90fcc509437373089340c8"
+    }
+  ],
+  "prepared_not_equivalent_to_viewed": {
+    "130dpi_pages": [
+      444,
+      462
+    ],
+    "260dpi_pages": [
+      444,
+      462
+    ],
+    "native_full_pages": [
+      444,
+      461
+    ],
+    "contacts": "main-contact-426-430至main-contact-461-462已生成；本主核未声称全部联系表已看。"
+  },
+  "original_pdf_modified": false,
+  "shared_pages_corrections_english_written": false,
+  "chinese_progress_readme_written": false
+}

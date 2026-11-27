@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "scope": "授权串行应用第6章426–461核定139条；不改中文、README及进度。",
+  "prior_count": 1223,
+  "added_count": 139,
+  "current_count": 1362,
+  "prior1223_exact_prefix_preserved": true,
+  "all_raw_and_current_sequential_find_matches_unique": true,
+  "duplicate_or_conflicting_rows": 0,
+  "all_raw_fields_equal_946_pages": true,
+  "raw_fields_serialized_sha256_before_and_after": "35f436a020f0b1202614d53da907bb47bc56931ddbef9711c759c5af3d1b489b",
+  "outside426_461_corrected_text_and_ids_unchanged_pages": 910,
+  "changed_pdf_pages": [
+    428,
+    429,
+    430,
+    431,
+    433,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442,
+    443,
+    444,
+    445,
+    446,
+    447,
+    448,
+    449,
+    450,
+    451,
+    452,
+    453,
+    454,
+    455,
+    456
+  ],
+  "all_expected_text_matches_simulation": true,
+  "p260_unresolved_glyph_unchanged": true,
+  "p433_unresolved_suffix_retained": "hsuan-t^ii",
+  "source_cautions_retained": [
+    {
+      "pdf_page": 429,
+      "item": "Table21",
+      "text": "Header All industry and note Total industry differ literally. Both retained."
+    },
+    {
+      "pdf_page": 435,
+      "item": "body",
+      "text": "Scan itself has a small dot between disturbed and by; no silent OCR repair is proposed for disturbed.by."
+    },
+    {
+      "pdf_page": 437,
+      "item": "body",
+      "text": "Scan itself has a dot at the left immediately before agriculture in item2; not a new list marker. Raw retained and source mark recorded."
+    },
+    {
+      "pdf_page": 441,
+      "item": "note41",
+      "text": "Derivative-looking equation is printed with ordinary slashes F/t, F/C, F/L and F/Ld. No mathematical modernization or correction is proposed."
+    },
+    {
+      "pdf_page": 442,
+      "item": "table25 note b",
+      "text": "KMJP 7, December 1978 is the literal source sequence and punctuation."
+    },
+    {
+      "pdf_page": 442,
+      "item": "table25 note d",
+      "text": "The source prints Data ... indicates. Grammar retained."
+    },
+    {
+      "pdf_page": 427,
+      "item": "map11",
+      "text": "Caption 1984 coexists with legend five Special Economic Zones and Hainan Island. No correction based on external chronology."
+    },
+    {
+      "pdf_page": 445,
+      "item": "Table26 source bibliography",
+      "visible": "Rural industrialization in China, 153:",
+      "handling": "The table source uses z and a colon. Note45 on444 instead uses industrialisation with s; preserve each as printed."
+    },
+    {
+      "pdf_page": 451,
+      "visible": "in the early1980.",
+      "handling": "原图确缺1980后的s；原样保留，不作为OCR静默补写。"
+    },
+    {
+      "pdf_page": 454,
+      "visible_body": ".227",
+      "visible_note63": ".277",
+      "handling": "正文与同页注63原数值不同，均据原图保留，不用另一处覆盖。"
+    }
+  ],
+  "raw_extraction_and_supplement_files_byte_identical": {
+    "data/volume15/schram-pages.json": "66b46c13e6c39b8647b213903128f828be280e68b42d4c906833dbbd4d20a21e",
+    "第十五卷/第01章 毛泽东思想：1949—1976（补译·英文）.md": "9e067461a4624db09c1da215eb0d291076d944a21e497b1c0b862369692d3caf",
+    "tmp/volume15/source-text/volume15-layout.txt": "82e6fe434ea0f70df61c66056a0f555337d0238b77f66546a1b8a07bca0e328a",
+    "tmp/volume15/source-text/schram-layout.txt": "b7b8f5e7cb6f8fc686ef39fd81eb1225783aa8905470551cb2ba79fc62cbca74"
+  },
+  "historical_candidate_files_byte_identical": {
+    "data/volume15/chapter06-corrections-candidates-p426-443.json": "e725a59fb34e6e7cf729245bf672b91b31c7b4f5951f6e1194eb6b7088616a95",
+    "data/volume15/chapter06-corrections-candidates-p444-461.json": "81ab37c1ed860665682c01cd4f91e8323d572526094cc16c50efc79382ca8e34",
+    "data/volume15/chapter06-corrections-candidates-p426-461-merged.json": "91ab8cdc3cb8ba62c66c595af0edf2ecd1b39911752467d5cfeb896b09aaba5c"
+  },
+  "current_identity": {
+    "volume15_pages_sha256": "d05df61ebded371747f88a13f689421586edc8099228765d21362cab21f84c3b",
+    "main_correction_layer_sha256": "6eac920a46fb635dc50204593b19cceb97a500d5518e83c4f88094c07334eec1",
+    "main_english_manuscript_sha256": "0dac53a10b60c326dadcd74830659b771598d0201efb2d86112be1cc1d043e22",
+    "extraction_manifest_sha256": "564d864941e3318c7a708f8e13a6d18497ab34f945e1676fcc5e5b1765d7d153"
+  },
+  "chapter06_original_notes": 66,
+  "chapter06_tables": 21,
+  "chapter06_table_data_cells": 940,
+  "audit_report": "reports/volume15/2026-11-08_第6章426-461技术审计及候选合并.json",
+  "chinese_progress_readme_modified_by_operation": false,
+  "original_pdf_modified": false,
+  "git_commit_made": false,
+  "claim_limit": "历史候选applied=false保留形成时身份，实际应用以本报告和共有层为准；技术校核不等于全章逐句语义复核。"
+}

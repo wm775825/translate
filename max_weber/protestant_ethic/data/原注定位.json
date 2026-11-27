@@ -1,0 +1,3033 @@
+{
+  "source_sha256": "46ada72fe85b3f8a0703ab1d864b740486a2e78ab1206d6f6a2427ec0ae63b2f",
+  "scope": "按原PDF的字号与原图定位。第78号未见正文呼应，第271号为基线数字。第59号以后底本不附注文本。中文保留跨页整句，部分注号所在Seite与德文物理页有一页之差。",
+  "notes": {
+    "1": {
+      "reference": {
+        "source_page": 4,
+        "chinese_seite": 4
+      },
+      "definition": {
+        "source_page": 10,
+        "chinese_seite": 10
+      }
+    },
+    "2": {
+      "reference": {
+        "source_page": 5,
+        "chinese_seite": 5
+      },
+      "definition": {
+        "source_page": 10,
+        "chinese_seite": 10
+      }
+    },
+    "3": {
+      "reference": {
+        "source_page": 8,
+        "chinese_seite": 8
+      },
+      "definition": {
+        "source_page": 10,
+        "chinese_seite": 10
+      }
+    },
+    "4": {
+      "reference": {
+        "source_page": 8,
+        "chinese_seite": 8
+      },
+      "definition": {
+        "source_page": 10,
+        "chinese_seite": 10
+      }
+    },
+    "5": {
+      "reference": {
+        "source_page": 9,
+        "chinese_seite": 9
+      },
+      "definition": {
+        "source_page": 10,
+        "chinese_seite": 10
+      }
+    },
+    "6": {
+      "reference": {
+        "source_page": 11,
+        "chinese_seite": 11
+      },
+      "definition": {
+        "source_page": 16,
+        "chinese_seite": 16
+      }
+    },
+    "7": {
+      "reference": {
+        "source_page": 11,
+        "chinese_seite": 11
+      },
+      "definition": {
+        "source_page": 16,
+        "chinese_seite": 16
+      }
+    },
+    "8": {
+      "reference": {
+        "source_page": 11,
+        "chinese_seite": 11
+      },
+      "definition": {
+        "source_page": 16,
+        "chinese_seite": 16
+      }
+    },
+    "9": {
+      "reference": {
+        "source_page": 11,
+        "chinese_seite": 11
+      },
+      "definition": {
+        "source_page": 16,
+        "chinese_seite": 16
+      }
+    },
+    "10": {
+      "reference": {
+        "source_page": 11,
+        "chinese_seite": 11
+      },
+      "definition": {
+        "source_page": 16,
+        "chinese_seite": 16
+      }
+    },
+    "11": {
+      "reference": {
+        "source_page": 11,
+        "chinese_seite": 11
+      },
+      "definition": {
+        "source_page": 17,
+        "chinese_seite": 17,
+        "context": "，第21页。）11 关于这一点"
+      }
+    },
+    "12": {
+      "reference": {
+        "source_page": 11,
+        "chinese_seite": 11
+      },
+      "definition": {
+        "source_page": 17,
+        "chinese_seite": 17,
+        "context": "作的全部论述。12 关于巴登，"
+      }
+    },
+    "13": {
+      "reference": {
+        "source_page": 12,
+        "chinese_seite": 12
+      },
+      "definition": {
+        "source_page": 17,
+        "chinese_seite": 17
+      }
+    },
+    "14": {
+      "reference": {
+        "source_page": 12,
+        "chinese_seite": 12
+      },
+      "definition": {
+        "source_page": 17,
+        "chinese_seite": 17
+      }
+    },
+    "15": {
+      "reference": {
+        "source_page": 12,
+        "chinese_seite": 12
+      },
+      "definition": {
+        "source_page": 17,
+        "chinese_seite": 17
+      }
+    },
+    "16": {
+      "reference": {
+        "source_page": 12,
+        "chinese_seite": 12
+      },
+      "definition": {
+        "source_page": 17,
+        "chinese_seite": 17,
+        "context": "以及书末诸表。16 尤其清楚地"
+      }
+    },
+    "17": {
+      "reference": {
+        "source_page": 13,
+        "chinese_seite": 13
+      },
+      "definition": {
+        "source_page": 17,
+        "chinese_seite": 17
+      }
+    },
+    "18": {
+      "reference": {
+        "source_page": 13,
+        "chinese_seite": 13
+      },
+      "definition": {
+        "source_page": 17,
+        "chinese_seite": 17,
+        "context": "约，普特南。）18 这当然并不"
+      }
+    },
+    "19": {
+      "reference": {
+        "source_page": 13,
+        "chinese_seite": 13
+      },
+      "definition": {
+        "source_page": 18,
+        "chinese_seite": 18
+      }
+    },
+    "20": {
+      "reference": {
+        "source_page": 14,
+        "chinese_seite": 13
+      },
+      "definition": {
+        "source_page": 18,
+        "chinese_seite": 18
+      }
+    },
+    "21": {
+      "reference": {
+        "source_page": 14,
+        "chinese_seite": 14
+      },
+      "definition": {
+        "source_page": 18,
+        "chinese_seite": 18
+      }
+    },
+    "22": {
+      "reference": {
+        "source_page": 14,
+        "chinese_seite": 14
+      },
+      "definition": {
+        "source_page": 18,
+        "chinese_seite": 18
+      }
+    },
+    "23": {
+      "reference": {
+        "source_page": 14,
+        "chinese_seite": 14
+      },
+      "definition": {
+        "source_page": 18,
+        "chinese_seite": 18,
+        "context": "何作用。）\n\n23 《黑森林经"
+      }
+    },
+    "24": {
+      "reference": {
+        "source_page": 14,
+        "chinese_seite": 14
+      },
+      "definition": {
+        "source_page": 18,
+        "chinese_seite": 18
+      }
+    },
+    "25": {
+      "reference": {
+        "source_page": 14,
+        "chinese_seite": 14
+      },
+      "definition": {
+        "source_page": 18,
+        "chinese_seite": 18
+      }
+    },
+    "26": {
+      "reference": {
+        "source_page": 14,
+        "chinese_seite": 14
+      },
+      "definition": {
+        "source_page": 18,
+        "chinese_seite": 18
+      }
+    },
+    "27": {
+      "reference": {
+        "source_page": 15,
+        "chinese_seite": 15
+      },
+      "definition": {
+        "source_page": 19,
+        "chinese_seite": 19
+      }
+    },
+    "28": {
+      "reference": {
+        "source_page": 15,
+        "chinese_seite": 15
+      },
+      "definition": {
+        "source_page": 19,
+        "chinese_seite": 19
+      }
+    },
+    "29": {
+      "reference": {
+        "source_page": 15,
+        "chinese_seite": 15
+      },
+      "definition": {
+        "source_page": 19,
+        "chinese_seite": 19
+      }
+    },
+    "30": {
+      "reference": {
+        "source_page": 21,
+        "chinese_seite": 21
+      },
+      "definition": {
+        "source_page": 34,
+        "chinese_seite": 34
+      }
+    },
+    "31": {
+      "reference": {
+        "source_page": 21,
+        "chinese_seite": 21
+      },
+      "definition": {
+        "source_page": 34,
+        "chinese_seite": 34
+      }
+    },
+    "32": {
+      "reference": {
+        "source_page": 22,
+        "chinese_seite": 22
+      },
+      "definition": {
+        "source_page": 34,
+        "chinese_seite": 34
+      }
+    },
+    "33": {
+      "reference": {
+        "source_page": 22,
+        "chinese_seite": 22
+      },
+      "definition": {
+        "source_page": 34,
+        "chinese_seite": 34
+      }
+    },
+    "34": {
+      "reference": {
+        "source_page": 22,
+        "chinese_seite": 22
+      },
+      "definition": {
+        "source_page": 34,
+        "chinese_seite": 34
+      }
+    },
+    "35": {
+      "reference": {
+        "source_page": 22,
+        "chinese_seite": 22
+      },
+      "definition": {
+        "source_page": 34,
+        "chinese_seite": 34
+      }
+    },
+    "36": {
+      "reference": {
+        "source_page": 22,
+        "chinese_seite": 22
+      },
+      "definition": {
+        "source_page": 34,
+        "chinese_seite": 34
+      }
+    },
+    "37": {
+      "reference": {
+        "source_page": 22,
+        "chinese_seite": 22
+      },
+      "definition": {
+        "source_page": 34,
+        "chinese_seite": 34
+      }
+    },
+    "38": {
+      "reference": {
+        "source_page": 23,
+        "chinese_seite": 23
+      },
+      "definition": {
+        "source_page": 35,
+        "chinese_seite": 35
+      }
+    },
+    "39": {
+      "reference": {
+        "source_page": 23,
+        "chinese_seite": 23
+      },
+      "definition": {
+        "source_page": 35,
+        "chinese_seite": 35
+      }
+    },
+    "40": {
+      "reference": {
+        "source_page": 24,
+        "chinese_seite": 24
+      },
+      "definition": {
+        "source_page": 35,
+        "chinese_seite": 35
+      }
+    },
+    "41": {
+      "reference": {
+        "source_page": 24,
+        "chinese_seite": 24
+      },
+      "definition": {
+        "source_page": 37,
+        "chinese_seite": 37
+      }
+    },
+    "42": {
+      "reference": {
+        "source_page": 24,
+        "chinese_seite": 24
+      },
+      "definition": {
+        "source_page": 37,
+        "chinese_seite": 37
+      }
+    },
+    "43": {
+      "reference": {
+        "source_page": 26,
+        "chinese_seite": 26
+      },
+      "definition": {
+        "source_page": 37,
+        "chinese_seite": 37
+      }
+    },
+    "44": {
+      "reference": {
+        "source_page": 26,
+        "chinese_seite": 26
+      },
+      "definition": {
+        "source_page": 37,
+        "chinese_seite": 37
+      }
+    },
+    "45": {
+      "reference": {
+        "source_page": 27,
+        "chinese_seite": 27
+      },
+      "definition": {
+        "source_page": 37,
+        "chinese_seite": 37
+      }
+    },
+    "46": {
+      "reference": {
+        "source_page": 27,
+        "chinese_seite": 27
+      },
+      "definition": {
+        "source_page": 37,
+        "chinese_seite": 37
+      }
+    },
+    "47": {
+      "reference": {
+        "source_page": 27,
+        "chinese_seite": 27
+      },
+      "definition": {
+        "source_page": 37,
+        "chinese_seite": 37
+      }
+    },
+    "48": {
+      "reference": {
+        "source_page": 27,
+        "chinese_seite": 27
+      },
+      "definition": {
+        "source_page": 37,
+        "chinese_seite": 37
+      }
+    },
+    "49": {
+      "reference": {
+        "source_page": 28,
+        "chinese_seite": 27
+      },
+      "definition": {
+        "source_page": 37,
+        "chinese_seite": 37
+      }
+    },
+    "50": {
+      "reference": {
+        "source_page": 28,
+        "chinese_seite": 28
+      },
+      "definition": {
+        "source_page": 38,
+        "chinese_seite": 38
+      }
+    },
+    "51": {
+      "reference": {
+        "source_page": 28,
+        "chinese_seite": 28
+      },
+      "definition": {
+        "source_page": 38,
+        "chinese_seite": 38
+      }
+    },
+    "52": {
+      "reference": {
+        "source_page": 28,
+        "chinese_seite": 28
+      },
+      "definition": {
+        "source_page": 38,
+        "chinese_seite": 38
+      }
+    },
+    "53": {
+      "reference": {
+        "source_page": 29,
+        "chinese_seite": 29
+      },
+      "definition": {
+        "source_page": 38,
+        "chinese_seite": 38
+      }
+    },
+    "54": {
+      "reference": {
+        "source_page": 29,
+        "chinese_seite": 29
+      },
+      "definition": {
+        "source_page": 38,
+        "chinese_seite": 38
+      }
+    },
+    "55": {
+      "reference": {
+        "source_page": 30,
+        "chinese_seite": 30
+      },
+      "definition": {
+        "source_page": 38,
+        "chinese_seite": 38
+      }
+    },
+    "56": {
+      "reference": {
+        "source_page": 31,
+        "chinese_seite": 31
+      },
+      "definition": {
+        "source_page": 38,
+        "chinese_seite": 38
+      }
+    },
+    "57": {
+      "reference": {
+        "source_page": 31,
+        "chinese_seite": 31
+      },
+      "definition": {
+        "source_page": 39,
+        "chinese_seite": 39
+      }
+    },
+    "58": {
+      "reference": {
+        "source_page": 32,
+        "chinese_seite": 32
+      },
+      "definition": {
+        "source_page": 40,
+        "chinese_seite": 40
+      }
+    },
+    "59": {
+      "reference": {
+        "source_page": 41,
+        "chinese_seite": 41
+      }
+    },
+    "60": {
+      "reference": {
+        "source_page": 41,
+        "chinese_seite": 41
+      }
+    },
+    "61": {
+      "reference": {
+        "source_page": 41,
+        "chinese_seite": 41
+      }
+    },
+    "62": {
+      "reference": {
+        "source_page": 41,
+        "chinese_seite": 41
+      }
+    },
+    "63": {
+      "reference": {
+        "source_page": 41,
+        "chinese_seite": 41
+      }
+    },
+    "64": {
+      "reference": {
+        "source_page": 41,
+        "chinese_seite": 41
+      }
+    },
+    "65": {
+      "reference": {
+        "source_page": 41,
+        "chinese_seite": 41
+      }
+    },
+    "66": {
+      "reference": {
+        "source_page": 42,
+        "chinese_seite": 42
+      }
+    },
+    "67": {
+      "reference": {
+        "source_page": 42,
+        "chinese_seite": 42
+      }
+    },
+    "68": {
+      "reference": {
+        "source_page": 42,
+        "chinese_seite": 42
+      }
+    },
+    "69": {
+      "reference": {
+        "source_page": 42,
+        "chinese_seite": 42
+      }
+    },
+    "70": {
+      "reference": {
+        "source_page": 42,
+        "chinese_seite": 42
+      }
+    },
+    "71": {
+      "reference": {
+        "source_page": 42,
+        "chinese_seite": 42
+      }
+    },
+    "72": {
+      "reference": {
+        "source_page": 42,
+        "chinese_seite": 42
+      }
+    },
+    "73": {
+      "reference": {
+        "source_page": 43,
+        "chinese_seite": 43
+      }
+    },
+    "74": {
+      "reference": {
+        "source_page": 43,
+        "chinese_seite": 43
+      }
+    },
+    "75": {
+      "reference": {
+        "source_page": 43,
+        "chinese_seite": 43
+      }
+    },
+    "76": {
+      "reference": {
+        "source_page": 43,
+        "chinese_seite": 43
+      }
+    },
+    "77": {
+      "reference": {
+        "source_page": 43,
+        "chinese_seite": 43
+      }
+    },
+    "79": {
+      "reference": {
+        "source_page": 43,
+        "chinese_seite": 43
+      }
+    },
+    "80": {
+      "reference": {
+        "source_page": 43,
+        "chinese_seite": 43
+      }
+    },
+    "81": {
+      "reference": {
+        "source_page": 43,
+        "chinese_seite": 43
+      }
+    },
+    "82": {
+      "reference": {
+        "source_page": 43,
+        "chinese_seite": 43
+      }
+    },
+    "83": {
+      "reference": {
+        "source_page": 44,
+        "chinese_seite": 44
+      }
+    },
+    "84": {
+      "reference": {
+        "source_page": 44,
+        "chinese_seite": 44
+      }
+    },
+    "85": {
+      "reference": {
+        "source_page": 44,
+        "chinese_seite": 44
+      }
+    },
+    "86": {
+      "reference": {
+        "source_page": 44,
+        "chinese_seite": 44
+      }
+    },
+    "87": {
+      "reference": {
+        "source_page": 45,
+        "chinese_seite": 45
+      }
+    },
+    "88": {
+      "reference": {
+        "source_page": 45,
+        "chinese_seite": 45
+      }
+    },
+    "89": {
+      "reference": {
+        "source_page": 45,
+        "chinese_seite": 45
+      }
+    },
+    "90": {
+      "reference": {
+        "source_page": 46,
+        "chinese_seite": 46
+      }
+    },
+    "91": {
+      "reference": {
+        "source_page": 47,
+        "chinese_seite": 47
+      }
+    },
+    "92": {
+      "reference": {
+        "source_page": 47,
+        "chinese_seite": 47
+      }
+    },
+    "93": {
+      "reference": {
+        "source_page": 48,
+        "chinese_seite": 48
+      }
+    },
+    "94": {
+      "reference": {
+        "source_page": 48,
+        "chinese_seite": 48
+      }
+    },
+    "95": {
+      "reference": {
+        "source_page": 48,
+        "chinese_seite": 48
+      }
+    },
+    "96": {
+      "reference": {
+        "source_page": 48,
+        "chinese_seite": 48
+      }
+    },
+    "97": {
+      "reference": {
+        "source_page": 48,
+        "chinese_seite": 48
+      }
+    },
+    "98": {
+      "reference": {
+        "source_page": 48,
+        "chinese_seite": 48
+      }
+    },
+    "99": {
+      "reference": {
+        "source_page": 48,
+        "chinese_seite": 48
+      }
+    },
+    "100": {
+      "reference": {
+        "source_page": 49,
+        "chinese_seite": 49
+      }
+    },
+    "101": {
+      "reference": {
+        "source_page": 49,
+        "chinese_seite": 49
+      }
+    },
+    "102": {
+      "reference": {
+        "source_page": 49,
+        "chinese_seite": 49
+      }
+    },
+    "103": {
+      "reference": {
+        "source_page": 50,
+        "chinese_seite": 50
+      }
+    },
+    "104": {
+      "reference": {
+        "source_page": 50,
+        "chinese_seite": 50
+      }
+    },
+    "105": {
+      "reference": {
+        "source_page": 50,
+        "chinese_seite": 50
+      }
+    },
+    "106": {
+      "reference": {
+        "source_page": 50,
+        "chinese_seite": 50
+      }
+    },
+    "107": {
+      "reference": {
+        "source_page": 50,
+        "chinese_seite": 50
+      }
+    },
+    "108": {
+      "reference": {
+        "source_page": 50,
+        "chinese_seite": 50
+      }
+    },
+    "109": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "110": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "111": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "112": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "113": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "114": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "115": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "116": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "117": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "118": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "119": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "120": {
+      "reference": {
+        "source_page": 51,
+        "chinese_seite": 51
+      }
+    },
+    "121": {
+      "reference": {
+        "source_page": 52,
+        "chinese_seite": 52
+      }
+    },
+    "122": {
+      "reference": {
+        "source_page": 52,
+        "chinese_seite": 52
+      }
+    },
+    "123": {
+      "reference": {
+        "source_page": 52,
+        "chinese_seite": 52
+      }
+    },
+    "124": {
+      "reference": {
+        "source_page": 52,
+        "chinese_seite": 52
+      }
+    },
+    "125": {
+      "reference": {
+        "source_page": 52,
+        "chinese_seite": 52
+      }
+    },
+    "126": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "127": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "128": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "129": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "130": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "131": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "132": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "133": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "134": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "135": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "136": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "137": {
+      "reference": {
+        "source_page": 53,
+        "chinese_seite": 53
+      }
+    },
+    "138": {
+      "reference": {
+        "source_page": 54,
+        "chinese_seite": 54
+      }
+    },
+    "139": {
+      "reference": {
+        "source_page": 54,
+        "chinese_seite": 54
+      }
+    },
+    "140": {
+      "reference": {
+        "source_page": 54,
+        "chinese_seite": 54
+      }
+    },
+    "141": {
+      "reference": {
+        "source_page": 54,
+        "chinese_seite": 54
+      }
+    },
+    "142": {
+      "reference": {
+        "source_page": 54,
+        "chinese_seite": 54
+      }
+    },
+    "143": {
+      "reference": {
+        "source_page": 54,
+        "chinese_seite": 54
+      }
+    },
+    "144": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "145": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "146": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "147": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "148": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "149": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "150": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "151": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "152": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "153": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "154": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "155": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "156": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "157": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "158": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "159": {
+      "reference": {
+        "source_page": 55,
+        "chinese_seite": 55
+      }
+    },
+    "160": {
+      "reference": {
+        "source_page": 56,
+        "chinese_seite": 56
+      }
+    },
+    "161": {
+      "reference": {
+        "source_page": 56,
+        "chinese_seite": 56
+      }
+    },
+    "162": {
+      "reference": {
+        "source_page": 56,
+        "chinese_seite": 56
+      }
+    },
+    "163": {
+      "reference": {
+        "source_page": 56,
+        "chinese_seite": 56
+      }
+    },
+    "164": {
+      "reference": {
+        "source_page": 56,
+        "chinese_seite": 56
+      }
+    },
+    "165": {
+      "reference": {
+        "source_page": 56,
+        "chinese_seite": 56
+      }
+    },
+    "166": {
+      "reference": {
+        "source_page": 56,
+        "chinese_seite": 56
+      }
+    },
+    "167": {
+      "reference": {
+        "source_page": 56,
+        "chinese_seite": 56
+      }
+    },
+    "168": {
+      "reference": {
+        "source_page": 56,
+        "chinese_seite": 56
+      }
+    },
+    "169": {
+      "reference": {
+        "source_page": 57,
+        "chinese_seite": 57
+      }
+    },
+    "170": {
+      "reference": {
+        "source_page": 57,
+        "chinese_seite": 57
+      }
+    },
+    "171": {
+      "reference": {
+        "source_page": 57,
+        "chinese_seite": 57
+      }
+    },
+    "172": {
+      "reference": {
+        "source_page": 57,
+        "chinese_seite": 57
+      }
+    },
+    "173": {
+      "reference": {
+        "source_page": 57,
+        "chinese_seite": 57
+      }
+    },
+    "174": {
+      "reference": {
+        "source_page": 57,
+        "chinese_seite": 57
+      }
+    },
+    "175": {
+      "reference": {
+        "source_page": 57,
+        "chinese_seite": 57
+      }
+    },
+    "176": {
+      "reference": {
+        "source_page": 57,
+        "chinese_seite": 57
+      }
+    },
+    "177": {
+      "reference": {
+        "source_page": 57,
+        "chinese_seite": 57
+      }
+    },
+    "178": {
+      "reference": {
+        "source_page": 57,
+        "chinese_seite": 57
+      }
+    },
+    "179": {
+      "reference": {
+        "source_page": 58,
+        "chinese_seite": 58
+      }
+    },
+    "180": {
+      "reference": {
+        "source_page": 58,
+        "chinese_seite": 58
+      }
+    },
+    "181": {
+      "reference": {
+        "source_page": 58,
+        "chinese_seite": 58
+      }
+    },
+    "182": {
+      "reference": {
+        "source_page": 58,
+        "chinese_seite": 58
+      }
+    },
+    "183": {
+      "reference": {
+        "source_page": 58,
+        "chinese_seite": 58
+      }
+    },
+    "184": {
+      "reference": {
+        "source_page": 58,
+        "chinese_seite": 58
+      }
+    },
+    "185": {
+      "reference": {
+        "source_page": 58,
+        "chinese_seite": 58
+      }
+    },
+    "186": {
+      "reference": {
+        "source_page": 58,
+        "chinese_seite": 58
+      }
+    },
+    "187": {
+      "reference": {
+        "source_page": 58,
+        "chinese_seite": 58
+      }
+    },
+    "188": {
+      "reference": {
+        "source_page": 58,
+        "chinese_seite": 58
+      }
+    },
+    "189": {
+      "reference": {
+        "source_page": 59,
+        "chinese_seite": 59
+      }
+    },
+    "190": {
+      "reference": {
+        "source_page": 59,
+        "chinese_seite": 59
+      }
+    },
+    "191": {
+      "reference": {
+        "source_page": 59,
+        "chinese_seite": 59
+      }
+    },
+    "192": {
+      "reference": {
+        "source_page": 59,
+        "chinese_seite": 59
+      }
+    },
+    "193": {
+      "reference": {
+        "source_page": 59,
+        "chinese_seite": 59
+      }
+    },
+    "194": {
+      "reference": {
+        "source_page": 59,
+        "chinese_seite": 59
+      }
+    },
+    "195": {
+      "reference": {
+        "source_page": 60,
+        "chinese_seite": 60
+      }
+    },
+    "196": {
+      "reference": {
+        "source_page": 60,
+        "chinese_seite": 60
+      }
+    },
+    "197": {
+      "reference": {
+        "source_page": 60,
+        "chinese_seite": 60
+      }
+    },
+    "198": {
+      "reference": {
+        "source_page": 61,
+        "chinese_seite": 61
+      }
+    },
+    "199": {
+      "reference": {
+        "source_page": 61,
+        "chinese_seite": 61
+      }
+    },
+    "200": {
+      "reference": {
+        "source_page": 61,
+        "chinese_seite": 61
+      }
+    },
+    "201": {
+      "reference": {
+        "source_page": 61,
+        "chinese_seite": 61
+      }
+    },
+    "202": {
+      "reference": {
+        "source_page": 61,
+        "chinese_seite": 61
+      }
+    },
+    "203": {
+      "reference": {
+        "source_page": 61,
+        "chinese_seite": 61
+      }
+    },
+    "204": {
+      "reference": {
+        "source_page": 61,
+        "chinese_seite": 61
+      }
+    },
+    "205": {
+      "reference": {
+        "source_page": 62,
+        "chinese_seite": 62
+      }
+    },
+    "206": {
+      "reference": {
+        "source_page": 62,
+        "chinese_seite": 62
+      }
+    },
+    "207": {
+      "reference": {
+        "source_page": 62,
+        "chinese_seite": 62
+      }
+    },
+    "208": {
+      "reference": {
+        "source_page": 62,
+        "chinese_seite": 62
+      }
+    },
+    "209": {
+      "reference": {
+        "source_page": 62,
+        "chinese_seite": 62
+      }
+    },
+    "210": {
+      "reference": {
+        "source_page": 62,
+        "chinese_seite": 62
+      }
+    },
+    "211": {
+      "reference": {
+        "source_page": 62,
+        "chinese_seite": 62
+      }
+    },
+    "212": {
+      "reference": {
+        "source_page": 62,
+        "chinese_seite": 62
+      }
+    },
+    "213": {
+      "reference": {
+        "source_page": 62,
+        "chinese_seite": 62
+      }
+    },
+    "214": {
+      "reference": {
+        "source_page": 62,
+        "chinese_seite": 62
+      }
+    },
+    "215": {
+      "reference": {
+        "source_page": 62,
+        "chinese_seite": 62
+      }
+    },
+    "216": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 62
+      }
+    },
+    "217": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "218": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "219": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "220": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "221": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "222": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "223": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "224": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "225": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "226": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "227": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "228": {
+      "reference": {
+        "source_page": 63,
+        "chinese_seite": 63
+      }
+    },
+    "229": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "230": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "231": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "232": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "233": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "234": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "235": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "236": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "237": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "238": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "239": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "240": {
+      "reference": {
+        "source_page": 64,
+        "chinese_seite": 64
+      }
+    },
+    "241": {
+      "reference": {
+        "source_page": 65,
+        "chinese_seite": 65
+      }
+    },
+    "242": {
+      "reference": {
+        "source_page": 65,
+        "chinese_seite": 65
+      }
+    },
+    "243": {
+      "reference": {
+        "source_page": 65,
+        "chinese_seite": 65
+      }
+    },
+    "244": {
+      "reference": {
+        "source_page": 65,
+        "chinese_seite": 65
+      }
+    },
+    "245": {
+      "reference": {
+        "source_page": 65,
+        "chinese_seite": 65
+      }
+    },
+    "246": {
+      "reference": {
+        "source_page": 65,
+        "chinese_seite": 65
+      }
+    },
+    "247": {
+      "reference": {
+        "source_page": 66,
+        "chinese_seite": 66
+      }
+    },
+    "248": {
+      "reference": {
+        "source_page": 66,
+        "chinese_seite": 66
+      }
+    },
+    "249": {
+      "reference": {
+        "source_page": 66,
+        "chinese_seite": 66
+      }
+    },
+    "250": {
+      "reference": {
+        "source_page": 66,
+        "chinese_seite": 66
+      }
+    },
+    "251": {
+      "reference": {
+        "source_page": 66,
+        "chinese_seite": 66
+      }
+    },
+    "252": {
+      "reference": {
+        "source_page": 66,
+        "chinese_seite": 66
+      }
+    },
+    "253": {
+      "reference": {
+        "source_page": 66,
+        "chinese_seite": 66
+      }
+    },
+    "254": {
+      "reference": {
+        "source_page": 66,
+        "chinese_seite": 66
+      }
+    },
+    "255": {
+      "reference": {
+        "source_page": 66,
+        "chinese_seite": 66
+      }
+    },
+    "256": {
+      "reference": {
+        "source_page": 67,
+        "chinese_seite": 67
+      }
+    },
+    "257": {
+      "reference": {
+        "source_page": 67,
+        "chinese_seite": 67
+      }
+    },
+    "258": {
+      "reference": {
+        "source_page": 67,
+        "chinese_seite": 67
+      }
+    },
+    "259": {
+      "reference": {
+        "source_page": 67,
+        "chinese_seite": 67
+      }
+    },
+    "260": {
+      "reference": {
+        "source_page": 67,
+        "chinese_seite": 67
+      }
+    },
+    "261": {
+      "reference": {
+        "source_page": 67,
+        "chinese_seite": 67
+      }
+    },
+    "262": {
+      "reference": {
+        "source_page": 67,
+        "chinese_seite": 67
+      }
+    },
+    "263": {
+      "reference": {
+        "source_page": 67,
+        "chinese_seite": 67
+      }
+    },
+    "264": {
+      "reference": {
+        "source_page": 67,
+        "chinese_seite": 67
+      }
+    },
+    "265": {
+      "reference": {
+        "source_page": 67,
+        "chinese_seite": 67
+      }
+    },
+    "266": {
+      "reference": {
+        "source_page": 67,
+        "chinese_seite": 67
+      }
+    },
+    "267": {
+      "reference": {
+        "source_page": 68,
+        "chinese_seite": 68
+      }
+    },
+    "268": {
+      "reference": {
+        "source_page": 68,
+        "chinese_seite": 68
+      }
+    },
+    "269": {
+      "reference": {
+        "source_page": 68,
+        "chinese_seite": 68
+      }
+    },
+    "270": {
+      "reference": {
+        "source_page": 68,
+        "chinese_seite": 68
+      }
+    },
+    "272": {
+      "reference": {
+        "source_page": 68,
+        "chinese_seite": 68
+      }
+    },
+    "273": {
+      "reference": {
+        "source_page": 68,
+        "chinese_seite": 68
+      }
+    },
+    "274": {
+      "reference": {
+        "source_page": 68,
+        "chinese_seite": 68
+      }
+    },
+    "271": {
+      "reference": {
+        "source_page": 68,
+        "chinese_seite": 68
+      }
+    },
+    "275": {
+      "reference": {
+        "source_page": 69,
+        "chinese_seite": 69
+      }
+    },
+    "276": {
+      "reference": {
+        "source_page": 69,
+        "chinese_seite": 69
+      }
+    },
+    "277": {
+      "reference": {
+        "source_page": 69,
+        "chinese_seite": 69
+      }
+    },
+    "278": {
+      "reference": {
+        "source_page": 70,
+        "chinese_seite": 70
+      }
+    },
+    "279": {
+      "reference": {
+        "source_page": 70,
+        "chinese_seite": 70
+      }
+    },
+    "280": {
+      "reference": {
+        "source_page": 70,
+        "chinese_seite": 70
+      }
+    },
+    "281": {
+      "reference": {
+        "source_page": 70,
+        "chinese_seite": 70
+      }
+    },
+    "282": {
+      "reference": {
+        "source_page": 70,
+        "chinese_seite": 70
+      }
+    },
+    "283": {
+      "reference": {
+        "source_page": 71,
+        "chinese_seite": 71
+      }
+    },
+    "284": {
+      "reference": {
+        "source_page": 71,
+        "chinese_seite": 71
+      }
+    },
+    "285": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 71
+      }
+    },
+    "286": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 71
+      }
+    },
+    "287": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 71
+      }
+    },
+    "288": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "289": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "290": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "291": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "292": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "293": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "294": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "295": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "296": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "297": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "298": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "299": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "300": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "301": {
+      "reference": {
+        "source_page": 72,
+        "chinese_seite": 72
+      }
+    },
+    "302": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "303": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "304": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "305": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "306": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "307": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "308": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "309": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "310": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "311": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "312": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "313": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "314": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "315": {
+      "reference": {
+        "source_page": 73,
+        "chinese_seite": 73
+      }
+    },
+    "316": {
+      "reference": {
+        "source_page": 74,
+        "chinese_seite": 74
+      }
+    },
+    "317": {
+      "reference": {
+        "source_page": 74,
+        "chinese_seite": 74
+      }
+    },
+    "318": {
+      "reference": {
+        "source_page": 74,
+        "chinese_seite": 74
+      }
+    },
+    "319": {
+      "reference": {
+        "source_page": 74,
+        "chinese_seite": 74
+      }
+    },
+    "320": {
+      "reference": {
+        "source_page": 74,
+        "chinese_seite": 74
+      }
+    },
+    "321": {
+      "reference": {
+        "source_page": 74,
+        "chinese_seite": 74
+      }
+    },
+    "322": {
+      "reference": {
+        "source_page": 74,
+        "chinese_seite": 74
+      }
+    },
+    "323": {
+      "reference": {
+        "source_page": 74,
+        "chinese_seite": 74
+      }
+    },
+    "324": {
+      "reference": {
+        "source_page": 74,
+        "chinese_seite": 74
+      }
+    },
+    "325": {
+      "reference": {
+        "source_page": 74,
+        "chinese_seite": 74
+      }
+    },
+    "326": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "327": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "328": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "329": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "330": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "331": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "332": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "333": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "334": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "335": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "336": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "337": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "338": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "339": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "340": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "341": {
+      "reference": {
+        "source_page": 75,
+        "chinese_seite": 75
+      }
+    },
+    "342": {
+      "reference": {
+        "source_page": 76,
+        "chinese_seite": 76
+      }
+    },
+    "343": {
+      "reference": {
+        "source_page": 76,
+        "chinese_seite": 76
+      }
+    },
+    "344": {
+      "reference": {
+        "source_page": 76,
+        "chinese_seite": 76
+      }
+    },
+    "345": {
+      "reference": {
+        "source_page": 76,
+        "chinese_seite": 76
+      }
+    },
+    "346": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "347": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "348": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "349": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "350": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "351": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "352": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "353": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "354": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "355": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "356": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "357": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "358": {
+      "reference": {
+        "source_page": 77,
+        "chinese_seite": 77
+      }
+    },
+    "359": {
+      "reference": {
+        "source_page": 78,
+        "chinese_seite": 78
+      }
+    },
+    "360": {
+      "reference": {
+        "source_page": 78,
+        "chinese_seite": 78
+      }
+    },
+    "361": {
+      "reference": {
+        "source_page": 78,
+        "chinese_seite": 78
+      }
+    },
+    "362": {
+      "reference": {
+        "source_page": 78,
+        "chinese_seite": 78
+      }
+    },
+    "363": {
+      "reference": {
+        "source_page": 78,
+        "chinese_seite": 78
+      }
+    },
+    "364": {
+      "reference": {
+        "source_page": 78,
+        "chinese_seite": 78
+      }
+    },
+    "365": {
+      "reference": {
+        "source_page": 78,
+        "chinese_seite": 78
+      }
+    },
+    "366": {
+      "reference": {
+        "source_page": 78,
+        "chinese_seite": 78
+      }
+    },
+    "367": {
+      "reference": {
+        "source_page": 78,
+        "chinese_seite": 78
+      }
+    },
+    "368": {
+      "reference": {
+        "source_page": 79,
+        "chinese_seite": 79
+      }
+    },
+    "369": {
+      "reference": {
+        "source_page": 79,
+        "chinese_seite": 79
+      }
+    },
+    "370": {
+      "reference": {
+        "source_page": 79,
+        "chinese_seite": 79
+      }
+    },
+    "371": {
+      "reference": {
+        "source_page": 79,
+        "chinese_seite": 79
+      }
+    },
+    "372": {
+      "reference": {
+        "source_page": 79,
+        "chinese_seite": 79
+      }
+    },
+    "373": {
+      "reference": {
+        "source_page": 79,
+        "chinese_seite": 79
+      }
+    },
+    "374": {
+      "reference": {
+        "source_page": 79,
+        "chinese_seite": 79
+      }
+    },
+    "375": {
+      "reference": {
+        "source_page": 79,
+        "chinese_seite": 79
+      }
+    },
+    "376": {
+      "reference": {
+        "source_page": 79,
+        "chinese_seite": 79
+      }
+    },
+    "377": {
+      "reference": {
+        "source_page": 79,
+        "chinese_seite": 79
+      }
+    },
+    "378": {
+      "reference": {
+        "source_page": 80,
+        "chinese_seite": 80
+      }
+    },
+    "379": {
+      "reference": {
+        "source_page": 80,
+        "chinese_seite": 80
+      }
+    },
+    "380": {
+      "reference": {
+        "source_page": 80,
+        "chinese_seite": 80
+      }
+    },
+    "381": {
+      "reference": {
+        "source_page": 80,
+        "chinese_seite": 80
+      }
+    },
+    "382": {
+      "reference": {
+        "source_page": 80,
+        "chinese_seite": 80
+      }
+    },
+    "383": {
+      "reference": {
+        "source_page": 80,
+        "chinese_seite": 80
+      }
+    },
+    "384": {
+      "reference": {
+        "source_page": 81,
+        "chinese_seite": 81
+      }
+    },
+    "385": {
+      "reference": {
+        "source_page": 81,
+        "chinese_seite": 81
+      }
+    },
+    "386": {
+      "reference": {
+        "source_page": 81,
+        "chinese_seite": 81
+      }
+    },
+    "387": {
+      "reference": {
+        "source_page": 81,
+        "chinese_seite": 81
+      }
+    },
+    "388": {
+      "reference": {
+        "source_page": 81,
+        "chinese_seite": 81
+      }
+    },
+    "389": {
+      "reference": {
+        "source_page": 81,
+        "chinese_seite": 81
+      }
+    },
+    "390": {
+      "reference": {
+        "source_page": 81,
+        "chinese_seite": 81
+      }
+    },
+    "391": {
+      "reference": {
+        "source_page": 82,
+        "chinese_seite": 82
+      }
+    },
+    "392": {
+      "reference": {
+        "source_page": 82,
+        "chinese_seite": 82
+      }
+    },
+    "393": {
+      "reference": {
+        "source_page": 82,
+        "chinese_seite": 82
+      }
+    },
+    "394": {
+      "reference": {
+        "source_page": 82,
+        "chinese_seite": 82
+      }
+    },
+    "395": {
+      "reference": {
+        "source_page": 83,
+        "chinese_seite": 83
+      }
+    },
+    "396": {
+      "reference": {
+        "source_page": 83,
+        "chinese_seite": 83
+      }
+    },
+    "397": {
+      "reference": {
+        "source_page": 83,
+        "chinese_seite": 83
+      }
+    },
+    "398": {
+      "reference": {
+        "source_page": 83,
+        "chinese_seite": 83
+      }
+    },
+    "399": {
+      "reference": {
+        "source_page": 83,
+        "chinese_seite": 83
+      }
+    },
+    "400": {
+      "reference": {
+        "source_page": 83,
+        "chinese_seite": 83
+      }
+    },
+    "401": {
+      "reference": {
+        "source_page": 83,
+        "chinese_seite": 83
+      }
+    },
+    "402": {
+      "reference": {
+        "source_page": 83,
+        "chinese_seite": 83
+      }
+    },
+    "403": {
+      "reference": {
+        "source_page": 84,
+        "chinese_seite": 84
+      }
+    },
+    "404": {
+      "reference": {
+        "source_page": 84,
+        "chinese_seite": 84
+      }
+    },
+    "405": {
+      "reference": {
+        "source_page": 85,
+        "chinese_seite": 85
+      }
+    },
+    "406": {
+      "reference": {
+        "source_page": 85,
+        "chinese_seite": 85
+      }
+    },
+    "407": {
+      "reference": {
+        "source_page": 85,
+        "chinese_seite": 85
+      }
+    },
+    "408": {
+      "reference": {
+        "source_page": 85,
+        "chinese_seite": 85
+      }
+    },
+    "409": {
+      "reference": {
+        "source_page": 85,
+        "chinese_seite": 85
+      }
+    },
+    "410": {
+      "reference": {
+        "source_page": 85,
+        "chinese_seite": 85
+      }
+    },
+    "411": {
+      "reference": {
+        "source_page": 86,
+        "chinese_seite": 86
+      }
+    },
+    "412": {
+      "reference": {
+        "source_page": 86,
+        "chinese_seite": 86
+      }
+    },
+    "413": {
+      "reference": {
+        "source_page": 87,
+        "chinese_seite": 87
+      }
+    },
+    "414": {
+      "reference": {
+        "source_page": 87,
+        "chinese_seite": 87
+      }
+    },
+    "415": {
+      "reference": {
+        "source_page": 87,
+        "chinese_seite": 87
+      }
+    },
+    "416": {
+      "reference": {
+        "source_page": 87,
+        "chinese_seite": 87
+      }
+    },
+    "417": {
+      "reference": {
+        "source_page": 88,
+        "chinese_seite": 88
+      }
+    },
+    "418": {
+      "reference": {
+        "source_page": 88,
+        "chinese_seite": 88
+      }
+    },
+    "419": {
+      "reference": {
+        "source_page": 88,
+        "chinese_seite": 88
+      }
+    },
+    "420": {
+      "reference": {
+        "source_page": 88,
+        "chinese_seite": 88
+      }
+    },
+    "421": {
+      "reference": {
+        "source_page": 88,
+        "chinese_seite": 88
+      }
+    },
+    "422": {
+      "reference": {
+        "source_page": 88,
+        "chinese_seite": 88
+      }
+    },
+    "423": {
+      "reference": {
+        "source_page": 88,
+        "chinese_seite": 88
+      }
+    },
+    "424": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "425": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "426": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "427": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "428": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "429": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "430": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "431": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "432": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "433": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "434": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "435": {
+      "reference": {
+        "source_page": 89,
+        "chinese_seite": 89
+      }
+    },
+    "436": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "437": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "438": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "439": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "440": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "441": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "442": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "443": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "444": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "445": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "446": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "447": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "448": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "449": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "450": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "451": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "452": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "453": {
+      "reference": {
+        "source_page": 90,
+        "chinese_seite": 90
+      }
+    },
+    "454": {
+      "reference": {
+        "source_page": 91,
+        "chinese_seite": 91
+      }
+    },
+    "455": {
+      "reference": {
+        "source_page": 91,
+        "chinese_seite": 91
+      }
+    },
+    "456": {
+      "reference": {
+        "source_page": 91,
+        "chinese_seite": 91
+      }
+    },
+    "457": {
+      "reference": {
+        "source_page": 91,
+        "chinese_seite": 91
+      }
+    },
+    "458": {
+      "reference": {
+        "source_page": 91,
+        "chinese_seite": 91
+      }
+    },
+    "459": {
+      "reference": {
+        "source_page": 91,
+        "chinese_seite": 91
+      }
+    },
+    "460": {
+      "reference": {
+        "source_page": 91,
+        "chinese_seite": 91
+      }
+    },
+    "461": {
+      "reference": {
+        "source_page": 91,
+        "chinese_seite": 91
+      }
+    },
+    "462": {
+      "reference": {
+        "source_page": 92,
+        "chinese_seite": 92
+      }
+    },
+    "463": {
+      "reference": {
+        "source_page": 92,
+        "chinese_seite": 92
+      }
+    },
+    "464": {
+      "reference": {
+        "source_page": 92,
+        "chinese_seite": 92
+      }
+    },
+    "465": {
+      "reference": {
+        "source_page": 92,
+        "chinese_seite": 92
+      }
+    },
+    "466": {
+      "reference": {
+        "source_page": 93,
+        "chinese_seite": 93
+      }
+    }
+  }
+}

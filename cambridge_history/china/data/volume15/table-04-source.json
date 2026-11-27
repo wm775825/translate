@@ -1,0 +1,37 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "table_number": 4,
+  "source_pdf_page": 230,
+  "nominal_printed_page": 308,
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/CCITTFaxDecode",
+  "pixel_dimensions": [
+    1797,
+    2711
+  ],
+  "full_original_page_asset": "第十五卷/assets/table-04-source-page-p230.tiff",
+  "full_asset_sha256": "e441d33bcdb8ca6c0f7c09df069bd8807d85e78e74bdd0b32bc8f8b5f5c4471b",
+  "original_xobject_stream_sha256": "2c88a9319c9d1bb123402811e59de2adb4f1c98469f51f844ac2e692553887d2",
+  "original_xobject_stream_bytes": 31868,
+  "tiff_strip_bytes_equal_original_stream": true,
+  "original_stream_preserved": true,
+  "cropped_table_asset": "第十五卷/assets/table-04-source-p230.png",
+  "cropped_table_asset_sha256": "87c8f988214fe91f48a58fd32535e868ae3ac2c6deb287ad58ff311213ebc8f8",
+  "crop_box_native_pixels": [
+    170,
+    260,
+    1640,
+    2510
+  ],
+  "crop_dimensions": [
+    1470,
+    2250
+  ],
+  "crop_pixels_sha256": "0c0a68782ff807f2f8ce03f0d6a4478aa02cac3c71f859a03814cd272a34fbb7",
+  "resampled": false,
+  "crop_png_lossless_roundtrip_verified": true,
+  "crop_equals_actually_viewed_proposal_byte_for_byte": true,
+  "english_transcription": "data/volume15/chapter04-table04-english.json",
+  "note": "完整页原始CCITT压缩流以TIFF容器保存；PNG仅按原像素裁切，不重采样，保留字体、变音符、注标和全部表注。表5裁片不含表后正文及原注78。两位技术读者各自逐项看原图核对，不修改共有英文提取。"
+}

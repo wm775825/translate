@@ -1,0 +1,379 @@
+{
+  "checked_at": "2026-11-27T16:07:47+08:00",
+  "status": "已核验发布",
+  "source": {
+    "path": "05 东方基督教.pdf",
+    "pages": 745,
+    "sha256": "10abeed6904c4218e62d64a0f2841203c44fe41f4bc2191ca116732e5f3718de"
+  },
+  "previous_output": {
+    "commit": "60d26192fa49f7a3a0b9ec7e6acd5f7602a95707",
+    "pages": 652,
+    "bytes": 14034623,
+    "sha256": "a92ac2e3095c7ed74bfa55d06f5172ca2435195d28f04b6f6002a14c7c2f7f7e"
+  },
+  "maintenance": "第五卷分章中文 Markdown",
+  "scope": "逐段对照并修订第19—23章，通读修订后的中文，核对页锚、原注、图表及译校说明。",
+  "chapters": {
+    "19": {
+      "file": "第五卷/第19章 教会与民族：埃塞俄比亚正统合一教会（十三至二十世纪）（中文）.md",
+      "source": "第五卷/第19章 教会与民族：埃塞俄比亚正统合一教会（十三至二十世纪）（英文）.md",
+      "last_pdf_page": 508,
+      "anchors": 31,
+      "notes": 90,
+      "body_source_revision": "已逐段修订正文",
+      "structural_check": "逐项比对基线通过"
+    },
+    "20": {
+      "file": "第五卷/第20章 现代埃及的科普特基督教（中文）.md",
+      "source": "第五卷/第20章 现代埃及的科普特基督教（英文）.md",
+      "last_pdf_page": 531,
+      "anchors": 23,
+      "notes": 50,
+      "body_source_revision": "已逐段修订正文",
+      "structural_check": "逐项比对基线通过"
+    },
+    "21": {
+      "file": "第五卷/第21章 现代中东的叙利亚传统基督教（中文）.md",
+      "source": "第五卷/第21章 现代中东的叙利亚传统基督教（英文）.md",
+      "last_pdf_page": 557,
+      "anchors": 26,
+      "notes": 83,
+      "body_source_revision": "已逐段修订正文",
+      "structural_check": "逐项比对基线通过"
+    },
+    "22": {
+      "file": "第五卷/第22章 俄国流亡者的离散问题（中文）.md",
+      "source": "第五卷/第22章 俄国流亡者的离散问题（英文）.md",
+      "last_pdf_page": 578,
+      "anchors": 19,
+      "notes": 52,
+      "body_source_revision": "已逐段修订正文",
+      "structural_check": "逐项比对基线通过"
+    },
+    "23": {
+      "file": "第五卷/第23章 东正教会与共产主义（中文）.md",
+      "source": "第五卷/第23章 东正教会与共产主义（英文）.md",
+      "last_pdf_page": 600,
+      "anchors": 22,
+      "notes": 36,
+      "body_source_revision": "已逐段修订正文",
+      "structural_check": "逐项比对基线通过"
+    }
+  },
+  "translation_scope_notice": "第23章PDF587—588页引文中的简易爆响装置制作、点火步骤，以概述替代；已在译文标明。其余篇章、引文及解释性注释，按原文翻译。",
+  "metric_method": "排除标题、作者、注释、地图及对照表、译校说明和标记。中文正文统一按 U+3400—U+9FFF 计字，英文按 Unicode 单词计数（含数字及词内连字号、撇号）。以逗号、分号、句号分小句，仅计含汉字的小句。合计按原始计数加权。指标用于定位和复查，未据阈值改写标点。",
+  "metrics": {
+    "19": {
+      "before": {
+        "han": 11716,
+        "english_words": 10242,
+        "clauses": 1262,
+        "commas": 849,
+        "periods": 352,
+        "short_clauses": 309,
+        "ratio": 1.144,
+        "chars_clause": 9.28,
+        "commas_period": 2.41,
+        "short_pct": 24.5
+      },
+      "after": {
+        "han": 17706,
+        "english_words": 10242,
+        "clauses": 1318,
+        "commas": 767,
+        "periods": 551,
+        "short_clauses": 157,
+        "ratio": 1.729,
+        "chars_clause": 13.43,
+        "commas_period": 1.39,
+        "short_pct": 11.9
+      }
+    },
+    "20": {
+      "before": {
+        "han": 7973,
+        "english_words": 8688,
+        "clauses": 940,
+        "commas": 626,
+        "periods": 241,
+        "short_clauses": 269,
+        "ratio": 0.918,
+        "chars_clause": 8.48,
+        "commas_period": 2.6,
+        "short_pct": 28.6
+      },
+      "after": {
+        "han": 13804,
+        "english_words": 8688,
+        "clauses": 1048,
+        "commas": 622,
+        "periods": 426,
+        "short_clauses": 141,
+        "ratio": 1.589,
+        "chars_clause": 13.17,
+        "commas_period": 1.46,
+        "short_pct": 13.5
+      }
+    },
+    "21": {
+      "before": {
+        "han": 7500,
+        "english_words": 8558,
+        "clauses": 902,
+        "commas": 612,
+        "periods": 240,
+        "short_clauses": 292,
+        "ratio": 0.876,
+        "chars_clause": 8.31,
+        "commas_period": 2.55,
+        "short_pct": 32.4
+      },
+      "after": {
+        "han": 13709,
+        "english_words": 8558,
+        "clauses": 983,
+        "commas": 596,
+        "periods": 386,
+        "short_clauses": 140,
+        "ratio": 1.602,
+        "chars_clause": 13.95,
+        "commas_period": 1.54,
+        "short_pct": 14.2
+      }
+    },
+    "22": {
+      "before": {
+        "han": 5659,
+        "english_words": 6906,
+        "clauses": 701,
+        "commas": 460,
+        "periods": 196,
+        "short_clauses": 219,
+        "ratio": 0.819,
+        "chars_clause": 8.07,
+        "commas_period": 2.35,
+        "short_pct": 31.2
+      },
+      "after": {
+        "han": 11674,
+        "english_words": 6906,
+        "clauses": 816,
+        "commas": 481,
+        "periods": 331,
+        "short_clauses": 102,
+        "ratio": 1.69,
+        "chars_clause": 14.31,
+        "commas_period": 1.45,
+        "short_pct": 12.5
+      }
+    },
+    "23": {
+      "before": {
+        "han": 6368,
+        "english_words": 8550,
+        "clauses": 837,
+        "commas": 571,
+        "periods": 218,
+        "short_clauses": 287,
+        "ratio": 0.745,
+        "chars_clause": 7.61,
+        "commas_period": 2.62,
+        "short_pct": 34.3
+      },
+      "after": {
+        "han": 13535,
+        "english_words": 8550,
+        "clauses": 1003,
+        "commas": 580,
+        "periods": 413,
+        "short_clauses": 102,
+        "ratio": 1.583,
+        "chars_clause": 13.49,
+        "commas_period": 1.4,
+        "short_pct": 10.2
+      }
+    },
+    "combined": {
+      "before": {
+        "han": 39216,
+        "english_words": 42944,
+        "clauses": 4642,
+        "commas": 3118,
+        "periods": 1247,
+        "short_clauses": 1376,
+        "ratio": 0.913,
+        "chars_clause": 8.45,
+        "commas_period": 2.5,
+        "short_pct": 29.6
+      },
+      "after": {
+        "han": 70428,
+        "english_words": 42944,
+        "clauses": 5168,
+        "commas": 3046,
+        "periods": 2107,
+        "short_clauses": 642,
+        "ratio": 1.64,
+        "chars_clause": 13.63,
+        "commas_period": 1.45,
+        "short_pct": 12.4
+      }
+    }
+  },
+  "trial_pdf": "tmp/build-output/05 东方基督教（中文校订版）.pdf",
+  "published_pdf": "output/pdf/05 东方基督教（中文校订版）.pdf",
+  "pdf": {
+    "pages": 679,
+    "bytes": 14154157,
+    "sha256": "3b10b86d09c67dca7e761c13bf347c4cbeaa1402c3548f93fecfb703103fa6c3"
+  },
+  "markdown": {
+    "bytes": 1960157,
+    "sha256": "f219e846211dce79a0a90cc058e78cacf08a0929d618dd3ed20966f7a6ddd00c"
+  },
+  "automatic_qa": {
+    "pages": 679,
+    "sha256": "3b10b86d09c67dca7e761c13bf347c4cbeaa1402c3548f93fecfb703103fa6c3",
+    "text_fragments_checked": 8468,
+    "links": 9265,
+    "missing_paragraphs": [],
+    "broken_internal_links": [],
+    "link_rectangles_outside_page": [],
+    "words_outside_page": [],
+    "words_outside_margins": [],
+    "outline_roots": 35,
+    "font_preflight": {}
+  },
+  "structure": {
+    "source_page_anchors": 745,
+    "source_notes": 1646,
+    "body_figures": 11,
+    "maps": 7,
+    "project_check": "通过",
+    "collection_check": "合订稿等同旧版仅替换五个修订章；分章与合订稿一致。",
+    "pdf_text_comparison": "排除独立排版页码，前后两个版本第5—401页提取正文相同；旧第480—652页与新第507—679页逐页相同。"
+  },
+  "visual_review": {
+    "all_pages_contact_sheets_reviewed": 679,
+    "contact_sheets": 11,
+    "contact_sheets_rendered": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png"
+    ],
+    "contact_sheets_viewed": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png"
+    ],
+    "enlarged_pages_rendered": [
+      1,
+      2,
+      3,
+      4,
+      25,
+      76,
+      98,
+      117,
+      137,
+      161,
+      172,
+      185,
+      201,
+      216,
+      233,
+      257,
+      279,
+      297,
+      317,
+      335,
+      359,
+      382,
+      402,
+      403,
+      404,
+      406,
+      418,
+      431,
+      432,
+      445,
+      451,
+      470,
+      473,
+      488,
+      490,
+      496,
+      497,
+      505,
+      506,
+      507,
+      521,
+      605,
+      679
+    ],
+    "enlarged_pages_viewed": [
+      1,
+      2,
+      3,
+      4,
+      25,
+      76,
+      98,
+      117,
+      137,
+      161,
+      172,
+      185,
+      201,
+      216,
+      233,
+      257,
+      279,
+      297,
+      317,
+      335,
+      359,
+      382,
+      402,
+      403,
+      404,
+      406,
+      418,
+      431,
+      432,
+      445,
+      451,
+      470,
+      473,
+      488,
+      490,
+      496,
+      497,
+      505,
+      506,
+      507,
+      521,
+      605,
+      679
+    ],
+    "observations": "核对封面、目录、各章章首与注释、地图及图例（403—406）、第23章两段引文及范围说明（496）、书目（521）、双栏索引（605、679）。检查范围内文字、图像及注释衔接正常。"
+  },
+  "remaining": "阶段4复核本卷P1第9、16章。封面沿用本版初版月份2026年10月。"
+}

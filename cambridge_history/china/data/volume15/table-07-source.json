@@ -1,0 +1,42 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "table_number": 7,
+  "source_pdf_page": 281,
+  "nominal_printed_page": 359,
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/CCITTFaxDecode",
+  "pixel_dimensions": [
+    1774,
+    2718
+  ],
+  "full_original_page_asset": "第十五卷/assets/table-07-source-page-p281.tiff",
+  "full_asset_sha256": "0fba2b78a39e91aa122d96a3014d9239fc29a43767eb5f713e47a2ae72dc41c5",
+  "original_xobject_stream_sha256": "64797f3da5775911855312f88fb563bd5a8b6abbe45f9d6380bebcb68e290a68",
+  "original_xobject_stream_bytes": 44749,
+  "tiff_strip_bytes_equal_original_stream": true,
+  "original_stream_preserved": true,
+  "cropped_table_asset": "第十五卷/assets/table-07-source-p281.png",
+  "cropped_table_asset_sha256": "bcfc2c5be4c1815fc0e4a411f1486a9602ff6fbc5fe33fe0c88b7111d182de18",
+  "crop_box_native_pixels": [
+    150,
+    300,
+    1620,
+    1470
+  ],
+  "crop_dimensions": [
+    1470,
+    1170
+  ],
+  "crop_pixels_sha256": "bb8e8f756d1b720f465552ac4e75ef15c5a354b341ab1f523e564a4281282af8",
+  "resampled": false,
+  "crop_png_lossless_roundtrip_verified": true,
+  "english_transcription": "data/volume15/chapter04-table07-english.json",
+  "font_semantics": {
+    "boldface": "members of the Standing Committee",
+    "capitals": "full members",
+    "others": "alternate members",
+    "parentheses": "probably politically dormant owing to age or illness"
+  },
+  "note": "完整原始页XObject以不改CCITT压缩流的TIFF容器保留；PNG按原像素坐标裁去页眉和表外正文，完整保留表题、说明、三栏、a/b注。不重采样、不改原字形或字体；本表字体含义与表6不同。两位技术读者据原图逐格复核；主技术代理已实际查看拟采用裁片。"
+}

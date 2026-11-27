@@ -1,0 +1,461 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 5,
+  "pdf_page_range": [
+    376,
+    394
+  ],
+  "printed_page_range": [
+    454,
+    472
+  ],
+  "applied": false,
+  "status": "独立只读候选；待351—375交付后合并验证，全部待根代理串行应用通知。",
+  "candidate_count": 35,
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "sequential_in_memory_unique_match_every_row": true,
+    "shared_source_files_modified": false
+  },
+  "corrections": [
+    {
+      "pdf_page": 376,
+      "find": "Hung-cb'i further observed",
+      "replace": "Hung-ch'i further observed",
+      "evidence": "tmp/volume15/main-visual/main-contact-376-380.jpg",
+      "evidence_sha256": "f6dfe0558e9c1ee8b49251e0d3c85e402effab2850a29494ef4a6fb5fba94cf8",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c001",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 376,
+      "find": "wei-hsien yii pao-wei",
+      "replace": "wei-hsien yü pao-wei",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png",
+      "evidence_sha256": "1b9fbda6d16a18c4a0130202763b698af8ca33d8dc5c8b5b0798396f88b2cf1a",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c002",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 376,
+      "find": "HC, u\n    (November 1979)",
+      "replace": "HC, 11\n    (November 1979)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png",
+      "evidence_sha256": "1b9fbda6d16a18c4a0130202763b698af8ca33d8dc5c8b5b0798396f88b2cf1a",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c003",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 376,
+      "find": "HC, 2(16 January",
+      "replace": "HC, 2 (16 January",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png",
+      "evidence_sha256": "1b9fbda6d16a18c4a0130202763b698af8ca33d8dc5c8b5b0798396f88b2cf1a",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c004",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 377,
+      "find": "counterencirclemetit",
+      "replace": "counterencirclement",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-377.png",
+      "evidence_sha256": "45426e8bbe5d39c654efdf6110c6695b8166f45314d3791f541f2592ef1dfa13",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c005",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 378,
+      "find": "23.io(October 1983)",
+      "replace": "23.10 (October 1983)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-378.png",
+      "evidence_sha256": "6f8f4023ac900b33f80c74c148631947cc0bc377429513a2a6eb4d09ee9b564c",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c006",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 379,
+      "find": "a relendessly expansionist",
+      "replace": "a relentlessly expansionist",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png",
+      "evidence_sha256": "98fa760c3fc6a34588d8aaaab05b6c9e371cadfbcbb2c6923cb3445a415d67b0",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c007",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 379,
+      "find": "wasfirstand",
+      "replace": "was first and",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png",
+      "evidence_sha256": "98fa760c3fc6a34588d8aaaab05b6c9e371cadfbcbb2c6923cb3445a415d67b0",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c008",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 380,
+      "find": "period of peace secured Not only",
+      "replace": "period of peace secured.... Not only",
+      "evidence": "tmp/volume15/main-visual/detail-p-380.png",
+      "evidence_sha256": "fad2d33722dc68048ace0d1b3a056b55681ecba11232ed33aa2d59991d6dfb7c",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图四个句点在raw漏出。",
+      "candidate_id": "chapter05-p376-394-c009",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 380,
+      "find": "Hsiao-p'ing iven-hsuan",
+      "replace": "Hsiao-p'ing wen-hsuan",
+      "evidence": "tmp/volume15/main-visual/detail-p-380.png",
+      "evidence_sha256": "fad2d33722dc68048ace0d1b3a056b55681ecba11232ed33aa2d59991d6dfb7c",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c010",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 380,
+      "find": "p'ing), 169-9J.",
+      "replace": "p'ing), 169-95.",
+      "evidence": "tmp/volume15/main-visual/detail-p-380.png",
+      "evidence_sha256": "fad2d33722dc68048ace0d1b3a056b55681ecba11232ed33aa2d59991d6dfb7c",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c011",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 383,
+      "find": "n o For representative examples",
+      "replace": "110 For representative examples",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c012",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 383,
+      "find": "Yang Tung-Hang",
+      "replace": "Yang Tung-liang",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c013",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 383,
+      "find": "Report: China, j March 1981",
+      "replace": "Report: China, 5 March 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c014",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 383,
+      "find": "activities,\"/Af/P, 50 March 1981",
+      "replace": "activities,\" JMJP, 30 March 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c015",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 383,
+      "find": "Report: China, 1 j May 1981",
+      "replace": "Report: China, 15 May 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c016",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 383,
+      "find": "82.48J (September 1983)",
+      "replace": "82.485 (September 1983)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-383.png",
+      "evidence_sha256": "077e401f65b68fb9841b340eb03e6c4682a3716cc7b62026e8cce46ab85c5edd",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c017",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 384,
+      "find": "112 N C N A ,",
+      "replace": "112 NCNA,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-384.png",
+      "evidence_sha256": "778c8994116a0727746ccab60822f5722161b0ec14e200b03ac4088bd82682b8",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c018",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 384,
+      "find": "ibid., n June 1981",
+      "replace": "ibid., 11 June 1981",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-384.png",
+      "evidence_sha256": "778c8994116a0727746ccab60822f5722161b0ec14e200b03ac4088bd82682b8",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c019",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 385,
+      "find": "political entity     There are",
+      "replace": "political entity.... There are",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图四个句点在raw漏出。",
+      "candidate_id": "chapter05-p376-394-c020",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 385,
+      "find": "country's favor      China hopes",
+      "replace": "country's favor.... China hopes",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图四个句点在raw漏出。",
+      "candidate_id": "chapter05-p376-394-c021",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 385,
+      "find": "should not be one-sided\nIt is nothing",
+      "replace": "should not be one-sided....\nIt is nothing",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图四个句点在raw漏出。",
+      "candidate_id": "chapter05-p376-394-c022",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 385,
+      "find": "China will not collapse The Chinese",
+      "replace": "China will not collapse.... The Chinese",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图四个句点在raw漏出。",
+      "candidate_id": "chapter05-p376-394-c023",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 385,
+      "find": "11 j \"A key link",
+      "replace": "115 \"A key link",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c024",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 385,
+      "find": "Mingpao, 2j August 1981",
+      "replace": "Ming pao, 25 August 1981",
+      "evidence": "tmp/volume15/main-visual/detail-p-385.png",
+      "evidence_sha256": "796e63cd99b5dca866168829011da7764aad2b03e9cdb097e055f2347ccbf320",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c025",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 387,
+      "find": "joint\ncommunique governing",
+      "replace": "joint\ncommuniqué governing",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-387.png; body accent, visible in note crop above original note 118; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c026",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 387,
+      "find": "Department ofState Bulletin",
+      "replace": "Department of State Bulletin",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-387.png; original note 118 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c027",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 388,
+      "find": "the communique ex-",
+      "replace": "the communiqué ex-",
+      "evidence": "tmp/volume15/main-visual/detail-p-388.png; body acute accent; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c028",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 388,
+      "find": "Kuan-yii wo-kuo",
+      "replace": "Kuan-yü wo-kuo",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png; original note 119 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c029",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 388,
+      "find": "8(i6April 1982)",
+      "replace": "8 (16 April 1982)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png; original note 119 issue/date; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c030",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 389,
+      "find": "Perez de Cuellar",
+      "replace": "Perez de Cuéllar",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png; body name acute accent; only surname accent visible in source; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c031",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 389,
+      "find": "i2i Ibid.",
+      "replace": "121 Ibid.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png; original note 121 number; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c032",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 390,
+      "find": "sale communique had",
+      "replace": "sale communiqué had",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-390.png; body acute accent, visible in note crop; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c033",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 392,
+      "find": "47°",
+      "replace": "470",
+      "evidence": "tmp/volume15/main-visual/detail-p-392.png; header printed page number; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c034",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 393,
+      "find": "IZJ Sec Samuel",
+      "replace": "125 See Samuel",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-393.png; original note 125 number and initial word; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter05-p376-394-c035",
+      "reviewer": "primary_technical_auditor"
+    }
+  ],
+  "source_anomalies_not_repaired": [
+    {
+      "pdf_page": 380,
+      "printed_page": 458,
+      "kind": "现存PDF原图重复错行及可见缺项",
+      "raw_fragment": "address, Teng set forth three main goals for the 1980s: (1) \"to oppose\nhegemonism still seemed very short on details. Finally, Teng's attention to\nmotherland,\" and (3) \"to step up economic construction.\"",
+      "raw_unique_match_count": 1,
+      "evidence": "tmp/volume15/main-visual/detail-source-wrong-line-p380-260.png",
+      "evidence_sha256": "e4332eb0a289f6c790d9c8f538fd9672235eed9f1aefb06be7c0ddde55c54ffa",
+      "visible_repeated_line": "hegemonism still seemed very short on details. Finally, Teng's attention to",
+      "comment": "该整行也出现在下方正文；原图在第(1)项后直接续motherland并出现第(3)项，第(2)项不可见，不能从本页恢复缺文。此为源PDF图像本有情况，不作为OCR修复，未推测缺失文字，也未断言其他纸本版本同误。",
+      "status": "原文保留；已通知主核，引用内容另核由根代理决定。",
+      "applied": false,
+      "primary_auditor_independent_review": {
+        "actual_viewed": "tmp/volume15/main-visual/detail-p-380.png",
+        "result": "同样确认原图首段整行与下方正文重复，(2)未显示；不是OCR损坏，不在提取层补文。",
+        "cited_source_to_check_separately": "原注107指16 January 1980, The present situation and our tasks, in Teng Hsiao-p’ing wen-hsuan, 169–95；本次未核外部引文版本。"
+      }
+    }
+  ],
+  "source_readings_preserved": [
+    {
+      "pdf_page": 376,
+      "note": 103,
+      "text": "ch'in-lueh",
+      "comment": "原图lueh未标ü；不依转写惯例补变音符号。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-376.png"
+    },
+    {
+      "pdf_page": 379,
+      "note": 106,
+      "text": "chan-lueh",
+      "comment": "原图lueh未标ü；不依转写惯例补变音符号。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-379.png"
+    },
+    {
+      "pdf_page": 388,
+      "note": 120,
+      "text": "Joao Bernardo Viera",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-388.png",
+      "comment": "原图姓名照录，不按外部惯用拼法补字或重音。"
+    },
+    {
+      "pdf_page": 389,
+      "location": "body name",
+      "text": "Perez de Cuéllar",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-389.png",
+      "comment": "只恢复图上可见的姓氏重音；Perez无可见重音，保持原书。"
+    },
+    {
+      "pdf_page": 390,
+      "location": "between first and second body paragraphs",
+      "text": "colon-like stray mark",
+      "evidence": "tmp/volume15/main-visual/p-390.png",
+      "comment": "原图有点状痕，raw有独立冒号；未擅删除或解释为正文。"
+    }
+  ]
+}

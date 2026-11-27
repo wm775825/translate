@@ -1,0 +1,184 @@
+{
+  "table": 13,
+  "pdf_page": 413,
+  "printed_page": 491,
+  "title": "Investment in capital construction by sector (in %)",
+  "columns": [
+    "1953–57",
+    "1958–62",
+    "1963–65",
+    "1966–70",
+    "1971–75",
+    "1976–80"
+  ],
+  "rows": [
+    [
+      "Heavy industry",
+      "38.7",
+      "54.9",
+      "48.0",
+      "54.5",
+      "52.1",
+      "48.0"
+    ],
+    [
+      "Construction",
+      "3.9",
+      "1.4",
+      "2.2",
+      "1.9",
+      "1.7",
+      "1.9"
+    ],
+    [
+      "Geological prospecting",
+      "2.6",
+      "1.2",
+      "0.4",
+      "0.5",
+      "0.7",
+      "1.3"
+    ],
+    [
+      "Transport",
+      "16.4",
+      "13.8",
+      "15.3",
+      "16.4",
+      "18.9",
+      "13.5"
+    ],
+    [
+      "Subtotal",
+      "61.6",
+      "71.3",
+      "63.9",
+      "73.3",
+      "73.4",
+      "64.7"
+    ],
+    [
+      "Light industry",
+      "6.8",
+      "6.5",
+      "4.1",
+      "4.7",
+      "6.1",
+      "6.9"
+    ],
+    [
+      "Agriculture",
+      "7.6",
+      "11.4",
+      "18.4",
+      "11.4",
+      "10.3",
+      "11.0"
+    ],
+    [
+      "Commerce",
+      "3.9",
+      "2.0",
+      "2.6",
+      "2.3",
+      "3.0",
+      "5.9"
+    ],
+    [
+      "Education, health, etc.",
+      "8.1",
+      "3.9",
+      "6.0",
+      "3.0",
+      "3.3",
+      "5.7"
+    ],
+    [
+      "Civil public utilities",
+      "2.6",
+      "2.3",
+      "3.0",
+      "1.9",
+      "2.0",
+      "4.2"
+    ],
+    [
+      "Other",
+      "9.4",
+      "2.6",
+      "2.0",
+      "3.4",
+      "1.9",
+      "3.7"
+    ],
+    [
+      "Subtotal",
+      "38.4",
+      "28.7",
+      "36.1",
+      "26.7",
+      "26.6",
+      "35.4"
+    ],
+    [
+      "Total",
+      "100.0",
+      "100.0",
+      "100.0",
+      "100.0",
+      "100.0",
+      "100.0"
+    ]
+  ],
+  "source_as_printed": "State Statistical Bureau, Statistical yearbook of China, 1981, 300–301.",
+  "notes": [],
+  "evidence": "tmp/volume15/chapter06-native/p-413.png",
+  "source_cautions": [
+    "The two 1976–80 Subtotal entries are printed 64.7 and 35.4; Total is printed 100.0. Preserve the original values without arithmetic amendment."
+  ],
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核定并授权采用的英文原表技术资源；不含中文翻译。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 413,
+    "nominal_printed_page": 491,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1771,
+      2706
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "d970948c499f80b7436e9cafd1e585b878f8af12ec77e2adc1b2dd46cce5a821",
+    "original_xobject_stream_bytes": 36074,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "pdf_rotate": 0,
+    "table_number": 13,
+    "full_original_page_asset": "第十五卷/assets/table-13-source-page-p413.tiff",
+    "full_asset_sha256": "370ac9fd6d840ff7a3a4fcd89d7fb9c621224c5064ec18a5cd8527b68b229a6c",
+    "cropped_table_asset": "第十五卷/assets/table-13-source-p413.png",
+    "cropped_table_asset_sha256": "9a4c180b90e56fd715e1383ec1db19378737e356912fea3a74c7e3da0d814168",
+    "crop_box_native_pixels": [
+      160,
+      280,
+      1650,
+      1330
+    ],
+    "crop_dimensions": [
+      1490,
+      1050
+    ],
+    "crop_pixels_sha256": "e0bd1cc21999315e7ea7bf876c5d2100fe8c8821ede82e64c237908170923e43",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table13-english.json",
+    "note": "完整页TIFF只包裹原CCITT流；PNG按明确原像素坐标裁取表号、图题、表体及全部表注/来源，不重采样、不改字形和原数值。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables12-20-english-candidate.json",
+  "historical_candidate_sha256": "80e1c6d420d36ba1152800baf7033d786d23fd2cf7dd4b115ef98cc7372e3d01",
+  "audit_report": "reports/volume15/2026-11-08_第6章397-425技术审计及候选合并.json"
+}

@@ -1,0 +1,1120 @@
+{
+  "source_key": "volume15",
+  "source_pdf": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "date": "2026-11-08",
+  "status": "All39 confirmed glyph candidates applied after explicit parent authorization; note247 retained as printed61-62.",
+  "scope": "36 previously listed glyph items,2 separately listed earlier unresolved issues, and the parent-requested205 name check.",
+  "input_snapshots": [
+    {
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/source-snapshot.json",
+      "sha256": "e24b0b4f476242340d2dec21ce09c1bcde10737dde3f94bc241ec4225c8da5ab",
+      "shared_applied_count_at_freeze": 724
+    },
+    {
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/extra-input-snapshot.json",
+      "sha256": "493921038898faa49ecb05b9ab20a1b41ac75d504449b3af4218faf479688571",
+      "shared_applied_count_at_freeze": 839
+    }
+  ],
+  "base_field": "layout_text_with_recorded_corrections",
+  "scope_field_sha256": {
+    "205": "dd20c760709857d13d1275c46601dec540ba73587121566437130c51f4eae688",
+    "228": "2c5ed23d5bfdd6164fa86d4fdda88d6a1617c24338102e2ad01de2bb3e0a400c",
+    "230": "e33f01ab34f179620e610a99c2d069c2c8af0939fa89a1e560061c667e0c6c7a",
+    "233": "5a4775e2b424a8cb45d3001fafc110fdc1624528537526c4c73d7117bc52e5b9",
+    "234": "4bdc077b28a502db6e5d624421953305a14e6efaf478762ea8a549854098c8c0",
+    "235": "42ac2371d75aab9c3a3b14ddffd0bbebc1c1570f2f79f99e694614b7fdaae48c",
+    "236": "140bdc2a5624a5bced9c2fb83479715c4490e3932761d3214ce88a03b2020883",
+    "237": "eb225acddd5d92474aeec4bd289eed853d44312af414d1735a2eb66fa164e4f0",
+    "238": "ac53b407a8cd07a8f012a47f8651ce19764502fa5c97203bee92255cf7174e5d",
+    "239": "f9ec978f0c0179b7401ba25be96df6d5fd14b67bd3383eb7ede0c8e3f7d06789",
+    "240": "bfe42eddfc77e0589359dc0df21ab05a6bca12adbf59dc556e636354a341c66a",
+    "241": "4f61d6a34c989dcfd0674db2a67553f5396fe6352a0529c3cff3640a4684f6fe",
+    "242": "5913614bdad272140d47d938b3cedf572b8740cfc675ce05efa7aec7b9d5a1f8",
+    "244": "3da9f7d855ab82ee0b48342b8892f7d674c9519a140633254abb691561737efe",
+    "245": "b9232f215d9cb6b339bbdc9f94352391fa4bb6e7353ed570918fc2b5d2819533",
+    "246": "29a8b1962534885f106df4bca6c8c3774e6c75aff464c015213d34e6713a5dde",
+    "247": "bb8fad60ad6f51ac3b8006ea53b2e4e739431a557d37bdb6d1881fc247aee402",
+    "250": "703b5e9faf4c078464c83528119152d2dd0cce9fc27b3c7c05367c8976e9f0a6",
+    "301": "011b3c2c7f76534a1f84e9214e5d9baa1510377ed0fb66e124596f95133aff2d",
+    "302": "55d7b09f780481beafb569ee1faf142df8eb5324d283da6235e2eb83ea8e812c",
+    "303": "ffe0796b4057254d775fb52fb7d1bee17328279cf9dca1ab24498cc26f6dc8ba",
+    "307": "ba29cecb46e55a6ce78442e1dad162d673ab2c5ba32271547008bd3de48c9ba5",
+    "308": "a718cc1eca01b650f2afb238787ff3d6db1c952c1e9b7dd64e38d459e322542d",
+    "309": "77e9e44e555afa99dc8dcc99a2bf16d3e3a7c639f2492615b39a4e41dce696b0",
+    "310": "9816a433a6f86c55afe172d218c9bf0dc1694dfce574a4349b2a01474f65e67d",
+    "312": "7c35a7e55b4bfa766538b64aa82d2ed21436a2c12017e250d5dc5b6fd73a0e8e",
+    "317": "6baeb64b306d84c146618b3f7de053df3b0847046ac3a6a24bb1b85af14fef16"
+  },
+  "corrections": [
+    {
+      "id": "v15-glyph-p230-001",
+      "pdf_page": 230,
+      "original_page": 308,
+      "find": "Cbung-kuo kung-cb'an-tang ti-cbiu-t^'u cb'uan-kuo tai-piao ta-hui   (bua-ts'e)",
+      "replace": "Chung-kuo kung-ch'an-tang ti-chiu-tz'u ch'üan-kuo tai-piao ta-hui (hua-ts'e)",
+      "location": "table 4 note b",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p230.png",
+        "tmp/volume15/ch4-bibliography-glyph-review/native-title-details/p230-native-footer.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p230.png": "3f7d0ce4854431823b177853842b76ca26ef65bc76c8250d50dee60f591bf775",
+        "tmp/volume15/ch4-bibliography-glyph-review/native-title-details/p230-native-footer.png": "4f8005314eadb4117fa7bf03c6c51323e06dbc6415db1ea1581fe457f778535e"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 1,
+        "previous_raw_excerpt": "Cbung-kuo kung-cb'an-tang ti-cbiu-t^'u cb'uan-kuo tai-piao ta-hui",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。原像素另核ch'üan的ü两点。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "e33f01ab34f179620e610a99c2d069c2c8af0939fa89a1e560061c667e0c6c7a",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p233-002",
+      "pdf_page": 233,
+      "original_page": 311,
+      "find": "nien-ti Cbung-kuo",
+      "replace": "nien-ti Chung-kuo",
+      "location": "note 23",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p233.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p233.png": "b17c351038ae3086c35f1a334c6d4911a1ec7ccc52c2f3a1ccf069bd7b1007d3"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 2,
+        "previous_raw_excerpt": "nien-ti Cbung-kuo",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "5a4775e2b424a8cb45d3001fafc110fdc1624528537526c4c73d7117bc52e5b9",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p234-003",
+      "pdf_page": 234,
+      "original_page": 312,
+      "find": "kung-cb'an-tang liu-sbih-nien ta-sbib ihien-cbieh",
+      "replace": "kung-ch'an-tang liu-shih-nien ta-shih chien-chieh",
+      "location": "note 27",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p234.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p234.png": "33677c18d3d2ed25aae7d99f64f33481a9f74602a16f895b9d1e5eb9b6a462c3"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 3,
+        "previous_raw_excerpt": "kung-cb'an-tang liu-sbih-nien ta-sbib ihien-cbieh",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "4bdc077b28a502db6e5d624421953305a14e6efaf478762ea8a549854098c8c0",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p235-004",
+      "pdf_page": 235,
+      "original_page": 313,
+      "find": "Chung-kuo kimg-cb'an-tang liu-shib-nien, hlia",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien, hsia",
+      "location": "note 29",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p235.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p235.png": "33ae9cb96e638553870c6e9fc14a0fb307d9af42bd8f69d8e249eb42ad2a31c8"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 4,
+        "previous_raw_excerpt": "Chung-kuo kimg-cb'an-tang liu-shib-nien, hlia",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "42ac2371d75aab9c3a3b14ddffd0bbebc1c1570f2f79f99e694614b7fdaae48c",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p235-005",
+      "pdf_page": 235,
+      "original_page": 313,
+      "find": "Chung-kuo ktmg-ch'an-tang liu-shih-niin",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "location": "note 31",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p235.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p235.png": "33ae9cb96e638553870c6e9fc14a0fb307d9af42bd8f69d8e249eb42ad2a31c8"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 5,
+        "previous_raw_excerpt": "Chung-kuo ktmg-ch'an-tang liu-shih-niin",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "42ac2371d75aab9c3a3b14ddffd0bbebc1c1570f2f79f99e694614b7fdaae48c",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p237-006",
+      "pdf_page": 237,
+      "original_page": 315,
+      "find": "Mao-cbia-rvan chi-sbib",
+      "replace": "Mao-chia-wan chi-shih",
+      "location": "note 35",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p237.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p237.png": "ce646aa417b7c1ec06f441b6c2c37d58dcfa721b81bed4583fe0aa6926e32a64"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 6,
+        "previous_raw_excerpt": "Mao-cbia-rvan chi-sbib",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "eb225acddd5d92474aeec4bd289eed853d44312af414d1735a2eb66fa164e4f0",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p238-007",
+      "pdf_page": 238,
+      "original_page": 316,
+      "find": "K'angSbengp''ing-chuan",
+      "replace": "K'ang Sheng p'ing-chuan",
+      "location": "note 40",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p238.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p238.png": "795f58adf586ea2ab8d8043418450c4029ecf593701b2ed0af44f9435ada910e"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 7,
+        "previous_raw_excerpt": "K'angSbengp''ing-chuan",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "ac53b407a8cd07a8f012a47f8651ce19764502fa5c97203bee92255cf7174e5d",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p238-008",
+      "pdf_page": 238,
+      "original_page": 316,
+      "find": "Mao-cbia-aan cbi-sbib",
+      "replace": "Mao-chia-wan chi-shih",
+      "location": "note 40",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p238.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p238.png": "795f58adf586ea2ab8d8043418450c4029ecf593701b2ed0af44f9435ada910e"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 8,
+        "previous_raw_excerpt": "Mao-cbia-aan cbi-sbib",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "ac53b407a8cd07a8f012a47f8651ce19764502fa5c97203bee92255cf7174e5d",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p239-009",
+      "pdf_page": 239,
+      "original_page": 317,
+      "find": "\"Wen-bua ta-ko-ming\" sbib-nien sbih",
+      "replace": "\"Wen-hua ta-ko-ming\" shih-nien shih",
+      "location": "note 44",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p239.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p239.png": "024206c4953faa21d92b92e8eaf0fcd826c574d1f030a07cd2b799dfed455358"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 9,
+        "previous_raw_excerpt": "\"Wen-bua ta-ko-ming\" sbib-nien sbih",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "f9ec978f0c0179b7401ba25be96df6d5fd14b67bd3383eb7ede0c8e3f7d06789",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p240-010",
+      "pdf_page": 240,
+      "original_page": 318,
+      "find": "Cbung-kuo kung-tb' an-tang liu-shih-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "location": "note 47",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p240.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p240.png": "7cf209555e2685a88f824dfad9a56650168525495f7d49e9949ba7a568b9e7cb"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 10,
+        "previous_raw_excerpt": "Cbung-kuo kung-tb' an-tang liu-shih-nien",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "bfe42eddfc77e0589359dc0df21ab05a6bca12adbf59dc556e636354a341c66a",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p240-011",
+      "pdf_page": 240,
+      "original_page": 318,
+      "find": "Cbung-kuo kung-ck'an-tang liu-shih-tiien ta-sbib Men-cbieh",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien ta-shih chien-chieh",
+      "location": "note 48",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p240.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p240.png": "7cf209555e2685a88f824dfad9a56650168525495f7d49e9949ba7a568b9e7cb"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 11,
+        "previous_raw_excerpt": "Cbung-kuo kung-ck'an-tang liu-shih-tiien ta-sbib Men-cbieh",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "bfe42eddfc77e0589359dc0df21ab05a6bca12adbf59dc556e636354a341c66a",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p240-012",
+      "pdf_page": 240,
+      "original_page": 318,
+      "find": "Cbung-kuo sht-hui-tbu-iko-ming bo chien-she sbih cbiang-i",
+      "replace": "Chung-kuo she-hui-chu-i ko-ming ho chien-she shih chiang-i",
+      "location": "note 49",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p240.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p240.png": "7cf209555e2685a88f824dfad9a56650168525495f7d49e9949ba7a568b9e7cb"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 12,
+        "previous_raw_excerpt": "Cbung-kuo sht-hui-tbu-iko-ming bo chien-she sbih cbiang-i",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "bfe42eddfc77e0589359dc0df21ab05a6bca12adbf59dc556e636354a341c66a",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p241-013",
+      "pdf_page": 241,
+      "original_page": 319,
+      "find": "Ta-timg-luan-tt nien-tai",
+      "replace": "Ta-tung-luan-ti nien-tai",
+      "location": "note 51",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p241.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p241.png": "3cf322cbd21056a8f2386d1a93a04291d0adb50a1b7c16d7ce60fd3891c99e51"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 13,
+        "previous_raw_excerpt": "Ta-timg-luan-tt nien-tai",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "4f61d6a34c989dcfd0674db2a67553f5396fe6352a0529c3cff3640a4684f6fe",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p241-014",
+      "pdf_page": 241,
+      "original_page": 319,
+      "find": "Chimg-kiw kung-cb'an-lang liit-shih-mtn ta-shih\n    chitn-ibieh",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien ta-shih\n    chien-chieh",
+      "location": "note 53",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p241.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p241.png": "3cf322cbd21056a8f2386d1a93a04291d0adb50a1b7c16d7ce60fd3891c99e51"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 14,
+        "previous_raw_excerpt": "Chimg-kiw kung-cb'an-lang liit-shih-mtn ta-shih",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "4f61d6a34c989dcfd0674db2a67553f5396fe6352a0529c3cff3640a4684f6fe",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p241-015",
+      "pdf_page": 241,
+      "original_page": 319,
+      "find": "Cbung-kuo hmg-cb'an-lang liu-shih-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "location": "note 54",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p241.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p241.png": "3cf322cbd21056a8f2386d1a93a04291d0adb50a1b7c16d7ce60fd3891c99e51"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 15,
+        "previous_raw_excerpt": "Cbung-kuo hmg-cb'an-lang liu-shih-nien",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "4f61d6a34c989dcfd0674db2a67553f5396fe6352a0529c3cff3640a4684f6fe",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p242-016",
+      "pdf_page": 242,
+      "original_page": 320,
+      "find": "Chung-kuo sbc-bui-chu-i ko-ming ho cbitn-sbe sbib\n    cbiang-i",
+      "replace": "Chung-kuo she-hui-chu-i ko-ming ho chien-she shih\n    chiang-i",
+      "location": "note 57",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p242.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p242.png": "5bc2a62a82b7bf2378923a7d325bbc6c6c738b9bf2dc1163cc7ce0f36cd4f814"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 16,
+        "previous_raw_excerpt": "Chung-kuo sbc-bui-chu-i ko-ming ho cbitn-sbe sbib",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "5913614bdad272140d47d938b3cedf572b8740cfc675ce05efa7aec7b9d5a1f8",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p244-017",
+      "pdf_page": 244,
+      "original_page": 322,
+      "find": "Mao cbia-wan cbi-sbib",
+      "replace": "Mao chia-wan chi-shih",
+      "location": "note 65",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p244.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p244.png": "37271208b2d6f99dfe2604985e42074eb2a976de01cd8989c3545d2face30658"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 17,
+        "previous_raw_excerpt": "Mao cbia-wan cbi-sbib",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。原印Mao与chia-wan之间是空格，保留，不统一成连字符。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "3da9f7d855ab82ee0b48342b8892f7d674c9519a140633254abb691561737efe",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p244-018",
+      "pdf_page": 244,
+      "original_page": 322,
+      "find": "Chung-kung-tang-sbib",
+      "replace": "Chung-kung-tang-shih",
+      "location": "note 66",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p244.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p244.png": "37271208b2d6f99dfe2604985e42074eb2a976de01cd8989c3545d2face30658"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 18,
+        "previous_raw_excerpt": "Chung-kung-tang-sbib",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "3da9f7d855ab82ee0b48342b8892f7d674c9519a140633254abb691561737efe",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p245-019",
+      "pdf_page": 245,
+      "original_page": 323,
+      "find": "Nieb jung-chen hui-i-lu, bsia",
+      "replace": "Nieh Jung-chen hui-i-lu, hsia",
+      "location": "note 66 continuation",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p245.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p245.png": "c04b8e6aa85d4986d08a6e2d975ea8f01cc58e7571af5310aac4091b7c0a458c"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 19,
+        "previous_raw_excerpt": "Nieb jung-chen hui-i-lu, bsia",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "b9232f215d9cb6b339bbdc9f94352391fa4bb6e7353ed570918fc2b5d2819533",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p246-020",
+      "pdf_page": 246,
+      "original_page": 324,
+      "find": "Ying-ssu lu: buai-niin Yeb Cbien-jing",
+      "replace": "Ying-ssu lu: huai-nien Yeh Chien-ying",
+      "location": "note 69",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p246.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p246.png": "54ff6eda64fb6e8366329178d549f9e86693af5f935017556609ab3f666241e4"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 20,
+        "previous_raw_excerpt": "Ying-ssu lu: buai-niin Yeb Cbien-jing",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "29a8b1962534885f106df4bca6c8c3774e6c75aff464c015213d34e6713a5dde",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p246-021",
+      "pdf_page": 246,
+      "original_page": 324,
+      "find": "Sbuai sbih-t'ou, than sba-t^u, wa ch' iang-jiao",
+      "replace": "Shuai shih-t'ou, shan sha-tzu, wa ch'iang-jiao",
+      "location": "note 70",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p246.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p246.png": "54ff6eda64fb6e8366329178d549f9e86693af5f935017556609ab3f666241e4"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 21,
+        "previous_raw_excerpt": "Sbuai sbih-t'ou, than sba-t^u, wa ch' iang-jiao",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。原印shan、jiao保留，不按通行转写猜改chan/chiao。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "29a8b1962534885f106df4bca6c8c3774e6c75aff464c015213d34e6713a5dde",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p247-022",
+      "pdf_page": 247,
+      "original_page": 325,
+      "find": "Cbung-km kung-ch'an-tang liu-shib-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "location": "note 74",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p247.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p247.png": "9f341baddf40953f154d106f3cb1ac735ec57dc157fa0133d7e818530fd44abd"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 22,
+        "previous_raw_excerpt": "Cbung-km kung-ch'an-tang liu-shib-nien",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "bb8fad60ad6f51ac3b8006ea53b2e4e739431a557d37bdb6d1881fc247aee402",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p247-023",
+      "pdf_page": 247,
+      "original_page": 325,
+      "find": "Cbung-kuosbe-hui-cbu-iko-mingho cbien-she sbih cbiang-i",
+      "replace": "Chung-kuo she-hui-chu-i ko-ming ho chien-she shih chiang-i",
+      "location": "note 75",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p247.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p247.png": "9f341baddf40953f154d106f3cb1ac735ec57dc157fa0133d7e818530fd44abd"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 23,
+        "previous_raw_excerpt": "Cbung-kuosbe-hui-cbu-iko-mingho cbien-she sbih cbiang-i",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "bb8fad60ad6f51ac3b8006ea53b2e4e739431a557d37bdb6d1881fc247aee402",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p250-024",
+      "pdf_page": 250,
+      "original_page": 328,
+      "find": "Cbung-kuo kung-cb'an-tang liu-sbib-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "location": "note 82",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p250.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p250.png": "19b62b0600c03b52a71d8d8fdedd5d79c1f9b0b2f8553e9cd0b42014f5a3b19d"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 24,
+        "previous_raw_excerpt": "Cbung-kuo kung-cb'an-tang liu-sbib-nien",
+        "from_candidate": "data/volume15/chapter4-source-candidates-227-250.json",
+        "from_candidate_sha256": "4377db8cbb051a19c747fa4e9b525e098edb78af80c38c443cd540e0619839df"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "703b5e9faf4c078464c83528119152d2dd0cce9fc27b3c7c05367c8976e9f0a6",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p301-025",
+      "pdf_page": 301,
+      "original_page": 379,
+      "find": "Cbung-kuo kung-ch'an-tang liu-shih-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "location": "note272",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p301.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p301.png": "226c8b1ac6fdf327978c4e6bfec37829d269b54c6e07a6f8c8622336280b63d6"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 25,
+        "previous_raw_excerpt": "Cbung-kuo kung-ch'an-tang liu-shih-nien",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "011b3c2c7f76534a1f84e9214e5d9baa1510377ed0fb66e124596f95133aff2d",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p301-026",
+      "pdf_page": 301,
+      "original_page": 379,
+      "find": "Cbung-kuo kung-ch'an-tang Hu-shib-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "location": "note275",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p301.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p301.png": "226c8b1ac6fdf327978c4e6bfec37829d269b54c6e07a6f8c8622336280b63d6"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 26,
+        "previous_raw_excerpt": "Cbung-kuo kung-ch'an-tang Hu-shib-nien",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "011b3c2c7f76534a1f84e9214e5d9baa1510377ed0fb66e124596f95133aff2d",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p302-027",
+      "pdf_page": 302,
+      "original_page": 380,
+      "find": "Chung-kuo kung-cb' an-tang liu-sbib-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "location": "note277",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p302.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p302.png": "9a540a71be069541865fbf6ef6460661fe1332d871cd264a9ca9117685eeeafd"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 27,
+        "previous_raw_excerpt": "Chung-kuo kung-cb' an-tang liu-sbib-nien",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "55d7b09f780481beafb569ee1faf142df8eb5324d283da6235e2eb83ea8e812c",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p303-028",
+      "pdf_page": 303,
+      "original_page": 381,
+      "find": "Cbung-kuo Jbing-cb'antang li-t^'u chung-yao\n    bui-i-cbi, bsia",
+      "replace": "Chung-kuo kung-ch'an-tang li-tz'u chung-yao\n    hui-i-chi, hsia",
+      "location": "note280",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p303.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p303.png": "2a39920e21898d94c7be3dbff6911e612559906d1bff7c51cec444131bc13885"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 28,
+        "previous_raw_excerpt": "Cbung-kuo Jbing-cb'antang li-t^'u chung-yao",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "ffe0796b4057254d775fb52fb7d1bee17328279cf9dca1ab24498cc26f6dc8ba",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p307-029",
+      "pdf_page": 307,
+      "original_page": 385,
+      "find": "Chung-bua jen-min kung-ko-kuo ti-wu-ehieb cb'uan-kuo jen-min lai-piao ta-hui ti-san-t^'u bui-i aen-chien",
+      "replace": "Chung-hua jen-min kung-ho-kuo ti-wu-chieh ch'üan-kuo jen-min tai-piao ta-hui ti-san-tz'u hui-i wen-chien",
+      "location": "note296",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p307.png",
+        "tmp/volume15/ch4-bibliography-glyph-review/native-title-details/p307-native-footer.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p307.png": "62b0b0df9f6751fb11700523912ae52659acaf61f9e8c6aaf3f688fab525d307",
+        "tmp/volume15/ch4-bibliography-glyph-review/native-title-details/p307-native-footer.png": "74658c65814f11c5146b1c588edea47c3f7be7ca20ee790a664d34293648da6f"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 29,
+        "previous_raw_excerpt": "Chung-bua jen-min kung-ko-kuo ti-wu-ehieb cb'uan-kuo jen-min lai-piao ta-hui ti-san-t^'u bui-i aen-chien",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。原像素另核ch'üan的ü两点。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "ba29cecb46e55a6ce78442e1dad162d673ab2c5ba32271547008bd3de48c9ba5",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p308-030",
+      "pdf_page": 308,
+      "original_page": 386,
+      "find": "Cbutig-kw kung-th'an-tang li-t^'u chung-yao hui-i-cbi",
+      "replace": "Chung-kuo kung-ch'an-tang li-tz'u chung-yao hui-i-chi",
+      "location": "note297",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p308.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p308.png": "3b5ba8f3207e72bc80d0ef7ebdadaf9d1b294b3a18a62d5e8f4a33abb802e332"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 30,
+        "previous_raw_excerpt": "Cbutig-kw kung-th'an-tang li-t^'u chung-yao hui-i-cbi",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "a718cc1eca01b650f2afb238787ff3d6db1c952c1e9b7dd64e38d459e322542d",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p309-031",
+      "pdf_page": 309,
+      "original_page": 387,
+      "find": "Chung-btia jen-min kung-ho-kuo ti-\n    wu-cbieh cb'uan-kuojen-min tai-piao ta-hui ti-san-t^u hui-i wen-cbien",
+      "replace": "Chung-hua jen-min kung-ho-kuo ti-\n    wu-chieh ch'üan-kuo jen-min tai-piao ta-hui ti-san-tz'u hui-i wen-chien",
+      "location": "note299",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p309.png",
+        "tmp/volume15/ch4-bibliography-glyph-review/native-title-details/p309-native-footer.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p309.png": "5e8178894eeea268d9d4c365b1cd9c172d84a83e62455676d8e01c5867f74fb3",
+        "tmp/volume15/ch4-bibliography-glyph-review/native-title-details/p309-native-footer.png": "55b02a1f870b4f263a02e751d9cfe9924a5b75ca83432ce27a8a49e2b878bd7b"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 31,
+        "previous_raw_excerpt": "Chung-btia jen-min kung-ho-kuo ti-",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。原像素另核ch'üan的ü两点。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "77e9e44e555afa99dc8dcc99a2bf16d3e3a7c639f2492615b39a4e41dce696b0",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p309-032",
+      "pdf_page": 309,
+      "original_page": 387,
+      "find": "liu-sbib-nien",
+      "replace": "liu-shih-nien",
+      "location": "note300",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p309.png",
+        "tmp/volume15/ch4-bibliography-glyph-review/native-title-details/p309-native-footer.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p309.png": "5e8178894eeea268d9d4c365b1cd9c172d84a83e62455676d8e01c5867f74fb3",
+        "tmp/volume15/ch4-bibliography-glyph-review/native-title-details/p309-native-footer.png": "55b02a1f870b4f263a02e751d9cfe9924a5b75ca83432ce27a8a49e2b878bd7b"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 32,
+        "previous_raw_excerpt": "liu-sbib-nien",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。原像素另核ch'üan的ü两点。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "77e9e44e555afa99dc8dcc99a2bf16d3e3a7c639f2492615b39a4e41dce696b0",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p310-033",
+      "pdf_page": 310,
+      "original_page": 388,
+      "find": "Cbung-kuo kung-ch*an-tang\n    /i-/Z'«chung-jao bui-i-cbi",
+      "replace": "Chung-kuo kung-ch'an-tang\n    li-tz'u chung-yao hui-i-chi",
+      "location": "note301",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p310.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p310.png": "ca27712f46517429e5a23ee6a08f111d9f03f6c1f0547bd87aa51c94214a4958"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 33,
+        "previous_raw_excerpt": "Cbung-kuo kung-ch*an-tang",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9816a433a6f86c55afe172d218c9bf0dc1694dfce574a4349b2a01474f65e67d",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p310-034",
+      "pdf_page": 310,
+      "original_page": 388,
+      "find": "tang li-t^u chung-jao bui-i-cbi",
+      "replace": "tang li-tz'u chung-yao hui-i-chi",
+      "location": "note303",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p310.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p310.png": "ca27712f46517429e5a23ee6a08f111d9f03f6c1f0547bd87aa51c94214a4958"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 34,
+        "previous_raw_excerpt": "tang li-t^u chung-jao bui-i-cbi",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "9816a433a6f86c55afe172d218c9bf0dc1694dfce574a4349b2a01474f65e67d",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p312-035",
+      "pdf_page": 312,
+      "original_page": 390,
+      "find": "Chung-hua jen-min kung-ko-kuo tsui-kao jen-minfa-yuan t'e-piehfa-t'ing shen-p'an\n    Lin Piao, Chiang Ch'ing fan-ko-ming cbi-t'uan an ebufan chi-sbih",
+      "replace": "Chung-hua jen-min kung-ho-kuo tsui-kao jen-min fa-yuan t'e-pieh fa-t'ing shen-p'an\n    Lin Piao, Chiang Ch'ing fan-ko-ming chi-t'uan an chu-fan chi-shih",
+      "location": "note306",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p312.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p312.png": "1d7e333d20f7db7560c6e2feeba0de7096cd2e6d3a0bb5b5cc7086b39317c985"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 35,
+        "previous_raw_excerpt": "Lin Piao, Chiang Ch'ing fan-ko-ming cbi-t'uan an ebufan chi-sbih",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "7c35a7e55b4bfa766538b64aa82d2ed21436a2c12017e250d5dc5b6fd73a0e8e",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p317-036",
+      "pdf_page": 317,
+      "original_page": 395,
+      "find": "Cbung-kung tang-shihyen-chiuIim-wcnhsTian",
+      "replace": "Chung-kung tang-shih yen-chiu lun-wen hsuan",
+      "location": "note321",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p317.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p317.png": "1f2069043e11852f5be344e1e4ba7f03a1ed4ac436b7df5600775559fa816dfa"
+      },
+      "origin": {
+        "type": "previously_listed_glyph_item",
+        "item_number": 36,
+        "previous_raw_excerpt": "Cbung-kung tang-shihyen-chiuIim-wcnhsTian",
+        "from_candidate": "data/volume15/chapter4-source-candidates-301-323.json",
+        "from_candidate_sha256": "5268b60779dd52af5070fcd7747fdf6abc36ccaac0b16159c5b5f97172775571"
+      },
+      "reason": "360dpi逐项看图，修可辨的h/b、u/n、分词、撇号或变音符；按该处原印，未套用其他页的转写。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "6baeb64b306d84c146618b3f7de053df3b0847046ac3a6a24bb1b85af14fef16",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p228-037",
+      "pdf_page": 228,
+      "original_page": 306,
+      "find": "Chiao-bsueh ts'an-\n  k'ao: cb\"uan-kuo tang-bsiao hsi-t'tmg Cbung-kung tang-sbib bsueb-shu t'ao-lun-bui, bsia (Reference for teach-\n  ing and study: national Party school system's academic conference on CCP history, vol. 2) (here-\n  after Cbiao-hsutb ts'an-k'ao, bsia",
+      "replace": "Chiao-hsueh ts'an-\n  k'ao: ch'üan-kuo tang-hsiao hsi-t'ung Chung-kung tang-shih hsueh-shu t'ao-lun-hui, hsia (Reference for teach-\n  ing and study: national Party school system's academic conference on CCP history, vol. 2) (here-\n  after Chiao-hsueh ts'an-k'ao, hsia",
+      "location": "note4 long title and short title",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/extra-unresolved/p228-native-footer.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/extra-unresolved/p228-native-footer.png": "d011b702ef2ee3e2023153b083cb9bde20e2b45cf05485dca217188447fdc60c"
+      },
+      "origin": {
+        "type": "earlier_separately_listed_unresolved_issue"
+      },
+      "reason": "原像素核长短书名及ch'üan变音符。两处书名间的英文释义逐字保持，未重新转写该释义。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "2c5ed23d5bfdd6164fa86d4fdda88d6a1617c24338102e2ad01de2bb3e0a400c",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p236-038",
+      "pdf_page": 236,
+      "original_page": 314,
+      "find": "33 Wang, Ta-tung-luan-tinicn-tai, 392-94; Haoand Tuan, Cbung-kuo kung-ch'an-langliu-sbib-men,b\\^.",
+      "replace": "33 Wang, Ta-tung-luan-ti nien-tai, 392-94; Hao and Tuan, Chung-kuo kung-ch'an-tang liu-shih-nien, 613.",
+      "location": "note33 book titles and final locator",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/extra-unresolved/p236-native-footer.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/extra-unresolved/p236-native-footer.png": "5c9a2d6645076fdd7d601c86705bc8ccfa8593a8efd706eefdba96606ddd322e"
+      },
+      "origin": {
+        "type": "earlier_separately_listed_unresolved_issue"
+      },
+      "reason": "原像素可清楚读出613及两书名；不凭引用习惯补数。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "140bdc2a5624a5bced9c2fb83479715c4490e3932761d3214ce88a03b2020883",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    },
+    {
+      "id": "v15-glyph-p205-039",
+      "pdf_page": 205,
+      "original_page": 283,
+      "find": "Liu Hsin-ch'u",
+      "replace": "Liu Hsin-ch'ü",
+      "location": "body personal name before call190",
+      "kind": "source_image_confirmed_romanization_or_glyph",
+      "evidence": [
+        "tmp/volume15/ch4-bibliography-glyph-review/name-p205/liu-hsin-name-p205-native-crop.png",
+        "tmp/volume15/ch4-bibliography-glyph-review/name-p205/liu-hsin-name-p205-520dpi.png"
+      ],
+      "evidence_sha256": {
+        "tmp/volume15/ch4-bibliography-glyph-review/name-p205/liu-hsin-name-p205-native-crop.png": "a976ecf5fa1ee270fe96f5bc22a7d798246c784a37e463ad66d751e452e11ac7",
+        "tmp/volume15/ch4-bibliography-glyph-review/name-p205/liu-hsin-name-p205-520dpi.png": "adbb71da2a59b17ce12a9afc42a8cb36d249ad8771adb6945dd1be92756fba5a"
+      },
+      "origin": {
+        "type": "parent_requested_extra_name_glyph_check"
+      },
+      "reason": "520dpi及1767×2739内嵌图原像素均见ü的两点；ü后直接空格接would，无an。仅恢复原印，不认定该转写是正确姓名或拼音。",
+      "base_field": "layout_text_with_recorded_corrections",
+      "base_field_sha256": "dd20c760709857d13d1275c46601dec540ba73587121566437130c51f4eae688",
+      "expected_occurrences_in_base_field": 1,
+      "status": "applied_after_parent_authorization"
+    }
+  ],
+  "unconfirmed_items_from_requested36": [],
+  "application_guard": "根代理另行通知前不应用。应用前核源PDF、本范围字段SHA及39条find在原去页脚和顺序修复字段各唯一；保留所有原书疑误，不覆盖raw。",
+  "limitations": [
+    "只确认所列39个跨度，未宣称整页、整注或全卷所有字形已净。",
+    "205只证明原印ü及无an；对应中文姓名、职务和任期由根代理另据资料判断。",
+    "保留233页1948/1949、242页注56两个23、308/310页March/February、311页n.304及309页原印[sic]。",
+    "应用39条并重建主卷英文派生；未改raw、中文、进度、README或阅读PDF。"
+  ],
+  "applied_utc": "2026-11-08T09:50:36.094489+00:00",
+  "applied_to": {
+    "manual_file": "data/volume15/volume15-extraction-corrections.json",
+    "manual_sha256": "a85a371f06c23799286cec6e8068e32a1a0d430a059e12eb31e71d69bf82f350",
+    "page_json": "data/volume15/volume15-pages.json",
+    "page_json_sha256": "5678a09c81a741604abc16002a0debe8f2ec07e1a8d84f1a64c8ab4af23ef6fc",
+    "batch_count": 39,
+    "total_correction_count": 878
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "scope": "表21–28及图10/11正式原像素和英文技术资源，不涉及中文。",
+  "tables": [
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "source_pdf_page": 429,
+      "nominal_printed_page": 507,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1771,
+        2706
+      ],
+      "bits_per_component": 1,
+      "original_xobject_stream_sha256": "1fef84249cd12aca86fed49dc525227285670b36e19b1f77b4f897a6e406bcbd",
+      "original_xobject_stream_bytes": 27388,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "native_pixels_equal_reviewed_candidate": true,
+      "pdf_rotate": 0,
+      "table_number": 21,
+      "full_original_page_asset": "第十五卷/assets/tables-21-22-source-page-p429.tiff",
+      "full_asset_sha256": "e353b1261ef5606d4e26466f7fe7bbcb7a471d73951e38c21bbe43ae4c733ac2",
+      "cropped_table_asset": "第十五卷/assets/table-21-source-p429.png",
+      "cropped_table_asset_sha256": "b597a675406e07f1b599f9316aa89e8c33034aba7b4d7ac601f27c3655827b79",
+      "crop_box_native_pixels": [
+        160,
+        300,
+        1640,
+        1430
+      ],
+      "crop_dimensions": [
+        1480,
+        1130
+      ],
+      "crop_pixels_sha256": "7a85f78f8a817f3855c765818ade67376ca1097f1d50a6f94c1e2ba15c0ad648",
+      "resampled": false,
+      "crop_png_lossless_roundtrip_verified": true,
+      "crop_equal_actually_reviewed_preview": true,
+      "english_transcription": "data/volume15/chapter06-table21-english.json",
+      "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+    },
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "source_pdf_page": 429,
+      "nominal_printed_page": 507,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1771,
+        2706
+      ],
+      "bits_per_component": 1,
+      "original_xobject_stream_sha256": "1fef84249cd12aca86fed49dc525227285670b36e19b1f77b4f897a6e406bcbd",
+      "original_xobject_stream_bytes": 27388,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "native_pixels_equal_reviewed_candidate": true,
+      "pdf_rotate": 0,
+      "table_number": 22,
+      "full_original_page_asset": "第十五卷/assets/tables-21-22-source-page-p429.tiff",
+      "full_asset_sha256": "e353b1261ef5606d4e26466f7fe7bbcb7a471d73951e38c21bbe43ae4c733ac2",
+      "cropped_table_asset": "第十五卷/assets/table-22-source-p429.png",
+      "cropped_table_asset_sha256": "8f9cbe620fea6a98f4daa3386638b56d7eecafe26b17704fc311579ddf56bcfb",
+      "crop_box_native_pixels": [
+        160,
+        1470,
+        1640,
+        2150
+      ],
+      "crop_dimensions": [
+        1480,
+        680
+      ],
+      "crop_pixels_sha256": "c5678fe22b097b9be2487382eef2165df922ff3059cb2541e9a784f1e1997de4",
+      "resampled": false,
+      "crop_png_lossless_roundtrip_verified": true,
+      "crop_equal_actually_reviewed_preview": true,
+      "english_transcription": "data/volume15/chapter06-table22-english.json",
+      "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+    },
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "source_pdf_page": 439,
+      "nominal_printed_page": 517,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1771,
+        2702
+      ],
+      "bits_per_component": 1,
+      "original_xobject_stream_sha256": "0f70d8393ab8c1326c95b2a361687ea4a63ed97c83ca75827eb492eb8409ced1",
+      "original_xobject_stream_bytes": 40776,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "native_pixels_equal_reviewed_candidate": true,
+      "pdf_rotate": 0,
+      "table_number": 23,
+      "full_original_page_asset": "第十五卷/assets/table-23-source-page-p439.tiff",
+      "full_asset_sha256": "e15af3d5e220d9e936a33f4791b4abf2e520b589c8b02ec868029988be3522bf",
+      "cropped_table_asset": "第十五卷/assets/table-23-source-p439.png",
+      "cropped_table_asset_sha256": "e4084e22130d84fc082857db57ac0d4101130fc499b5e0e8fc4e824115d56fe5",
+      "crop_box_native_pixels": [
+        160,
+        300,
+        1650,
+        1160
+      ],
+      "crop_dimensions": [
+        1490,
+        860
+      ],
+      "crop_pixels_sha256": "3b0e47ad82e5f95a55bcbd531bf0fb534e3089bfc4b1f4f3eb3af637fffe172e",
+      "resampled": false,
+      "crop_png_lossless_roundtrip_verified": true,
+      "crop_equal_actually_reviewed_preview": true,
+      "english_transcription": "data/volume15/chapter06-table23-english.json",
+      "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+    },
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "source_pdf_page": 440,
+      "nominal_printed_page": 518,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1795,
+        2714
+      ],
+      "bits_per_component": 1,
+      "original_xobject_stream_sha256": "9482e1e3fa7abf8d14b08a9a7c67b0181ec487fb8faa8b888d24b1359f1cb331",
+      "original_xobject_stream_bytes": 34207,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "native_pixels_equal_reviewed_candidate": true,
+      "pdf_rotate": 0,
+      "table_number": 24,
+      "full_original_page_asset": "第十五卷/assets/table-24-source-page-p440.tiff",
+      "full_asset_sha256": "004c17f7dc8a1255967cc1fe3796b005f640c3e6aa4a2964cc5b6a78cae82bc9",
+      "cropped_table_asset": "第十五卷/assets/table-24-source-p440.png",
+      "cropped_table_asset_sha256": "d73ae2b85dc7d1b4335a38892a76508cffab76174fc902ba0ad9119e352f744c",
+      "crop_box_native_pixels": [
+        160,
+        300,
+        1650,
+        1750
+      ],
+      "crop_dimensions": [
+        1490,
+        1450
+      ],
+      "crop_pixels_sha256": "6c0a3fdb41ee15a77c95234adac1ab7a5eca146d2c6bddfb3a9be6aa9ce479d1",
+      "resampled": false,
+      "crop_png_lossless_roundtrip_verified": true,
+      "crop_equal_actually_reviewed_preview": true,
+      "english_transcription": "data/volume15/chapter06-table24-english.json",
+      "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+    },
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "source_pdf_page": 442,
+      "nominal_printed_page": 520,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1777,
+        2764
+      ],
+      "bits_per_component": 1,
+      "original_xobject_stream_sha256": "2f2bf70e3f8a11e2da89aef90dc57e29c1ad39b9d6b243b95655bdddc5bd3da9",
+      "original_xobject_stream_bytes": 51113,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "native_pixels_equal_reviewed_candidate": true,
+      "pdf_rotate": 0,
+      "table_number": 25,
+      "full_original_page_asset": "第十五卷/assets/table-25-source-page-p442.tiff",
+      "full_asset_sha256": "a0693c957d4d9e908c3adcb5cdb6da304740aca11b2d7ca65248eb21fa9b9658",
+      "cropped_table_asset": "第十五卷/assets/table-25-source-p442.png",
+      "cropped_table_asset_sha256": "1c4c20e9020f1afd7f73e19a08bb6bff0179bc4d7b322e525fb05e83542d7a4f",
+      "crop_box_native_pixels": [
+        160,
+        300,
+        1650,
+        1850
+      ],
+      "crop_dimensions": [
+        1490,
+        1550
+      ],
+      "crop_pixels_sha256": "cf5ea2ab069600427d7bbf5d981b36f67f20382011ae3f43599c1ebe399b126c",
+      "resampled": false,
+      "crop_png_lossless_roundtrip_verified": true,
+      "crop_equal_actually_reviewed_preview": true,
+      "english_transcription": "data/volume15/chapter06-table25-english.json",
+      "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+    },
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "source_pdf_page": 445,
+      "nominal_printed_page": 523,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1766,
+        2754
+      ],
+      "bits_per_component": 1,
+      "original_xobject_stream_sha256": "aa563e24bfcf0f89ac01a3fa10fdc8f2106bf6459b53a8fbdd519be98e451aee",
+      "original_xobject_stream_bytes": 38771,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "native_pixels_equal_reviewed_candidate": true,
+      "pdf_rotate": 0,
+      "table_number": 26,
+      "full_original_page_asset": "第十五卷/assets/table-26-source-page-p445.tiff",
+      "full_asset_sha256": "6b27cc33d2b40890812dd6403653b99182eeacb40ba3ed1b8f325b50e8ae73cb",
+      "cropped_table_asset": "第十五卷/assets/table-26-source-p445.png",
+      "cropped_table_asset_sha256": "1c10949c92ede050c7e09768bc7f19a30951f80ad544747dbe5e8577e4a97e75",
+      "crop_box_native_pixels": [
+        160,
+        300,
+        1650,
+        1280
+      ],
+      "crop_dimensions": [
+        1490,
+        980
+      ],
+      "crop_pixels_sha256": "a2397b57253cebeef1cd98927a021751574de315167ecb7ef9873502437c1cb2",
+      "resampled": false,
+      "crop_png_lossless_roundtrip_verified": true,
+      "crop_equal_actually_reviewed_preview": true,
+      "english_transcription": "data/volume15/chapter06-table26-english.json",
+      "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+    },
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "source_pdf_page": 451,
+      "nominal_printed_page": 529,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1772,
+        2708
+      ],
+      "bits_per_component": 1,
+      "original_xobject_stream_sha256": "aeee69d46df7c942bb53afa85876f71abdec2ad9369279cd44e9a4f56e8d7732",
+      "original_xobject_stream_bytes": 42377,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "native_pixels_equal_reviewed_candidate": true,
+      "pdf_rotate": 0,
+      "table_number": 27,
+      "full_original_page_asset": "第十五卷/assets/table-27-source-page-p451.tiff",
+      "full_asset_sha256": "b9b7aa644703c7b4740fb3a351ea98b5c5bb0004ead81cdd3f0a4997937a888e",
+      "cropped_table_asset": "第十五卷/assets/table-27-source-p451.png",
+      "cropped_table_asset_sha256": "9bc2fdd14a1aa6f1ae99ea7ff8cd63c705d6086bf3049a1b54f4db1744ba8ab5",
+      "crop_box_native_pixels": [
+        160,
+        300,
+        1650,
+        1010
+      ],
+      "crop_dimensions": [
+        1490,
+        710
+      ],
+      "crop_pixels_sha256": "04c0dff9787afc112e1695ba2c2ac2111a057d3c622ed182a0b28a6e1a65710f",
+      "resampled": false,
+      "crop_png_lossless_roundtrip_verified": true,
+      "crop_equal_actually_reviewed_preview": true,
+      "english_transcription": "data/volume15/chapter06-table27-english.json",
+      "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+    },
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "source_pdf_page": 456,
+      "nominal_printed_page": 534,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1791,
+        2713
+      ],
+      "bits_per_component": 1,
+      "original_xobject_stream_sha256": "317c094fae761728553148383a680af1cf5dd9eecfc73ca5f44683e0567d51e8",
+      "original_xobject_stream_bytes": 36525,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "native_pixels_equal_reviewed_candidate": true,
+      "pdf_rotate": 0,
+      "table_number": 28,
+      "full_original_page_asset": "第十五卷/assets/table-28-source-page-p456.tiff",
+      "full_asset_sha256": "6c6d5be36f5c4541ad0bc7bc3905f1dc925a90ceada73e229c311efb4aa827ab",
+      "cropped_table_asset": "第十五卷/assets/table-28-source-p456.png",
+      "cropped_table_asset_sha256": "00cf1dfa3eaed63ae8249ad1b6eb6ee3161964d798e2e8dea9afe382cce78a0f",
+      "crop_box_native_pixels": [
+        160,
+        300,
+        1650,
+        1050
+      ],
+      "crop_dimensions": [
+        1490,
+        750
+      ],
+      "crop_pixels_sha256": "42a28d5021ddffd8689498c584a23e4e5186be76af8c94b0956a682052d4ff86",
+      "resampled": false,
+      "crop_png_lossless_roundtrip_verified": true,
+      "crop_equal_actually_reviewed_preview": true,
+      "english_transcription": "data/volume15/chapter06-table28-english.json",
+      "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+    }
+  ],
+  "maps": [
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "source_pdf_page": 426,
+      "nominal_printed_page": 504,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1941,
+        2603
+      ],
+      "bits_per_component": 1,
+      "original_xobject_stream_sha256": "7050dfe719b84215fd2ad536c10e27685c52cc7f17d635e26c1c39958e480a6b",
+      "original_xobject_stream_bytes": 28048,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "native_pixels_equal_reviewed_candidate": true,
+      "pdf_rotate": 0,
+      "map_number": 10,
+      "asset_tiff": "第十五卷/assets/map-10-source-p426.tiff",
+      "asset_tiff_sha256": "765b17832aba228208013da3d093a3da0f0246e952fd691c25adbe26fc0896e1",
+      "asset_png": "第十五卷/assets/map-10-source-p426.png",
+      "asset_png_sha256": "c3a7a89b877a3614b5562398cce2d19a351244200832abaf9de6dd0639a561cd",
+      "decoded_pixels_sha256": "360730012c255b3b0b56c382d8d5f3d33156e90fd33053d1a44798678eb83413",
+      "png_lossless_roundtrip_verified": true,
+      "resampled": false,
+      "cropped": false,
+      "visible_printed_page_number": false,
+      "english_labels": "data/volume15/map-10-english-labels.json",
+      "body_continuity": "425末grew from跨426/427两图接428首8.8 million tons in1978...，不割裂同一句。"
+    },
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "source_pdf_page": 427,
+      "nominal_printed_page": 505,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1925,
+        2610
+      ],
+      "bits_per_component": 1,
+      "original_xobject_stream_sha256": "03e9c773194ce356bf1ad599003b4d019e5a418f650578422bd39b5ff53f3576",
+      "original_xobject_stream_bytes": 22799,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "native_pixels_equal_reviewed_candidate": true,
+      "pdf_rotate": 0,
+      "map_number": 11,
+      "asset_tiff": "第十五卷/assets/map-11-source-p427.tiff",
+      "asset_tiff_sha256": "58245b430ca8cae1950c121c1c6bf3e79f618349905a7fed1e5bcd6f7a3540a6",
+      "asset_png": "第十五卷/assets/map-11-source-p427.png",
+      "asset_png_sha256": "b71e0582e7369b81cc0f8a2b483f84dfe4c1088610fcf87f06e7412fe64c9b9a",
+      "decoded_pixels_sha256": "52b03588d68902248e74a08bc65f55b921fd59c5e30ae7b44f2f3ffa8fae7305",
+      "png_lossless_roundtrip_verified": true,
+      "resampled": false,
+      "cropped": false,
+      "visible_printed_page_number": false,
+      "english_labels": "data/volume15/map-11-english-labels.json",
+      "body_continuity": "425末grew from跨426/427两图接428首8.8 million tons in1978...，不割裂同一句。"
+    }
+  ],
+  "table_count": 8,
+  "table_data_rows": 62,
+  "table_data_cells": 237,
+  "maps_count": 2,
+  "source_cautions": {
+    "table26": "1972点年行在1971–75区间行之前，153后原印冒号，原行序及标点保留。",
+    "table25": "a–e完整原表注及源文公式/语法保留，不按算术重算残差。",
+    "map11": "Map11 caption prints 1984 and legend prints five Special Economic Zones including Hainan Island. These literal source labels are preserved without chronological correction."
+  },
+  "actual_visual_review": {
+    "contacts": [
+      {
+        "path": "tmp/volume15/chapter06-native/tables-crop-contact-21-24.jpg",
+        "sha256": "21cf27cfcaa87888343673d860edb1cc274ca8a57bb000205541d66256e8130e"
+      },
+      {
+        "path": "tmp/volume15/chapter06-native/tables-crop-contact-25-28.jpg",
+        "sha256": "1a4b64a2f40154ef06ef67d3bd3ea4198c153c96e07a18379a26c73fd11b6216"
+      }
+    ],
+    "scope": "主核实际看两张联系表，检查8个裁片表号、表题、表体、完整表注和来源界限；也实际查看429/439/440/442及426/427原像素整图。25–28的数值复读范围见426–461技术审计，不以裁片联系表冒称新增逐格语义复核。",
+    "full_native_views": [
+      "tmp/volume15/chapter06-native/p-429.png",
+      "tmp/volume15/chapter06-native/p-439.png",
+      "tmp/volume15/chapter06-native/p-440.png",
+      "tmp/volume15/chapter06-native/p-442.png",
+      "tmp/volume15/chapter06-native/p-426.png",
+      "tmp/volume15/chapter06-native/p-427.png"
+    ],
+    "independent_crop_boundary_review": "待另行追加独立报告；本记录不预先声称已完成。"
+  },
+  "verification": {
+    "all_original_ccitt_streams_preserved_byte_for_byte": true,
+    "all_png_lossless_pixel_equality": true,
+    "table_png_equal_reviewed_preview_bytes": true,
+    "no_resampling": true,
+    "explicit_native_crop_coordinates": true,
+    "shared_source_three_files_byte_identical": true,
+    "historical_candidates_byte_identical": {
+      "data/volume15/chapter06-tables21-25-english-candidates.json": "8c55463235c6e9de675e8f778991a0715b1248acbb11faa52e16c4d31cfd81b2",
+      "data/volume15/chapter06-tables26-28-english-candidates.json": "3c371bc66d6c0068232b7724821f5d74b8ee1612d13cdfea285f1a747beae631",
+      "data/volume15/chapter06-map10-11-english-legends-candidate.json": "3083cefe2da53f829c99aa0084dee93cfee0966b59aa278e29ce7e205f89e929"
+    },
+    "original_pdf_unchanged": true,
+    "chinese_progress_readme_written": false,
+    "git_commit_made": false
+  },
+  "shared_source_hashes_after_asset_only_operation": {
+    "data/volume15/volume15-pages.json": "d05df61ebded371747f88a13f689421586edc8099228765d21362cab21f84c3b",
+    "data/volume15/volume15-extraction-corrections.json": "6eac920a46fb635dc50204593b19cceb97a500d5518e83c4f88094c07334eec1",
+    "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md": "0dac53a10b60c326dadcd74830659b771598d0201efb2d86112be1cc1d043e22"
+  },
+  "claim_limit": "英文提取和资源保存不等于翻译或统计事实复核。第6章图7仍为出版方移除说明，未补造地图。"
+}

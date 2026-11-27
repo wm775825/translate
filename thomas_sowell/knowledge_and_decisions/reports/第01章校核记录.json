@@ -10,10 +10,10 @@
     462
   ],
   "chinese_file": "chapters/第01章 知识的作用（中文）.md",
-  "chinese_sha256": "d7783745cb4df26c003bafcb60be5f48f7eb1b4d828e7852f4a85c20a43f91a4",
+  "chinese_sha256": "e7343f884e6f2abeab22894c4130c4494783273b7f4ffd53387a5f10e586269b",
   "source_blocks_read_and_mapped": 75,
   "source_english_words": 7647,
-  "chinese_characters": 13197,
+  "chinese_characters": 13196,
   "original_notes": 4,
   "translation_scope": "本章全部正文、标题及原注；纯书目内容保留原文。",
   "review_scope": {
@@ -151,5 +151,23 @@
       "markdown_level": 2
     }
   ],
-  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。"
+  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。",
+  "本轮优化": {
+    "范围": "全书检索后定点调整措辞和标点。",
+    "指标": {
+      "before": {
+        "ratio": 1.722,
+        "chars_per_clause": 12.45,
+        "commas_per_period": 2.63,
+        "short_clause_percent": 15.1
+      },
+      "after": {
+        "ratio": 1.722,
+        "chars_per_clause": 12.49,
+        "commas_per_period": 2.61,
+        "short_clause_percent": 15.1
+      }
+    },
+    "总记录": "reports/本轮译文优化.json"
+  }
 }

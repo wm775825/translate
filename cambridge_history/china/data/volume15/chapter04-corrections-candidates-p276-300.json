@@ -1,0 +1,1394 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "date": "2026-11-08",
+  "chapter": 4,
+  "pdf_page_range": [
+    276,
+    300
+  ],
+  "printed_page_range": [
+    354,
+    378
+  ],
+  "applied": false,
+  "status": "独立只读候选；等待根代理串行应用通知。未写共有pages/修复层/英文底稿。",
+  "candidate_count": 115,
+  "original_scalar_candidates": 123,
+  "table7_scalar_candidates_absorbed_into_one_table_reconstruction": 9,
+  "retained_scalar_candidates": 114,
+  "table_reconstruction_candidates": 1,
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "sequential_in_memory_unique_match_every_row": true,
+    "shared_source_files_written": false
+  },
+  "corrections": [
+    {
+      "pdf_page": 276,
+      "find": "renegade       That",
+      "replace": "renegade.... That",
+      "evidence": "tmp/volume15/main-visual/detail-p-276.png",
+      "evidence_sha256": "4130007cf009cbfd0fe34d4d7113bed94e99967b417890a69ec9111ab969c540",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图为四个句点，raw漏出。",
+      "candidate_id": "chapter04-p276-300-c001",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 276,
+      "find": "12.1 (Fall 1978), j j .",
+      "replace": "12.1 (Fall 1978), 55.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-276.png",
+      "evidence_sha256": "346f15435c81b9fe2ccac84b54b52247c927d6b20a4f74d6751713725c6996af",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c002",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 276,
+      "find": "Chung-km kung-\n    ch'an-tang liu-shih-nien ta-shih chitn-cbieb",
+      "replace": "Chung-kuo kung-\n    ch'an-tang liu-shih-nien ta-shih chien-chieh",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-276.png",
+      "evidence_sha256": "346f15435c81b9fe2ccac84b54b52247c927d6b20a4f74d6751713725c6996af",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c003",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 276,
+      "find": "H a o a n d T u a n , Chung-kuokung-ch'an-tangliu-shih-nien",
+      "replace": "Hao and Tuan, Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-276.png",
+      "evidence_sha256": "346f15435c81b9fe2ccac84b54b52247c927d6b20a4f74d6751713725c6996af",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c004",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 276,
+      "find": "AndMao makes j :",
+      "replace": "And Mao makes 5:",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-276.png",
+      "evidence_sha256": "346f15435c81b9fe2ccac84b54b52247c927d6b20a4f74d6751713725c6996af",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c005",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 277,
+      "find": "Chang Yii-feng",
+      "replace": "Chang Yü-feng",
+      "evidence": "tmp/volume15/main-visual/p-277.png",
+      "evidence_sha256": "e2dc4076a493c7ffaad0db70d9d9a385589ae35eac5dba64ccb75c984dd33967",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c006",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 277,
+      "find": "39S~97. 400-4 0 1 . 4 1 • - ' } . 4'7~i8",
+      "replace": "395-97, 400-401, 411-13, 417-18",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-277.png",
+      "evidence_sha256": "c3629f5d558af77a5558c664cf827c78f3adf13a04f8b3817be59c860ddf1b53",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c007",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 277,
+      "find": "Cbung-kuo tbe-bui-cbu-i ko-m'mg ho cbien-sbe Mb chiang-i",
+      "replace": "Chung-kuo she-hui-chu-i ko-ming ho chien-she shih chiang-i",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-277.png",
+      "evidence_sha256": "c3629f5d558af77a5558c664cf827c78f3adf13a04f8b3817be59c860ddf1b53",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c008",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 277,
+      "find": "Chung-ktio\n    kung-ch'an-tang liu-sbih-nien",
+      "replace": "Chung-kuo\n    kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-277.png",
+      "evidence_sha256": "c3629f5d558af77a5558c664cf827c78f3adf13a04f8b3817be59c860ddf1b53",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c009",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 278,
+      "find": "Ch'ih Ch'iin",
+      "replace": "Ch'ih Ch'ün",
+      "evidence": "tmp/volume15/main-visual/p-278.png",
+      "evidence_sha256": "1e7c8cf6f1070edde6d768c41593401a79871cdad6aafd21b1d7e1feaee00905",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c010",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 278,
+      "find": "Fan-cbiju-cb'ingfan-anfeng",
+      "replace": "Fan-chi yu-ch'ing fan-an feng",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-278.png",
+      "evidence_sha256": "c52ccc246687d98da7c8ec6a4a475272150169937477fa2ff4101bca1e74ea17",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c011",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 278,
+      "find": "H a o and Tuan, Chung-kuo kung-cb'an-tang liu-sbih-nien",
+      "replace": "Hao and Tuan, Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-278.png",
+      "evidence_sha256": "c52ccc246687d98da7c8ec6a4a475272150169937477fa2ff4101bca1e74ea17",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c012",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 278,
+      "find": "Cbiib-fang cb'iin pao",
+      "replace": "Chieh-fang chün pao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-278.png",
+      "evidence_sha256": "c52ccc246687d98da7c8ec6a4a475272150169937477fa2ff4101bca1e74ea17",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c013",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 278,
+      "find": "d o c t o r \" or paramedic",
+      "replace": "doctor\" or paramedic",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-278.png",
+      "evidence_sha256": "c52ccc246687d98da7c8ec6a4a475272150169937477fa2ff4101bca1e74ea17",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c014",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 278,
+      "find": "See \" N o t h i n g",
+      "replace": "See \"Nothing",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-278.png",
+      "evidence_sha256": "c52ccc246687d98da7c8ec6a4a475272150169937477fa2ff4101bca1e74ea17",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c015",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 278,
+      "find": "H a o and T u a n , Cbung-kuo kung-cb'an-tang liu-sbib-nien",
+      "replace": "Hao and Tuan, Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-278.png",
+      "evidence_sha256": "c52ccc246687d98da7c8ec6a4a475272150169937477fa2ff4101bca1e74ea17",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c016",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 279,
+      "find": "Selected works of Deng Xiaoping (1971-\n    1981)",
+      "replace": "Selected works of Deng Xiaoping (1975-\n    1982)",
+      "evidence": "tmp/volume15/main-visual/detail-note194-p279-520.png",
+      "evidence_sha256": "4fc382d8f10e0810d08bdf0796b3c63009325c417f4732ca184c549e3d6370cf",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c017",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 279,
+      "find": "Li-sbih tsai cbe-li ch'en-ssu,vo\\. 1",
+      "replace": "Li-shih tsai che-li ch'en-ssu, vol. 1",
+      "evidence": "tmp/volume15/main-visual/detail-note194-p279-520.png",
+      "evidence_sha256": "4fc382d8f10e0810d08bdf0796b3c63009325c417f4732ca184c549e3d6370cf",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c018",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 280,
+      "find": "Cbung-kuo kung-cb'an-tangliu-shib-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-280.png",
+      "evidence_sha256": "b780431f204acfec16e729607a963e64d280453eeeed26d3b0d2085be54c80d6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c019",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 280,
+      "find": "Chung-hua jen-min kung-ho-kuo ching-chi ta-sbih-cbi (ifft)-/f8o)",
+      "replace": "Chung-hua jen-min kung-ho-kuo ching-chi ta-shih-chi (1949-1980)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-280.png",
+      "evidence_sha256": "b780431f204acfec16e729607a963e64d280453eeeed26d3b0d2085be54c80d6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c020",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 280,
+      "find": "Chung-kuo kung-ch'an-tang liu-sbib-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-280.png",
+      "evidence_sha256": "b780431f204acfec16e729607a963e64d280453eeeed26d3b0d2085be54c80d6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c021",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 280,
+      "find": "\"Wen-hua la-ko-ming\" sbib-nicn sbib",
+      "replace": "\"Wen-hua ta-ko-ming\" shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-280.png",
+      "evidence_sha256": "b780431f204acfec16e729607a963e64d280453eeeed26d3b0d2085be54c80d6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c022",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 280,
+      "find": "service on 1 j January",
+      "replace": "service on 15 January",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-280.png",
+      "evidence_sha256": "b780431f204acfec16e729607a963e64d280453eeeed26d3b0d2085be54c80d6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c023",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 280,
+      "find": "ming\" sbib-nienshih, m~j(>-",
+      "replace": "ming\" shih-nien shih, 575-76.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-280.png",
+      "evidence_sha256": "b780431f204acfec16e729607a963e64d280453eeeed26d3b0d2085be54c80d6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c024",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 281,
+      "find": "                                            TABLE 7\n      The political complexion of the Politburo after the death ofChou En-lai\n(Names in boldface are of members of the Standing Committee; those in capitals are of full\nmembers, others are of alternate members. A name in parentheses means the person probably was\npolitically dormant owing to age or illness.\")\n\nRadicals                               Beneficiaries                               Survivors\n\nMao Tse-tung                        Hua Kuo-feng                              Teng Hsiao-p'ing\nWang Hung-wen                                                                 Yeh Chien-ying\nChang Ch'un-ch'iao                                                            (Chu Te)\nCHIANG CH'ING                       LI TE-SHENG*                              LI HSIEN-NIEN\nYAO WEN-YUAN                        CH'EN HSI-LIEN                            (LIU PO-CH'ENG)\n                                    CHI TENG-K'UEI                            HSU SHIH-YU\n                                    WANG TUNG-HSING                           WEI KUO-CH'ING\n                                    WU TE\n                                    CH'EN YUNG-KUEI\n                                    Wu Kuei-hsien                             Su Chen-hua\n                                    Ni Chih-fu                                Saifudin\n\n\" K'ang Sheng and Tung Pi-wu died in 197;.\n* For reasons that are not clear, Li Te-sheng \"asked to be relieved o f his vice-chairmanship of the\nCCP and membership of the PSC when Teng Hsiao-p'ing took over the running of the country in\nJanuary 1975; see Chung-kmg tang-sbih ta-sbih nien-piao, 391. Li had been a commander in the Second\nField Army led by Liu Po-ch'eng and Teng Hsiao-p'ing during the Civil War. In 1982, he wrote the\npreface to one of the many accounts of their military exploits: see Yang Kuo-yii, et al., eds., Liu Teng\nta-chun cheng-chan ehi (A record of the great military campaigns of Liu [Po-ch'eng] and Teng\n[Hsiao-p'ing]), 1.1—4.",
+      "replace": "TABLE 7\nThe political complexion of the Politburo after the death of Chou En-lai\n(Names in boldface are of members of the Standing Committee; those in capitals are of full members, others are of alternate members. A name in parentheses means the person probably was politically dormant owing to age or illness.[a])\n\n[Formatting transcription: **name** denotes original boldface (Standing Committee); CAPITALS denote full members; other names are alternates. Parentheses and [a]/[b] preserve original marks; blank cells remain blank.]\nRadicals | Beneficiaries | Survivors\n**Mao Tse-tung** | **Hua Kuo-feng** | **Teng Hsiao-p'ing**\n**Wang Hung-wen** |  | **Yeh Chien-ying**\n**Chang Ch'un-ch'iao** |  | **(Chu Te)**\nCHIANG CH'ING | LI TE-SHENG[b] | LI HSIEN-NIEN\nYAO WEN-YUAN | CH'EN HSI-LIEN | (LIU PO-CH'ENG)\n | CHI TENG-K'UEI | HSU SHIH-YU\n | WANG TUNG-HSING | WEI KUO-CH'ING\n | WU TE | \n | CH'EN YUNG-KUEI | \n | Wu Kuei-hsien | Su Chen-hua\n | Ni Chih-fu | Saifudin\n\n[a] K'ang Sheng and Tung Pi-wu died in 1975.\n[b] For reasons that are not clear, Li Te-sheng \"asked to be relieved of\" his vice-chairmanship of the CCP and membership of the PSC when Teng Hsiao-p'ing took over the running of the country in January 1975; see Chung-kung tang-shih ta-shih nien-piao, 391. Li had been a commander in the Second Field Army led by Liu Po-ch'eng and Teng Hsiao-p'ing during the Civil War. In 1982, he wrote the preface to one of the many accounts of their military exploits: see Yang Kuo-yü, et al., eds., Liu Teng ta-chün cheng-chan chi (A record of the great military campaigns of Liu [Po-ch'eng] and Teng [Hsiao-p'ing]), 1.1–4.",
+      "evidence": "tmp/volume15/main-visual/table-07-source-page-p281.png; 主技术代理与第二技术读者逐格核对，保存字体和a/b表注；data/volume15/chapter04-table07-candidate-english.json",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reviewer": "two_technical_readers",
+      "candidate_id": "chapter04-p276-300-c025"
+    },
+    {
+      "pdf_page": 282,
+      "find": "estimated i million people",
+      "replace": "estimated 1 million people",
+      "evidence": "tmp/volume15/main-visual/main-contact-281-285.jpg",
+      "evidence_sha256": "59d1081d8d6fe936982efd7b212e5f3c104e972b59d31cfd64e52422b152233c",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c026",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 282,
+      "find": "Wen-hut pao",
+      "replace": "Wen-hui pao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-282.png",
+      "evidence_sha256": "598e93f7436ead42c897b8aaab1f1d82d258d14d5f87e5cb3b76a96bd3f9bff6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c027",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 282,
+      "find": "The government andpolitics ofthe PRC",
+      "replace": "The government and politics of the PRC",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-282.png",
+      "evidence_sha256": "598e93f7436ead42c897b8aaab1f1d82d258d14d5f87e5cb3b76a96bd3f9bff6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c028",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 282,
+      "find": "\"Wcn-bua ta-ko-ming\" sbib-nienibib",
+      "replace": "\"Wen-hua ta-ko-ming\" shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-282.png",
+      "evidence_sha256": "598e93f7436ead42c897b8aaab1f1d82d258d14d5f87e5cb3b76a96bd3f9bff6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c029",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 282,
+      "find": "Gomingaliveh Cbinaafter Maot",
+      "replace": "Coming alive!: China after Mao,",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-282.png",
+      "evidence_sha256": "598e93f7436ead42c897b8aaab1f1d82d258d14d5f87e5cb3b76a96bd3f9bff6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c030",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 282,
+      "find": "20J   Kaoand Yen",
+      "replace": "205   Kao and Yen",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-282.png",
+      "evidence_sha256": "598e93f7436ead42c897b8aaab1f1d82d258d14d5f87e5cb3b76a96bd3f9bff6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c031",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 282,
+      "find": "\"Wen-hua ta-ko-ming\" sbih-niensbih",
+      "replace": "\"Wen-hua ta-ko-ming\" shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-282.png",
+      "evidence_sha256": "598e93f7436ead42c897b8aaab1f1d82d258d14d5f87e5cb3b76a96bd3f9bff6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c032",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 283,
+      "find": "The T'ien A.n Men incident, igy6",
+      "replace": "The T'ien An Men incident, 1976",
+      "evidence": "tmp/volume15/main-visual/p-283.png",
+      "evidence_sha256": "4bd04d237c1080972c29cdfa6cde1dd58479694b8f9190fa68318da13e904969",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c033",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 283,
+      "find": "dawn on 2 5 March",
+      "replace": "dawn on 25 March",
+      "evidence": "tmp/volume15/main-visual/p-283.png",
+      "evidence_sha256": "4bd04d237c1080972c29cdfa6cde1dd58479694b8f9190fa68318da13e904969",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c034",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 283,
+      "find": "Cbmg-kuo kung-ch'anttmgliu-ibib-nien, 6jz",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien, 652",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-283-520.png",
+      "evidence_sha256": "695e6472ea81f5e4c82bf23c8304c09f46572517563cfed259735d18ba600c1e",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c035",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 283,
+      "find": "Kaoand Yen, \"Wtn-hua ta-ko-ming\"sbib-nienshib",
+      "replace": "Kao and Yen, \"Wen-hua ta-ko-ming\" shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-283-520.png",
+      "evidence_sha256": "695e6472ea81f5e4c82bf23c8304c09f46572517563cfed259735d18ba600c1e",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c036",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 284,
+      "find": "\"Wen-bua ta-ko-ming\" shib-nien shib",
+      "replace": "\"Wen-hua ta-ko-ming\" shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-284.png",
+      "evidence_sha256": "a118a4d9d033dec2ff772bffa9bb8d620faf96f76600b2d033bf65ccecb9c500",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c037",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 284,
+      "find": "Tie Tiananmen poems",
+      "replace": "The Tiananmen poems",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-284-520.png",
+      "evidence_sha256": "ff5509dc1b3d27cb09c9020609f784b2ee2177a5aec4205d486ea4784620f689",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c038",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 284,
+      "find": "sbib cb'ao (A transcript",
+      "replace": "shih ch'ao (A transcript",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-284-520.png",
+      "evidence_sha256": "ff5509dc1b3d27cb09c9020609f784b2ee2177a5aec4205d486ea4784620f689",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c039",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 284,
+      "find": "T'ien-an-men shib-aen cbi(Poems",
+      "replace": "T'ien-an-men shih-wen chi (Poems",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-284-520.png",
+      "evidence_sha256": "ff5509dc1b3d27cb09c9020609f784b2ee2177a5aec4205d486ea4784620f689",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c040",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 284,
+      "find": "H a o a n d T u a n , Chung-kuo kung-cb'an-tangliu-sbib-niett",
+      "replace": "Hao and Tuan, Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-284-520.png",
+      "evidence_sha256": "ff5509dc1b3d27cb09c9020609f784b2ee2177a5aec4205d486ea4784620f689",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c041",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 285,
+      "find": "Cbung-kuo sht-hui-chu-i ko-mingho chien-she shih cbiang-i, 5)1",
+      "replace": "Chung-kuo she-hui-chu-i ko-ming ho chien-she shih chiang-i, 331",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-285.png",
+      "evidence_sha256": "2040c0e9e1e27c77b20b05152d825205c78cf61d251a4f44b0cea71b01e9d991",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c042",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 285,
+      "find": "21 j Kao and Yen,\"",
+      "replace": "215 Kao and Yen, \"",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-285.png",
+      "evidence_sha256": "2040c0e9e1e27c77b20b05152d825205c78cf61d251a4f44b0cea71b01e9d991",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c043",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 285,
+      "find": "Comingalive! 127",
+      "replace": "Coming alive! 127",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-285.png",
+      "evidence_sha256": "2040c0e9e1e27c77b20b05152d825205c78cf61d251a4f44b0cea71b01e9d991",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c044",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 285,
+      "find": "H u, Chung-kuo she-hui-chu-i ko-ming ho chien-iht shih ehiang-i",
+      "replace": "Hu, Chung-kuo she-hui-chu-i ko-ming ho chien-she shih chiang-i",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-285.png",
+      "evidence_sha256": "2040c0e9e1e27c77b20b05152d825205c78cf61d251a4f44b0cea71b01e9d991",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c045",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 285,
+      "find": "\"Wen-hua ta-ko-ming\" shih-nien sbib",
+      "replace": "\"Wen-hua ta-ko-ming\" shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-285.png",
+      "evidence_sha256": "2040c0e9e1e27c77b20b05152d825205c78cf61d251a4f44b0cea71b01e9d991",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c046",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 286,
+      "find": "Huan wo bua-cb'uan, buan wo cban-jw",
+      "replace": "Huan wo hua-ch'üan, huan wo chan-yu",
+      "evidence": "tmp/volume15/main-visual/detail-note220-p286-520.png",
+      "evidence_sha256": "34721066e58da2a2b014463f99e6efb6bb47268c38e904e4614e4eb1a1866318",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c047",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 286,
+      "find": "Cbung-kung tang-shib ta-sbih nicn-piao",
+      "replace": "Chung-kung tang-shih ta-shih nien-piao",
+      "evidence": "tmp/volume15/main-visual/detail-note220-p286-520.png",
+      "evidence_sha256": "34721066e58da2a2b014463f99e6efb6bb47268c38e904e4614e4eb1a1866318",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c048",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 286,
+      "find": "Comingalive! 129",
+      "replace": "Coming alive! 129",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-286.png",
+      "evidence_sha256": "5c5a8c726a4534fcb18e969ec18afc57619825efc0895cbb699faae9378a6785",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c049",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 286,
+      "find": "\" Wen-bua ta-ko-ming\" shib-nieti ibib",
+      "replace": "\"Wen-hua ta-ko-ming\" shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-286.png",
+      "evidence_sha256": "5c5a8c726a4534fcb18e969ec18afc57619825efc0895cbb699faae9378a6785",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c050",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 286,
+      "find": "223 Ibid., 633; Hao and Tuan, Cbung-kuo kung-cb'an-tang liu-sbib-nien",
+      "replace": "223 Ibid., 633; Hao and Tuan, Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-286.png",
+      "evidence_sha256": "5c5a8c726a4534fcb18e969ec18afc57619825efc0895cbb699faae9378a6785",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c051",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 286,
+      "find": "224 Hao and Tuan, Cbung-kuo kung-cb'an-tang liu-sbib-nien",
+      "replace": "224 Hao and Tuan, Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-286.png",
+      "evidence_sha256": "5c5a8c726a4534fcb18e969ec18afc57619825efc0895cbb699faae9378a6785",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c052",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 286,
+      "find": "\"Wen-bua ta-ko-ming\"\n    sbih-nien sbib, 634-3J",
+      "replace": "\"Wen-hua ta-ko-ming\"\n    shih-nien shih, 634-35",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-286-520.png",
+      "evidence_sha256": "67a44c4be4d121566c21bd05e52a7240b7bdfb887613d2d926189932c05653a5",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c053",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 287,
+      "find": "22) Domes",
+      "replace": "225 Domes",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-287.png",
+      "evidence_sha256": "58a74418d0e64fb8becf452c39e3a8da41d28b5194bc84e4f42e2b14f1826f0f",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c054",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 287,
+      "find": "Chung-kuo kung-ch'an-tangliu-shib-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-287.png",
+      "evidence_sha256": "58a74418d0e64fb8becf452c39e3a8da41d28b5194bc84e4f42e2b14f1826f0f",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c055",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 287,
+      "find": "Nipan shib, aofang-hsin",
+      "replace": "Ni pan shih, wo fang-hsin",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-287.png",
+      "evidence_sha256": "58a74418d0e64fb8becf452c39e3a8da41d28b5194bc84e4f42e2b14f1826f0f",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c056",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 287,
+      "find": "\" Wen-hua ta-ko-ming\" sbib-nien shih",
+      "replace": "\"Wen-hua ta-ko-ming\" shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-287.png",
+      "evidence_sha256": "58a74418d0e64fb8becf452c39e3a8da41d28b5194bc84e4f42e2b14f1826f0f",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c057",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 287,
+      "find": "Cbung-huajen-min kung-bo-kuo ching-chita-shih cbi(if^f-ipSo)",
+      "replace": "Chung-hua jen-min kung-ho-kuo ching-chi ta-shih chi (1949-1980)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-287.png",
+      "evidence_sha256": "58a74418d0e64fb8becf452c39e3a8da41d28b5194bc84e4f42e2b14f1826f0f",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c058",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 287,
+      "find": "shih-\n    men shib, 641-59",
+      "replace": "shih-\n    nien shih, 641-59",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-287.png",
+      "evidence_sha256": "58a74418d0e64fb8becf452c39e3a8da41d28b5194bc84e4f42e2b14f1826f0f",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c059",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 288,
+      "find": "(t'ou shu cbi\nch'i),27A",
+      "replace": "(t'ou shu chi\nch'i),234",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-288.png",
+      "evidence_sha256": "0ed376a399f865b78fadc8ac920b28a3fdc79b97c0e82962e7950ec37cc5a936",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c060",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 288,
+      "find": "Chung-kuo hmg-cb'an-tang liu-shih-nien, 654-5)",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien, 654-55",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-288.png",
+      "evidence_sha256": "0ed376a399f865b78fadc8ac920b28a3fdc79b97c0e82962e7950ec37cc5a936",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c061",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 288,
+      "find": "\"Wen-hua la-ho-\n    ming\" sbih-nien sbib",
+      "replace": "\"Wen-hua ta-ko-\n    ming\" shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-288.png",
+      "evidence_sha256": "0ed376a399f865b78fadc8ac920b28a3fdc79b97c0e82962e7950ec37cc5a936",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c062",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 288,
+      "find": "Yeh Cbien-ying hiang-hui-ti i-sbeng",
+      "replace": "Yeh Chien-ying kuang-hui-ti i-sheng",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-288-520.png",
+      "evidence_sha256": "1110572a8c305434c56b1623341ce813b99f78a9a980ccf30e756fb22f9c4139",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c063",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 288,
+      "find": "342-\n    45. Formally",
+      "replace": "342-\n    43. Formally",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-288-520.png",
+      "evidence_sha256": "1110572a8c305434c56b1623341ce813b99f78a9a980ccf30e756fb22f9c4139",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c064",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 288,
+      "find": "Tang-shib t'ung-bsun",
+      "replace": "Tang-shih t'ung-hsun",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-288-520.png",
+      "evidence_sha256": "1110572a8c305434c56b1623341ce813b99f78a9a980ccf30e756fb22f9c4139",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c065",
+      "reviewer": "technical_second_reader"
+    },
+    {
+      "pdf_page": 289,
+      "find": "Yeh Chien-yingkuang-hui-ti i-sheng",
+      "replace": "Yeh Chien-ying kuang-hui-ti i-sheng",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-289.png; original note 237 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c066",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 290,
+      "find": "lin-chung cbu-fu",
+      "replace": "lin-chung chu-fu",
+      "evidence": "tmp/volume15/main-visual/detail-p-290.png; body romanized term; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c067",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 290,
+      "find": "258 Hao and Tuan, Cbung-kuo kung-ch'ait-tang",
+      "replace": "238 Hao and Tuan, Chung-kuo kung-ch'an-tang",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-290.png; original note 238 number/title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c068",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 290,
+      "find": "on 50 April 1976",
+      "replace": "on 30 April 1976",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-290.png; original note 238 date; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c069",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 290,
+      "find": "{Cbao kuo-cb'u fang-chen pan)",
+      "replace": "(Chao kuo-ch'ü fang-chen pan)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-290.png; original note 238 quotation transliteration; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c070",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 290,
+      "find": "111 - 1 j .",
+      "replace": "111-13.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-290.png; original note 238 pages; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c071",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 290,
+      "find": "Cbung-kuo she-hui-cbu-i ko-ming ho chien-sbe shih cbiang-i",
+      "replace": "Chung-kuo she-hui-chu-i ko-ming ho chien-she shih chiang-i",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-290.png; original note 239 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c072",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 290,
+      "find": "K'ang Sbengp'ing-chuan",
+      "replace": "K'ang Sheng p'ing-chuan",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-290.png; original note 240 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c073",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 290,
+      "find": "Cbung-kungtang-sbib ta-sbihnien-piao",
+      "replace": "Chung-kung tang-shih ta-shih nien-piao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-290.png; original note 241 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c074",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 290,
+      "find": "The Communist Party oJChina and Marxism, if2i-ip!j",
+      "replace": "The Communist Party of China and Marxism, 1921-1985",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-290.png; original note 242 title/dates; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c075",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 291,
+      "find": "Chairman Hua, i n .",
+      "replace": "Chairman Hua, 111.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-291.png; original note 243 page; source Hau Kuo-feng retained; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c076",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 291,
+      "find": "Yeb Cbien-jing kuang-bui-ti i-sbeng",
+      "replace": "Yeh Chien-ying kuang-hui-ti i-sheng",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-291.png; original note 245 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c077",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 291,
+      "find": "\"Wen-hua ta-ko-ming\"\n    214-15.",
+      "replace": "\"Wen-hua ta-ko-ming,\"\n    214-15.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-291.png; original note 246 title punctuation; source 655-66 retained; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c078",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 291,
+      "find": "sbib-nienshib",
+      "replace": "shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-291.png; original note 247 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c079",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 292,
+      "find": "Kuang-mingjib-pao",
+      "replace": "Kuang-ming jih-pao",
+      "evidence": "tmp/volume15/main-visual/detail-p-292.png; body newspaper title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c080",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 292,
+      "find": "YehChien-yingkuang-hui-tii-sheng",
+      "replace": "Yeh Chien-ying kuang-hui-ti i-sheng",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-292.png; original note 248 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c081",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 292,
+      "find": "2 jo There is",
+      "replace": "250 There is",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-292.png; original note 250 number; continues onto 293; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c082",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 293,
+      "find": "Ta-ttmghian-ti nien-tai",
+      "replace": "Ta-tung-luan-ti nien-tai",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-293.png; continuation of original note 250 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c083",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 293,
+      "find": "Yeh\n    Chien-ying kttang-hui-ti i-sbeng",
+      "replace": "Yeh\n    Chien-ying kuang-hui-ti i-sheng",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-293.png; continuation of original note 250 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c084",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 293,
+      "find": "Ying-ssu hi, 74—7J.",
+      "replace": "Ying-ssu lu, 74-75.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-293.png; continuation of original note 250 title/pages; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c085",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 293,
+      "find": "\"Wcn-bua\n    ta-ko-ming\" shih-nien shib",
+      "replace": "\"Wen-hua\n    ta-ko-ming\" shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-293.png; continuation of original note 250 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c086",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 293,
+      "find": "\"Wcn-bua ta-ko-ming\" shib-nien sbih",
+      "replace": "\"Wen-hua ta-ko-ming\" shih-nien shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-293.png; original note 251 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c087",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 293,
+      "find": "tang liu-sbih-nien",
+      "replace": "tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-293.png; original note 251 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c088",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 293,
+      "find": "Chmg-kung lang-sbib la-shih nien-piao, 40J.",
+      "replace": "Chung-kung tang-shih ta-shih nien-piao, 405.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-293.png; original note 251 title/page; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c089",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 294,
+      "find": "2; 2 Chung-kung lang-shih ta-shih nien-piao, 40J.",
+      "replace": "252 Chung-kung tang-shih ta-shih nien-piao, 405.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-294.png; original note 252 number/title/page; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c090",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 294,
+      "find": "2J3 First",
+      "replace": "253 First",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-294.png; original note 253 number; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c091",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 294,
+      "find": "the Chieh-fang chun pao",
+      "replace": "the Chieh-fang chün pao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-294.png; original note 253 newspaper title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c092",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 294,
+      "find": "Chung-kung tang-shib ta-sbih nien-piao",
+      "replace": "Chung-kung tang-shih ta-shih nien-piao",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-294.png; original note 253 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c093",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 294,
+      "find": "Chung-kuo kung-cb'an-tang\n      liu-sbih-nien",
+      "replace": "Chung-kuo kung-ch'an-tang\n      liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-294.png; original note 253 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c094",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 295,
+      "find": "aj 5 Domes, The government and politics ofthe PRC",
+      "replace": "255 Domes, The government and politics of the PRC",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-295.png; original note 255 number/title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c095",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 295,
+      "find": "Chung-kiing tang-shib ta-shih",
+      "replace": "Chung-kung tang-shih ta-shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-295.png; original note 256 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c096",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 295,
+      "find": "Ch'en Yun wen-hsuan\n    ifSj) (Selected works of Ch'en Yun [1956-198)])",
+      "replace": "Ch'en Yun wen-hsuan (1956-\n    1985) (Selected works of Ch'en Yun [1956-1985])",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-295.png; original note 256 title; restore date prefix absent from raw; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c097",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 296,
+      "find": "Chung-huajen-min kung-bo-kuo ching-chi ta-sbih-cbi (ipfp—ipSo)",
+      "replace": "Chung-hua jen-min kung-ho-kuo ching-chi ta-shih-chi (1949-1980)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-296.png; original note 257 title/dates; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c098",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 296,
+      "find": "ment andpolitics ofthe PRC",
+      "replace": "ment and politics of the PRC",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-296.png; original note 257 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c099",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 296,
+      "find": "2;8 Selected",
+      "replace": "258 Selected",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-296.png; original note 258 number; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c100",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 296,
+      "find": "(ip/j—ipfi)",
+      "replace": "(1975-1982)",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-296.png; original note 258 title dates; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c101",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 296,
+      "find": "Cbung-kuo kung-ch'an-tang\n    liu-shib-nien",
+      "replace": "Chung-kuo kung-ch'an-tang\n    liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-296.png; original note 258 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c102",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 297,
+      "find": "2J9 Garside, Comingalive!",
+      "replace": "259 Garside, Coming alive!",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-297.png; original note 259 number/title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c103",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 297,
+      "find": "Shib-sbih cb'iu-sbih",
+      "replace": "Shih-shih ch'iu-shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-297.png; original note 260 romanized slogan; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c104",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 297,
+      "find": "j j - 6 0 ; Chung-kung tang-sbih",
+      "replace": "55-60; Chung-kung tang-shih",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-297.png; original note 260 pages/title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c105",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 297,
+      "find": "Tbe Eleventh",
+      "replace": "The Eleventh",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-297.png; original note 261 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c106",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 297,
+      "find": "(Documents), 5 2.",
+      "replace": "(Documents), 52.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-297.png; original note 261 page; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c107",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 298,
+      "find": "Cbung-kuo kung-cb'an-tang liu-sbih-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-298.png; original note 262 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c108",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 298,
+      "find": "scheduled 10 deliver",
+      "replace": "scheduled to deliver",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-298.png; original note 262; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c109",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 298,
+      "find": "Congress speech; 1\n    am indebted",
+      "replace": "Congress speech; I\n    am indebted",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-298.png; original note 262; source gave the Hu text retained; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c110",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 298,
+      "find": "Tie Eleventh",
+      "replace": "The Eleventh",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-298.png; original note 263 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c111",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 298,
+      "find": "and politics of the P R C , 15 o— j 1.",
+      "replace": "and politics of the PRC, 150-51.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-298.png; original note 263 title/pages; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c112",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 299,
+      "find": "1977: 93-6",
+      "replace": "1977: 93.6",
+      "evidence": "tmp/volume15/main-visual/detail-p-299.png; body decimal oil-output figure; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c113",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 299,
+      "find": "Chung-huajtn-min kung-ho-kuo ching-ebila-shih-ehi (ipjp-ipSo),   59; - 9 6 .",
+      "replace": "Chung-hua jen-min kung-ho-kuo ching-chi ta-shih-chi (1949-1980), 595-96.",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-299.png; original note 264 title/dates/pages; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c114",
+      "reviewer": "primary_technical_auditor"
+    },
+    {
+      "pdf_page": 300,
+      "find": "Cbung-kuo kung-cb'an-tang liu-shib-nien",
+      "replace": "Chung-kuo kung-ch'an-tang liu-shih-nien",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-300.png; original note 267 title; actually viewed at 260 dpi",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter04-p276-300-c115",
+      "reviewer": "primary_technical_auditor"
+    }
+  ],
+  "superseded_table7_scalar_candidates": [
+    {
+      "pdf_page": 281,
+      "find": "after the death ofChou En-lai",
+      "replace": "after the death of Chou En-lai",
+      "evidence": "tmp/volume15/main-visual/detail-p-281.png",
+      "evidence_sha256": "84491fe80490c44abfed1c76553ee244ad5ab0166c468bcd45c56fb4b069f47c",
+      "raw_unique_match_count": 1,
+      "applied": false
+    },
+    {
+      "pdf_page": 281,
+      "find": "illness.\")",
+      "replace": "illness.a)",
+      "evidence": "tmp/volume15/main-visual/detail-p-281.png",
+      "evidence_sha256": "84491fe80490c44abfed1c76553ee244ad5ab0166c468bcd45c56fb4b069f47c",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "误识的表注a，排版时为上标。"
+    },
+    {
+      "pdf_page": 281,
+      "find": "LI TE-SHENG*",
+      "replace": "LI TE-SHENGb",
+      "evidence": "tmp/volume15/main-visual/detail-p-281.png",
+      "evidence_sha256": "84491fe80490c44abfed1c76553ee244ad5ab0166c468bcd45c56fb4b069f47c",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "表注b，排版时为上标。"
+    },
+    {
+      "pdf_page": 281,
+      "find": "\" K'ang Sheng and Tung Pi-wu died in 197;.",
+      "replace": "a K'ang Sheng and Tung Pi-wu died in 1975.",
+      "evidence": "tmp/volume15/main-visual/detail-p-281.png",
+      "evidence_sha256": "84491fe80490c44abfed1c76553ee244ad5ab0166c468bcd45c56fb4b069f47c",
+      "raw_unique_match_count": 1,
+      "applied": false
+    },
+    {
+      "pdf_page": 281,
+      "find": "* For reasons that are not clear",
+      "replace": "b For reasons that are not clear",
+      "evidence": "tmp/volume15/main-visual/detail-p-281.png",
+      "evidence_sha256": "84491fe80490c44abfed1c76553ee244ad5ab0166c468bcd45c56fb4b069f47c",
+      "raw_unique_match_count": 1,
+      "applied": false
+    },
+    {
+      "pdf_page": 281,
+      "find": "relieved o f his vice-chairmanship",
+      "replace": "relieved of\" his vice-chairmanship",
+      "evidence": "tmp/volume15/main-visual/detail-p-281.png",
+      "evidence_sha256": "84491fe80490c44abfed1c76553ee244ad5ab0166c468bcd45c56fb4b069f47c",
+      "raw_unique_match_count": 1,
+      "applied": false
+    },
+    {
+      "pdf_page": 281,
+      "find": "Chung-kmg tang-sbih ta-sbih nien-piao",
+      "replace": "Chung-kung tang-shih ta-shih nien-piao",
+      "evidence": "tmp/volume15/main-visual/detail-p-281.png",
+      "evidence_sha256": "84491fe80490c44abfed1c76553ee244ad5ab0166c468bcd45c56fb4b069f47c",
+      "raw_unique_match_count": 1,
+      "applied": false
+    },
+    {
+      "pdf_page": 281,
+      "find": "Yang Kuo-yii",
+      "replace": "Yang Kuo-yü",
+      "evidence": "tmp/volume15/main-visual/detail-p-281.png",
+      "evidence_sha256": "84491fe80490c44abfed1c76553ee244ad5ab0166c468bcd45c56fb4b069f47c",
+      "raw_unique_match_count": 1,
+      "applied": false
+    },
+    {
+      "pdf_page": 281,
+      "find": "ta-chun cheng-chan ehi",
+      "replace": "ta-chün cheng-chan chi",
+      "evidence": "tmp/volume15/main-visual/detail-p-281.png",
+      "evidence_sha256": "84491fe80490c44abfed1c76553ee244ad5ab0166c468bcd45c56fb4b069f47c",
+      "raw_unique_match_count": 1,
+      "applied": false
+    }
+  ],
+  "preserved_source_readings": [
+    {
+      "pdf_page": 283,
+      "note": 207,
+      "text": "652",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-283-520.png",
+      "comment": "放大确认652；不改为653。"
+    },
+    {
+      "pdf_page": 284,
+      "note": 212,
+      "text": "652",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-284-520.png",
+      "comment": "放大确认652；不改为653。"
+    },
+    {
+      "pdf_page": 288,
+      "note": 234,
+      "text": "the errors of the 'Great Cultural Revolution,'",
+      "comment": "原书引号/逗号相对位置按原图保留。"
+    },
+    {
+      "pdf_page": 291,
+      "note": 243,
+      "visible": "Hau Kuo-feng",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-291.png",
+      "handling": "原图实印Hau，保留，不在提取层改为Hua。"
+    },
+    {
+      "pdf_page": 291,
+      "note": 246,
+      "visible": "655-66",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-291.png",
+      "handling": "源图页码照录，不按同书其他注推算。"
+    },
+    {
+      "pdf_page": 293,
+      "location": "body on accession after Gang of Four purge",
+      "visible": "On 7 September",
+      "evidence": "tmp/volume15/main-visual/detail-p-293.png",
+      "handling": "原图实印September，保留；叙述内部月份疑点单列，不改为October。"
+    },
+    {
+      "pdf_page": 298,
+      "note": 262,
+      "visible": "Nieh Jung-chen gave the Hu text",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-298.png",
+      "handling": "原图实有该措辞，不补写宾语或重组作者原句。"
+    },
+    {
+      "pdf_page": 300,
+      "location": "left of paragraph beginning On 11 May",
+      "visible": "stray colon-like mark",
+      "evidence": "tmp/volume15/main-visual/detail-p-300.png",
+      "handling": "源图有两个点状痕，raw作单撇号；不把它计成正文词，也未纳入修复。"
+    }
+  ],
+  "uncertainties_not_in_candidates": [
+    {
+      "pdf_page": 293,
+      "note": 250,
+      "raw_fragment": "Tiao-yu'-t'ai",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-293.png",
+      "handling": "ü与相邻撇号贴邻的字形不据常见转写擅删；本片段不纳入候选。"
+    }
+  ]
+}

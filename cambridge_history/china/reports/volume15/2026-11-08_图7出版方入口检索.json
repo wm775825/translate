@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-08",
+  "status": "同卷出版社图7入口已确认，原图尚未取得",
+  "source_status_record": "data/volume15/map-07-source-status.json",
+  "root_actually_viewed_source_notice": [
+    "tmp/volume15/main-visual/detail-p-398.png",
+    "tmp/volume15/main-visual/detail-p-399.png"
+  ],
+  "publisher_lookup": {
+    "chapter_page": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/chinas-economic-policy-and-performance/4F75E3A19F01E39158A17405F331A88C",
+    "chapter_doi": "10.1017/CHOL9780521243377.007",
+    "map_page": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/map-7-population/13FD0DFA170D0DC7928AEB44A2C24D74",
+    "visible_title": "Map 7: Population",
+    "book_doi": "10.1017/CHOL9780521243377",
+    "publisher_preview_link": "https://static.cambridge.org/content/id/urn:cambridge.org:id:book:9781139054829/resource/name/firstPage-9781139054829map4_CBO.jpg",
+    "source_evidence": "出版社第6章目录可见Map7链接，目标页有同名标题和first-page预览链接，正式内容标Get access。",
+    "result": "已找到同卷出版方入口；本机下载公开预览返回HTTP403，未保存到可核地图图像，不视作恢复。",
+    "original_missing_status_unchanged": true
+  },
+  "next": "可继续核公开附加资源；其他正文和图表翻译不受阻塞，不替换原源或绘制替代地图。"
+}

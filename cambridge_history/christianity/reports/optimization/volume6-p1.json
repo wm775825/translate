@@ -1,0 +1,1127 @@
+{
+  "checked_at": "2026-11-28T00:20:25+08:00",
+  "status": "已核验发布",
+  "previous_output": {
+    "commit": "afb17b9bf941ae7cf70c524aae1cd916b86386ed",
+    "file": "../output/pdf/06 改革与扩张（中文校订版）.pdf",
+    "pages": 650,
+    "bytes": 7647905,
+    "sha256": "7c8545efc8f558a7fddf27ec4ba047926a0269c340d96dc30ba7320adc20ecd2"
+  },
+  "previous_review": "volume6-p0.json",
+  "source": {
+    "file": "06 改革与扩张.pdf",
+    "sha256": "afaf2be935a22b1c3c257ae823cab4e6e71b111606c69f3d1a5b2642e7d01893",
+    "pages": 774,
+    "publication_year": 2007
+  },
+  "scope": "阶段4对照英文复核第6、9—11、28、30章，修订第15—18、22、25章句读并回查原文。",
+  "chapter_review": {
+    "6": {
+      "title": "日内瓦的加尔文宗教改革",
+      "source_physical_pages": [
+        113,
+        126
+      ],
+      "review": "复核日内瓦主教、萨伏依公爵和市政议会的权力关系，区别当地出生者、市民与外来居民，核对牧职和济贫制度。"
+    },
+    "9": {
+      "title": "重新界定天主教：特伦托及其后",
+      "source_physical_pages": [
+        168,
+        184
+      ],
+      "review": "按特伦托历次会期及原文术语复核称义、圣事与改革法令，校核神职教育和海外传教之间的关系。"
+    },
+    "10": {
+      "title": "新的男性修会",
+      "source_physical_pages": [
+        185,
+        202
+      ],
+      "review": "区分神学院与修会住处，复核各会誓愿、会士出身、教育和传教任务，保留原书数字与比较对象。"
+    },
+    "11": {
+      "title": "女性圣德：1500—1660年",
+      "source_physical_pages": [
+        203,
+        223
+      ],
+      "review": "对照女性圣德的不同模式，恢复使徒生活、预言、殉道与修会圣德的不同制度条件。保留原注p210-27的编辑性呼应。"
+    },
+    "15": {
+      "title": "迫害与殉道",
+      "source_physical_pages": [
+        284,
+        305
+      ],
+      "review": "整理各教派对迫害与殉道的不同解释，复核数字约五千人的适用范围。"
+    },
+    "16": {
+      "title": "欧洲近代早期地中海地区的宗教裁判所",
+      "source_physical_pages": [
+        306,
+        324
+      ],
+      "review": "整理各地宗教裁判所制度、定罪与处刑比例，重读纳瓦拉危机和委员会采用指引的段落。"
+    },
+    "17": {
+      "title": "宗教会谈与宽容",
+      "source_physical_pages": [
+        325,
+        343
+      ],
+      "review": "厘清宽容与宗派和谐、按领土划分宗教与法国宗派共存的区别。保留作者对古今概念之别的限制。"
+    },
+    "18": {
+      "title": "西方基督教与东正教",
+      "source_physical_pages": [
+        344,
+        365
+      ],
+      "review": "疏通东正教与罗马、东正教与新教的关系，复核教会合一的各方条件，以及兄弟会对平信徒、教士的纪律权限。"
+    },
+    "22": {
+      "title": "恶魔学：1500—1660年",
+      "source_physical_pages": [
+        429,
+        447
+      ],
+      "review": "疏通恶魔学争论、巫术指控及对审判程序的批评，区分作者分析与时人指控。核对结尾有关自然哲学、法学与修辞的不同论证。"
+    },
+    "25": {
+      "title": "妇女与宗教变迁",
+      "source_physical_pages": [
+        488,
+        505
+      ],
+      "review": "整理各宗派妇女的家庭、修院、讲道与写作活动，复核德肋撒的引语、作者的保罗书信归属及结语。"
+    },
+    "28": {
+      "title": "伊斯兰教与东正教之间：东南欧的新教徒与天主教徒",
+      "source_physical_pages": [
+        559,
+        580
+      ],
+      "review": "复核15%的分母为堂区，疏通多瑙河流域的跨境教会管辖、统治者与地方信徒的宗派权利。"
+    },
+    "30": {
+      "title": "对印度教与佛教的接受",
+      "source_physical_pages": [
+        600,
+        620
+      ],
+      "review": "按英文核对印度各宗教的称谓、耶稣会士对明清佛教的看法与归属、官员名册、安文思的数字和李明的引语。"
+    }
+  },
+  "metrics": {
+    "6": {
+      "before": {
+        "han": 7732,
+        "english_words": 6178,
+        "clauses": 703,
+        "commas": 426,
+        "periods": 241,
+        "short_clauses": 94,
+        "ratio": 1.252,
+        "chars_clause": 11.0,
+        "commas_period": 1.77,
+        "short_pct": 13.4
+      },
+      "after": {
+        "han": 8204,
+        "english_words": 6178,
+        "clauses": 700,
+        "commas": 415,
+        "periods": 263,
+        "short_clauses": 74,
+        "ratio": 1.328,
+        "chars_clause": 11.72,
+        "commas_period": 1.58,
+        "short_pct": 10.6
+      },
+      "notes": 18,
+      "physical_pages": [
+        113,
+        126
+      ]
+    },
+    "9": {
+      "before": {
+        "han": 9491,
+        "english_words": 7387,
+        "clauses": 856,
+        "commas": 549,
+        "periods": 264,
+        "short_clauses": 136,
+        "ratio": 1.285,
+        "chars_clause": 11.09,
+        "commas_period": 2.08,
+        "short_pct": 15.9
+      },
+      "after": {
+        "han": 10561,
+        "english_words": 7387,
+        "clauses": 884,
+        "commas": 551,
+        "periods": 303,
+        "short_clauses": 120,
+        "ratio": 1.43,
+        "chars_clause": 11.95,
+        "commas_period": 1.82,
+        "short_pct": 13.6
+      },
+      "notes": 19,
+      "physical_pages": [
+        168,
+        184
+      ]
+    },
+    "10": {
+      "before": {
+        "han": 9295,
+        "english_words": 7617,
+        "clauses": 973,
+        "commas": 603,
+        "periods": 322,
+        "short_clauses": 220,
+        "ratio": 1.22,
+        "chars_clause": 9.55,
+        "commas_period": 1.87,
+        "short_pct": 22.6
+      },
+      "after": {
+        "han": 10142,
+        "english_words": 7617,
+        "clauses": 982,
+        "commas": 603,
+        "periods": 348,
+        "short_clauses": 189,
+        "ratio": 1.331,
+        "chars_clause": 10.33,
+        "commas_period": 1.73,
+        "short_pct": 19.2
+      },
+      "notes": 0,
+      "physical_pages": [
+        185,
+        202
+      ]
+    },
+    "11": {
+      "before": {
+        "han": 9508,
+        "english_words": 8471,
+        "clauses": 841,
+        "commas": 556,
+        "periods": 241,
+        "short_clauses": 143,
+        "ratio": 1.122,
+        "chars_clause": 11.31,
+        "commas_period": 2.31,
+        "short_pct": 17.0
+      },
+      "after": {
+        "han": 10499,
+        "english_words": 8471,
+        "clauses": 871,
+        "commas": 559,
+        "periods": 278,
+        "short_clauses": 129,
+        "ratio": 1.239,
+        "chars_clause": 12.05,
+        "commas_period": 2.01,
+        "short_pct": 14.8
+      },
+      "notes": 57,
+      "physical_pages": [
+        203,
+        223
+      ]
+    },
+    "15": {
+      "before": {
+        "han": 11395,
+        "english_words": 8552,
+        "clauses": 1300,
+        "commas": 964,
+        "periods": 264,
+        "short_clauses": 340,
+        "ratio": 1.332,
+        "chars_clause": 8.77,
+        "commas_period": 3.65,
+        "short_pct": 26.2
+      },
+      "after": {
+        "han": 11640,
+        "english_words": 8552,
+        "clauses": 923,
+        "commas": 577,
+        "periods": 277,
+        "short_clauses": 161,
+        "ratio": 1.361,
+        "chars_clause": 12.61,
+        "commas_period": 2.08,
+        "short_pct": 17.4
+      },
+      "notes": 46,
+      "physical_pages": [
+        284,
+        305
+      ]
+    },
+    "16": {
+      "before": {
+        "han": 10294,
+        "english_words": 6933,
+        "clauses": 1201,
+        "commas": 866,
+        "periods": 263,
+        "short_clauses": 308,
+        "ratio": 1.485,
+        "chars_clause": 8.57,
+        "commas_period": 3.29,
+        "short_pct": 25.6
+      },
+      "after": {
+        "han": 10536,
+        "english_words": 6933,
+        "clauses": 847,
+        "commas": 510,
+        "periods": 270,
+        "short_clauses": 146,
+        "ratio": 1.52,
+        "chars_clause": 12.44,
+        "commas_period": 1.89,
+        "short_pct": 17.2
+      },
+      "notes": 49,
+      "physical_pages": [
+        306,
+        324
+      ]
+    },
+    "17": {
+      "before": {
+        "han": 9503,
+        "english_words": 7704,
+        "clauses": 964,
+        "commas": 703,
+        "periods": 199,
+        "short_clauses": 208,
+        "ratio": 1.234,
+        "chars_clause": 9.86,
+        "commas_period": 3.53,
+        "short_pct": 21.6
+      },
+      "after": {
+        "han": 9623,
+        "english_words": 7704,
+        "clauses": 718,
+        "commas": 456,
+        "periods": 202,
+        "short_clauses": 111,
+        "ratio": 1.249,
+        "chars_clause": 13.4,
+        "commas_period": 2.26,
+        "short_pct": 15.5
+      },
+      "notes": 40,
+      "physical_pages": [
+        325,
+        343
+      ]
+    },
+    "18": {
+      "before": {
+        "han": 10532,
+        "english_words": 7474,
+        "clauses": 1189,
+        "commas": 806,
+        "periods": 317,
+        "short_clauses": 281,
+        "ratio": 1.409,
+        "chars_clause": 8.86,
+        "commas_period": 2.54,
+        "short_pct": 23.6
+      },
+      "after": {
+        "han": 10612,
+        "english_words": 7474,
+        "clauses": 839,
+        "commas": 452,
+        "periods": 324,
+        "short_clauses": 167,
+        "ratio": 1.42,
+        "chars_clause": 12.65,
+        "commas_period": 1.4,
+        "short_pct": 19.9
+      },
+      "notes": 84,
+      "physical_pages": [
+        344,
+        365
+      ]
+    },
+    "22": {
+      "before": {
+        "han": 11633,
+        "english_words": 7970,
+        "clauses": 1374,
+        "commas": 968,
+        "periods": 320,
+        "short_clauses": 407,
+        "ratio": 1.46,
+        "chars_clause": 8.47,
+        "commas_period": 3.02,
+        "short_pct": 29.6
+      },
+      "after": {
+        "han": 11715,
+        "english_words": 7970,
+        "clauses": 953,
+        "commas": 546,
+        "periods": 326,
+        "short_clauses": 192,
+        "ratio": 1.47,
+        "chars_clause": 12.29,
+        "commas_period": 1.67,
+        "short_pct": 20.1
+      },
+      "notes": 18,
+      "physical_pages": [
+        429,
+        447
+      ]
+    },
+    "25": {
+      "before": {
+        "han": 11775,
+        "english_words": 7590,
+        "clauses": 1288,
+        "commas": 913,
+        "periods": 295,
+        "short_clauses": 271,
+        "ratio": 1.551,
+        "chars_clause": 9.14,
+        "commas_period": 3.09,
+        "short_pct": 21.0
+      },
+      "after": {
+        "han": 11831,
+        "english_words": 7590,
+        "clauses": 871,
+        "commas": 493,
+        "periods": 301,
+        "short_clauses": 113,
+        "ratio": 1.559,
+        "chars_clause": 13.58,
+        "commas_period": 1.64,
+        "short_pct": 13.0
+      },
+      "notes": 13,
+      "physical_pages": [
+        488,
+        505
+      ]
+    },
+    "28": {
+      "before": {
+        "han": 11715,
+        "english_words": 8934,
+        "clauses": 952,
+        "commas": 580,
+        "periods": 308,
+        "short_clauses": 144,
+        "ratio": 1.311,
+        "chars_clause": 12.31,
+        "commas_period": 1.88,
+        "short_pct": 15.1
+      },
+      "after": {
+        "han": 12260,
+        "english_words": 8934,
+        "clauses": 974,
+        "commas": 587,
+        "periods": 329,
+        "short_clauses": 137,
+        "ratio": 1.372,
+        "chars_clause": 12.59,
+        "commas_period": 1.78,
+        "short_pct": 14.1
+      },
+      "notes": 0,
+      "physical_pages": [
+        559,
+        580
+      ]
+    },
+    "30": {
+      "before": {
+        "han": 8885,
+        "english_words": 7701,
+        "clauses": 783,
+        "commas": 491,
+        "periods": 237,
+        "short_clauses": 117,
+        "ratio": 1.154,
+        "chars_clause": 11.35,
+        "commas_period": 2.07,
+        "short_pct": 14.9
+      },
+      "after": {
+        "han": 10141,
+        "english_words": 7701,
+        "clauses": 842,
+        "commas": 528,
+        "periods": 275,
+        "short_clauses": 116,
+        "ratio": 1.317,
+        "chars_clause": 12.04,
+        "commas_period": 1.92,
+        "short_pct": 13.8
+      },
+      "notes": 76,
+      "physical_pages": [
+        600,
+        620
+      ]
+    },
+    "combined": {
+      "before": {
+        "han": 121758,
+        "english_words": 92511,
+        "clauses": 12424,
+        "commas": 8425,
+        "periods": 3271,
+        "short_clauses": 2669,
+        "ratio": 1.316,
+        "chars_clause": 9.8,
+        "commas_period": 2.58,
+        "short_pct": 21.5
+      },
+      "after": {
+        "han": 127764,
+        "english_words": 92511,
+        "clauses": 10404,
+        "commas": 6277,
+        "periods": 3496,
+        "short_clauses": 1655,
+        "ratio": 1.381,
+        "chars_clause": 12.28,
+        "commas_period": 1.8,
+        "short_pct": 15.9
+      }
+    }
+  },
+  "metric_method": "取章内源页标记以后的正文，剔除章题、标题、作者、图表、原注、章末译校说明及标记。正文汉字除以英文词数；小句按，。；切分；合计由各章原始总数计算。低于1.35的章节已对照英文检查，未按字数扩写。",
+  "trial_pdf": "tmp/build-output/06 改革与扩张（中文校订版）.pdf",
+  "published_pdf": "output/pdf/06 改革与扩张（中文校订版）.pdf",
+  "pdf": {
+    "pages": 653,
+    "bytes": 7666263,
+    "sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
+  },
+  "markdown": {
+    "bytes": 1838202,
+    "sha256": "bff16d4a0583c614448592459759e718e664b588e556a8ca2772dcb6869de6cf",
+    "han_characters": 365786
+  },
+  "automatic_qa": {
+    "pages": 653,
+    "sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139",
+    "text_fragments_checked": 8095,
+    "links": 7533,
+    "missing_paragraphs": [],
+    "broken_internal_links": [],
+    "link_rectangles_outside_page": [],
+    "words_outside_page": [],
+    "words_outside_margins": [],
+    "outline_roots": 43,
+    "font_preflight": {}
+  },
+  "visual_review": {
+    "checked_at": "2026-11-28T00:20:25+08:00",
+    "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139",
+    "contact_sheets_rendered": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png"
+    ],
+    "enlarged_pages_rendered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      16,
+      17,
+      24,
+      25,
+      40,
+      55,
+      71,
+      82,
+      83,
+      94,
+      96,
+      98,
+      101,
+      103,
+      104,
+      120,
+      132,
+      133,
+      135,
+      139,
+      143,
+      145,
+      146,
+      148,
+      152,
+      156,
+      158,
+      159,
+      161,
+      166,
+      171,
+      173,
+      174,
+      194,
+      195,
+      211,
+      225,
+      227,
+      232,
+      238,
+      240,
+      241,
+      243,
+      248,
+      253,
+      255,
+      256,
+      258,
+      262,
+      267,
+      269,
+      270,
+      272,
+      278,
+      285,
+      287,
+      288,
+      289,
+      298,
+      299,
+      301,
+      303,
+      304,
+      306,
+      307,
+      308,
+      311,
+      314,
+      326,
+      342,
+      344,
+      349,
+      354,
+      356,
+      357,
+      373,
+      389,
+      391,
+      395,
+      400,
+      402,
+      403,
+      404,
+      419,
+      443,
+      445,
+      450,
+      455,
+      457,
+      458,
+      473,
+      475,
+      480,
+      486,
+      488,
+      489,
+      605,
+      653
+    ],
+    "contact_sheets_actually_viewed": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png"
+    ],
+    "thumbnail_pages_viewed": 653,
+    "enlarged_pages_actually_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      16,
+      17,
+      24,
+      25,
+      40,
+      55,
+      71,
+      82,
+      83,
+      94,
+      96,
+      98,
+      101,
+      103,
+      104,
+      120,
+      132,
+      133,
+      135,
+      139,
+      143,
+      145,
+      146,
+      148,
+      152,
+      156,
+      158,
+      159,
+      161,
+      166,
+      171,
+      173,
+      174,
+      194,
+      195,
+      211,
+      225,
+      227,
+      232,
+      238,
+      240,
+      241,
+      243,
+      248,
+      253,
+      255,
+      256,
+      258,
+      262,
+      267,
+      269,
+      270,
+      272,
+      278,
+      285,
+      287,
+      288,
+      289,
+      298,
+      299,
+      301,
+      303,
+      304,
+      306,
+      307,
+      308,
+      311,
+      314,
+      326,
+      342,
+      344,
+      349,
+      354,
+      356,
+      357,
+      373,
+      389,
+      391,
+      395,
+      400,
+      402,
+      403,
+      404,
+      419,
+      443,
+      445,
+      450,
+      455,
+      457,
+      458,
+      473,
+      475,
+      480,
+      486,
+      488,
+      489,
+      605,
+      653
+    ],
+    "observations": "逐张看完覆盖653页的11张联系表，26张放大拼图实看104页。阅读说明第2页已列本轮范围；171页保留原注27的编辑性说明及可见呼应，298—299页两幅木刻与图说相连，301、303、304、306—308、311页的绘画及雕塑照片均完整。第488页末注和489页书目衔接，605及653页双栏索引清楚，未见正文出界、重叠或图注错位。"
+  },
+  "structure": {
+    "project_check": "通过",
+    "footnotes": 1197,
+    "original_page_locators": 774,
+    "embedded_images": [
+      "pdf-001.png",
+      "figure-01a.jpg",
+      "figure-01b.jpg",
+      "figure-02.jpg",
+      "figure-03.jpg",
+      "figure-04.jpg",
+      "figure-05.jpg",
+      "figure-06.jpg",
+      "figure-07.jpg",
+      "figure-08.jpg"
+    ],
+    "unchanged_pdf_sections": {
+      "s00": {
+        "title": "卷首资料",
+        "old": [
+          5,
+          15
+        ],
+        "new": [
+          5,
+          15
+        ]
+      },
+      "s01": {
+        "title": "编者序",
+        "old": [
+          16,
+          16
+        ],
+        "new": [
+          16,
+          16
+        ]
+      },
+      "s02": {
+        "title": "大事年表",
+        "old": [
+          17,
+          23
+        ],
+        "new": [
+          17,
+          23
+        ]
+      },
+      "s03": {
+        "title": "第一编 路德与神圣罗马帝国",
+        "old": [
+          24,
+          24
+        ],
+        "new": [
+          24,
+          24
+        ]
+      },
+      "s04": {
+        "title": "第1章 改革者马丁·路德",
+        "old": [
+          25,
+          39
+        ],
+        "new": [
+          25,
+          39
+        ]
+      },
+      "s05": {
+        "title": "第2章 新教在神圣罗马帝国的兴起与巩固：至1600年",
+        "old": [
+          40,
+          54
+        ],
+        "new": [
+          40,
+          54
+        ]
+      },
+      "s06": {
+        "title": "第3章 激进宗教改革",
+        "old": [
+          55,
+          70
+        ],
+        "new": [
+          55,
+          70
+        ]
+      },
+      "s07": {
+        "title": "第4章 17世纪的路德宗",
+        "old": [
+          71,
+          81
+        ],
+        "new": [
+          71,
+          81
+        ]
+      },
+      "s08": {
+        "title": "第二编 第二次宗教改革",
+        "old": [
+          82,
+          82
+        ],
+        "new": [
+          82,
+          82
+        ]
+      },
+      "s09": {
+        "title": "第5章 共同体宗教改革：慈运理、路德与神圣罗马帝国南部",
+        "old": [
+          83,
+          93
+        ],
+        "new": [
+          83,
+          93
+        ]
+      },
+      "s11": {
+        "title": "第7章 改革宗基督教的神学与礼仪",
+        "old": [
+          104,
+          119
+        ],
+        "new": [
+          104,
+          119
+        ]
+      },
+      "s12": {
+        "title": "第8章 新教扩张的第二波",
+        "old": [
+          120,
+          131
+        ],
+        "new": [
+          120,
+          131
+        ]
+      },
+      "s13": {
+        "title": "第三编 天主教更新",
+        "old": [
+          132,
+          132
+        ],
+        "new": [
+          132,
+          132
+        ]
+      },
+      "s17": {
+        "title": "第12章 特伦托改革后的敬拜与圣徒崇敬",
+        "old": [
+          172,
+          191
+        ],
+        "new": [
+          174,
+          193
+        ]
+      },
+      "s18": {
+        "title": "第四编 化解宗派冲突",
+        "old": [
+          192,
+          192
+        ],
+        "new": [
+          194,
+          194
+        ]
+      },
+      "s19": {
+        "title": "第13章 没有和谐的和平：宗教宽容的理论与实践",
+        "old": [
+          193,
+          208
+        ],
+        "new": [
+          195,
+          210
+        ]
+      },
+      "s20": {
+        "title": "第14章 推行教会与社会纪律",
+        "old": [
+          209,
+          222
+        ],
+        "new": [
+          211,
+          224
+        ]
+      },
+      "s25": {
+        "title": "第五编 宗教、社会与文化",
+        "old": [
+          286,
+          286
+        ],
+        "new": [
+          288,
+          288
+        ]
+      },
+      "s26": {
+        "title": "第19章 宗教改革与视觉艺术",
+        "old": [
+          287,
+          311
+        ],
+        "new": [
+          289,
+          313
+        ]
+      },
+      "s27": {
+        "title": "第20章 近代早期基督教的仪式",
+        "old": [
+          312,
+          323
+        ],
+        "new": [
+          314,
+          325
+        ]
+      },
+      "s28": {
+        "title": "第21章 音乐与宗教变迁",
+        "old": [
+          324,
+          339
+        ],
+        "new": [
+          326,
+          341
+        ]
+      },
+      "s30": {
+        "title": "第23章 科学与宗教",
+        "old": [
+          355,
+          370
+        ],
+        "new": [
+          357,
+          372
+        ]
+      },
+      "s31": {
+        "title": "第24章 新的教士群体",
+        "old": [
+          371,
+          386
+        ],
+        "new": [
+          373,
+          388
+        ]
+      },
+      "s33": {
+        "title": "第六编 基督教与其他信仰",
+        "old": [
+          401,
+          401
+        ],
+        "new": [
+          403,
+          403
+        ]
+      },
+      "s34": {
+        "title": "第26章 基督教与犹太教",
+        "old": [
+          402,
+          416
+        ],
+        "new": [
+          404,
+          418
+        ]
+      },
+      "s35": {
+        "title": "第27章 安第斯基督教诸形态的本土化",
+        "old": [
+          417,
+          440
+        ],
+        "new": [
+          419,
+          442
+        ]
+      },
+      "s37": {
+        "title": "第29章 由中国人塑造的基督教",
+        "old": [
+          456,
+          470
+        ],
+        "new": [
+          458,
+          472
+        ]
+      },
+      "s39": {
+        "title": "参考书目",
+        "old": [
+          486,
+          601
+        ],
+        "new": [
+          489,
+          604
+        ]
+      },
+      "s40": {
+        "title": "索引",
+        "old": [
+          602,
+          650
+        ],
+        "new": [
+          605,
+          653
+        ]
+      }
+    },
+    "comparison": "剔除页脚页码后，按书签逐页核对29个未修订部分，含原有P0四章、书目和索引，文字与旧版一致。"
+  },
+  "professional_proofreading_complete": false
+}

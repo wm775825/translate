@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-08",
+  "chapter": 8,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "body_pdf_page_range": [
+    516,
+    537
+  ],
+  "body_printed_page_range": [
+    594,
+    615
+  ],
+  "displayed_range": [
+    1,
+    29
+  ],
+  "count": 29,
+  "by_pdf_page": {
+    "516": [],
+    "517": [
+      1
+    ],
+    "518": [],
+    "519": [
+      2
+    ],
+    "520": [
+      3,
+      4,
+      5
+    ],
+    "521": [],
+    "522": [],
+    "523": [],
+    "524": [
+      6,
+      7
+    ],
+    "525": [
+      8,
+      9
+    ],
+    "526": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "527": [
+      14
+    ],
+    "528": [
+      15
+    ],
+    "529": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "530": [
+      20,
+      21,
+      22
+    ],
+    "531": [
+      23
+    ],
+    "532": [],
+    "533": [
+      24
+    ],
+    "534": [
+      25
+    ],
+    "535": [
+      26,
+      27
+    ],
+    "536": [
+      28,
+      29
+    ],
+    "537": [],
+    "538": [],
+    "539": [],
+    "540": []
+  },
+  "cross_page_definitions": [],
+  "definition_sequence_complete": true,
+  "all_definitions_same_page_as_calls": true,
+  "call9_on525_raw_question_mark_restored": true,
+  "last_note": {
+    "number": 29,
+    "pdf_page": 536,
+    "printed_page": 614,
+    "visible": "W. J. F. Jenner, “1979: a new start for literature in China?” CQ, 86 (June1981),294."
+  },
+  "evidence_report": {
+    "path": "reports/volume15/2026-11-08_第8章源页516-540技术审计.json",
+    "sha256": "907c84224222ee7251c8a36bc697187bf9a6e93e005632c13067457e790f6d13"
+  },
+  "complete_chapter_inventory": true
+}

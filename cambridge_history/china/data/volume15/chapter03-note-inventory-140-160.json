@@ -1,0 +1,215 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 3,
+  "scope": "局部140—160技术原注清单，并非整章完成",
+  "pdf_page_range": [
+    140,
+    160
+  ],
+  "printed_page_range": [
+    218,
+    238
+  ],
+  "original_note_range": [
+    1,
+    58
+  ],
+  "definitions": 58,
+  "page_inventory": [
+    {
+      "pdf_page": 140,
+      "printed_page": 218,
+      "original_note_numbers": [
+        1
+      ]
+    },
+    {
+      "pdf_page": 141,
+      "printed_page": 219,
+      "original_note_numbers": [
+        2
+      ]
+    },
+    {
+      "pdf_page": 142,
+      "printed_page": 220,
+      "original_note_numbers": [
+        3
+      ]
+    },
+    {
+      "pdf_page": 143,
+      "printed_page": 221,
+      "original_note_numbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "pdf_page": 144,
+      "printed_page": 222,
+      "original_note_numbers": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "pdf_page": 145,
+      "printed_page": 223,
+      "original_note_numbers": [
+        10,
+        11
+      ]
+    },
+    {
+      "pdf_page": 146,
+      "printed_page": 224,
+      "original_note_numbers": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "pdf_page": 147,
+      "printed_page": 225,
+      "original_note_numbers": [
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "pdf_page": 148,
+      "printed_page": 226,
+      "original_note_numbers": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "pdf_page": 149,
+      "printed_page": 227,
+      "original_note_numbers": [
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "pdf_page": 150,
+      "printed_page": 228,
+      "original_note_numbers": [
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "pdf_page": 151,
+      "printed_page": 229,
+      "original_note_numbers": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "pdf_page": 152,
+      "printed_page": 230,
+      "original_note_numbers": [
+        37,
+        38,
+        39
+      ],
+      "continued_note_from_previous_page": 36
+    },
+    {
+      "pdf_page": 153,
+      "printed_page": 231,
+      "original_note_numbers": [
+        40
+      ]
+    },
+    {
+      "pdf_page": 154,
+      "printed_page": 232,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 155,
+      "printed_page": 233,
+      "original_note_numbers": [
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "pdf_page": 156,
+      "printed_page": 234,
+      "original_note_numbers": [
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "pdf_page": 157,
+      "printed_page": 235,
+      "original_note_numbers": [
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "pdf_page": 158,
+      "printed_page": 236,
+      "original_note_numbers": [
+        51
+      ]
+    },
+    {
+      "pdf_page": 159,
+      "printed_page": 237,
+      "original_note_numbers": [
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "pdf_page": 160,
+      "printed_page": 238,
+      "original_note_numbers": [
+        57,
+        58
+      ]
+    }
+  ],
+  "cross_page_notes": [
+    {
+      "original_note": 36,
+      "pdf_pages": [
+        151,
+        152
+      ]
+    }
+  ],
+  "evidence_report": "reports/volume15/2026-11-08_主卷原书审计_140-160.json"
+}

@@ -1,0 +1,714 @@
+{
+  "checked_at": "2026-11-27T23:49:53+08:00",
+  "status": "已核验发布",
+  "previous_output": {
+    "commit": "635b7948f3e9fbbfd2338a78524a3126125d2d0a",
+    "file": "../output/pdf/05 东方基督教（中文校订版）.pdf",
+    "pages": 679,
+    "bytes": 14154157,
+    "sha256": "3b10b86d09c67dca7e761c13bf347c4cbeaa1402c3548f93fecfb703103fa6c3"
+  },
+  "previous_review": "volume5-p0.json",
+  "source": {
+    "file": "05 东方基督教.pdf",
+    "sha256": "10abeed6904c4218e62d64a0f2841203c44fe41f4bc2191ca116732e5f3718de",
+    "pages": 745,
+    "publication_year": 2006
+  },
+  "scope": "阶段4对照英文修订第9、16章。",
+  "chapter_review": {
+    "9": {
+      "title": "巴尔斯基与正教共同体",
+      "source_physical_pages": [
+        231,
+        249
+      ],
+      "review": "核对巴尔斯基三部日记的旅行与写作时序、沿途见闻及后来的文献考证，恢复两幅修院图与相邻正文的关系。"
+    },
+    "16": {
+      "title": "东方基督教诸形态（十一至十四世纪）：科普特人、麦勒凯派、涅斯托里乌斯派与雅各派",
+      "source_physical_pages": [
+        394,
+        424
+      ],
+      "review": "核对各教会制度、牧首选举、齐米的法律身份及各地处境，疏通基督论、十字军东征、蒙古征服、阿拉伯化及修院藏书的论述。保留原书在1260年8月后叙述5月及既有译注。"
+    }
+  },
+  "metrics": {
+    "9": {
+      "before": {
+        "han": 7753,
+        "english_words": 6556,
+        "clauses": 701,
+        "commas": 448,
+        "periods": 213,
+        "short_clauses": 125,
+        "ratio": 1.183,
+        "chars_clause": 11.06,
+        "commas_period": 2.1,
+        "short_pct": 17.8
+      },
+      "after": {
+        "han": 8779,
+        "english_words": 6556,
+        "clauses": 707,
+        "commas": 428,
+        "periods": 259,
+        "short_clauses": 98,
+        "ratio": 1.339,
+        "chars_clause": 12.42,
+        "commas_period": 1.65,
+        "short_pct": 13.9
+      },
+      "notes": 62,
+      "physical_pages": [
+        231,
+        249
+      ]
+    },
+    "16": {
+      "before": {
+        "han": 14679,
+        "english_words": 11264,
+        "clauses": 1268,
+        "commas": 808,
+        "periods": 391,
+        "short_clauses": 192,
+        "ratio": 1.303,
+        "chars_clause": 11.58,
+        "commas_period": 2.07,
+        "short_pct": 15.1
+      },
+      "after": {
+        "han": 16924,
+        "english_words": 11264,
+        "clauses": 1268,
+        "commas": 743,
+        "periods": 490,
+        "short_clauses": 140,
+        "ratio": 1.502,
+        "chars_clause": 13.35,
+        "commas_period": 1.52,
+        "short_pct": 11.0
+      },
+      "notes": 82,
+      "physical_pages": [
+        394,
+        424
+      ]
+    },
+    "combined": {
+      "before": {
+        "han": 22432,
+        "english_words": 17820,
+        "clauses": 1969,
+        "commas": 1256,
+        "periods": 604,
+        "short_clauses": 317,
+        "ratio": 1.259,
+        "chars_clause": 11.39,
+        "commas_period": 2.08,
+        "short_pct": 16.1
+      },
+      "after": {
+        "han": 25703,
+        "english_words": 17820,
+        "clauses": 1975,
+        "commas": 1171,
+        "periods": 749,
+        "short_clauses": 238,
+        "ratio": 1.442,
+        "chars_clause": 13.01,
+        "commas_period": 1.56,
+        "short_pct": 12.1
+      }
+    }
+  },
+  "metric_method": "中英两稿按章剔除标题、作者、注释、地图、图题、表格、译注及源页标记，小句按，。；划分。合计指标按正文计算。",
+  "trial_pdf": "tmp/build-output/05 东方基督教（中文校订版）.pdf",
+  "published_pdf": "output/pdf/05 东方基督教（中文校订版）.pdf",
+  "pdf": {
+    "pages": 683,
+    "bytes": 14170159,
+    "sha256": "b6c3403e7e6442ab6d6e657281d1bc5ba5bcbcba4c4a3726fee504d866ad179d"
+  },
+  "markdown": {
+    "bytes": 1969736,
+    "sha256": "855a46452459333492adc78c83d1ff60a37a2eb5be78ff0ea1be20cb48d88656",
+    "han_characters": 375312
+  },
+  "automatic_qa": {
+    "pages": 683,
+    "sha256": "b6c3403e7e6442ab6d6e657281d1bc5ba5bcbcba4c4a3726fee504d866ad179d",
+    "text_fragments_checked": 8468,
+    "links": 9265,
+    "missing_paragraphs": [],
+    "broken_internal_links": [],
+    "link_rectangles_outside_page": [],
+    "words_outside_page": [],
+    "words_outside_margins": [],
+    "outline_roots": 35,
+    "font_preflight": {}
+  },
+  "visual_review": {
+    "checked_at": "2026-11-27T23:49:53+08:00",
+    "pdf_sha256": "b6c3403e7e6442ab6d6e657281d1bc5ba5bcbcba4c4a3726fee504d866ad179d",
+    "contact_sheets_rendered": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png"
+    ],
+    "enlarged_pages_rendered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      13,
+      18,
+      21,
+      24,
+      25,
+      26,
+      33,
+      68,
+      76,
+      98,
+      100,
+      109,
+      117,
+      137,
+      140,
+      142,
+      146,
+      148,
+      152,
+      161,
+      167,
+      172,
+      185,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      208,
+      210,
+      211,
+      214,
+      216,
+      217,
+      233,
+      234,
+      235,
+      258,
+      261,
+      264,
+      273,
+      280,
+      298,
+      318,
+      335,
+      336,
+      337,
+      338,
+      349,
+      356,
+      360,
+      362,
+      363,
+      364,
+      386,
+      406,
+      407,
+      436,
+      455,
+      476,
+      477,
+      494,
+      500,
+      511,
+      525,
+      545,
+      609,
+      626,
+      641,
+      683
+    ],
+    "contact_sheets_actually_viewed": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png"
+    ],
+    "thumbnail_pages_viewed": 683,
+    "enlarged_pages_actually_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      13,
+      18,
+      21,
+      24,
+      25,
+      26,
+      33,
+      68,
+      76,
+      98,
+      100,
+      109,
+      117,
+      137,
+      140,
+      142,
+      146,
+      148,
+      152,
+      161,
+      167,
+      172,
+      185,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      208,
+      210,
+      211,
+      214,
+      216,
+      217,
+      233,
+      234,
+      235,
+      258,
+      261,
+      264,
+      273,
+      280,
+      298,
+      318,
+      335,
+      336,
+      337,
+      338,
+      349,
+      356,
+      360,
+      362,
+      363,
+      364,
+      386,
+      406,
+      407,
+      436,
+      455,
+      476,
+      477,
+      494,
+      500,
+      511,
+      525,
+      545,
+      609,
+      626,
+      641,
+      683
+    ],
+    "observations": "实看全卷11张联系表及77个放大页。第202—204页地图和对照表、第205和210页巴尔斯基修院图与图说、第337—338页东方诸教会地图和双语表清楚。第362页单列末注82，第500页保留引文处理说明。另查第525、545页书目及第609、626、641、683页索引，未见越界或遮盖。"
+  },
+  "structure": {
+    "project_check": "通过",
+    "footnotes": 1646,
+    "original_page_locators": 745,
+    "embedded_images": [
+      "pdf-001.png",
+      "map-01.png",
+      "map-02.png",
+      "figure-3-1.png",
+      "figure-5-1.png",
+      "figure-5-2.png",
+      "figure-5-3.png",
+      "figure-5-4.png",
+      "figure-5-5.png",
+      "map-03.png",
+      "figure-9-1.png",
+      "figure-9-2.png",
+      "map-04.png",
+      "figure-12-1.png",
+      "figure-12-2.png",
+      "figure-12-3.png",
+      "map-05.png",
+      "map-06.png",
+      "map-07.png"
+    ],
+    "unchanged_pdf_sections": {
+      "s00": {
+        "title": "卷首资料",
+        "old": [
+          5,
+          17
+        ],
+        "new": [
+          5,
+          17
+        ]
+      },
+      "s01": {
+        "title": "前言",
+        "old": [
+          18,
+          20
+        ],
+        "new": [
+          18,
+          20
+        ]
+      },
+      "s02": {
+        "title": "缩略语",
+        "old": [
+          21,
+          23
+        ],
+        "new": [
+          21,
+          23
+        ]
+      },
+      "s03": {
+        "title": "第一编 普世牧首区",
+        "old": [
+          24,
+          24
+        ],
+        "new": [
+          24,
+          24
+        ]
+      },
+      "s04": {
+        "title": "第1章 拜占庭共同体（1000-1550年）",
+        "old": [
+          25,
+          75
+        ],
+        "new": [
+          25,
+          75
+        ]
+      },
+      "s05": {
+        "title": "第2章 拜占庭与西方（1204-1453年）",
+        "old": [
+          76,
+          97
+        ],
+        "new": [
+          76,
+          97
+        ]
+      },
+      "s06": {
+        "title": "第3章 中世纪拜占庭的平信徒虔敬文化（1054-1453年）",
+        "old": [
+          98,
+          116
+        ],
+        "new": [
+          98,
+          116
+        ]
+      },
+      "s07": {
+        "title": "第4章 静修主义的兴起",
+        "old": [
+          117,
+          136
+        ],
+        "new": [
+          117,
+          136
+        ]
+      },
+      "s08": {
+        "title": "第5章 拜占庭帝国晚期的艺术与礼仪",
+        "old": [
+          137,
+          160
+        ],
+        "new": [
+          137,
+          160
+        ]
+      },
+      "s09": {
+        "title": "第6章 阿索斯山与奥斯曼人（约1350-1550年）",
+        "old": [
+          161,
+          171
+        ],
+        "new": [
+          161,
+          171
+        ]
+      },
+      "s10": {
+        "title": "第7章 被囚禁的大教会（1453-1586年）",
+        "old": [
+          172,
+          184
+        ],
+        "new": [
+          172,
+          184
+        ]
+      },
+      "s11": {
+        "title": "第8章 正教与西方：从宗教改革到启蒙运动",
+        "old": [
+          185,
+          200
+        ],
+        "new": [
+          185,
+          200
+        ]
+      },
+      "s13": {
+        "title": "第10章 法国大革命的遗产：正教与民族主义",
+        "old": [
+          216,
+          231
+        ],
+        "new": [
+          217,
+          232
+        ]
+      },
+      "s14": {
+        "title": "第二编 俄罗斯教会",
+        "old": [
+          232,
+          232
+        ],
+        "new": [
+          233,
+          233
+        ]
+      },
+      "s15": {
+        "title": "第11章 俄国虔敬生活与正教文化，1380-1589年",
+        "old": [
+          233,
+          256
+        ],
+        "new": [
+          234,
+          257
+        ]
+      },
+      "s16": {
+        "title": "第12章 俄国的艺术与礼仪：鲁布廖夫及其继承者",
+        "old": [
+          257,
+          278
+        ],
+        "new": [
+          258,
+          279
+        ]
+      },
+      "s17": {
+        "title": "第13章 反宗教改革时代俄国与乌克兰的东正教",
+        "old": [
+          279,
+          296
+        ],
+        "new": [
+          280,
+          297
+        ]
+      },
+      "s18": {
+        "title": "第14章 俄罗斯帝国时期的俄罗斯东正教会（1721-1917年）",
+        "old": [
+          297,
+          316
+        ],
+        "new": [
+          298,
+          317
+        ]
+      },
+      "s19": {
+        "title": "第15章 从彼得大帝到1917年的俄国虔敬与文化",
+        "old": [
+          317,
+          333
+        ],
+        "new": [
+          318,
+          334
+        ]
+      },
+      "s20": {
+        "title": "第三编 东方基督教诸形态",
+        "old": [
+          334,
+          334
+        ],
+        "new": [
+          335,
+          335
+        ]
+      },
+      "s22": {
+        "title": "第17章 十字军时代的亚美尼亚人（1050-1350年）",
+        "old": [
+          359,
+          381
+        ],
+        "new": [
+          363,
+          385
+        ]
+      },
+      "s23": {
+        "title": "第18章 教会与离散：亚美尼亚人的个案",
+        "old": [
+          382,
+          401
+        ],
+        "new": [
+          386,
+          405
+        ]
+      },
+      "s24": {
+        "title": "第19章 教会与民族：埃塞俄比亚正统合一教会（十三至二十世纪）",
+        "old": [
+          402,
+          431
+        ],
+        "new": [
+          406,
+          435
+        ]
+      },
+      "s25": {
+        "title": "第20章 现代埃及的科普特基督教",
+        "old": [
+          432,
+          450
+        ],
+        "new": [
+          436,
+          454
+        ]
+      },
+      "s26": {
+        "title": "第21章 现代中东的叙利亚传统基督教",
+        "old": [
+          451,
+          471
+        ],
+        "new": [
+          455,
+          475
+        ]
+      },
+      "s27": {
+        "title": "第四编 现代世界",
+        "old": [
+          472,
+          472
+        ],
+        "new": [
+          476,
+          476
+        ]
+      },
+      "s28": {
+        "title": "第22章 俄国流亡者的离散问题",
+        "old": [
+          473,
+          489
+        ],
+        "new": [
+          477,
+          493
+        ]
+      },
+      "s29": {
+        "title": "第23章 东正教会与共产主义",
+        "old": [
+          490,
+          506
+        ],
+        "new": [
+          494,
+          510
+        ]
+      },
+      "s30": {
+        "title": "第24章 现代灵修与东正教会",
+        "old": [
+          507,
+          520
+        ],
+        "new": [
+          511,
+          524
+        ]
+      },
+      "s31": {
+        "title": "参考书目选编",
+        "old": [
+          521,
+          604
+        ],
+        "new": [
+          525,
+          608
+        ]
+      },
+      "s32": {
+        "title": "索引",
+        "old": [
+          605,
+          679
+        ],
+        "new": [
+          609,
+          683
+        ]
+      }
+    },
+    "comparison": "除阅读说明、目录与修订章外，按书签比对的31个部分逐页文字一致，比较时剔除页脚页码。"
+  },
+  "professional_proofreading_complete": false
+}

@@ -1,0 +1,229 @@
+{
+  "table_number": 24,
+  "pdf_page": 440,
+  "printed_page": 518,
+  "caption": "Agricultural inputs",
+  "caption_style": "italic",
+  "years": [
+    "1957",
+    "1962",
+    "1965",
+    "1970",
+    "1978",
+    "1982",
+    "1986"
+  ],
+  "left_column_header": null,
+  "rows": [
+    {
+      "label": "Rural labor force",
+      "values": [
+        "205.7",
+        "213.7",
+        "233.3",
+        "281.2",
+        "303.4",
+        "332.8",
+        "379.9"
+      ],
+      "unit": "millions"
+    },
+    {
+      "label": "labor force in agriculture",
+      "values": [
+        "n.a.",
+        "n.a.",
+        "233.0",
+        "n.a.",
+        "294.2",
+        "320.1",
+        "313.1"
+      ],
+      "indent": 1,
+      "unit_inherited": "millions",
+      "label_note_markers": [
+        "a"
+      ]
+    },
+    {
+      "label": "Arable land",
+      "values": [
+        "112.0",
+        "102.3",
+        "103.9",
+        "101.2",
+        "99.4",
+        "99.6",
+        "96.85"
+      ],
+      "unit": "million ha",
+      "label_note_markers": [
+        "b"
+      ],
+      "cell_note_markers": {
+        "1986": [
+          "d"
+        ]
+      }
+    },
+    {
+      "label": "Irrigated area",
+      "values": [
+        "27.34",
+        "30.48",
+        "33.06",
+        "36.04",
+        "44.97",
+        "44.18",
+        "44.23"
+      ],
+      "unit": "million ha"
+    },
+    {
+      "label": "Power irrigated area",
+      "values": [
+        "1.20",
+        "6.07",
+        "8.09",
+        "14.99",
+        "24.90",
+        "25.15",
+        "25.03"
+      ],
+      "unit": "million ha"
+    },
+    {
+      "label": "Agriculture use machinery",
+      "values": [
+        "1.65",
+        "10.29",
+        "14.94",
+        "29.44",
+        "159.75",
+        "225.89",
+        "284.33"
+      ],
+      "unit": "million hp",
+      "cell_note_markers": {
+        "1986": [
+          "d"
+        ]
+      }
+    },
+    {
+      "label": "Rural use of electric power",
+      "values": [
+        "1.25",
+        "15.7",
+        "35.8",
+        "94.5",
+        "253.1",
+        "396.9",
+        "606.0"
+      ],
+      "unit": "kwh per ha"
+    },
+    {
+      "label": "Consumption of chemical fertilizer",
+      "values": [
+        ".373",
+        ".630",
+        "1.942",
+        "3.21",
+        "8.84",
+        "15.13",
+        "19.35"
+      ],
+      "unit": "million tons of nutrient",
+      "cell_note_markers": {
+        "1970": [
+          "c"
+        ]
+      }
+    }
+  ],
+  "notes": [
+    {
+      "marker": "a",
+      "text": "Figures are actually for the labor force in the primary sector and therefore include a small number of nonagricultural laborers."
+    },
+    {
+      "marker": "b",
+      "text": "Land data were derived in part from data on mechanically plowed or irrigated acreage and the percentage of mechanically plowed or irrigated to total. Land data are widely believed to be underreported."
+    },
+    {
+      "marker": "c",
+      "text": "Figures were derived from “standard weight” fertilizer assuming a nutrient content of .202 (the actual nutrient content in 1978)."
+    },
+    {
+      "marker": "d",
+      "text": "Figures are for the year 1985."
+    }
+  ],
+  "sources": "Chung-kuo nung-yeh nien-chien, 1980, 4.342–45; State Statistical Bureau, Statistical yearbook of China, 1981, 185; State Statistical Bureau, Chung-kuo t'ung-chi chai-yao, 1987, 17, 19, 36; State Statistical Bureau, Statistical yearbook of China, 1986, 4.111.",
+  "source_preserved": [
+    "n.a. is a printed textual value, not a blank or zero.",
+    "The column is 1986; two values bear d indicating 1985.",
+    "The printed label Agriculture use machinery and unit kwh per ha are retained."
+  ],
+  "evidence": "tmp/volume15/chapter06-native/p-440.png",
+  "source_identity": {
+    "pdf_page": 440,
+    "printed_page": 518,
+    "size": [
+      1795,
+      2714
+    ],
+    "stream_sha256": "9482e1e3fa7abf8d14b08a9a7c67b0181ec487fb8faa8b888d24b1359f1cb331",
+    "tiff_sha256": "004c17f7dc8a1255967cc1fe3796b005f640c3e6aa4a2964cc5b6a78cae82bc9",
+    "png_sha256": "e271e5e9259cee93a45829c229aace96cc2870cbe639fd75763f9db1a75c5df7",
+    "raw_strip_equal": true,
+    "resampled": false
+  },
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核并授权采用的英文原表技术资源；不含中文译文。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 440,
+    "nominal_printed_page": 518,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1795,
+      2714
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "9482e1e3fa7abf8d14b08a9a7c67b0181ec487fb8faa8b888d24b1359f1cb331",
+    "original_xobject_stream_bytes": 34207,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "native_pixels_equal_reviewed_candidate": true,
+    "pdf_rotate": 0,
+    "table_number": 24,
+    "full_original_page_asset": "第十五卷/assets/table-24-source-page-p440.tiff",
+    "full_asset_sha256": "004c17f7dc8a1255967cc1fe3796b005f640c3e6aa4a2964cc5b6a78cae82bc9",
+    "cropped_table_asset": "第十五卷/assets/table-24-source-p440.png",
+    "cropped_table_asset_sha256": "d73ae2b85dc7d1b4335a38892a76508cffab76174fc902ba0ad9119e352f744c",
+    "crop_box_native_pixels": [
+      160,
+      300,
+      1650,
+      1750
+    ],
+    "crop_dimensions": [
+      1490,
+      1450
+    ],
+    "crop_pixels_sha256": "6c0a3fdb41ee15a77c95234adac1ab7a5eca146d2c6bddfb3a9be6aa9ce479d1",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table24-english.json",
+    "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables21-25-english-candidates.json",
+  "historical_candidate_sha256": "8c55463235c6e9de675e8f778991a0715b1248acbb11faa52e16c4d31cfd81b2",
+  "audit_report": "reports/volume15/2026-11-08_第6章426-461技术审计及候选合并.json"
+}

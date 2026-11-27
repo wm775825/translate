@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-09",
+  "section": "bibliography",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    877,
+    878,
+    879,
+    880,
+    881,
+    882,
+    883,
+    884
+  ],
+  "source_pdf_printed_pages": [
+    955,
+    962
+  ],
+  "source_images": {
+    "877": {
+      "path": "tmp/volume15/backmatter-native/p-877.png",
+      "sha256": "7c3e2e680858e38c4baf5ed51ac61c0e935b0122e82271c9f02f47703996d223"
+    },
+    "878": {
+      "path": "tmp/volume15/backmatter-native/p-878.png",
+      "sha256": "2c17089c5c3774f503a82ad7c8f073f6cfbc8c15de7baa93aec7055460b626fb"
+    },
+    "879": {
+      "path": "tmp/volume15/backmatter-native/p-879.png",
+      "sha256": "f297373c6236092ad5195fc6887f7d7a5b669b3a98dc7cc2907b882dbf75a6a7"
+    },
+    "880": {
+      "path": "tmp/volume15/backmatter-native/p-880.png",
+      "sha256": "578ee66b499064e80178a589b989e0789a66a703e1733755f7f2b0b146ef1fb8"
+    },
+    "881": {
+      "path": "tmp/volume15/backmatter-native/p-881.png",
+      "sha256": "0d959136123331414d17c0c9e83736c3d996a953b040c810ef33079f9aff3b77"
+    },
+    "882": {
+      "path": "tmp/volume15/backmatter-native/p-882.png",
+      "sha256": "dc19e5da2152fc50b85665c3fa83280f6f1454d6e7282a0ca3eb8a7360305c7c"
+    },
+    "883": {
+      "path": "tmp/volume15/backmatter-native/p-883.png",
+      "sha256": "95492f9652355bf430ba77f37b3954885a0d9ddea8977bbe9c1fb76dedabe791"
+    },
+    "884": {
+      "path": "tmp/volume15/backmatter-native/p-884.png",
+      "sha256": "5fa5f40a6a6e19b898dab2f86eaff21f2f059836c3037ea6f3f674c7f0b0a6da"
+    }
+  },
+  "extra_images_actually_viewed": [
+    "p-884-bib-fang.png",
+    "p-884-bib-fang-names.png",
+    "p-878-bib-coale.png",
+    "p-877-bib-census.png"
+  ],
+  "source_pages_json_sha256": "f19d5f7b32f1d995186af2bca9f6d574c4e08f6fe082210c222162ab91c73997",
+  "source_raw_layer_changed": false,
+  "complete_entries_including_previous_page_continuation": 172,
+  "joined_entries": [
+    {
+      "id": "bib-881-27",
+      "pdf_page": 881,
+      "continues_on_pdf_page": 882
+    }
+  ],
+  "source_repairs": [
+    "877：恢复15组汉字题名及政治学院中共党史教研室、陳荒煤；核正 tzu、yeh、ch'üan 等转写的误识与断词；保留 t'eng-chi 原印。",
+    "878：恢复电影、外贸年鉴、统计年鉴、国家统计局等原印汉字；Clough 原印 Ralph N.，Coale书名起始年1952，原提取误作1932。",
+    "879：恢复三篇署名评论员的汉字题名；CB原印852，刑事诉讼书名年代1949—1963，核正1945、11th与断行。",
+    "880：核正 Contemporary China 各卷年代与对应出版年，核正 Cordier 1965、Crook 页码1.354–75、China/Red Flag斜杠。",
+    "881：核正 Dake 1959—1965、Dallin 1961—1963、Davidson 1430、邓小平选集1975—1982及 Ajia Keizai Kenkyūshō。",
+    "882：跨页合并Dittmer末条；核正Domes姓名、JAS及多处断词、1956、日期空格。",
+    "883：核正1937、艾森豪威尔两书年代、英文连续词和教育期刊转写。",
+    "884：核正 La Révolution、1927、1949—1980及断词，恢复衛藤瀋吉、方鉅成、姜桂儂、房維中、費孝通和题名；费书伦敦版1932照原印。"
+  ],
+  "manuscript_sha256": "d87482ee496caa68e9e6fb7b29c94a674945eb09fb10ec58310bc5df171ff130",
+  "scope": "以逐条清单保留原始提取段及核图后的中文维护稿；核对字形、数字、书刊定位和跨页接续。原始提取层保持不变。译注由当前翻译代理对照原图和原段整理。",
+  "independent_professional_review": false
+}

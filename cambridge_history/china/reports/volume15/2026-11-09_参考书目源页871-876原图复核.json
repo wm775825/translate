@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-09",
+  "section": "bibliography",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    871,
+    872,
+    873,
+    874,
+    875,
+    876
+  ],
+  "source_pdf_printed_pages": [
+    949,
+    954
+  ],
+  "source_images": {
+    "871": {
+      "path": "tmp/volume15/backmatter-native/p-871.png",
+      "sha256": "edf5d85984150c41bf934719072c52dc988921d4eeffaf252326520443612f0a"
+    },
+    "872": {
+      "path": "tmp/volume15/backmatter-native/p-872.png",
+      "sha256": "24ba8e63f90cd7aff8fbd572df3c49e9f322289ab6edc8865607c7fa2e5cdf45"
+    },
+    "873": {
+      "path": "tmp/volume15/backmatter-native/p-873.png",
+      "sha256": "cb42be3108a6a58d56f8ccab17121eda5557658777ac01201e171cbb5f0c5279"
+    },
+    "874": {
+      "path": "tmp/volume15/backmatter-native/p-874.png",
+      "sha256": "75f790eb40037fa292a1392e2610ab23b140150f53749dca98e5a840d30bd18e"
+    },
+    "875": {
+      "path": "tmp/volume15/backmatter-native/p-875.png",
+      "sha256": "93d2c400761f5268d5c747713e207aa2bc5e553869cb1be9245f44e8ec83fb70"
+    },
+    "876": {
+      "path": "tmp/volume15/backmatter-native/p-876.png",
+      "sha256": "1cb88a6ff297a6d9422a794c21da83694cb845c6a2f8d6f0c97cf70291ba5fe3"
+    }
+  },
+  "extra_images_actually_viewed": [
+    "p-871-bib-detail.png",
+    "p-873-bib-detail.png",
+    "p-876-bib-detail.png",
+    "p-871-bib-chin.png",
+    "p-873-bib-chiu.png",
+    "p-876-bib-nienpiao.png"
+  ],
+  "source_pages_json_sha256": "f19d5f7b32f1d995186af2bca9f6d574c4e08f6fe082210c222162ab91c73997",
+  "source_raw_layer_changed": false,
+  "complete_entries_including_previous_page_continuation": 125,
+  "joined_entries": [
+    {
+      "id": "bib-870-21",
+      "pdf_page": 870,
+      "continues_on_pdf_page": 871
+    },
+    {
+      "id": "bib-873-27",
+      "pdf_page": 873,
+      "continues_on_pdf_page": 874
+    },
+    {
+      "id": "bib-875-17",
+      "pdf_page": 875,
+      "continues_on_pdf_page": 876
+    }
+  ],
+  "source_repairs": [
+    "871页：从原图恢复江一山、喬還田、靳志柏及十三组期刊和文章题名；修复JMJP、1953、1974、间隔与断词。",
+    "872页：恢复金敬邁、金春明及题名；书目年代原图 China Handbook 1937—45，修复误识1957；更正 China/State Council Bulletin 斜线与转写断词。",
+    "873页：恢复經濟管理、警鐘敲響了、丘宏達、冷紹銓、裘之倬与周恩来两条汉字题名；核正1911、133–55、连续词与断词。",
+    "874页：恢复周而復、周明、周叔蓮、林森木、周揚及原印汉字题名；核正1966–1976、1960、周恩来报告页码17–25；将原注释性说明译为中文。",
+    "875页：恢复朱成甲、朱仲麗、曲波及本页十三组原印汉字题名；核正1958–1975和第五届。",
+    "876页：恢复仲侃与刊物、机构、图书汉字；核正1983及若干转写；保留原书 nien-piao 对 年報、tang-hsiap 和 3/yr。"
+  ],
+  "manuscript_sha256": "f6bbcba180ad1b2d805972c0a6db2928d90f14b63fb69130a7bedc856364a2ad",
+  "scope": "以逐条清单保留原始提取段及核图后的中文维护稿；核对字形、数字、书刊定位和跨页接续。原始提取层保持不变。译注由当前翻译代理对照原图和原段整理。",
+  "independent_professional_review": false
+}

@@ -1,0 +1,83 @@
+{
+  "map_number": 8,
+  "pdf_page": 406,
+  "nominal_printed_page": 484,
+  "caption": "MAP 8. Railways",
+  "legend": [
+    {
+      "symbol": "solid line",
+      "text": "Railways built before 1960"
+    },
+    {
+      "symbol": "line with short transverse ticks",
+      "text": "Railways built after 1960"
+    }
+  ],
+  "source_identity": {
+    "pdf_page": 406,
+    "printed_page": 484,
+    "size": [
+      1965,
+      2533
+    ],
+    "stream_sha256": "810efbb174bb747f402c292d2fa6f5940c2cf78245f3cafc056368a9e847c4f2",
+    "tiff_sha256": "d78f256a65f7595d465ce8d0db930c7548e464ec5efa8a88316aae95bc5b8d67",
+    "png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+    "raw_strip_equal": true,
+    "resampled": false
+  },
+  "native_png": "tmp/volume15/chapter06-native/p-406.png",
+  "native_tiff": "tmp/volume15/chapter06-native/p-406.tiff",
+  "scale_km": {
+    "zero": "0",
+    "max_label": "500 km"
+  },
+  "scale_miles": {
+    "zero": "0",
+    "max_label": "300 miles"
+  },
+  "embedded_printed_page_number": null,
+  "status": "已核定并授权采用的英文图题/图例及图9编号地区；不含中文，也不声称全部细地名已转录。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 406,
+    "nominal_printed_page": 484,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1965,
+      2533
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "810efbb174bb747f402c292d2fa6f5940c2cf78245f3cafc056368a9e847c4f2",
+    "original_xobject_stream_bytes": 33517,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "pdf_rotate": 0,
+    "map_number": 8,
+    "asset_tiff": "第十五卷/assets/map-08-source-p406.tiff",
+    "asset_tiff_sha256": "d78f256a65f7595d465ce8d0db930c7548e464ec5efa8a88316aae95bc5b8d67",
+    "asset_png": "第十五卷/assets/map-08-source-p406.png",
+    "asset_png_sha256": "db3cbb9a9b7974582efc864ded2fa530374b2fb8ca9f4de2bdb25827fae61d12",
+    "decoded_pixels_sha256": "5f0c8002185787ead6af74272af6997f404ae766cb6476cab57609a5614c3e74",
+    "png_lossless_roundtrip_verified": true,
+    "native_pixels_equal_reviewed_candidate": true,
+    "resampled": false,
+    "cropped": false,
+    "visible_printed_page_number": false,
+    "english_labels": "data/volume15/map-08-english-labels.json"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-map08-09-english-legends-candidate.json",
+  "historical_candidate_sha256": "052de3f78cb13ccf333bbe150ec8c2169bb2b6cdb3dff68c95b251fd3672b48f",
+  "primary_additional_confirmation": {
+    "source_candidate_sha256": "30009b1485ab0942c5bf81eb6a802545621acf4d0ea57457fdadd578637de6fc",
+    "actual_viewed": [
+      "tmp/volume15/chapter06-native/p-406.png",
+      "tmp/volume15/chapter06-native/p-407.png",
+      "tmp/volume15/chapter06-native/p-407-legend.png"
+    ],
+    "scope": "Captions, two railway legend strings, three economic-region legend descriptions,20 numbered region names, scales; not all small geographic labels. Native whole-page previews were displayed downsized; left legend of Map9 additionally read as an unresampled crop.",
+    "no_permanent_assets_written": true
+  }
+}

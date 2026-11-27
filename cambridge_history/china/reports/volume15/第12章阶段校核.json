@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-08",
+  "status": "第12章可得全文、全章中文通读及结构复核完成，待合并PDF",
+  "markdown": "第十五卷/第12章 国民党统治下的台湾：1949—1982年（中文）.md",
+  "markdown_sha256": "feae3296f479faf5edc589c028553d6ae6669a26e2dc3105c9c9fd427d4a8713",
+  "full_pdf_pages": [
+    737,
+    796
+  ],
+  "partial_pdf_page": null,
+  "partial_page_end": null,
+  "notes": {
+    "references": 37,
+    "definitions": 37,
+    "display_range": [
+      1,
+      37
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 60,
+    "range": [
+      737,
+      796
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "第12章737至796可得全文、37注和图12/30标签译齐。当前代理已实际看全部60页原图、743/770/787原注放大及原图裁切；分块共76项OCR修复。全章241段落块及37注已通读，122项语言修订记录单列，正文数字、60锚、原注及图表对照未改变。定向回核748外交支持、749备降基地、757孙立人指控、758至761地块/农业结构、783台湾大学生非指定台大、787原注33书名和796预测；不称独立专业逐句复审，本章PDF待合并核验。",
+  "next": "主卷797／原书875尾声。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T23:34:37.043078+08:00",
+    "local_images": [
+      {
+        "target": "assets/map-12-source-p738.png",
+        "path": "第十五卷/assets/map-12-source-p738.png",
+        "sha256": "8de77ff27e46e85bd559c0a243dacff8a01dabd9b1da913e13f5cf072988217f"
+      }
+    ],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "5178c6280b78fcd7fe3ff3970eae3c44785c5375842a56fa965543469bc8858d",
+      "full_pdf_pages": [
+        737,
+        744
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "737至744逐段回看英文并通读中文；日本统治遗产、三条发展线索、国民党撤台与杜鲁门政策两段长引文完整，原注1至6齐。737至744全页原图实际看，12处OCR字形/文献定位修复单列。图12原图提取裁切并实际查看，21地理文字、7图例和2比例尺共30项对照；未补统计年份，正文跨地图页同句连续。735分部题名另存，736原图确认空白。",
+      "next": "主卷PDF745／原书823，These actions were intended。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "40d0ccba054ccaa0c66ab1cf59104afbfe91a7a718891a0eecc1bead7c897fdd",
+      "full_pdf_pages": [
+        737,
+        751
+      ],
+      "partial_pdf_page": 752,
+      "partial_page_end": "many of whom were more interested in making personal fortunes out of confiscated Japanese properties than in establishing a just and efficient provincial government.",
+      "content_review": "745至752二二八段前逐段回看英文并通读中文。1954至1958两次台海危机、同盟分歧和双边外交、国防现代化全部措施、国民党政府体制与改造、族群紧张背景完整；原注7至12齐。745至752全页原图实际看，7处OCR修复单列；748苏联代表返安理会月份及承认国家数量/五年说法照原印保留另注，未将大陈岛名改成作者未写出的具体名称。跨页句法连续。",
+      "next": "主卷PDF752／原书830，On 28 February 1947，二二八事件段起。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "8ba737b71cbe7cb27e7f2d15f926dfe9dd4df8f9fc7b8c21838b5aa715de9798",
+      "full_pdf_pages": [
+        737,
+        759
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "752二二八段至759逐段回看英文并通读中文；事件及省籍分歧、地方选举/教育/国语措施、威权控制、经济稳定与三阶段土改、农复会全部职能与数字完整。原注13的各死亡估计及一万名被杀或被监禁区别、引述来源链完整保留；原注14至16齐。753至759全页原图实际看，9处OCR修复单列。地主债券跨页句、约三分之一援款与近60%资本形成的关系、4%/3.6%/73%/9000万美元数字复核。",
+      "next": "主卷PDF760／原书838页开头。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "6bb049df120b5594bdc86f5f313ee70f8e27acc1d3150e05cfe533a0eb9c8d59",
+      "full_pdf_pages": [
+        737,
+        759
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "737至759阶段译文已保存；752二二八段至759逐段回看英文并通读中文，原注13各死亡估计与被杀或被监禁区别及原注14至16完整。753至759全页原图已看并作9处OCR修复。另回读749至759及全部16注，改正一处缺词、一处生硬措辞与752页锚位置，单列局部语言记录；不称整章中文通读。图12及30项对照完整，后续从760页接续。",
+      "next": "主卷PDF760／原书838页开头。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "35cdf2df158d02146967da934133af0fc859b145ea0e8d5dec561214969008bd",
+      "full_pdf_pages": [
+        737,
+        766
+      ],
+      "partial_pdf_page": 767,
+      "partial_page_end": "Party officials on college campuses closely monitored student opinions and activities.",
+      "content_review": "760至767党务人员段逐段回看英文并通读中文；工农业均衡、进口替代转向出口、国际地位及越战联系、六十年代经济全部数据与政治稳定全译，原注17至18齐。760至767全页原图实际看，15处OCR修复单列；net demestic原印拼写保留提取层，中文区分净值/国民生产总值/外贸，未把工业品比重改作另一个统计口径。尹仲容与救国团名称据档案/组织自身核定；苏联的庞大对手指中国，回读修正句法消除歧义。",
+      "next": "主卷PDF767／原书845，Tension between mainlanders and Taiwanese eased，省籍与政治参与续段。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c8bfcc84674967be8401996780bae037bb3d80b44caa2a039fd041ab95178f3a",
+      "full_pdf_pages": [
+        737,
+        774
+      ],
+      "partial_pdf_page": 775,
+      "partial_page_end": "The green card issued to those who had acquired the right of permanent residence in the United States became a prized possession.",
+      "content_review": "767省籍段至775经济压力标题前逐段回看英文并通读中文；政治参与/接班/教育男女比例、留学生人才流动、城乡迁移、联合国与非官方日台关系、大平长引文、美台经济和军援变化齐。原注19至22完整；768至775全页原图实际看，8处OCR修复单列，770注19已放大核1950至1980。返台比例5%、城乡87/73/35%、就业43/82/115%、对美22至27与34至42%及贸易金额复核；未把continued改成增加。",
+      "next": "主卷PDF775／原书853，Economic stress，经济压力小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "84ed0bee5d192d427f0fac9dc4e236764bcc46321c661b1abb2684847ee71cda",
+      "full_pdf_pages": [
+        737,
+        783
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "775经济压力至783逐段回看英文、通读中文；经济衰退、农业补贴和机械化的全部目标、工业及贸易数字、政治接班与1977选举、文化政策/大学/传媒/舞蹈和两代小说作者齐。776至783全页原图实际看，12处OCR修复单列；原注23至30完整。核对13/1.1/-4.5/47/5/4.5/12%、2.3/15/81/19%、39至310亿美元、150至200部及44.3万学生，保留1987超出章题年代、工业品外贸口径及作者关于判刑的原叙述。台湾政论与亚联董名称据机构材料核定；夏济安长引文完整依英文回译。",
+      "next": "主卷PDF784／原书862页开头，文化生活续段。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "9a5a303d6dc8022c9d5224d637c686297d60d0449f9233fa01bdc219d981a809",
+      "full_pdf_pages": [
+        737,
+        790
+      ],
+      "partial_pdf_page": 791,
+      "partial_page_end": "in part for having attended a demonstration protesting the former's imprisonment.",
+      "content_review": "784至791政治紧张首段逐段回看英文并通读中文；文化三趋势与两岸比较、周邓示好及台湾回应、建交及美国法律机制、安全全部条款、军售与八一七公报、叶九条、非官方交流齐。原注31至36完整，33保留所有七项文献及报告/研讨/听证信息。784至791全页原图实际看，7处OCR修复单列；784原印traning拼写不作为OCR改写。数字与否定/预期/承诺/条件区分复核，台湾官员未具名处未自加姓名，公报及史料引文仍依英文回译。",
+      "next": "主卷PDF791／原书869，The trend toward more open debate of sensitive issues，段落接792。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "2f4a36088e117a35f9e25b3e5a1f1b451639bbd500ff6c8eb177e416414d6599",
+      "full_pdf_pages": [
+        737,
+        796
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "791末段至796全文逐段回看英文并通读中文；新刊登记、两种杂志与美丽岛事件、外资外债/外贸、全部经济成功因素、稳定与经济互促论证、1986至1988改革及九十年代预测完整。原注37齐；792至796全页原图实际看，5处唯一匹配OCR修复单列。8/6.8%、3.29/4.66亿、12/50亿、6%、8/5/23家银行、390亿、200/1800/5000美元与760亿全核。保留作者政治评价、预测时态及章题后更新段；全章独立中文通读和结构复核尚待进行。",
+      "next": "第12章可得全文译齐，进行全章中文通读、术语及原注结构复核；随后继续主卷797／原书875尾声。"
+    }
+  ],
+  "language_review": {
+    "record": {
+      "path": "data/volume15/chapter12-language-edits.json",
+      "sha256": "29c7fb1b7c23f9b7c832ba8d44360f1f176d7bd9447eeb07ba811210de8f6c33",
+      "bytes": 26513
+    },
+    "edits": 122,
+    "all_chinese_and_all_37_notes_read": true
+  },
+  "structure_review": {
+    "path": "reports/volume15/2026-11-08_第12章根代理结构复核.json",
+    "sha256": "7d78150bd0c0a42b7c1a037629edfa770213dfc20e9e64c819ca495ae5262942",
+    "bytes": 3934
+  },
+  "note33_bibliography_items": 8,
+  "note33_previous_block_count_correction": "此前七项为说明计数错误，实际八项文献自初译即完整。",
+  "publication_notice_history": [
+    {
+      "markdown_sha256": "f2d1209a6dcc03cf6b8309275af2d12aa66264e7bf8851a104eb1bedb32d21b2",
+      "report_sha256": "7054fa9a620d62ec2724629d1fa835f9ea3816007735bd82923f801ce30e7c7f"
+    }
+  ],
+  "publication_notice_revision": "仅更新章首译校说明；正文、页锚、原注、图表完全相同。此稿与之前阶段PDF的哈希不同。"
+}

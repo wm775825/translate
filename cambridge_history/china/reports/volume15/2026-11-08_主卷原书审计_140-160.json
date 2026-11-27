@@ -1,0 +1,851 @@
+{
+  "date": "2026-11-08",
+  "scope": "主卷第3章物理140—160（原书218—238）章首/原注/标题/OCR技术审计；不翻译，不改中文及进度，不改历史报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter_identity": {
+    "chapter": 3,
+    "title": "China confronts the Soviet Union:warfare and diplomacy on China’s Inner Asian frontiers",
+    "chapter_start_pdf_page": 140,
+    "chapter_start_printed_page": 218,
+    "author_as_contents": "Thomas Robinson",
+    "contents_pdf_page": 8,
+    "contents_printed_page": "viii",
+    "author_position_as_source": "Director,China Studies Program,American Enterprise Institute for Public Policy Research",
+    "byline_note": "章首140只列章号和标题，作者身份据目录8/viii原图，未把章首未印作者当作漏提。",
+    "chapter_allocation_retained_pdf_pages": [
+      140,
+      224
+    ],
+    "chapter_allocation_retained_printed_pages": [
+      218,
+      302
+    ],
+    "last_text_pdf_page": 223,
+    "last_text_printed_page": 301,
+    "boundary_evidence": "reports/volume15/2026-11-08_第3章卷间边界追加复核.json"
+  },
+  "rendering": {
+    "generated_png_pdf_pages": [
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "resolution_dpi": 130,
+    "directory": "tmp/volume15/main-visual",
+    "body_contacts": [
+      "tmp/volume15/main-visual/main-contact-140-144.jpg",
+      "tmp/volume15/main-visual/main-contact-145-149.jpg",
+      "tmp/volume15/main-visual/main-contact-150-154.jpg",
+      "tmp/volume15/main-visual/main-contact-155-159.jpg",
+      "tmp/volume15/main-visual/main-contact-160-160.jpg"
+    ],
+    "detail_png_pdf_pages": [
+      141,
+      143,
+      144,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      156,
+      157,
+      159,
+      160
+    ],
+    "detail_resolution_dpi": 260
+  },
+  "actual_visual_review": {
+    "principal_agent_body_contact_pdf_pages": [
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "principal_agent_lower_page_contact_pdf_pages": [
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "principal_agent_lower_page_contacts": [
+      "tmp/volume15/main-visual/main-lower-140-143.jpg",
+      "tmp/volume15/main-visual/main-lower-144-147.jpg",
+      "tmp/volume15/main-visual/main-lower-148-151.jpg",
+      "tmp/volume15/main-visual/main-lower-152-155.jpg",
+      "tmp/volume15/main-visual/main-lower-156-159.jpg",
+      "tmp/volume15/main-visual/main-lower-160-160.jpg"
+    ],
+    "principal_agent_full_png_pdf_pages": [
+      140
+    ],
+    "principal_agent_contents_png": "tmp/volume15/source-visual/p8.png",
+    "principal_agent_detail_note_crop_pdf_pages": [
+      148,
+      149,
+      150,
+      151,
+      152,
+      156,
+      157,
+      159,
+      160
+    ],
+    "technical_helper": {
+      "agent": "verify_chapter3_early_notes",
+      "actual_viewed_detail_note_crop_pdf_pages": [
+        141,
+        143,
+        144,
+        146,
+        147
+      ],
+      "note_scope": {
+        "141": [
+          2
+        ],
+        "143": [
+          4,
+          5
+        ],
+        "144": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "146": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "147": [
+          17,
+          18,
+          19,
+          20
+        ]
+      },
+      "role": "只做英文原书数字/字形技术核对，不翻译、不改文件"
+    },
+    "scope_limit": "联系表核结构/边界，下半页及列明260dpi裁片核原注与明确OCR；不表示全段逐句语义复审。"
+  },
+  "note_inventory": [
+    {
+      "pdf_page": 140,
+      "printed_page": 218,
+      "original_note_numbers": [
+        1
+      ]
+    },
+    {
+      "pdf_page": 141,
+      "printed_page": 219,
+      "original_note_numbers": [
+        2
+      ]
+    },
+    {
+      "pdf_page": 142,
+      "printed_page": 220,
+      "original_note_numbers": [
+        3
+      ]
+    },
+    {
+      "pdf_page": 143,
+      "printed_page": 221,
+      "original_note_numbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "pdf_page": 144,
+      "printed_page": 222,
+      "original_note_numbers": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "pdf_page": 145,
+      "printed_page": 223,
+      "original_note_numbers": [
+        10,
+        11
+      ]
+    },
+    {
+      "pdf_page": 146,
+      "printed_page": 224,
+      "original_note_numbers": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "pdf_page": 147,
+      "printed_page": 225,
+      "original_note_numbers": [
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "pdf_page": 148,
+      "printed_page": 226,
+      "original_note_numbers": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "pdf_page": 149,
+      "printed_page": 227,
+      "original_note_numbers": [
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "pdf_page": 150,
+      "printed_page": 228,
+      "original_note_numbers": [
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "pdf_page": 151,
+      "printed_page": 229,
+      "original_note_numbers": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "pdf_page": 152,
+      "printed_page": 230,
+      "original_note_numbers": [
+        37,
+        38,
+        39
+      ],
+      "continued_note_from_previous_page": 36
+    },
+    {
+      "pdf_page": 153,
+      "printed_page": 231,
+      "original_note_numbers": [
+        40
+      ]
+    },
+    {
+      "pdf_page": 154,
+      "printed_page": 232,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 155,
+      "printed_page": 233,
+      "original_note_numbers": [
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "pdf_page": 156,
+      "printed_page": 234,
+      "original_note_numbers": [
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "pdf_page": 157,
+      "printed_page": 235,
+      "original_note_numbers": [
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "pdf_page": 158,
+      "printed_page": 236,
+      "original_note_numbers": [
+        51
+      ]
+    },
+    {
+      "pdf_page": 159,
+      "printed_page": 237,
+      "original_note_numbers": [
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "pdf_page": 160,
+      "printed_page": 238,
+      "original_note_numbers": [
+        57,
+        58
+      ]
+    }
+  ],
+  "note_result": {
+    "first": 1,
+    "last": 58,
+    "definitions": 58,
+    "gaps": [],
+    "duplicate_definitions": 0,
+    "cross_page_note_definitions": [
+      {
+        "original_note": 36,
+        "start_pdf_page": 151,
+        "continued_pdf_page": 152,
+        "printed_page_range": [
+          229,
+          230
+        ],
+        "page151_last_fragment": "Current Scene,19",
+        "page152_first_fragment": "(4November1969),1–15;David P.Mozingo...",
+        "page152_last_fragment": "Orbis,8.2(Summer1964),332–56."
+      }
+    ]
+  },
+  "section_boundaries": [
+    {
+      "pdf_page": 142,
+      "printed_page": 220,
+      "title": "Foreign policy origins of the Cultural Revolution",
+      "position": "页中大节，上半页仍属开篇论述"
+    },
+    {
+      "pdf_page": 153,
+      "printed_page": 231,
+      "title": "Foreign policy at the start of the Cultural Revolution,1965–1967",
+      "position": "页中大节"
+    },
+    {
+      "pdf_page": 155,
+      "printed_page": 233,
+      "title": "Phase one,1965–1966",
+      "position": "页中小节，页首先续154末句"
+    },
+    {
+      "pdf_page": 158,
+      "printed_page": 236,
+      "title": "Phase two,1966–1967",
+      "position": "页中小节"
+    },
+    {
+      "pdf_page": 160,
+      "printed_page": 238,
+      "title": "Riots in Hong Kong",
+      "position": "页中小节"
+    }
+  ],
+  "figures_tables": {
+    "pdf_page_range": [
+      140,
+      160
+    ],
+    "map_count": 0,
+    "table_count": 0,
+    "figure_count": 0,
+    "new_permanent_assets": [],
+    "evidence": "本段21页正文联系表与下半页均实际查看；222/300表3仅在另行章末边界复核确认，未纳入本段图表资产/逐格审计。"
+  },
+  "correction_layer": {
+    "path": "data/volume15/volume15-extraction-corrections.json",
+    "sha256": "52a4ad3ca51d5b3133a3db766b39df520c7872df9c39caeef6540b4fb48fe646",
+    "applied_in_this_range": [
+      {
+        "pdf_page": 140,
+        "find": "China and japan",
+        "replace": "China and Japan",
+        "evidence": "tmp/volume15/main-visual/p-140.png，原注1；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 141,
+        "find": "PRC since if 70",
+        "replace": "PRC since 1970",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-141.png，原注2；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 141,
+        "find": "evolution in the /f/or",
+        "replace": "evolution in the 1970s",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-141.png，原注2；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 143,
+        "find": "if j6- if 61",
+        "replace": "1956-1961",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-143.png，原注4；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 143,
+        "find": "1)64—196)",
+        "replace": "1964-1965",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-143.png，原注4；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 143,
+        "find": "if6i-if6y",
+        "replace": "1961-1963",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-143.png，原注4；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 143,
+        "find": "if49- ifjf.",
+        "replace": "1949-1979:",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-143.png，原注5；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 144,
+        "find": "(1949-196!)",
+        "replace": "(1949-1968)",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-144.png，原注6；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 144,
+        "find": "ofpolity processes",
+        "replace": "of policy processes",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-144.png，原注7；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 144,
+        "find": "19JO—196;",
+        "replace": "1950-1965",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-144.png，原注7；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 144,
+        "find": "Chang Cb'un-cb'iao",
+        "replace": "Chang Ch'un-ch'iao",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-144.png，原注9；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 144,
+        "find": "Ssu-cb'ing",
+        "replace": "Ssu-ch'ing",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-144.png，原注9；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 145,
+        "find": "MoscowjPeking/Hanoi",
+        "replace": "Moscow/Peking/Hanoi",
+        "evidence": "tmp/volume15/main-visual/p-145.png，原注11；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 146,
+        "find": "Solidarity Organisation,\n\n",
+        "replace": "Solidarity Organization,\n   1957-1967.\n\n",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-146.png，原注12；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 146,
+        "find": "15 Allen S. Whiting",
+        "replace": "13 Allen S. Whiting",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-146.png，原注13；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 146,
+        "find": "Strategic Survey i$66",
+        "replace": "Strategic Survey 1966",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-146.png，原注15；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 146,
+        "find": "J46ff.",
+        "replace": "546ff.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-146.png，原注16；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 147,
+        "find": "China'spolicies",
+        "replace": "China's policies",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-147.png，原注18；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 147,
+        "find": "affairs, 18 j",
+        "replace": "affairs, 185",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-147.png，原注19；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 147,
+        "find": "August ! 966",
+        "replace": "August 1966",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-147.png，原注19；技术复核子代理实际查看260dpi原注裁片，不按外部书目推算"
+      },
+      {
+        "pdf_page": 148,
+        "find": "25 Arthur J. Dommen",
+        "replace": "23 Arthur J. Dommen",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-148.png，原注23；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 148,
+        "find": "CQ, 2j",
+        "replace": "CQ, 25",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-148.png，原注23；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 149,
+        "find": "dismissedfrom office",
+        "replace": "dismissed from office",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-149.png，原注27；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 149,
+        "find": "Cbieh-fang-cb'im pao",
+        "replace": "Chieh-fang-chün pao",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-149.png，原注27；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 150,
+        "find": "supportfor wars",
+        "replace": "support for wars",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-150.png，原注29；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 150,
+        "find": "(1 September 1965),\n\n",
+        "replace": "(1 September 1965),\n   1-11.\n\n",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-150.png，原注31；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 151,
+        "find": "311 — 32",
+        "replace": "321-32",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-151.png，原注32；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 151,
+        "find": "19)9-196;",
+        "replace": "1959-1965",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-151.png，原注36；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 152,
+        "find": "(4 November 1969), i-iy",
+        "replace": "(4 November 1969), 1-15",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-152.png，原注36；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 152,
+        "find": "1)49-1067",
+        "replace": "1949-1967",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-152.png，原注36；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 152,
+        "find": "Orhis",
+        "replace": "Orbis",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-152.png，原注36；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 152,
+        "find": "19)9-1967",
+        "replace": "1959-1967",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-152.png，原注39；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 155,
+        "find": "Phase one, ip6j—1966",
+        "replace": "Phase one, 1965-1966",
+        "evidence": "tmp/volume15/main-visual/p-155.png，小节标题；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 156,
+        "find": "White Houseyears",
+        "replace": "White House years",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-156.png，原注44；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 157,
+        "find": "Mi^an",
+        "replace": "Mizan",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注48；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 157,
+        "find": "North Vietnam ana3 Sino-Soviet tension",
+        "replace": "North Vietnam and Sino-Soviet tension",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注48；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 157,
+        "find": "modernisa-\n   tion",
+        "replace": "moderniza-\n   tion",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注49；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 157,
+        "find": "i860—if So",
+        "replace": "1860-1980",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注49；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 157,
+        "find": "andforeign policy",
+        "replace": "and foreign policy",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注49；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 157,
+        "find": "Sutler, Porter",
+        "replace": "Sutter, Porter",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注49；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 157,
+        "find": "jo Donald Hindley",
+        "replace": "50 Donald Hindley",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注50；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 157,
+        "find": "October 196;",
+        "replace": "October 1965",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-157.png，原注50；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 159,
+        "find": "Daily Ktport",
+        "replace": "Daily Report",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-159.png，原注52；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 159,
+        "find": "Ibid., Q 2 ,",
+        "replace": "Ibid., CQ,",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-159.png，原注54；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 159,
+        "find": "tpjj-rp/o",
+        "replace": "1945-1970",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-159.png，原注55；本代理实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 160,
+        "find": "J7 Any issue",
+        "replace": "57 Any issue",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-160.png，原注57；本代理实际查看原图，不按外部书目推算"
+      }
+    ],
+    "raw_fields_preserved": true,
+    "unique_match_validation": true,
+    "english_source_rebuilt": true,
+    "main_layer_total": 212
+  },
+  "whole_line_ocr_omissions_repaired": [
+    {
+      "pdf_page": 146,
+      "note": 12,
+      "restored": "1957–1967.",
+      "context": "Charles Neuhauser,Third World politics:China and the Afro-Asian People’s Solidarity Organization之后的年份行；原图Organization为z。"
+    },
+    {
+      "pdf_page": 150,
+      "note": 31,
+      "restored": "1–11.",
+      "context": "Scalapino,Africa and Peking’s united front,Current Scene3.26(1September1965)之后的页码行。"
+    }
+  ],
+  "source_cautions": [
+    {
+      "pdf_page": 152,
+      "note": 36,
+      "visible_reading": "Sheldon W.Simon,The broken triangle:Peking,Djakarta and the PKI,674",
+      "handling": "图中确674，保留，不按外部页数推改。"
+    },
+    {
+      "pdf_page": 152,
+      "note": 37,
+      "visible_reading": "CLG,5.4(Winter1969/1970),42–62",
+      "handling": "图中5.4明确，保留。"
+    },
+    {
+      "pdf_page": 157,
+      "note": 50,
+      "visible_reading": "JAS,1969.27.237–49",
+      "handling": "原图1969及其后点号可见；保留源展示，不按期刊外部元数据改年或卷。"
+    }
+  ],
+  "detail_numeric_readings": [
+    {
+      "pdf_page": 141,
+      "note": 2,
+      "reading": "PRC since1970；policy evolution in the1970s"
+    },
+    {
+      "pdf_page": 143,
+      "note": 4,
+      "reading": "1956–1961；1964–1965；1961–1963"
+    },
+    {
+      "pdf_page": 143,
+      "note": 5,
+      "reading": "1949–1979；2.1051–1193"
+    },
+    {
+      "pdf_page": 144,
+      "note": 6,
+      "reading": "1949–1968"
+    },
+    {
+      "pdf_page": 144,
+      "note": 7,
+      "reading": "policy processes；1950–1965"
+    },
+    {
+      "pdf_page": 146,
+      "note": 16,
+      "reading": "546ff."
+    },
+    {
+      "pdf_page": 147,
+      "note": 19,
+      "reading": "185；12August1966；PR34(19August1966),4–8"
+    },
+    {
+      "pdf_page": 148,
+      "note": 23,
+      "reading": "原号23；CQ25(January–March1966),144–70"
+    },
+    {
+      "pdf_page": 151,
+      "note": 32,
+      "reading": "Asian Survey5.7(July1965),321–32"
+    },
+    {
+      "pdf_page": 151,
+      "note": 36,
+      "reading": "1959–1965,479"
+    },
+    {
+      "pdf_page": 152,
+      "note": 36,
+      "reading": "Current Scene19(4November1969),1–15；Mozingo1949–1967；Orbis8.2,332–56"
+    },
+    {
+      "pdf_page": 152,
+      "note": 39,
+      "reading": "1959–1967"
+    },
+    {
+      "pdf_page": 156,
+      "note": 44,
+      "reading": "266–69"
+    },
+    {
+      "pdf_page": 156,
+      "note": 47,
+      "reading": "216–17"
+    },
+    {
+      "pdf_page": 157,
+      "note": 49,
+      "reading": "1860–1980；Sutter,Porter,andGarrett"
+    },
+    {
+      "pdf_page": 159,
+      "note": 55,
+      "reading": "1945–1970,294–95"
+    },
+    {
+      "pdf_page": 160,
+      "note": 58,
+      "reading": "1177–83"
+    }
+  ],
+  "limits": [
+    "只核列明的原书技术内容，不评价或改写作者观点。",
+    "原PDF哈希本轮重新验证不变；中文稿、进度、章分配及历史报告未改。"
+  ]
+}

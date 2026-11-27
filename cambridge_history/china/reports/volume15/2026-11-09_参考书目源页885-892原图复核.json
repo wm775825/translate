@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-09",
+  "section": "bibliography",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    885,
+    886,
+    887,
+    888,
+    889,
+    890,
+    891,
+    892
+  ],
+  "source_pdf_printed_pages": [
+    963,
+    970
+  ],
+  "source_images": {
+    "885": {
+      "path": "tmp/volume15/backmatter-native/p-885.png",
+      "sha256": "4e689da25e13cd9f13c8b04ffa93958e3bfdac9f72fdda422c176c1a60dc7be6"
+    },
+    "886": {
+      "path": "tmp/volume15/backmatter-native/p-886.png",
+      "sha256": "aa37710bd4f5b07c40e0a92ee7c018f7ec26fd38ad09c59e5e7f6a66a479725b"
+    },
+    "887": {
+      "path": "tmp/volume15/backmatter-native/p-887.png",
+      "sha256": "fbea3e6aaf62bcb270c0095fd259cd443f8519413761d4a1fe815f30f6511e7e"
+    },
+    "888": {
+      "path": "tmp/volume15/backmatter-native/p-888.png",
+      "sha256": "3028f0e74cc5b34ac7e64c80dcfa9395da7c780136c3ef5962a30755bdde75cf"
+    },
+    "889": {
+      "path": "tmp/volume15/backmatter-native/p-889.png",
+      "sha256": "5618de27e5b1cd3aa824ac4b14ed3eee9b024b526fd7510d2848d9f15bd0d492"
+    },
+    "890": {
+      "path": "tmp/volume15/backmatter-native/p-890.png",
+      "sha256": "bc03924adfe97647cc5045f8b9e99f2be367a2922a7114d683ed319712db2e3f"
+    },
+    "891": {
+      "path": "tmp/volume15/backmatter-native/p-891.png",
+      "sha256": "845b625911d1b35b075e2f1ae40baeafb42ba66cd98eebf61afe806bd02fc38c"
+    },
+    "892": {
+      "path": "tmp/volume15/backmatter-native/p-892.png",
+      "sha256": "75395b8d8dfddbdfcdc6d4df7cbe9f51d5faaab3494fffca8ce42e85f847bc61"
+    }
+  },
+  "extra_images_actually_viewed": [],
+  "source_pages_json_sha256": "f19d5f7b32f1d995186af2bca9f6d574c4e08f6fe082210c222162ab91c73997",
+  "source_raw_layer_changed": false,
+  "complete_entries_including_previous_page_continuation": 167,
+  "joined_entries": [
+    {
+      "id": "bib-885-20",
+      "pdf_page": 885,
+      "continues_on_pdf_page": 886
+    }
+  ],
+  "source_repairs": [
+    "885：核回馮至、十年詩鈔、梅儀慈；修复1956、断词；FBIS条接886并全译原说明。",
+    "886：核回外文出版社、複印報刊資料、高原；修复1866、organization、Hsin Hsing和断词。",
+    "887：修复Far East、1951、1975、153–59及断词。",
+    "888：修复Guizhou、1955–1965、1958–1969、1960、Lieh-tzu、Chuang-tzu及断词；advise照原印。",
+    "889：修复1965、mekhanizm、Secker、Organizing；核回韓素音、浩然、艷陽天、金光大道、郝夢筆、段浩然与卷题。",
+    "890：修复1962与缩略词转写的空格。",
+    "891：修复1951、Lü和断词；核回何直、秦兆陽、何欣、兩種河北刊名、何炳棣、鄒讜等。",
+    "892：修复1957、76–99、normalization、断词；核回夏志清、夏衍、蕭錚、蕭延中、謝覺民及刊名。"
+  ],
+  "manuscript_sha256": "3afd73489e07244988dfb97f543e9efaf3e267996f2f611e5d8959ce382a631d",
+  "scope": "以逐条清单保留原始提取段及核图后的中文维护稿；核对字形、数字、书刊定位和跨页接续。原始提取层保持不变。译注由当前翻译代理对照原图和原段整理。",
+  "independent_professional_review": false
+}

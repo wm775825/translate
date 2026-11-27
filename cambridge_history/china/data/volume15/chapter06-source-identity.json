@@ -1,0 +1,22 @@
+{
+  "chapter": 6,
+  "title": "China’s economic policy and performance",
+  "title_evidence": "tmp/volume15/main-visual/detail-p-397.png",
+  "opening_pdf_page": 397,
+  "opening_printed_page": 475,
+  "author": "Dwight H. Perkins",
+  "historical_affiliation": "Harold Hitchings Burbank Professor of Political Economy, Harvard University",
+  "author_evidence": "tmp/volume15/main-visual/detail-p-9.png",
+  "author_evidence_printed_page": "ix",
+  "byline_on_opening_page": false,
+  "conclusion": "目录题名、章号、475起页与实际章首一致；作者及历史职衔明确来自目录，不冒称章首页重复署名。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "primary_additional_confirmation": {
+    "actual_viewed": [
+      "tmp/volume15/main-visual/detail-p-9.png",
+      "tmp/volume15/main-visual/p-397.png"
+    ],
+    "same_result": true
+  }
+}

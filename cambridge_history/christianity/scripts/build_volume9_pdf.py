@@ -84,7 +84,9 @@ TMP.mkdir(parents=True, exist_ok=True)
 DATA = json.loads((R/'翻译进度.json').read_text(encoding='utf-8-sig'))
 OUT = Path(os.environ.get('CAMBRIDGE_PDF_OUTPUT_DIR', str(ROOT / 'output/pdf'))) / '09 世界基督教（1914-2000）（中文校订版，缺第20章）.pdf'
 OUT.parent.mkdir(parents=True, exist_ok=True)
-assert DATA['translated_chapters']>=2 and not DATA.get('final_pdf_verified')
+assert DATA['translated_chapters'] >= 2
+if DATA.get('final_pdf_verified') and OUT.parent.resolve() == (ROOT / 'output/pdf').resolve():
+    raise SystemExit('已核验的正式版须先试排。请使用 scripts/book.py build 9。')
 ITEMS = sorted([c for c in DATA['chapters']+DATA['other_sections'] if c['status']=='translated' or c['status']=='source_missing' and c.get('placeholder_only') and c.get('chapter') in DATA.get('authorized_skipped_chapters',[])], key=lambda x:x['pdf_start'])
 EXPECTED_SOURCE_PAGES = [n for c in ITEMS for n in range(c['pdf_start'],c['pdf_end']+1)]
 EXPECTED_NOTES = sum(c.get('translated_notes',0) for c in ITEMS)
@@ -521,11 +523,11 @@ def build():
               P('THE CAMBRIDGE HISTORY OF CHRISTIANITY','meta'),
               P('VOLUME IX · WORLD CHRISTIANITIES c.1914–c.2000','meta'),Spacer(1,14*mm),
               P('休·麦克劳德　主编','coverSmall'),
-              Spacer(1,18*mm),P('中文校订版 · 原文缺第20章 · 2026年10月','meta'),
+              Spacer(1,18*mm),P('中文校订版 · 原文缺第20章 · 2026年11月','meta'),
               NextPageTemplate('body'),PageBreak()]
     story += [Title('阅读说明','reading','reading'),
         P(f'本译稿依据剑桥大学出版社2006年英文原书，收入全部现有卷首资料、三编扉页、第1—19章与第21—33章，以及参考书目与索引。可用正文共32章，保留{EXPECTED_NOTES}条原书注释；覆盖源PDF的719页现有内容，并另设第385页原文缺失说明。'),
-        P('译文已对照原文，完成一致性校订、重点复核，并检查页面衔接、原注对应及阅读版排版，尚未经独立专业逐句精校。文中“当前”“今天”、统计与任职信息均依原书写作时期，不表示2026年现状。'),
+        P('本次对照英文复核第15章，修订战争、占领与教会回应等段落。译文已对照原文，完成一致性校订、重点复核，并检查页面衔接、原注对应及阅读版排版，尚未经独立专业逐句精校。文中“当前”“今天”、统计与任职信息均依原书写作时期，不表示2026年现状。'),
         P('原文缺口：原目录列有第20章《拉丁美洲基督教的转型（约1950-2000年）》，但源PDF缺少该章原书第366-384页，共19页。PDF第385页为占位空白页，书签明确注明缺章。按用户要求暂跳过该章，继续翻译其他32章及卷首卷末资料；缺章不计为已译。'),
         P('原书页下注集中排到各章末，保留原编号，正文注号与章末注编号之间可往返跳转。书目、注释及作者简介中的作者、原文题名、刊名与出版定位按学术惯例保留原文，说明性文字译为中文。已发现的原书疑点在相关段落及译校说明中标出，未据其他史料逐项核定。'),
         P('本阅读版目录及侧栏书签可跳转到各章。卷首目录、章末注及卷末索引中的文献定位保留英文原书页码；索引的有效原书页码可点击跳转。缺失的第366—384页保留数字，未设置跳转。缺章之前，正文原页码为源PDF页码减19；缺章之后为减1，与本阅读版页码不同。空白原页保留来源锚点，不另印为空白阅读页。'),

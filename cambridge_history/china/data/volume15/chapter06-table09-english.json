@@ -1,0 +1,265 @@
+{
+  "table_number": 9,
+  "pdf_page": 403,
+  "printed_page": 481,
+  "caption": "Agricultural outputs and inputs during the Cultural Revolution (m. = million)",
+  "caption_style": "italic",
+  "years": [
+    "1957",
+    "1962",
+    "1965",
+    "1966",
+    "1967",
+    "1968",
+    "1969",
+    "1970",
+    "1975"
+  ],
+  "left_column_header": null,
+  "group_headers": [
+    {
+      "text": "Grain",
+      "style": "italic"
+    },
+    {
+      "text": "Cotton",
+      "style": "italic"
+    },
+    {
+      "text": "Hogs",
+      "style": "italic"
+    },
+    {
+      "text": "Chemical Fertilizer",
+      "style": "italic"
+    }
+  ],
+  "units": "m. = million; individual quantity units shown in rows; index rows have no printed base-year sentence.",
+  "rows": [
+    {
+      "label": "(m. tons)",
+      "values": [
+        "195",
+        "160",
+        "194.5",
+        "214",
+        "218",
+        "209",
+        "211",
+        "240",
+        "284.5"
+      ],
+      "unit_as_printed": "m. tons",
+      "group": "Grain"
+    },
+    {
+      "label": "index",
+      "values": [
+        "91",
+        "75",
+        "91",
+        "100",
+        "102",
+        "98",
+        "99",
+        "112",
+        "133"
+      ],
+      "group": "Grain"
+    },
+    {
+      "label": "(m.tons)",
+      "values": [
+        "1.64",
+        ".75",
+        "2.10",
+        "2.34",
+        "2.35",
+        "2.35",
+        "2.08",
+        "2.28",
+        "2.38"
+      ],
+      "unit_as_printed": "m.tons",
+      "group": "Cotton"
+    },
+    {
+      "label": "index",
+      "values": [
+        "70",
+        "52",
+        "90",
+        "100",
+        "101",
+        "101",
+        "89",
+        "97",
+        "102"
+      ],
+      "group": "Cotton"
+    },
+    {
+      "label": "(m. head)",
+      "values": [
+        "145.9",
+        "100.0",
+        "166.9",
+        "193.4",
+        "190.1",
+        "178.6",
+        "172.5",
+        "206.1",
+        "281.2"
+      ],
+      "unit_as_printed": "m. head",
+      "group": "Hogs"
+    },
+    {
+      "label": "index",
+      "values": [
+        "75",
+        "52",
+        "86",
+        "100",
+        "98",
+        "92",
+        "89",
+        "107",
+        "145"
+      ],
+      "group": "Hogs"
+    },
+    {
+      "label": "production",
+      "values": [
+        ".15",
+        ".46",
+        "1.73",
+        "2.41",
+        "1.64",
+        "1.11",
+        "1.75",
+        "2.44",
+        "5.25"
+      ],
+      "unit_as_printed": "m. tons",
+      "group": "Chemical Fertilizer"
+    },
+    {
+      "label": "imports",
+      "values": [
+        "1.22",
+        "1.24",
+        "2.73",
+        "3.15",
+        "4.88",
+        "5.21",
+        "5.55",
+        "6.42",
+        "4.94"
+      ],
+      "unit_as_printed": "m. tons",
+      "group": "Chemical Fertilizer"
+    },
+    {
+      "label": "supplied to farmers",
+      "values": [
+        "1.79",
+        "3.11",
+        "8.81",
+        "12.58",
+        "13.63",
+        "10.13",
+        "13.61",
+        "115.35",
+        "26.58"
+      ],
+      "unit_as_printed": "m. tons",
+      "group": "Chemical Fertilizer",
+      "note_marker": "a"
+    },
+    {
+      "label": "supply index",
+      "values": [
+        "14",
+        "25",
+        "70",
+        "100",
+        "108",
+        "81",
+        "108",
+        "122",
+        "211"
+      ],
+      "group": "Chemical Fertilizer"
+    }
+  ],
+  "notes": [
+    {
+      "marker": "a",
+      "marker_superscript": true,
+      "text": "These figures are given in terms of gross weight, whereas the production and import figures are in terms of nutrient.",
+      "anchor": "Chemical Fertilizer / supplied to farmers",
+      "body_style": "ordinary"
+    }
+  ],
+  "source_note": "Sources: State Statistical Bureau, Statistical yearbook of China, 1981, 229, 386; Chung-kuo nung-yeh nien-chien, 1980, 34, 40.",
+  "source_note_italic_segments": [
+    "Sources:",
+    "Statistical yearbook of China, 1981",
+    "Chung-kuo nung-yeh nien-chien, 1980"
+  ],
+  "original_print_cautions": [
+    {
+      "cell": "Chemical Fertilizer / supplied to farmers / 1970",
+      "visible": "115.35",
+      "evidence": "tmp/volume15/main-visual/detail-table09-p403-520.png",
+      "handling": "源图明确115.35；不按同排相邻数或supply index推算改为15.35。"
+    }
+  ],
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核定并授权采用的英文原表技术资源；不含中文翻译。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 403,
+    "nominal_printed_page": 481,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1771,
+      2672
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "8d20f7027344bdeb2e1e919fef812f523e9159b9758b359c98653416f82656af",
+    "original_xobject_stream_bytes": 21208,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "pdf_rotate": 0,
+    "table_number": 9,
+    "full_original_page_asset": "第十五卷/assets/tables-08-09-source-page-p403.tiff",
+    "full_asset_sha256": "215e90a1067c56eafb31973926432b9d30951143469de3c55f8e59eaf6568d4b",
+    "cropped_table_asset": "第十五卷/assets/table-09-source-p403.png",
+    "cropped_table_asset_sha256": "934f754dd6d3e09ade1f457dde50b5c102456c0f364215703b27ba582824a12b",
+    "crop_box_native_pixels": [
+      160,
+      1300,
+      1640,
+      2500
+    ],
+    "crop_dimensions": [
+      1480,
+      1200
+    ],
+    "crop_pixels_sha256": "4f053c6ae4d1eff799e62b3554c9e380e2ae162e0e8c70ea5f94c66d121b9322",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table09-english.json",
+    "note": "完整页TIFF只包裹原CCITT流；PNG按明确原像素坐标裁取表号、图题、表体及全部表注/来源，不重采样、不改字形和原数值。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables08-11-english-candidates.json",
+  "historical_candidate_sha256": "0cce6482fbbe89a0a8a9bcf3fc4df467fa0f6840990e7a10e473f5de04c8cedd",
+  "audit_report": "reports/volume15/2026-11-08_第6章397-425技术审计及候选合并.json"
+}

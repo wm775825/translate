@@ -1,0 +1,400 @@
+{
+  "source_key": "schram",
+  "source_sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+  "date": "2026-11-08",
+  "scope": "仅列各轮根据原图确认的提取错误；保留raw_layout_text和原去页脚字段不变，不表示其他文字已逐字校净。",
+  "corrections": [
+    {
+      "pdf_page": 110,
+      "find": "Mao, .5^4.417-22.",
+      "replace": "Mao, SW 4.417-22.",
+      "evidence": "tmp/volume15/schram-visual/p-110.png，原注10"
+    },
+    {
+      "pdf_page": 115,
+      "find": "'decentral-\nization F,",
+      "replace": "'decentral-\nization I',",
+      "evidence": "tmp/volume15/schram-visual/p-115.png，正文第一类分权"
+    },
+    {
+      "pdf_page": 115,
+      "find": "'decentralization IF,",
+      "replace": "'decentralization II',",
+      "evidence": "tmp/volume15/schram-visual/p-115.png，正文第二类分权"
+    },
+    {
+      "pdf_page": 120,
+      "find": "M a o , ^HF 4 . 3 6 3 .",
+      "replace": "Mao, SW 4.363.",
+      "evidence": "tmp/volume15/schram-visual/p-120.png，原注34（已查看联系表4）"
+    },
+    {
+      "pdf_page": 121,
+      "find": "Mao, J1F 4.418-19.",
+      "replace": "Mao, SW 4.418-19.",
+      "evidence": "tmp/volume15/schram-visual/p-121.png，原注35（已查看联系表4）"
+    },
+    {
+      "pdf_page": 125,
+      "find": "CHOC 14. 110-17, l&l~9->",
+      "replace": "CHOC 14. 110-17, 167-9,",
+      "evidence": "tmp/volume15/schram-visual/p-125.png，原注49，已放大查看"
+    },
+    {
+      "pdf_page": 125,
+      "find": "Contradictions\n   among the people ipjS—iyjy",
+      "replace": "Contradictions\n   among the people 1956–1957",
+      "evidence": "tmp/volume15/schram-visual/p-125.png，原注50，已放大查看"
+    },
+    {
+      "pdf_page": 127,
+      "original_note": 56,
+      "find": "Selected letter\\r",
+      "replace": "Selected letters",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+        "tmp/volume15/schram-visual/p-127.png"
+      ],
+      "actual_visual_review": "整页原图，仅核原注56书名尾字；定位441—3保留。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 130,
+      "original_note": 64,
+      "find": "(fa-chan k'o-hsueh pi-yu chih lu).6*",
+      "replace": "(fa-chan k'o-hsueh pi-yu chih lu).64",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+        "tmp/volume15/schram-visual/p-130.png"
+      ],
+      "actual_visual_review": "整页原图，核正文呼应为64，与原注64对应；非星号注。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 131,
+      "original_note": 65,
+      "find": "10— n .",
+      "replace": "10–11.",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+        "tmp/volume15/schram-visual/p-131.png"
+      ],
+      "actual_visual_review": "整页原图，仅核原注65书目数字10—11。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 131,
+      "original_note": 70,
+      "find": "Mao, J\"IF 5.3 5 9-8 3",
+      "replace": "Mao, SW 5.359–83",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+        "tmp/volume15/schram-visual/p-131.png"
+      ],
+      "actual_visual_review": "整页原图，仅核原注70缩写SW及定位359—83。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 133,
+      "original_note": 77,
+      "find": "1-1 Mao, W 5.393.",
+      "replace": "77 Mao, SW 5.393.",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+        "tmp/volume15/schram-visual/p-133.png"
+      ],
+      "actual_visual_review": "整页原图，仅核原注77展示注号及SW缩写。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 133,
+      "original_note": 80,
+      "find": "79                     m\n",
+      "replace": "79                     80\n",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+        "tmp/volume15/schram-visual/p-133.png"
+      ],
+      "actual_visual_review": "整页原图，仅核并排原注最后一列的展示注号80；不移动正文。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 134,
+      "original_note": 82,
+      "find": "Jen-minjih-pao, z May",
+      "replace": "Jen-min jih-pao, 2 May",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+        "tmp/volume15/schram-visual/p-134.png"
+      ],
+      "actual_visual_review": "整页原图，仅核原注82刊名分词和日期2 May 1957。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 134,
+      "original_note": 84,
+      "find": "83                                                                            M\n",
+      "replace": "83                                                                            84\n",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_127-150.json",
+        "tmp/volume15/schram-visual/p-134.png"
+      ],
+      "actual_visual_review": "整页原图，仅核并排原注第二列展示注号84，Ibid.395保留。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 139,
+      "original_note": 98,
+      "find": "$oj--jpassim",
+      "replace": "305–7 passim",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-136-141-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看136—141页脚摘条联系表，仅核139页原注98书目定位。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 139,
+      "original_note": 100,
+      "find": "                                    10\n    318.         \" PTMT 353.          ° Mao unrehearsed, 144-6.",
+      "replace": "    318.         \" PTMT 353.          100 Mao unrehearsed, 144-6.",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-136-141-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看136—141页脚摘条联系表，合拢被OCR拆成10与°的展示注号100；98和99内容不改。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 139,
+      "original_note": 99,
+      "find": "\" PTMT 353.",
+      "replace": "99 PTMT 353.",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-136-141-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看136—141页脚摘条联系表，核原注99展示注号。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 143,
+      "original_note": 114,
+      "find": "112                           113              m\n",
+      "replace": "112                           113              114\n",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-142-147-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看142—147页脚摘条联系表，仅核143页第三列原注号114。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 145,
+      "original_note": 120,
+      "find": "12\n                     Wan-sui (1967) 48.        ° Mao unrehearsed",
+      "replace": "120\n                     Wan-sui (1967) 48.          Mao unrehearsed",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-142-147-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看142—147页脚摘条联系表，合拢145页被OCR拆成12与°的展示注号120。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 149,
+      "original_note": 132,
+      "find": "Problems of dialectics, 199-217, especially pp.212-13; Mao's philosophical system,",
+      "replace": "Problems of dialectics, 199-217, especially pp.212-13; Mao's philosophical system, 247–63.",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_原注132.json",
+        "tmp/volume15/schram-visual/p-149.png"
+      ],
+      "actual_visual_review": "实际查看149整页原图及148—153页脚联系表；据可见末行补回漏提的247—63.，不依据其他书目推补。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 151,
+      "original_note": 133,
+      "find": "]\\j[a0 unrehearsed",
+      "replace": "Mao unrehearsed",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-148-153-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看148—153页脚摘条联系表，仅核151页原注133作者Mao。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 151,
+      "original_note": 135,
+      "find": "$z$—6",
+      "replace": "323–6",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-148-153-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看148—153页脚摘条联系表，仅核151页原注135定位323—6。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 151,
+      "original_note": 138,
+      "find": "Mao, i*IF 4.378.",
+      "replace": "Mao, SW 4.378.",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-148-153-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看148—153页脚摘条联系表，仅核151页原注138缩写SW。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 155,
+      "original_note": 150,
+      "find": "1 5 ° Mao unrehearsed",
+      "replace": "150 Mao unrehearsed",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-154-159-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看154—159页脚摘条联系表，仅核155页被OCR拆开的展示注号150。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 169,
+      "original_note": 183,
+      "find": "Mao, W 5.492-3.",
+      "replace": "Mao, SW 5.492–3.",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-166-171-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看166—171页脚摘条联系表，仅核169页原注183缩写SW；定位492—3。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 177,
+      "original_note": 208,
+      "find": "Mao, ^ 5 . 5 1 6 .",
+      "replace": "Mao, SW 5.516.",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-172-177-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看172—177页脚摘条联系表，仅核177页原注208缩写SW和定位516。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 180,
+      "original_note": 214,
+      "find": "0^-^/(1969)498-9.",
+      "replace": "Wan-sui (1969) 498–9.",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-178-183-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看178—183页脚摘条联系表，仅核180页原注214书名和定位498—9。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 182,
+      "original_note": 223,
+      "find": "2\n          Wan-sui (1969) 640.       *> MTTC",
+      "replace": "223\n          Wan-sui (1969) 640.          MTTC",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/p-182.png"
+      ],
+      "actual_visual_review": "实际查看182整页原图，合拢被OCR拆成2与*>的展示注号223；书目MTTC保留。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 198,
+      "original_note": 252,
+      "find": "Watt-sui (1969)",
+      "replace": "Wan-sui (1969)",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-196-201-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看196—201页脚摘条联系表，仅核198页原注252书名Wan-sui。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 198,
+      "original_note": 254,
+      "find": "*\" Wan-sui (1969) 630.",
+      "replace": "254 Wan-sui (1969) 630.",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-196-201-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看196—201页脚摘条联系表，仅核198页原注254展示注号。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 201,
+      "original_note": 260,
+      "find": "2<S0",
+      "replace": "260",
+      "evidence": [
+        "reports/volume15/2026-11-08_补充原书审计_151-203.json",
+        "tmp/volume15/schram-visual/schram-notes-196-201-v2.jpg"
+      ],
+      "actual_visual_review": "实际查看196—201页脚摘条联系表，仅核201页原注260展示注号。",
+      "batch": "2026-11-08_技术OCR追加_127-203"
+    },
+    {
+      "pdf_page": 183,
+      "original_note": 226,
+      "find": "Mao unrehearsed, ZJ-J.",
+      "replace": "Mao unrehearsed, 277.",
+      "evidence": "tmp/volume15/schram-visual/p-183.png，原注226",
+      "actual_visual_review": "根代理放大核对后授权追加；本技术代理另实际查看183整页原图，原注226清晰可见277；只修正该书目定位，不按OCR形似推成25—7。",
+      "batch": "2026-11-08_原注226技术修复"
+    }
+  ],
+  "cross_page_notes_preserved": [
+    {
+      "note": 130,
+      "starts_pdf_page": 148,
+      "continues_pdf_page": 149,
+      "continuation_start": "devoted explicitly to Mao’s thought",
+      "continuation_ends_before_new_note": 131,
+      "evidence": "tmp/volume15/schram-visual/schram-notes-148-153-v2.jpg"
+    },
+    {
+      "note": 189,
+      "starts_pdf_page": 171,
+      "continues_pdf_page": 172,
+      "continuation_start": "makes use of it in criticizing",
+      "continuation_ends_before_new_note": 190,
+      "evidence": [
+        "tmp/volume15/schram-visual/p-171.png",
+        "tmp/volume15/schram-visual/p-172.png"
+      ]
+    }
+  ],
+  "source_cautions_preserved": [
+    {
+      "pdf_pages": [
+        126,
+        127
+      ],
+      "source_dates": [
+        "1952",
+        "1951"
+      ],
+      "handling": "原图两年份明确可见，保持作者文字，不以OCR修复统一。",
+      "evidence": "reports/volume15/2026-11-08_补充原书审计_127-150.json"
+    },
+    {
+      "pdf_page": 162,
+      "original_note": 169,
+      "handling": "保留作者对our great-nation chauvinism及可能误植的原注讨论，不以OCR修复选定一种读法。",
+      "evidence": "reports/volume15/2026-11-08_补充原书审计_151-203.json"
+    }
+  ]
+}

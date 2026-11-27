@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-09",
+  "section": "bibliography",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    915,
+    916,
+    917,
+    918,
+    919,
+    920,
+    921,
+    922
+  ],
+  "source_pdf_printed_pages": [
+    993,
+    1000
+  ],
+  "source_images": {
+    "915": {
+      "path": "tmp/volume15/backmatter-native/p-915.png",
+      "sha256": "403b987921afac2ed89839e70eb96f4fedb638b6ced97f35a421e4313416225b"
+    },
+    "916": {
+      "path": "tmp/volume15/backmatter-native/p-916.png",
+      "sha256": "9319ccaabbb796bce0beed3ebe29cc348e2d7867b6e9b9aa82ba5d4f434bd444"
+    },
+    "917": {
+      "path": "tmp/volume15/backmatter-native/p-917.png",
+      "sha256": "ad8ca789ecf5be2c65fa07b56dcc4a10c427c4bd11f6b32f906a6c12699ad91d"
+    },
+    "918": {
+      "path": "tmp/volume15/backmatter-native/p-918.png",
+      "sha256": "814605fe9f45583e7e545e697062b4f710435a360cb8a0b6c0f78e1d2a4f7867"
+    },
+    "919": {
+      "path": "tmp/volume15/backmatter-native/p-919.png",
+      "sha256": "e5ade5d1fd19331274488b5e438b11aedad92b010aa369db4119bf4fe40ac9be"
+    },
+    "920": {
+      "path": "tmp/volume15/backmatter-native/p-920.png",
+      "sha256": "97aa69a5a156bfe100aa87416e2dc63ef825e08fcaa427760c04d4afb7a24885"
+    },
+    "921": {
+      "path": "tmp/volume15/backmatter-native/p-921.png",
+      "sha256": "2f02b39bf54ce7b8a28f908f12663a80f7fe232914acf364f07205ce49b22e68"
+    },
+    "922": {
+      "path": "tmp/volume15/backmatter-native/p-922.png",
+      "sha256": "eafacd62a0af04d03934169bbb4ece1ee3088e3df06533228ef5ebbab979e0a3"
+    }
+  },
+  "extra_images_actually_viewed": [],
+  "source_pages_json_sha256": "f19d5f7b32f1d995186af2bca9f6d574c4e08f6fe082210c222162ab91c73997",
+  "source_raw_layer_changed": false,
+  "complete_entries_including_previous_page_continuation": 173,
+  "joined_entries": [
+    {
+      "id": "bib-915-23",
+      "pdf_page": 915,
+      "continues_on_pdf_page": 916
+    },
+    {
+      "id": "bib-919-26",
+      "pdf_page": 919,
+      "continues_on_pdf_page": 920
+    }
+  ],
+  "source_repairs": [
+    "915：核回明報月刊、溝口敏行、山本有三；修复Mizan、in flux、1967等；Munro条跨页。",
+    "916：核回南枝、葉群野史；核正Jürgen、1895–1945、Saburō、420–452及断词。",
+    "917：核回內部文告、聶華苓、聶榮臻回憶錄；原图补齐内刊条末尾汉字；核正1957、21期和刊名转写。",
+    "918：核回八十年代与百家争鸣一书题名；核正Etsuzō、155–215和多处断词。",
+    "919：核回白先勇、班固、三份北京报刊、彭德懷、彭明敏、彭德懷自述；核正1955、1965、175–204、1898、1959；末条接920。",
+    "920：完整接续Pepper；核回卞之琳与《動土問答》，核正1368、1985、Pollard两条页码与括号。",
+    "921：核回不盡的思念，核正Průšek、1938、俄语转写和断词。",
+    "922：纠正末段错误缩进，恢复原图确认的Reynolds、Rice、Riggs三个条目；核正1956、K1–38及断词。"
+  ],
+  "manuscript_sha256": "6bc07d8eef2f3d3a82a79a066c613ffdd2776924c66ff807841cd9d94548117a",
+  "scope": "以逐条清单保留原始提取段及核图后的中文维护稿；核对字形、数字、书刊定位和跨页接续。原始提取层保持不变。译注由当前翻译代理对照原图和原段整理。",
+  "independent_professional_review": false
+}

@@ -5,6 +5,7 @@
 *.tsv text eol=lf
 *.txt text eol=lf
 *.pdf binary
+*.djvu binary
 *.png binary
 *.jpg binary
 *.jpeg binary

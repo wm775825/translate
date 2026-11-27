@@ -1,0 +1,80 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page": 181,
+  "map_number": 5,
+  "image_asset": "第十五卷/assets/map-05-source-p181.tiff",
+  "asset_sha256": "a83c5470c3ef09ceec8193b4b6750d11b5227d971718c80c0a623dc2013d262b",
+  "scope": "仅英文原图标签技术转录，不译中文；技术复核子代理实际查看全部原尺寸分区裁片覆盖完整XObject，未据现代地名或外部地图补写。字距与换行可规范化，原拼写差异保留。",
+  "caption": "Map 5. Sino-Soviet clashes, March and August 1969",
+  "directory_printed_page": 259,
+  "image_printed_numbers": [],
+  "page_number_caution": "所看完整原XObject未见自带页码，目录插页位置另录；未将名义258/259说成图内印号。",
+  "legend": [],
+  "legend_caution": "图上没有独立文字图例；不补造线型/点号/交叉符号的文字解释。",
+  "not_transcribed_as_certain": [],
+  "actually_viewed_by": "verify_chapter3_early_notes（英文原书技术核对，非翻译代理）",
+  "actually_viewed": [
+    "tmp/volume15/main-visual/map-05-NW-native-crop.png",
+    "tmp/volume15/main-visual/map-05-NE-native-crop.png",
+    "tmp/volume15/main-visual/map-05-SW-native-crop.png",
+    "tmp/volume15/main-visual/map-05-SE-native-crop.png",
+    "tmp/volume15/main-visual/map-05-bottom-native-crop.png",
+    "tmp/volume15/main-visual/map-05-left-panel-native-crop.png",
+    "tmp/volume15/main-visual/map-05-right-panel-native-crop.png"
+  ],
+  "panels": [
+    {
+      "panel": "left",
+      "clear_labels": [
+        "Lake Balkhash",
+        "Chuguchak",
+        "Druzhba",
+        "Ili River",
+        "Alma-Ata",
+        "Frunze",
+        "Lake Issyk Kul",
+        "CHINA",
+        "USSR",
+        "Tarim River",
+        "Pamir Mts",
+        "AFGHANISTAN",
+        "PAKISTAN",
+        "KASHMIR"
+      ],
+      "date_annotation": "13 August 1969",
+      "scale_labels": [
+        "0",
+        "300 km",
+        "0",
+        "200 miles"
+      ],
+      "line_break_normalization": "图上AFGHAN- / ISTAN合写AFGHANISTAN。",
+      "unlabelled_symbols": "X形符号伴13 August1969日期；无文字key，不补造符号解释。"
+    },
+    {
+      "panel": "right",
+      "clear_labels": [
+        "Khabarovsk",
+        "Amur (Heilung) River",
+        "Jaoho",
+        "Ussuri (Wusuli) River",
+        "Chenpao (Damansky) Island",
+        "CHINA",
+        "USSR",
+        "Hsing-kai (Khanka) Lake",
+        "Vladivostok",
+        "SEA of JAPAN"
+      ],
+      "date_annotation": "2,15 March 1969",
+      "date_spacing": "按图逗号后紧接15。",
+      "scale_labels": [
+        "0",
+        "200 km",
+        "0",
+        "100 miles"
+      ]
+    }
+  ],
+  "spelling_caution": "Jaoho、Chenpao的无连字符及Hsing-kai大小写按图，不按正文或现代转写统一。"
+}

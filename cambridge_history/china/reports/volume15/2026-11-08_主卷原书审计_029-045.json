@@ -1,0 +1,523 @@
+{
+  "date": "2026-11-08",
+  "scope": "主卷物理29—45（原书107—123）文字/脚注界限、地图1提取和技术修复；不翻译、不改中文稿、进度或历史报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "rendering": {
+    "resolution_dpi": 130,
+    "generated_pdf_pages": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "directory": "tmp/volume15/main-visual",
+    "body_contacts": [
+      "tmp/volume15/main-visual/main-contact-29-33.jpg",
+      "tmp/volume15/main-visual/main-contact-34-38.jpg",
+      "tmp/volume15/main-visual/main-contact-39-43.jpg",
+      "tmp/volume15/main-visual/main-contact-44-45.jpg"
+    ],
+    "detail_png_dpi": 260,
+    "detail_png_pdf_pages": [
+      38,
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  "actual_visual_review": {
+    "body_contact_pdf_pages": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "full_png_pdf_pages": [
+      29,
+      32,
+      35,
+      36,
+      37,
+      41,
+      44,
+      45
+    ],
+    "note_contact_sheets": [
+      "tmp/volume15/main-visual/main-notes-32-37.jpg",
+      "tmp/volume15/main-visual/main-notes-38-42.jpg",
+      "tmp/volume15/main-visual/main-notes-43-45.jpg"
+    ],
+    "note_contact_limit": "按字体自动裁切的32、41、44、45页不全，已用放大整页补核；未把空白摘条当作无注。",
+    "detail_note_crop_pdf_pages": [
+      38,
+      40,
+      41,
+      42,
+      43
+    ],
+    "additional_detail_crop": "tmp/volume15/main-visual/detail-note11-year-nearest.png",
+    "map_images": [
+      "第十五卷/assets/map-01-source-p031.jpg",
+      "tmp/volume15/main-visual/map-01-NW-native-crop.png",
+      "tmp/volume15/main-visual/map-01-NE-native-crop.png",
+      "tmp/volume15/main-visual/map-01-SW-native-crop.png",
+      "tmp/volume15/main-visual/map-01-SE-native-crop.png"
+    ]
+  },
+  "body_note_boundaries": [
+    {
+      "pdf_page": 29,
+      "nominal_printed_page": 107,
+      "original_note_numbers": [],
+      "content_type": "正文，无新原注"
+    },
+    {
+      "pdf_page": 30,
+      "nominal_printed_page": 108,
+      "original_note_numbers": [],
+      "content_type": "保留空白，仅有重复在线版权页脚"
+    },
+    {
+      "pdf_page": 31,
+      "nominal_printed_page": 109,
+      "original_note_numbers": [],
+      "content_type": "完整横向地图1；普通文本OCR不能代替图"
+    },
+    {
+      "pdf_page": 32,
+      "nominal_printed_page": 110,
+      "original_note_numbers": [
+        1
+      ],
+      "raw_text_body_note_split_offset": 2795,
+      "raw_body_final_line_before_notes": "munist Party. It was Mao who mobilized the social forces that would",
+      "raw_note_start_hint": "i Leonard Binder, et al.. Crises and sequences in political development."
+    },
+    {
+      "pdf_page": 33,
+      "nominal_printed_page": 111,
+      "original_note_numbers": [],
+      "content_type": "正文，无新原注"
+    },
+    {
+      "pdf_page": 34,
+      "nominal_printed_page": 112,
+      "original_note_numbers": [],
+      "content_type": "正文，无新原注"
+    },
+    {
+      "pdf_page": 35,
+      "nominal_printed_page": 113,
+      "original_note_numbers": [
+        2,
+        3,
+        4
+      ],
+      "raw_text_body_note_split_offset": 2401,
+      "raw_body_final_line_before_notes": "leadership that began to appear in Chinese literature and journalism in the",
+      "raw_note_start_hint": "2 On the emerging conflict between Mao and his colleagues in the early 1960s, see Byung-joon Ahn,"
+    },
+    {
+      "pdf_page": 36,
+      "nominal_printed_page": 114,
+      "original_note_numbers": [
+        5
+      ],
+      "raw_text_body_note_split_offset": 2730,
+      "raw_body_final_line_before_notes": "But as the ineffectiveness of these measures became apparent, Mao's",
+      "raw_note_start_hint": "5 Stuart R. Schram, ed., Chairman Mao talks to the people: talks and letters, if 16-1971., 193-95."
+    },
+    {
+      "pdf_page": 37,
+      "nominal_printed_page": 115,
+      "original_note_numbers": [
+        6,
+        7
+      ],
+      "raw_text_body_note_split_offset": 2417,
+      "raw_body_final_line_before_notes": "the purity of purpose of a socialist society.",
+      "raw_note_start_hint": "6 Ch'en, Mao papers, 102."
+    },
+    {
+      "pdf_page": 38,
+      "nominal_printed_page": 116,
+      "original_note_numbers": [
+        8
+      ],
+      "raw_text_body_note_split_offset": 2451,
+      "raw_body_final_line_before_notes": "posing that it be supplanted by a more formal system of military reserves.",
+      "raw_note_start_hint": "8 On the People's Liberation Army in the early 1960s, see John Gittings, \"The Chinese army's role"
+    },
+    {
+      "pdf_page": 39,
+      "nominal_printed_page": 117,
+      "original_note_numbers": [],
+      "content_type": "正文，无新原注"
+    },
+    {
+      "pdf_page": 40,
+      "nominal_printed_page": 118,
+      "original_note_numbers": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "raw_text_body_note_split_offset": 2376,
+      "raw_body_final_line_before_notes": "to speak out on matters concerning national economic policy.12",
+      "raw_note_start_hint": "9 On the campaign to learn from the People's Liberation Army, see Ahn, Chinese politics, ch. 6; John"
+    },
+    {
+      "pdf_page": 41,
+      "nominal_printed_page": 119,
+      "original_note_numbers": [
+        13,
+        14,
+        15
+      ],
+      "raw_text_body_note_split_offset": 2633,
+      "raw_body_final_line_before_notes": "Social Science of the Chinese Academy of Sciences in Peking (including",
+      "raw_note_start_hint": "1} Ross Terrill, The white-boned demon: a biography of Madam; Mao Zedong, 1 j 4."
+    },
+    {
+      "pdf_page": 42,
+      "nominal_printed_page": 120,
+      "original_note_numbers": [
+        16
+      ],
+      "raw_text_body_note_split_offset": 2791,
+      "raw_body_final_line_before_notes": "gram of part-time industrial employment for suburban peasants.",
+      "raw_note_start_hint": "16 Lowell Dittmer, \"Bases of power in Chinese politics: a theory and an analysis of the fall of the"
+    },
+    {
+      "pdf_page": 43,
+      "nominal_printed_page": 121,
+      "original_note_numbers": [
+        17
+      ],
+      "raw_text_body_note_split_offset": 2735,
+      "raw_body_final_line_before_notes": "intellectual families, who often enjoyed superior academic records, but",
+      "raw_note_start_hint": "17 On educational policy in the early 1960s, see John Gardner, \"Educated youth and urban-rural"
+    },
+    {
+      "pdf_page": 44,
+      "nominal_printed_page": 122,
+      "original_note_numbers": [
+        18,
+        19
+      ],
+      "raw_text_body_note_split_offset": 2508,
+      "raw_body_final_line_before_notes": "Guard movement. As in any complex social movement, there was only a",
+      "raw_note_start_hint": "18 This categorization of Chinese students is based on Hong Yung Lee, The politics of the Chinese Cul-"
+    },
+    {
+      "pdf_page": 45,
+      "nominal_printed_page": 123,
+      "original_note_numbers": [
+        20
+      ],
+      "raw_text_body_note_split_offset": 2601,
+      "raw_body_final_line_before_notes": "military leaders surrounding Mao Tse-tung began to mobilize support",
+      "raw_note_start_hint": "20 Marc J. Blecher and Gordon White, Micropolitics in contemporary China: a technical unit during and"
+    }
+  ],
+  "note_result": {
+    "original_note_numbers": [
+      1,
+      20
+    ],
+    "definitions": 20,
+    "duplicates": 0,
+    "gaps": [],
+    "cross_page_notes_in_this_range": [],
+    "scope_limit": "据图核过注号、正文与页脚分界及列明的书目OCR；不证明本章语义或翻译完整。"
+  },
+  "cross_map_sentence": {
+    "starts_pdf_page": 29,
+    "intervening_pdf_pages": [
+      30,
+      31
+    ],
+    "continues_pdf_page": 32,
+    "end_fragment": "And his confidence that the masses, once mobilized, would be the sal-",
+    "continuation_fragment": "vation of the country proved woefully misplaced as the mass movement",
+    "joined_word": "salvation",
+    "evidence": [
+      "tmp/volume15/main-visual/p-29.png",
+      "tmp/volume15/main-visual/p-32.png"
+    ],
+    "handling": "原图表明同一段同一句被图版隔开；保留物理30/31页锚与地图，语义接续，不能误判为缺页或另起无关段落。"
+  },
+  "section_boundaries": [
+    {
+      "pdf_page": 29,
+      "printed_page": 107,
+      "title": "Chapter2: The Chinese state in crisis",
+      "location": "章首"
+    },
+    {
+      "pdf_page": 35,
+      "printed_page": 113,
+      "title": "Toward a confrontation",
+      "location": "页首先接前页导言末段，随后大节标题"
+    },
+    {
+      "pdf_page": 35,
+      "printed_page": 113,
+      "title": "Sources of political conflict",
+      "location": "大节标题下"
+    },
+    {
+      "pdf_page": 38,
+      "printed_page": 116,
+      "title": "Forging Mao’s power base",
+      "location": "页顶；37页前小节完整结束"
+    },
+    {
+      "pdf_page": 38,
+      "printed_page": 116,
+      "title": "The People’s Liberation Army",
+      "location": "正文内斜体分项"
+    },
+    {
+      "pdf_page": 41,
+      "printed_page": 119,
+      "title": "The radical intellectuals",
+      "location": "页顶正文内斜体分项"
+    },
+    {
+      "pdf_page": 42,
+      "printed_page": 120,
+      "title": "A mass base",
+      "location": "页中正文内斜体分项"
+    },
+    {
+      "pdf_page": 45,
+      "printed_page": 123,
+      "title": "The emerging crisis",
+      "location": "页首先接前页最后一段，其后另起小节；45页末仍跨46页，非自然终点"
+    }
+  ],
+  "map_asset": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 31,
+    "directory_map_number": 1,
+    "directory_printed_page": 108,
+    "printed_page_mapping": "Physical30 blank + physical31 complete landscape map correspond to original108—109 range; no visible Arabic number on map1 image.",
+    "caption": "MAP 1. China's physical features",
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/DCTDecode",
+    "xobject_color_space": "/DeviceGray",
+    "bits_per_component": 8,
+    "pixel_dimensions": [
+      1710,
+      1429
+    ],
+    "mode": "L",
+    "asset": "第十五卷/assets/map-01-source-p031.jpg",
+    "asset_bytes": 309817,
+    "asset_sha256": "457fc6c7d65360e02dd4634bee97aebe7505197bd6b163b198a9a939b4d985c5",
+    "original_xobject_stream_sha256": "457fc6c7d65360e02dd4634bee97aebe7505197bd6b163b198a9a939b4d985c5",
+    "decoded_pixels_sha256": "63d6ce5536dfd659192a4705c6f830bcc1035ba8dfd786bd9fd0551d951d6635",
+    "exact_encoded_stream_preserved": true,
+    "resampled": false,
+    "jpeg_reencoded": false,
+    "extraction": "Wrote original DCTDecode XObject encoded bytes unchanged; reopened JPEG and verified dimensions. Did not save page.images.data because that convenience export changes encoded JPEG bytes and decoded pixel values.",
+    "pypdf_convenience_encoded_bytes_differ": true,
+    "pypdf_convenience_decoded_pixels_differ": true,
+    "source_page_size_pt": [
+      820.8,
+      685.92
+    ],
+    "note": "Image asset excludes the separately overlaid Cambridge Histories Online copyright footer; the source PDF remains unchanged."
+  },
+  "map_english_labels": "../../data/volume15/map-01-english-labels.json",
+  "source_correction_layer": {
+    "path": "data/volume15/volume15-extraction-corrections.json",
+    "sha256": "ca9a570a062a6a1dd1b476f94810030769b6dc88e07917e332ba115a7855cb10",
+    "applied_in_this_range": [
+      {
+        "pdf_page": 35,
+        "find": "Chinese politics andthe CulturalRevolution: dynamics ofpolicy processes",
+        "replace": "Chinese politics and the Cultural Revolution: dynamics of policy processes",
+        "evidence": "tmp/volume15/main-visual/p-35.png，原注2，已放大查看"
+      },
+      {
+        "pdf_page": 35,
+        "find": "Organi^ingChina",
+        "replace": "Organizing China",
+        "evidence": "tmp/volume15/main-visual/p-35.png，原注2，已放大查看"
+      },
+      {
+        "pdf_page": 35,
+        "find": "the Great heap Forward /fjS-60",
+        "replace": "the Great Leap Forward 1958-60",
+        "evidence": "tmp/volume15/main-visual/p-35.png，原注2，书名和1958—60清楚可见"
+      },
+      {
+        "pdf_page": 36,
+        "find": "if 16-1971.,",
+        "replace": "1956-1971,",
+        "evidence": "tmp/volume15/main-visual/p-36.png，原注5，talks and letters后年份为1956—1971，后接逗号"
+      },
+      {
+        "pdf_page": 37,
+        "find": "Jen-min jib-pao",
+        "replace": "Jen-min jih-pao",
+        "evidence": "tmp/volume15/main-visual/p-37.png，原注7第二组报刊，已放大查看"
+      },
+      {
+        "pdf_page": 37,
+        "find": "Cbieb-fang-chun pao",
+        "replace": "Chieh-fang-chun pao",
+        "evidence": "tmp/volume15/main-visual/p-37.png，原注7，已放大查看"
+      },
+      {
+        "pdf_page": 37,
+        "find": "Cbung-hio kung-ch'an-tang li-shih cbiang-i",
+        "replace": "Chung-kuo kung-ch'an-tang li-shih chiang-i",
+        "evidence": "tmp/volume15/main-visual/p-37.png，原注7中文书名罗马字，已放大查看"
+      },
+      {
+        "pdf_page": 37,
+        "find": "U-ihib cbiang-i.",
+        "replace": "Li-shih chiang-i.",
+        "evidence": "tmp/volume15/main-visual/p-37.png，原注7末尾Hereafter缩写，已放大查看"
+      },
+      {
+        "pdf_page": 38,
+        "find": "ch. iz;",
+        "replace": "ch. 12;",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-38.png，原注8，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 40,
+        "find": "Organising China",
+        "replace": "Organizing China",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-40.png，原注9，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 40,
+        "find": "II Kenneth Lieberthal",
+        "replace": "11 Kenneth Lieberthal",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-40.png，原注11，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 40,
+        "find": "China 1949-197!,",
+        "replace": "China 1949-1975,",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-40.png，原注11，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 40,
+        "find": "The Un Piao affair: power politics andmilitary coup",
+        "replace": "The Lin Piao affair: power politics and military coup",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-40.png，原注12，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 41,
+        "find": "1} Ross Terrill, The white-boned demon: a biography of Madam; Mao Zedong, 1 j 4.",
+        "replace": "13 Ross Terrill, The white-boned demon: a biography of Madame Mao Zedong, 154.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-41.png，原注13，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 41,
+        "find": "Ch'ing, 3*1-22.",
+        "replace": "Ch'ing, 321-22.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-41.png，原注14，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 41,
+        "find": "1J The distinction",
+        "replace": "15 The distinction",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-41.png，原注15，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 42,
+        "find": "World Politics, JI.I",
+        "replace": "World Politics, 31.1",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-42.png，原注16，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 43,
+        "find": "The city in communist China, 23J—86",
+        "replace": "The city in communist China, 235—86",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-43.png，原注17，260dpi据原图核定；未借外部书目猜补"
+      }
+    ],
+    "method": "保留raw层，只应用唯一命中且有原图依据的修复；脚本按主卷/补充源分别读取修复表，未清除Schram修复。"
+  },
+  "requested_detail_findings": [
+    {
+      "pdf_page": 38,
+      "note": 8,
+      "reading": "The role of the Chinese army, ch.12"
+    },
+    {
+      "pdf_page": 40,
+      "note": 11,
+      "reading": "A research guide to central Party and government meetings in China 1949–1975,238–39",
+      "evidence": "260dpi原图及detail-note11-year-nearest.png"
+    },
+    {
+      "pdf_page": 40,
+      "note": 12,
+      "reading": "The Lin Piao affair: power politics and military coup,321–22"
+    },
+    {
+      "pdf_page": 41,
+      "note": 13,
+      "reading": "The white-boned demon: a biography of Madame Mao Zedong,154"
+    },
+    {
+      "pdf_page": 41,
+      "note": 14,
+      "reading": "Comrade Chiang Ch’ing,321–22"
+    },
+    {
+      "pdf_page": 42,
+      "note": 16,
+      "reading": "World Politics,31.1 (October1978),42"
+    },
+    {
+      "pdf_page": 43,
+      "note": 17,
+      "reading": "The city in communist China,235–86"
+    }
+  ],
+  "limits": [
+    "源PDF保持不变。",
+    "地图原JPEG字节保持，不用OCR文本重绘地图。",
+    "模糊地图细字未据今名补写。",
+    "没有翻译或变更中文稿及进度，也没有覆盖历史报告。"
+  ]
+}

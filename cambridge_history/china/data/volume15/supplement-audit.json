@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-08",
+  "source": {
+    "path": "补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+    "bytes": 8221004,
+    "sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+    "pdf_pages": 252,
+    "title": "The Thought of Mao Tse-tung",
+    "author": "Stuart Schram",
+    "first_published": 1989,
+    "reprinted": 1990,
+    "transferred_to_digital_printing": 1999,
+    "identity_evidence_pdf_pages": [
+      3,
+      4
+    ]
+  },
+  "authorization": "用户本轮已明确采用Schram对应部分，单列补译；不声称恢复同版第1章。",
+  "relationship": "序言物理7页称本书正文由《剑桥中国史》第13卷相关章及拟刊第15卷1949—1976章组成，作过少量编辑修改；其Introduction及独立Conclusion另为此书所写。",
+  "adopted_range": {
+    "part": 2,
+    "title": "Mao Tse-tung's thought from 1949 to 1976",
+    "pdf_pages": [
+      105,
+      203
+    ],
+    "printed_pages": [
+      95,
+      193
+    ],
+    "page_count": 99,
+    "nominal_offset": -10
+  },
+  "excluded_boundaries": [
+    {
+      "pdf_page": 104,
+      "printed_page": 94,
+      "content": "Part1末页，非补译范围"
+    },
+    {
+      "pdf_page": 204,
+      "printed_page": null,
+      "content": "空白分隔页，已看原图"
+    },
+    {
+      "pdf_page": 205,
+      "printed_page": 195,
+      "content": "单独Conclusion首页，为专著另写，非补译范围"
+    }
+  ],
+  "subsection_directory": [
+    {
+      "heading": "FROM PEOPLE'S DEMOCRACY TO CONTRADICTIONS AMONG THE PEOPLE",
+      "matches": [
+        {
+          "pdf_page": 107,
+          "printed_page": 97
+        }
+      ]
+    },
+    {
+      "heading": "MAO'S SEARCH FOR A 'CHINESE ROAD'",
+      "matches": [
+        {
+          "pdf_page": 135,
+          "printed_page": 125
+        }
+      ]
+    },
+    {
+      "heading": "CAUSES AND CONSEQUENCES OF THE SINO-SOVIET SPLIT",
+      "matches": [
+        {
+          "pdf_page": 156,
+          "printed_page": 146
+        }
+      ]
+    },
+    {
+      "heading": "THE IDEOLOGY OF THE CULTURAL REVOLUTION",
+      "matches": [
+        {
+          "pdf_page": 181,
+          "printed_page": 171
+        }
+      ]
+    },
+    {
+      "heading": "IN SEARCH OF MAO TSE-TUNG'S IDEOLOGICAL LEGACY",
+      "matches": [
+        {
+          "pdf_page": 195,
+          "printed_page": 185
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "未将99页与原版缺章逐句对齐；不声称版本完全相同。",
+    "未翻译或改写任何正文，也未改原书PDF。",
+    "本报告只写本人实际看图范围；主代理另行放大看图的记录不计入本报告。"
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 7,
+  "pdf_page_range": [
+    462,
+    475
+  ],
+  "printed_page_range": [
+    540,
+    553
+  ],
+  "raw_pages_input_sha256": "d05df61ebded371747f88a13f689421586edc8099228765d21362cab21f84c3b",
+  "raw_audit_range_sha256": "3355b40a9363b8fe6074fd3b5f1a2a0eb7cf99e8fe4d175b4edcc530676868f8",
+  "applied": false,
+  "status": "独立只读原书技术候选，不应用共有源层/底稿/中文/进度。",
+  "candidate_count": 17,
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "sequential_in_memory_unique_match_every_row": true,
+    "same_page_find_ranges_nonoverlapping": true,
+    "shared_source_files_modified": false
+  },
+  "corrections": [
+    {
+      "pdf_page": 462,
+      "find": "May if 66 - April /?6f",
+      "replace": "May 1966 – April 1969",
+      "evidence": "tmp/volume15/main-visual/detail-p-462.png",
+      "evidence_sha256": "68253be2399277b6f32382febf2d995ac44a43d990371950e6ebd92e677836c1",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c001"
+    },
+    {
+      "pdf_page": 463,
+      "find": "conference), 2) October 1966",
+      "replace": "conference), 25 October 1966",
+      "evidence": "tmp/volume15/main-visual/detail-p-463.png",
+      "evidence_sha256": "49df9a2b80d298a92b947f7da7528bc6d044ef099dc6a5eafebffc93c9f25179",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c002"
+    },
+    {
+      "pdf_page": 463,
+      "find": "658-19.",
+      "replace": "658–59.",
+      "evidence": "tmp/volume15/main-visual/detail-p-463.png",
+      "evidence_sha256": "49df9a2b80d298a92b947f7da7528bc6d044ef099dc6a5eafebffc93c9f25179",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c003"
+    },
+    {
+      "pdf_page": 464,
+      "find": "j \"Tui A-erh-pa-ni-a",
+      "replace": "3 \"Tui A-erh-pa-ni-a",
+      "evidence": "tmp/volume15/main-visual/detail-p-464.png",
+      "evidence_sha256": "cf43cb5bf380c3699d9fb4713b86f1280bd55584aad258daf55b5952200d5cf8",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c004"
+    },
+    {
+      "pdf_page": 464,
+      "find": "chiin-shih tai-piao",
+      "replace": "chün-shih tai-piao",
+      "evidence": "tmp/volume15/main-visual/detail-p-464.png",
+      "evidence_sha256": "cf43cb5bf380c3699d9fb4713b86f1280bd55584aad258daf55b5952200d5cf8",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c005"
+    },
+    {
+      "pdf_page": 465,
+      "find": "Hai Jui dismissedfrom office",
+      "replace": "Hai Jui dismissed from office",
+      "evidence": "tmp/volume15/main-visual/detail-p-465.png",
+      "evidence_sha256": "89d1188db0f1e02fe49bfc3d1ba49cecf950cd1e3bae3a18ae3b8e9650b99e97",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c006"
+    },
+    {
+      "pdf_page": 466,
+      "find": "{niu-kuei she-shen",
+      "replace": "(niu-kuei she-shen",
+      "evidence": "tmp/volume15/main-visual/detail-p-466.png",
+      "evidence_sha256": "11ebd2ec9ae68fff89a85fe34c591462b6b8614b4a84321e357eb81b10c7d5c6",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c007"
+    },
+    {
+      "pdf_page": 467,
+      "find": "{bung-wu-lei)",
+      "replace": "(hung-wu-lei)",
+      "evidence": "tmp/volume15/main-visual/detail-p-467.png",
+      "evidence_sha256": "6b4dc8d33181920346cb1b75359dc74e17f8823a1ac073d42bab19051ab46a80",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c008"
+    },
+    {
+      "pdf_page": 467,
+      "find": "pao-buang-p'ai",
+      "replace": "pao-huang-p'ai",
+      "evidence": "tmp/volume15/main-visual/detail-p-467.png",
+      "evidence_sha256": "6b4dc8d33181920346cb1b75359dc74e17f8823a1ac073d42bab19051ab46a80",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c009"
+    },
+    {
+      "pdf_page": 467,
+      "find": "Tsingbua University, 5 j .",
+      "replace": "Tsinghua University, 55.",
+      "evidence": "tmp/volume15/main-visual/detail-p-467.png",
+      "evidence_sha256": "6b4dc8d33181920346cb1b75359dc74e17f8823a1ac073d42bab19051ab46a80",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c010"
+    },
+    {
+      "pdf_page": 468,
+      "find": "{tsao-fan-",
+      "replace": "(tsao-fan-",
+      "evidence": "tmp/volume15/main-visual/detail-p-468.png",
+      "evidence_sha256": "eb12c415086d1c93b7349d15d6007cadbd285c0f01aa8d5e6c144d7d87e9a24a",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c011"
+    },
+    {
+      "pdf_page": 471,
+      "find": "kung-hsiri)",
+      "replace": "kung-hsin)",
+      "evidence": "tmp/volume15/main-visual/detail-p-471.png",
+      "evidence_sha256": "197952cc99f5cbfc63a640121c96c747f9233b15553840e5636696e7b20cdb4f",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c012"
+    },
+    {
+      "pdf_page": 471,
+      "find": "Revolution, 1 j 7.",
+      "replace": "Revolution, 157.",
+      "evidence": "tmp/volume15/main-visual/detail-p-471.png",
+      "evidence_sha256": "197952cc99f5cbfc63a640121c96c747f9233b15553840e5636696e7b20cdb4f",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c013"
+    },
+    {
+      "pdf_page": 472,
+      "find": "Sheng-wu-lien, trans,",
+      "replace": "Sheng-wu-lien, trans.",
+      "evidence": "tmp/volume15/main-visual/detail-p-472.png",
+      "evidence_sha256": "4f87ec34f217cb2f623eea1db49c0636e2eebb32c4ebbdf5d0225eb12e5cdb44",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c014"
+    },
+    {
+      "pdf_page": 473,
+      "find": "{Ju-k'o nao ko-ming)",
+      "replace": "(fu-k'o nao ko-ming)",
+      "evidence": "tmp/volume15/main-visual/detail-p-473.png",
+      "evidence_sha256": "ee93c6cce4c0f09abd0c2daf3bfad01c7e0996a0f73d7f4ff596b434da3f13da",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c015"
+    },
+    {
+      "pdf_page": 473,
+      "find": "trans, in CB, 8 j 2",
+      "replace": "trans. in CB, 852",
+      "evidence": "tmp/volume15/main-visual/detail-p-473.png",
+      "evidence_sha256": "ee93c6cce4c0f09abd0c2daf3bfad01c7e0996a0f73d7f4ff596b434da3f13da",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c016"
+    },
+    {
+      "pdf_page": 474,
+      "find": "both trans, in CB",
+      "replace": "both trans. in CB",
+      "evidence": "tmp/volume15/main-visual/detail-p-474.png",
+      "evidence_sha256": "197aabf2893dc97634ec862c8034c9ecb38d5f658302fe4a5a09531628d1a683",
+      "raw_unique_match_count": 1,
+      "applied": false,
+      "reason": "原图明确字形/数字，修复OCR；不应用。",
+      "reviewer": "technical_source_auditor",
+      "candidate_id": "chapter07-p462-475-c017"
+    }
+  ],
+  "source_preserved": [
+    {
+      "pdf_page": 466,
+      "find": "report's of",
+      "evidence": "tmp/volume15/main-visual/detail-p-466.png",
+      "decision": "Source visibly prints the apostrophe in report’s of meetings. Retained; not silently repaired to reports from grammar."
+    },
+    {
+      "pdf_page": 467,
+      "item": "note4",
+      "find": "Hundred day war; the Cultural Revolution",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-467.png",
+      "decision": "The source bibliographic subtitle delimiter looks like the printed semicolon also extracted in raw. Retained; no external-book-title substitution."
+    },
+    {
+      "pdf_page": 472,
+      "item": "body",
+      "find": "powerholders",
+      "evidence": "tmp/volume15/main-visual/detail-p-472.png",
+      "decision": "The source prints powerholders together here, while power holders is separate elsewhere. Source spelling retained."
+    }
+  ],
+  "unresolved": []
+}

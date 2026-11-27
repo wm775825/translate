@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-08",
+  "chapter": 12,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    792,
+    793,
+    794,
+    795,
+    796
+  ],
+  "before_pages_sha256": "41e2b2df43281e9e37ead13f0b20b4a1c13d63436edbe5492e14d39bce78fe02",
+  "after_pages_sha256": "1d11b3b25d7e7aa5c0a34a5de1e9aff6c492842a186734a2ddcfaaa5680a8011",
+  "applied_count": 5,
+  "total_main_corrections": 2158,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    {
+      "pdf_page": 792,
+      "find": "57 J o h n Kaplan",
+      "replace": "37 John Kaplan",
+      "evidence": "tmp/volume15/chapter12-native/p-792.png",
+      "evidence_sha256": "19e22e33a71008c80b85ae571c67b11073ce8379e95b7e5c9138a69c398194c9",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 792,
+      "find": "Ibe Kaobsiungdejendants",
+      "replace": "the Kaohsiung defendants",
+      "evidence": "tmp/volume15/chapter12-native/p-792.png",
+      "evidence_sha256": "19e22e33a71008c80b85ae571c67b11073ce8379e95b7e5c9138a69c398194c9",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 794,
+      "find": "hooking back",
+      "replace": "Looking back",
+      "evidence": "tmp/volume15/chapter12-native/p-794.png",
+      "evidence_sha256": "0ecf7dd95507c8842d9213e8c89e926e6dcd58b5d58cd631ddb320c6f970f1fe",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 795,
+      "find": "and the, prospects",
+      "replace": "and the prospects",
+      "evidence": "tmp/volume15/chapter12-native/p-795.png",
+      "evidence_sha256": "add6573d81ada1fa5cb55f9f8489cc682c542b59e14b41a233e52ec9942bf804",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 796,
+      "find": "Taiwan arid the PRC",
+      "replace": "Taiwan and the PRC",
+      "evidence": "tmp/volume15/chapter12-native/p-796.png",
+      "evidence_sha256": "10280e025a0ddf79f7acac4a52156cf19c26e4dd3c1a4643f18a436aa3005de8",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    }
+  ],
+  "scope": "全部所列原图已实际查看；仅这些唯一匹配条目进入修复层。历史事实及其他疑误不由修复程序改写。",
+  "independent_professional_review": false
+}

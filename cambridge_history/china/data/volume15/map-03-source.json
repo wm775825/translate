@@ -1,0 +1,109 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_pdf_page": 79,
+  "directory_map_number": 3,
+  "directory_printed_page": 156,
+  "position_printed_page_range": [
+    156,
+    157
+  ],
+  "image_printed_numbers": [
+    54,
+    55
+  ],
+  "printed_page_mapping": "Native bottom crops visibly show image-internal pages 54-55; the original volume directory locates this map at 156. These values are recorded separately; their discrepancy is not silently reconciled and no whole-volume page map is changed.",
+  "caption": "Map 3. PRC: political (pinyin romanization)",
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/CCITTFaxDecode",
+  "xobject_color_space": "/DeviceGray",
+  "bits_per_component": 1,
+  "decode_parameters": {
+    "/EndOfBlock": true,
+    "/K": -1,
+    "/Columns": 3335,
+    "/EndOfLine": false,
+    "/EncodedByteAlign": false
+  },
+  "pixel_dimensions": [
+    3335,
+    2697
+  ],
+  "mode": "1",
+  "asset": "第十五卷/assets/map-03-source-p079.tiff",
+  "asset_bytes": 45085,
+  "asset_sha256": "60647d0074725f12ecfce7d361b41b088c147fec45c87743cf7939ba72263abb",
+  "original_xobject_stream_bytes": 44977,
+  "original_xobject_stream_sha256": "3be4ec33b0128cb8007306f50034e3c1709c1087fa8632729bea80e719848d20",
+  "tiff_strip_sha256": "3be4ec33b0128cb8007306f50034e3c1709c1087fa8632729bea80e719848d20",
+  "tiff_strip_bytes_equal_original_xobject_stream": true,
+  "tiff_compression_tag": 4,
+  "tiff_photometric_interpretation": 0,
+  "decoded_pixels_sha256": "4541915fd4c875aa918c2b406fce6c0f442a0c1203c6bed65b2eeaa1d300f42e",
+  "decoded_pixel_counts": [
+    [
+      482974,
+      0
+    ],
+    [
+      8511521,
+      255
+    ]
+  ],
+  "exact_encoded_stream_preserved": true,
+  "resampled": false,
+  "image_recompressed": false,
+  "extraction": "pypdf.filters.CCITTFaxDecode.decode added a TIFF header to the unchanged original Group 4 encoded stream. Reopened with Pillow; checked the TIFF strip bytes are byte-for-byte identical to XObject._data. No JPEG conversion or image recompression.",
+  "source_page_size_pt": [
+    800.4,
+    647.28
+  ],
+  "review_derivatives": {
+    "NW": {
+      "path": "tmp/volume15/main-visual/map-03-NW-native-crop.png",
+      "crop_box": [
+        0,
+        0,
+        1767,
+        1448
+      ]
+    },
+    "NE": {
+      "path": "tmp/volume15/main-visual/map-03-NE-native-crop.png",
+      "crop_box": [
+        1567,
+        0,
+        3335,
+        1448
+      ]
+    },
+    "SW": {
+      "path": "tmp/volume15/main-visual/map-03-SW-native-crop.png",
+      "crop_box": [
+        0,
+        1248,
+        1767,
+        2697
+      ]
+    },
+    "SE": {
+      "path": "tmp/volume15/main-visual/map-03-SE-native-crop.png",
+      "crop_box": [
+        1567,
+        1248,
+        3335,
+        2697
+      ]
+    },
+    "bottom-page-numbers": {
+      "path": "tmp/volume15/main-visual/map-03-bottom-page-numbers-native-crop.png",
+      "crop_box": [
+        0,
+        2297,
+        3335,
+        2697
+      ]
+    }
+  },
+  "note": "TIFF includes the complete source XObject image. The separately overlaid Cambridge Histories Online copyright footer is excluded. Source PDF unchanged."
+}

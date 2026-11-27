@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-08",
+  "source": "data/volume15/map-07-preview-english-transcription-candidate.json",
+  "preview_asset": "第十五卷/assets/map-07-publisher-preview.jpg",
+  "preview_sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+  "source_kind": "另附出版方低清网页预览，非同版主源高清恢复",
+  "root_actually_viewed": [
+    "tmp/volume15/map7-publisher-recovery/preview-qa-nearest2x.png",
+    "tmp/volume15/map7-publisher-recovery/english-transcription-review/legend-6x.png",
+    "tmp/volume15/map7-publisher-recovery/english-transcription-review/million-cities-6x.png",
+    "tmp/volume15/map7-publisher-recovery/english-transcription-review/histogram-4x.png"
+  ],
+  "chinese_cities": [
+    {
+      "english": "Canton",
+      "chinese": "广州"
+    },
+    {
+      "english": "Chengtu",
+      "chinese": "成都"
+    },
+    {
+      "english": "Chungking",
+      "chinese": "重庆"
+    },
+    {
+      "english": "Harbin",
+      "chinese": "哈尔滨"
+    },
+    {
+      "english": "Kaohsiung",
+      "chinese": "高雄"
+    },
+    {
+      "english": "Luta",
+      "chinese": "旅大"
+    },
+    {
+      "english": "Nanking",
+      "chinese": "南京"
+    },
+    {
+      "english": "Pao-t'ou",
+      "chinese": "包头"
+    },
+    {
+      "english": "Peking",
+      "chinese": "北京"
+    },
+    {
+      "english": "Shanghai",
+      "chinese": "上海"
+    },
+    {
+      "english": "Shenyang",
+      "chinese": "沈阳"
+    },
+    {
+      "english": "Sian",
+      "chinese": "西安"
+    },
+    {
+      "english": "Taipei",
+      "chinese": "台北"
+    },
+    {
+      "english": "Taiyuan",
+      "chinese": "太原"
+    },
+    {
+      "english": "Tientsin",
+      "chinese": "天津"
+    },
+    {
+      "english": "Tsingtao",
+      "chinese": "青岛"
+    },
+    {
+      "english": "Wuhan",
+      "chinese": "武汉"
+    }
+  ],
+  "other_translated": [
+    "人口密度五档；首档算符未辨明示",
+    "全中国105.0",
+    "分布直方图说明与双轴文字/可辨刻度",
+    "比例尺已标数字",
+    "图题与在线版权页脚"
+  ],
+  "not_inferred": [
+    "未印柱高",
+    "未标中间刻线值",
+    "统计年份",
+    "地形/无名边界名称"
+  ],
+  "unresolved": [
+    "最高密度档1000前细符号",
+    "尚无可读高清版本，不能保证未见细节"
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "date": "2026-11-09",
+  "scope": "用卷末原图和已整理书目校订正文或书目述评中的姓名、题名；对相关原段及注回看。核对整卷源页、原注引用和名称一致性。此轮为定向复核，不称全卷第二次逐句精校。",
+  "sources": {
+    "bibliography_inventory": {
+      "path": "data/volume15/bibliography-entry-inventory.json",
+      "sha256": "0fac8da3002cff637cf127fa4211def5855e8261dde0a5cf9c9a2feaa68ff0df"
+    },
+    "mei_romanization": "https://www.routledge.com/Twentieth-century-Chinese-Womens-Poetry-An-Anthology-Anthology/Lin/p/book/9780765623690",
+    "mei_chinese_name": "https://www.chinawriter.com.cn/n1/2016/0627/c404940-28492214.html",
+    "ying_ssu_lu": "https://ci.nii.ac.jp/ncid/BA56558770"
+  },
+  "changed_files": [
+    {
+      "file": "第十五卷/第11章 共产主义体制下的文学（中文）.md",
+      "before_sha256": "f14a028cab33f59c3f1742292e6039ac4dcb5634a15534e971f02ce33d0204bd",
+      "after_sha256": "f723af954bd7e17dece4ce85c3de4c793728cca5f88a68e86f0c4866561e18bc",
+      "previous_chapter_report_sha256": "8498b01da42151f6704fc701fc00d072d41be771c8a8c0b79f13b0b1da0e7062",
+      "historical_structure_report": "reports/volume15/2026-11-08_第11章根代理结构复核.json",
+      "historical_structure_report_sha256": "79c5e47688cccbbfb8f07d72f01fd92f490576f36ad2f24ac469ce94e9962fb9",
+      "changes": [
+        {
+          "from": "还有Mei Shao-ching，其《问》",
+          "to": "还有梅绍静（Mei Shao-ching），她的《问》",
+          "count": 1,
+          "line_numbers": [
+            872
+          ],
+          "source": "源730／印808；中国作协会员资料与双转写对照"
+        },
+        {
+          "from": "名为Lei Wen的诗人于1979年12月写下的诗",
+          "to": "雷雯（Lei Wen）于1979年12月写下的诗",
+          "count": 1,
+          "line_numbers": [
+            872
+          ],
+          "source": "源730／印808；同卷原书参考书目 bib-904-05"
+        },
+        {
+          "from": "Lei Wen, “Hsiao-shih i-shu” (A handful of poems), *Shih-k'an*,",
+          "to": "Lei Wen（雷雯），“Hsiao-shih i-shu”（《小诗一束》），*Shih-k'an*（《诗刊》），",
+          "count": 1,
+          "line_numbers": [
+            1024
+          ],
+          "source": "第54注；bib-904-05，保留原转写和刊期"
+        }
+      ]
+    },
+    {
+      "file": "第十五卷/书目述评（中文）.md",
+      "before_sha256": "d1148a7623c2ae1cd869e9f89b30cd7a7003a56a33e814c2501d00e0e31be34a",
+      "after_sha256": "c935df8810dec08c49d460068686fb8427a4d35e5de79cd2512ae9c529517403",
+      "previous_chapter_report_sha256": "28f4255cc2c329ecbe5a7aa77e4adf52e09b16bd824e6212c2816b408a966f14",
+      "historical_structure_report": "reports/volume15/2026-11-09_书目述评根代理结构复核.json",
+      "historical_structure_report_sha256": "2750472270970c67bdd1d6e4418f68d82c0f6da10f62e9df7d275f2a20130912",
+      "changes": [
+        {
+          "from": "中国大陆的戏曲改革",
+          "to": "中国大陆的戏剧改革",
+          "count": 2,
+          "line_numbers": [
+            220,
+            282
+          ],
+          "source": "源844／印922、源854／印932；bib-868-18"
+        },
+        {
+          "from": "Chao Ts'ung的*Chung-kuo ta-lu",
+          "to": "赵聪（Chao Ts'ung）的*Chung-kuo ta-lu",
+          "count": 2,
+          "line_numbers": [
+            220,
+            282
+          ],
+          "source": "同一出版物；bib-868-18"
+        },
+        {
+          "from": "（沉思录：怀念叶剑英）",
+          "to": "（萦思录：怀念叶剑英）",
+          "count": 1,
+          "line_numbers": [
+            125
+          ],
+          "source": "人物传记书目；bib-945-04及CiNii BA56558770"
+        },
+        {
+          "from": "Yeh Yung-lieh, *Chang Ch'un-ch'iao",
+          "to": "叶永烈（Yeh Yung-lieh），*Chang Ch'un-ch'iao",
+          "count": 1,
+          "line_numbers": [
+            125
+          ],
+          "source": "对应《张春桥浮沉史》；bib-944-15"
+        },
+        {
+          "from": "Lin Man-shu等的*Chung-kuo tang-tai wen-hsueh shih-kao*",
+          "to": "林曼叔（Lin Man-shu）等编写的*Chung-kuo tang-tai wen-hsueh shih-kao*",
+          "count": 1,
+          "line_numbers": [
+            282
+          ],
+          "source": "原著作序；同卷书目林曼叔条"
+        },
+        {
+          "from": "Chang Chung等，*Tang-tai wen-hsueh kai-kuan*",
+          "to": "张钟（Chang Chung）等编写的*Tang-tai wen-hsueh kai-kuan*",
+          "count": 1,
+          "line_numbers": [
+            284
+          ],
+          "source": "当代文学概观；同卷书目张钟条"
+        },
+        {
+          "from": "*Tang-tai tso-chia p'ing-lun*（当代作家评论）",
+          "to": "*Tang-tai tso-chia p'ing-lun*（当代作家评论专号）",
+          "count": 1,
+          "line_numbers": [
+            284
+          ],
+          "source": "书目原条全文：當代作家評論專號；说明源述评亦列为专号"
+        },
+        {
+          "from": "Yeh Wei-lien编，*Chung-kuo hsien-tai tso-chia lun*",
+          "to": "叶维廉（Yeh Wei-lien）编，*Chung-kuo hsien-tai tso-chia lun*",
+          "count": 1,
+          "line_numbers": [
+            284
+          ],
+          "source": "bib-944-14；中国现代作家论"
+        },
+        {
+          "from": "Wei T'ien-ts'ung编，*Hsiang-t'u wen-hsueh t'ao-lun chi*",
+          "to": "尉天骢（Wei T'ien-ts'ung）编，*Hsiang-t'u wen-hsueh t'ao-lun chi*",
+          "count": 1,
+          "line_numbers": [
+            284
+          ],
+          "source": "bib-940-10；乡土文学讨论集"
+        }
+      ]
+    }
+  ],
+  "independent_professional_review": false,
+  "poetry_original_text_claim": false,
+  "unchanged_exceptions": [
+    "原卷同版第1章缺失；另版补译明确标识。",
+    "原书词汇索引缺失，未取得可核的同版全文。",
+    "第5章原书458缺行、图7低清及未辨字符、第11章原书785遮损、尾声注4无释文，保留明示。",
+    "诗及中文史料依英文回译；本轮核名不等于恢复原文。"
+  ],
+  "manuscripts_checked": {
+    "书目述评（中文）.md": {
+      "sha256": "c935df8810dec08c49d460068686fb8427a4d35e5de79cd2512ae9c529517403",
+      "pdf_page_anchors": 50,
+      "references": 0,
+      "definitions": 0
+    },
+    "卷首（中文）.md": {
+      "sha256": "3c8d44eec7b3e9a2d6713a977ec0c98e084214a4738e03487cce255f5d446b5a",
+      "pdf_page_anchors": 26,
+      "references": 0,
+      "definitions": 0
+    },
+    "参考书目（中文）.md": {
+      "sha256": "394aa76caa7c24af77d540be2bdda04b2fc549b95e1d5d1ecda952036ad4a31b",
+      "pdf_page_anchors": 86,
+      "references": 0,
+      "definitions": 0
+    },
+    "尾声 统一的重负（中文）.md": {
+      "sha256": "a3a2c1ac48fe2c5fdad0ddb33f0b9b0a77bca27e87ac7c4e75dd97db6b5b93eb",
+      "pdf_page_anchors": 8,
+      "references": 10,
+      "definitions": 10
+    },
+    "第01章 毛泽东思想：1949—1976（补译·中文）.md": {
+      "sha256": "78598df78a150f04a0e329586c3c50d02ab66d3aa3a06cf91df6555827e98268",
+      "pdf_page_anchors": 99,
+      "references": 264,
+      "definitions": 264
+    },
+    "第02章 危机中的中国政权（中文）.md": {
+      "sha256": "f3a292f28bbbd4bef6e0cfc584ea885256600fded5a3c23f15c76682c0554267",
+      "pdf_page_anchors": 111,
+      "references": 170,
+      "definitions": 170
+    },
+    "第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md": {
+      "sha256": "0de0f7a3526cbe8c1255b867e8d2ef8d85d45d2f6a0745c554283eb0a809707a",
+      "pdf_page_anchors": 85,
+      "references": 253,
+      "definitions": 253
+    },
+    "第04章 毛泽东的接班问题与毛主义的终结（中文）.md": {
+      "sha256": "fd4cc6638882fdf02ee32c2c4a8299b7d868b3829f3fa1b0fcc58f3213251fe4",
+      "pdf_page_anchors": 97,
+      "references": 337,
+      "definitions": 337
+    },
+    "第05章 向美国开放（中文）.md": {
+      "sha256": "c10ed769bd8585c0c8956b8d13345d84725d89c590ca55bf8fdd49b8f1222cb8",
+      "pdf_page_anchors": 71,
+      "references": 125,
+      "definitions": 125
+    },
+    "第06章 中国经济政策及其成效（中文）.md": {
+      "sha256": "3c5a5b75e021c6e1ce4c024658273ed04e8386e0309b6678189bea7fec265ed7",
+      "pdf_page_anchors": 65,
+      "references": 66,
+      "definitions": 66
+    },
+    "第07章 教育（中文）.md": {
+      "sha256": "8efaa89d8a60482ef7c234f9dc5f20bc7cf2a09d6db7ea69f972851df19076b2",
+      "pdf_page_anchors": 54,
+      "references": 54,
+      "definitions": 54
+    },
+    "第08章 创作与政治（中文）.md": {
+      "sha256": "4883e195af0830ea99ede6a420e981ae307b395953971ad8ddfd6f8523d15094",
+      "pdf_page_anchors": 23,
+      "references": 29,
+      "definitions": 29
+    },
+    "第09章 共产主义体制下的农村（中文）.md": {
+      "sha256": "96b437925c0e66020c603be0a03423c251b5a60335495d939269754d47241147",
+      "pdf_page_anchors": 63,
+      "references": 110,
+      "definitions": 110
+    },
+    "第10章 中华人民共和国的城市生活（中文）.md": {
+      "sha256": "a1833950d7509dca13a82b346f60583d30104f8812bcf9a9b75cca6f56013203",
+      "pdf_page_anchors": 61,
+      "references": 78,
+      "definitions": 78
+    },
+    "第11章 共产主义体制下的文学（中文）.md": {
+      "sha256": "864cb9dda7533fa1e973e5f353b9e723dc5dd38f7faa2b68f4849c0e4b3df5da",
+      "pdf_page_anchors": 70,
+      "references": 58,
+      "definitions": 58
+    },
+    "第12章 国民党统治下的台湾：1949—1982年（中文）.md": {
+      "sha256": "feae3296f479faf5edc589c028553d6ae6669a26e2dc3105c9c9fd427d4a8713",
+      "pdf_page_anchors": 60,
+      "references": 37,
+      "definitions": 37
+    },
+    "第一部分 文化大革命：中国陷入动荡，1966—1969年（中文）.md": {
+      "sha256": "0c1d8cf8b94c1669bf62a5b8655895221e3365672da1de9fdc468bb6f72abd6d",
+      "pdf_page_anchors": 2,
+      "references": 0,
+      "definitions": 0
+    },
+    "第三部分 文化大革命及其余波（中文）.md": {
+      "sha256": "16d10195e9f91b5e9971903fb62aab22cc37eda63797292dd856035f9e8814a0",
+      "pdf_page_anchors": 2,
+      "references": 0,
+      "definitions": 0
+    },
+    "第二部分 文化大革命：接班之争，1969—1982年（中文）.md": {
+      "sha256": "da96dde20a6c30c47547a3be88d703805b0d1b6ecade28036f4a4154d5ab36e6",
+      "pdf_page_anchors": 2,
+      "references": 0,
+      "definitions": 0
+    },
+    "第五部分 分离的省份（中文）.md": {
+      "sha256": "f07451d87a97075db638480f3f3a60611cc85fb1d53576e9fbdf90941337c431",
+      "pdf_page_anchors": 2,
+      "references": 0,
+      "definitions": 0
+    },
+    "第四部分 共产主义体制下的生活与文学（中文）.md": {
+      "sha256": "3cd2e2c78337cfc4d19d05e9cf34593022c792da87474cc7114ebf9fad529cd0",
+      "pdf_page_anchors": 2,
+      "references": 0,
+      "definitions": 0
+    },
+    "附录 会议与领导人（中文）.md": {
+      "sha256": "03830bbb1a920ac3a2ed0ef743b51177791887a13d5ea24acbaf8fcdebf06961",
+      "pdf_page_anchors": 6,
+      "references": 95,
+      "definitions": 33
+    }
+  },
+  "notes": {
+    "defined": 1624,
+    "references": 1686,
+    "visible_original_definitions": 1623,
+    "translated_placeholder": [
+      "epi-4"
+    ]
+  },
+  "publication_notice_updates": [
+    {
+      "file": "第十五卷/第07章 教育（中文）.md",
+      "previous_markdown_sha256": "98fad93d6de2682455c20a7a1c80ce5ce64b772bc10a0dae04c778dde522b136",
+      "markdown_sha256": "1d8ad78e0c38b0a38743f27bbbd82c3a047d4f06964b55f762ea14527c963974",
+      "previous_report_sha256": "5c7f26b3306158275e25516f18c6bd10802fa5c3b55494625dc028e4b6e520e5",
+      "from": "当前为分块续译的维护稿，实际完成范围见翻译进度。",
+      "to": "本章包括原书正文、三张统计表及五十四条原注。"
+    },
+    {
+      "file": "第十五卷/第08章 创作与政治（中文）.md",
+      "previous_markdown_sha256": "6cab4d6cb244690d1a6ec27e1e8eaa1106e9b33ea9f0b0ea9fdc9bf310218afa",
+      "markdown_sha256": "d8489dff49bd5a11784f7419164b8be7c4e52ce936b557a8a0f9ce70726d58a7",
+      "previous_report_sha256": "5a306a420e4e6830644fd06518f47ac5835bc0fb67d64f5b36348dcdb3b2bfc8",
+      "from": "当前为分块续译的维护稿，实际完成范围见翻译进度。",
+      "to": "本章包括原书正文及二十九条原注，均按原次序排印。"
+    },
+    {
+      "file": "第十五卷/第11章 共产主义体制下的文学（中文）.md",
+      "previous_markdown_sha256": "f723af954bd7e17dece4ce85c3de4c793728cca5f88a68e86f0c4866561e18bc",
+      "markdown_sha256": "864cb9dda7533fa1e973e5f353b9e723dc5dd38f7faa2b68f4849c0e4b3df5da",
+      "previous_report_sha256": "9463728558a68cc60d13bdf21f38d327e3d0b5f39d038b87fabfe3a5113a13fe",
+      "from": "，尚待合并PDF核验。",
+      "to": "，原注可由正文点击查阅。"
+    },
+    {
+      "file": "第十五卷/第12章 国民党统治下的台湾：1949—1982年（中文）.md",
+      "previous_markdown_sha256": "f2d1209a6dcc03cf6b8309275af2d12aa66264e7bf8851a104eb1bedb32d21b2",
+      "markdown_sha256": "feae3296f479faf5edc589c028553d6ae6669a26e2dc3105c9c9fd427d4a8713",
+      "previous_report_sha256": "7054fa9a620d62ec2724629d1fa835f9ea3816007735bd82923f801ce30e7c7f",
+      "from": "，尚待合并PDF核验。",
+      "to": "，原注可由正文点击查阅。"
+    },
+    {
+      "id": "bib-945-21",
+      "before_markdown_sha256": "c497321e1e8cad92f12b48249812f4381c1558c71f69a9179080d05db2af548a",
+      "after_markdown_sha256": "394aa76caa7c24af77d540be2bdda04b2fc549b95e1d5d1ecda952036ad4a31b",
+      "previous_inventory_sha256": "0fac8da3002cff637cf127fa4211def5855e8261dde0a5cf9c9a2feaa68ff0df",
+      "previous_report_sha256": "cdaa31e4b9f6737cd356797fd553be0baca6792bb1d3eaa9baacc4f371e2f06e",
+      "change": "回看末页书目及945源图，补校俄文书名的中译题释和末位作者首字母。"
+    }
+  ],
+  "lf_normalization": [
+    {
+      "file": "第十五卷/第03章 中国与苏联的对峙：中国内亚边疆的战争与外交（中文）.md",
+      "old_sha256": "34115770d029ca2cd6f37ab7d3ccf929f324f66675d582eca6fa0a9ff01809f5",
+      "new_sha256": "0de0f7a3526cbe8c1255b867e8d2ef8d85d45d2f6a0745c554283eb0a809707a",
+      "only_line_endings": true
+    },
+    {
+      "file": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
+      "old_sha256": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74",
+      "new_sha256": "fd4cc6638882fdf02ee32c2c4a8299b7d868b3829f3fa1b0fcc58f3213251fe4",
+      "only_line_endings": true
+    },
+    {
+      "file": "第十五卷/第05章 向美国开放（中文）.md",
+      "old_sha256": "82e3e930b9db1834c3d3f4217a041703216d8208002cd9103d9f4be04bc2d2c7",
+      "new_sha256": "c10ed769bd8585c0c8956b8d13345d84725d89c590ca55bf8fdd49b8f1222cb8",
+      "only_line_endings": true
+    },
+    {
+      "file": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
+      "old_sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c",
+      "new_sha256": "3c5a5b75e021c6e1ce4c024658273ed04e8386e0309b6678189bea7fec265ed7",
+      "only_line_endings": true
+    },
+    {
+      "file": "第十五卷/第07章 教育（中文）.md",
+      "old_sha256": "1d8ad78e0c38b0a38743f27bbbd82c3a047d4f06964b55f762ea14527c963974",
+      "new_sha256": "8efaa89d8a60482ef7c234f9dc5f20bc7cf2a09d6db7ea69f972851df19076b2",
+      "only_line_endings": true
+    },
+    {
+      "file": "第十五卷/第08章 创作与政治（中文）.md",
+      "old_sha256": "d8489dff49bd5a11784f7419164b8be7c4e52ce936b557a8a0f9ce70726d58a7",
+      "new_sha256": "4883e195af0830ea99ede6a420e981ae307b395953971ad8ddfd6f8523d15094",
+      "only_line_endings": true
+    }
+  ]
+}

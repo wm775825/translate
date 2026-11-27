@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-08",
+  "scope": "第3章附录表1—3英文原表技术转录、原图保留及独立技术逐格比较，不译中文、不做外部统计真实性审计。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "directory_source_pdf_page": 13,
+  "directory_source_printed_page": "xiii",
+  "directory_original_image_viewed": "tmp/volume15/source-visual/p13.png",
+  "tables": [
+    {
+      "table_number": 1,
+      "pdf_page": 219,
+      "nominal_printed_page": 297,
+      "caption": "Soviet and Chinese force levels,1969-1976[a]",
+      "manifest": "data/volume15/table-01-source.json",
+      "manifest_sha256": "921ba03486f7f3e0258059421c18c4c494dcb930826bef286e0ee19bb9139416",
+      "original_asset": "第十五卷/assets/table-01-source-page-p219.tiff",
+      "original_asset_sha256": "6e876f99cb643c2ad33e185b95560e064c4490cfd02abb116338fdfb05fe49ef",
+      "table_crop": "第十五卷/assets/table-01-source-p219.png",
+      "table_crop_sha256": "079b2582521d4b4f4dee9452d8c19a984c99dded2b36f2c7f155c197968c5708",
+      "original_stream_preserved": true,
+      "resampled": false,
+      "source_cautions": [
+        {
+          "cell": "Soviet Union/Change/Border Troops",
+          "visible": " +0",
+          "handling": "原图确+0，未按250到300重算为+50。"
+        }
+      ]
+    },
+    {
+      "table_number": 2,
+      "pdf_page": 221,
+      "nominal_printed_page": 299,
+      "caption": "Soviet and Chinese force dispositions,1969-1976(divisions)",
+      "manifest": "data/volume15/table-02-source.json",
+      "manifest_sha256": "a27397966f2538d74cbf716aecaacefd69130eeb4b1a137afe7afbb6b5cc2f58",
+      "original_asset": "第十五卷/assets/table-02-source-page-p221.tiff",
+      "original_asset_sha256": "e6d160999aa12a56afd8b33ed28a119082576c52bba97d7c6c6df00d191c6dc9",
+      "table_crop": "第十五卷/assets/table-02-source-p221.png",
+      "table_crop_sha256": "2d7248c5dc2ead19e872503775ad26a6b3c403df4e0a699271a1cf4f65f41b9b",
+      "original_stream_preserved": true,
+      "resampled": false,
+      "source_cautions": [
+        {
+          "cell": "China/Change/Tibet",
+          "visible": "+5",
+          "handling": "原图确+5，未按首末3与6重算。"
+        },
+        {
+          "cell": "Soviet Union/Change/Soviet Far East",
+          "visible": "21",
+          "handling": "原图未见前导加号，保留21。"
+        }
+      ]
+    },
+    {
+      "table_number": 3,
+      "pdf_page": 222,
+      "nominal_printed_page": 300,
+      "caption": "Soviet and Chinese nuclear delivery vehicles,1969-1976",
+      "manifest": "data/volume15/table-03-source.json",
+      "manifest_sha256": "34dc9fcd8ab3298620a5fbd572bd92a40dac34b5b7f26d1adb34a61a16852748",
+      "original_asset": "第十五卷/assets/table-03-source-page-p222.tiff",
+      "original_asset_sha256": "31b416f6002f5bd3e58e007fd5e3d32e2322038f454dadd24fa03574ce2ca65f",
+      "table_crop": "第十五卷/assets/table-03-source-p222.png",
+      "table_crop_sha256": "ececb4a5877dd06bd6345139e557db48039881446a74871e9a46d05b41d4db8a",
+      "original_stream_preserved": true,
+      "resampled": false,
+      "source_cautions": [
+        {
+          "cell": "China/1970-71/Total",
+          "visible": "120-60",
+          "handling": "原图明确如此，按图保留，不按同排部件重新求和或推成其他范围。"
+        }
+      ]
+    }
+  ],
+  "english_table_data": "data/volume15/chapter03-tables-01-03-english.json",
+  "english_table_data_sha256": "98e39a1a9f9da703ca52d8ab30266f0e424919bbf2e2c24fcbd95f0261d51159",
+  "principal_visual_scope": [
+    "tmp/volume15/main-visual/table-01-table-preview-native.png",
+    "tmp/volume15/main-visual/table-02-soviet-native.png",
+    "tmp/volume15/main-visual/table-02-china-native.png",
+    "tmp/volume15/main-visual/table-03-table-preview-native.png",
+    "第十五卷/assets/table-01-source-p219.png",
+    "第十五卷/assets/table-02-source-p221.png",
+    "第十五卷/assets/table-03-source-p222.png"
+  ],
+  "independent_technical_review": {
+    "agent": "verify_chapter3_early_notes",
+    "row_labels_checked": 49,
+    "non_year_data_cells_checked": 357,
+    "blank_null_cells_included": 4,
+    "table02_letter_a_cells_checked": 7,
+    "differences_found": 0,
+    "actual_viewed_full_native_pngs": [
+      "第十五卷/assets/table-01-source-p219.png",
+      "第十五卷/assets/table-02-source-p221.png",
+      "第十五卷/assets/table-03-source-p222.png"
+    ],
+    "note": "表2第二次以original detail看完整原尺寸；不表示独立专业统计审计。"
+  },
+  "original_print_cautions": [
+    "表1苏联Border Troops Change原图+0，不按250到300重算。",
+    "表2中国Tibet Change原图+5，不按首末3和6重算。",
+    "表2苏联Soviet Far East Change原图21，未见前导加号。",
+    "表3中国1970—71 Total原图120—60，不按部件求和或推为其他范围。"
+  ],
+  "table_layout_details": [
+    "所有年份、加减号、约数c.、区间、字母原表注及原空白均单独保留。",
+    "表2Soviet1968—69首四格是原留空，JSON为null，不改成零。",
+    "表2Sino-Soviet border分组横表头在JSON显式保留；英文布局底稿用明确标为Layout的技术说明标出横跨列，不冒充作者正文。",
+    "表2整页横向表格未见图内原页码，299据目录及插页位置记录为名义定位。"
+  ],
+  "extraction_script": "scripts/extract_volume15_tables123.py",
+  "limits": "技术两次比图只证明表格转录一致；不表示原书数值或外部军力数据已核真，不表示中文稿校订或PDF排版通过。"
+}

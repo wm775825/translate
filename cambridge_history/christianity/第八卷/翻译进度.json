@@ -49,7 +49,16 @@
       "translated_notes": 4,
       "source_note_calls": 4,
       "editorial_note_calls": [],
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-28T01:26:38+08:00",
+        "scope": "复核教皇制度、世俗权力与各地教会的关系。",
+        "source_language_revision_chapters": [
+          2
+        ],
+        "current_round_report": "../reports/optimization/volume8-p1.json",
+        "pdf_sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d"
+      }
     },
     {
       "chapter": 3,
@@ -94,7 +103,16 @@
       "source_note_calls": 23,
       "editorial_note_calls": [],
       "review_status": "full_source_comparison_completed_and_corrected",
-      "reviewed_source_pdf_pages": 17
+      "reviewed_source_pdf_pages": 17,
+      "optimization_review": {
+        "date": "2026-11-28T01:26:38+08:00",
+        "scope": "逐页核对自愿结社、苏格兰教会分裂、爱尔兰自治及英美教会的社会事工。",
+        "source_language_revision_chapters": [
+          4
+        ],
+        "current_round_report": "../reports/optimization/volume8-p1.json",
+        "pdf_sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d"
+      }
     },
     {
       "chapter": 5,
@@ -116,7 +134,16 @@
       "source_note_calls": 24,
       "editorial_note_calls": [],
       "review_status": "full_source_comparison_completed_and_corrected",
-      "reviewed_source_pdf_pages": 14
+      "reviewed_source_pdf_pages": 14,
+      "optimization_review": {
+        "date": "2026-11-28T01:26:38+08:00",
+        "scope": "逐页核对法国、意大利与英格兰信众敬礼的传承、改变及罗马教廷的作用。",
+        "source_language_revision_chapters": [
+          5
+        ],
+        "current_round_report": "../reports/optimization/volume8-p1.json",
+        "pdf_sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d"
+      }
     },
     {
       "chapter": 6,
@@ -138,7 +165,12 @@
       "source_note_calls": 34,
       "editorial_note_calls": [],
       "review_status": "full_source_comparison_completed_and_corrected",
-      "reviewed_source_pdf_pages": 19
+      "reviewed_source_pdf_pages": 19,
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T16:55:26+08:00",
+        "record": "../reports/optimization/volume8-p0.json"
+      }
     },
     {
       "chapter": 7,
@@ -160,7 +192,12 @@
       "source_note_calls": 0,
       "editorial_note_calls": [],
       "review_status": "full_source_comparison_completed_and_corrected",
-      "reviewed_source_pdf_pages": 18
+      "reviewed_source_pdf_pages": 18,
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T16:55:26+08:00",
+        "record": "../reports/optimization/volume8-p0.json"
+      }
     },
     {
       "chapter": 8,
@@ -182,7 +219,12 @@
       "source_note_calls": 9,
       "editorial_note_calls": [],
       "review_status": "full_source_comparison_completed_and_corrected",
-      "reviewed_source_pdf_pages": 15
+      "reviewed_source_pdf_pages": 15,
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T16:55:26+08:00",
+        "record": "../reports/optimization/volume8-p0.json"
+      }
     },
     {
       "chapter": 9,
@@ -204,7 +246,16 @@
       "source_note_calls": 2,
       "editorial_note_calls": [],
       "review_status": "full_source_comparison_completed_and_corrected",
-      "reviewed_source_pdf_pages": 6
+      "reviewed_source_pdf_pages": 6,
+      "optimization_review": {
+        "date": "2026-11-28T01:26:38+08:00",
+        "scope": "逐页核对诗歌、文学作品与作家信仰，重整书名、人物和叙事之间的关系。",
+        "source_language_revision_chapters": [
+          9
+        ],
+        "current_round_report": "../reports/optimization/volume8-p1.json",
+        "pdf_sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d"
+      }
     },
     {
       "chapter": 10,
@@ -226,7 +277,12 @@
       "source_note_calls": 33,
       "editorial_note_calls": [],
       "review_status": "full_source_comparison_completed_and_corrected",
-      "reviewed_source_pdf_pages": 22
+      "reviewed_source_pdf_pages": 22,
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T16:55:26+08:00",
+        "record": "../reports/optimization/volume8-p0.json"
+      }
     },
     {
       "chapter": 11,
@@ -646,7 +702,16 @@
       "translated_notes": 0,
       "source_note_calls": 0,
       "editorial_note_calls": [],
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-28T01:26:38+08:00",
+        "scope": "逐页复核中国本土传教者、朝鲜平信徒及日本隐匿基督徒，补足教会领导、信仰传承与时代背景。",
+        "source_language_revision_chapters": [
+          30
+        ],
+        "current_round_report": "../reports/optimization/volume8-p1.json",
+        "pdf_sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d"
+      }
     },
     {
       "chapter": 31,
@@ -667,7 +732,12 @@
       "translated_notes": 2,
       "source_note_calls": 2,
       "editorial_note_calls": [],
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T16:55:26+08:00",
+        "record": "../reports/optimization/volume8-p0.json"
+      }
     },
     {
       "chapter": 32,
@@ -688,7 +758,16 @@
       "translated_notes": 52,
       "source_note_calls": 52,
       "editorial_note_calls": [],
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-28T01:26:38+08:00",
+        "scope": "核对菲律宾殖民教会、民间叙事及民族意识的形成。",
+        "source_language_revision_chapters": [
+          32
+        ],
+        "current_round_report": "../reports/optimization/volume8-p1.json",
+        "pdf_sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d"
+      }
     },
     {
       "chapter": 33,
@@ -751,7 +830,16 @@
       "translated_notes": 15,
       "source_note_calls": 15,
       "editorial_note_calls": [],
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-28T01:26:38+08:00",
+        "scope": "核对殖民背景、道义经济与非洲基督徒自身的行动，区分传教士与本地领袖。",
+        "source_language_revision_chapters": [
+          35
+        ],
+        "current_round_report": "../reports/optimization/volume8-p1.json",
+        "pdf_sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d"
+      }
     },
     {
       "chapter": 36,
@@ -772,7 +860,16 @@
       "translated_notes": 14,
       "source_note_calls": 14,
       "editorial_note_calls": [],
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-28T01:26:38+08:00",
+        "scope": "逐页复核1914年合一运动、国教地位、民族认同以及作者从战前处境出发的判断。",
+        "source_language_revision_chapters": [
+          36
+        ],
+        "current_round_report": "../reports/optimization/volume8-p1.json",
+        "pdf_sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d"
+      }
     }
   ],
   "other_sections": [
@@ -918,11 +1015,11 @@
   "translated_notes": 810,
   "translated_source_pdf_pages": 702,
   "next_chapter": null,
-  "current_stage": "中文校订版：一致性校订、重点原文复核及版面校核完成。",
-  "next_work": "本轮对齐已完成；校订范围见版本对齐记录。",
-  "updated_at": "2026-10-31T23:20:55",
+  "current_stage": "阶段4完成第2、4、5、9、30、32、35、36章修订。其中第4、5、9、30、36章逐页对照英文，第2、32、35章通读中文并重点回查原文。",
+  "next_work": "本卷指南所列P0、P1章均已完成。",
+  "updated_at": "2026-11-28T01:26:38+08:00",
   "current_pdf": "../output/pdf/08 世界基督教（1815-1914）（中文校订版）.pdf",
-  "current_pdf_pages": 627,
+  "current_pdf_pages": 646,
   "current_pdf_chapters": 36,
   "current_pdf_chapter_numbers": [
     1,
@@ -964,7 +1061,7 @@
   ],
   "current_pdf_source_pages": 702,
   "current_pdf_notes": 810,
-  "current_pdf_sha256": "5859eca323b0e91ff1c588da6ce1b7ea4d0c1ad2560b9e7a516ad185cfa880d7",
+  "current_pdf_sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d",
   "final_pdf_verified": true,
   "total_original_notes": 810,
   "english_conversion_status": "all_702_pages_source_checked_with_recovered_notes_and_backmatter",
@@ -974,41 +1071,231 @@
   "source_note_gap_pending_review": {},
   "content_review_complete": true,
   "translation_scope_notice": "36章正文、卷首说明及原注说明文字均已译出；书目按学术惯例保留作者、原题名与出版信息，索引译出主题、机构、地名及交叉参照，多数人名保留原文。",
-  "content_review_note": "逐章对照英文原文完成初译；第3—10章另逐页复核语义、术语与表达。已修复提取时漏识的17条脚注，合计810条；书目与索引经版面重构并核对数字。专业译者精校待进行。",
+  "content_review_note": "逐章对照英文原文完成初译；第3—10章另逐页复核语义、术语与表达。已修复提取时漏识的17条脚注，合计810条；书目与索引经版面重构并核对数字。专业译者精校待进行。 阶段1对照源PDF第101—152、159—180、530—544页，逐段修订第6、7、8、10、31章，通读五章中文；核对相关解释性原注、跨页接续、专名、数量与年代归属。 阶段4完成第2、4、5、9、30、32、35、36章修订。其中第4、5、9、30、36章逐页对照英文，第2、32、35章通读中文并重点回查原文。",
   "complete_chinese_file": "08 世界基督教（1815-1914）（中文全译）.md",
-  "final_checked_at": "2026-10-31T23:20:54+08:00",
+  "final_checked_at": "2026-11-28T01:26:38+08:00",
   "revision_alignment_complete": true,
   "version_label": "中文校订版",
   "common_review_scope": "本套“中文校订版”表示已完成译文整理、主要术语一致性检查、重点原文复核以及结构和版面校核；未进行全卷独立专业逐句精校，也未据其他史料逐项核定原书事实。",
   "professional_proofreading_complete": false,
   "comprehensive_independent_sentence_review": false,
   "alignment_record": "版本对齐记录.json",
-  "last_alignment_checked_at": "2026-10-31T23:20:54+08:00",
+  "last_alignment_checked_at": "2026-11-28T01:26:38+08:00",
   "pdf_export": {
     "status": "complete",
     "file": "../output/pdf/08 世界基督教（1815-1914）（中文校订版）.pdf",
-    "pages": 627,
-    "bytes": 5026034,
-    "sha256": "5859eca323b0e91ff1c588da6ce1b7ea4d0c1ad2560b9e7a516ad185cfa880d7",
-    "date": "2026-10-31",
-    "qa": "全文文字覆盖、注释及内部链接、字体和页边界检查通过；本轮视觉范围见版本对齐记录。",
+    "pages": 646,
+    "bytes": 5129998,
+    "sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d",
+    "date": "2026-11-28",
+    "qa": {
+      "pages": 646,
+      "sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d",
+      "text_fragments_checked": 8916,
+      "links": 7586,
+      "missing_paragraphs": [],
+      "broken_internal_links": [],
+      "link_rectangles_outside_page": [],
+      "words_outside_page": [],
+      "words_outside_margins": [],
+      "outline_roots": 44,
+      "font_preflight": {}
+    },
     "visual_review": {
-      "checked_at": "2026-10-31T23:20:54+08:00",
-      "pdf_sha256": "5859eca323b0e91ff1c588da6ce1b7ea4d0c1ad2560b9e7a516ad185cfa880d7",
-      "contact_sheets_actually_viewed": [],
-      "all_pages_contact_reviewed": false,
-      "thumbnail_pages_viewed": 0,
+      "checked_at": "2026-11-28T01:26:38+08:00",
+      "pdf_sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d",
+      "contact_sheets_rendered": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png",
+        "contact-10.png",
+        "contact-11.png"
+      ],
+      "enlarged_pages_rendered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        21,
+        29,
+        30,
+        32,
+        37,
+        43,
+        45,
+        46,
+        64,
+        66,
+        70,
+        74,
+        76,
+        77,
+        79,
+        82,
+        85,
+        87,
+        88,
+        104,
+        121,
+        136,
+        138,
+        139,
+        141,
+        142,
+        161,
+        176,
+        189,
+        203,
+        204,
+        217,
+        232,
+        241,
+        259,
+        275,
+        295,
+        311,
+        326,
+        345,
+        357,
+        372,
+        386,
+        387,
+        400,
+        413,
+        426,
+        446,
+        448,
+        454,
+        461,
+        463,
+        464,
+        478,
+        480,
+        484,
+        488,
+        490,
+        491,
+        507,
+        521,
+        523,
+        528,
+        534,
+        536,
+        537,
+        539,
+        540,
+        541,
+        543,
+        544,
+        603,
+        646
+      ],
+      "contact_sheets_actually_viewed": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png",
+        "contact-10.png",
+        "contact-11.png"
+      ],
+      "thumbnail_pages_viewed": 646,
       "enlarged_pages_actually_viewed": [
         1,
         2,
         3,
-        627
+        4,
+        5,
+        21,
+        29,
+        30,
+        32,
+        37,
+        43,
+        45,
+        46,
+        64,
+        66,
+        70,
+        74,
+        76,
+        77,
+        79,
+        82,
+        85,
+        87,
+        88,
+        104,
+        121,
+        136,
+        138,
+        139,
+        141,
+        142,
+        161,
+        176,
+        189,
+        203,
+        204,
+        217,
+        232,
+        241,
+        259,
+        275,
+        295,
+        311,
+        326,
+        345,
+        357,
+        372,
+        386,
+        387,
+        400,
+        413,
+        426,
+        446,
+        448,
+        454,
+        461,
+        463,
+        464,
+        478,
+        480,
+        484,
+        488,
+        490,
+        491,
+        507,
+        521,
+        523,
+        528,
+        534,
+        536,
+        537,
+        539,
+        540,
+        541,
+        543,
+        544,
+        603,
+        646
       ],
-      "all_changed_text_pages_enlarged": true,
-      "method": "新旧PDF逐页比较提取文字；实际放大检查全部文字变化页及封面、阅读说明、目录、卷末等代表页；页数及书签定位与旧版一致。",
-      "result": "未见裁切、重叠、缺字、图注脱离或异常空白。",
-      "issues_remaining": []
-    }
+      "observations": "实际查看646页的11张联系表及78个放大页，包括全部修订章、章首、章末注、书目起页544、索引首尾603与646。章末留白、双栏断行、页边界及图文关系均符合阅读版式。"
+    },
+    "internal_links": 7586
   },
-  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。"
+  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。",
+  "current_round_report": "../reports/optimization/volume8-p1.json",
+  "last_updated": "2026-11-28T01:26:38+08:00"
 }

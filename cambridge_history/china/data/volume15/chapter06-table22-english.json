@@ -1,0 +1,139 @@
+{
+  "table_number": 22,
+  "pdf_page": 429,
+  "printed_page": 507,
+  "caption": "Heavy and light industry: output and investment (%)",
+  "caption_style": "italic",
+  "years": [
+    "1966–78",
+    "1979–81",
+    "1982–86"
+  ],
+  "left_column_header": null,
+  "units": "%",
+  "groups": [
+    {
+      "heading": null,
+      "rows": [
+        {
+          "label": "Gross value output of industry: total",
+          "values": [
+            "10.2",
+            "7.1",
+            "11.8"
+          ]
+        },
+        {
+          "label": "Heavy industry GVO",
+          "values": [
+            "11.8",
+            "1.3",
+            "12.5"
+          ]
+        },
+        {
+          "label": "Light industry",
+          "values": [
+            "8.3",
+            "14.0",
+            "9.1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Share in capital construction:",
+      "rows": [
+        {
+          "label": "Heavy industry",
+          "values": [
+            "50.0",
+            "40.8",
+            "38.3"
+          ]
+        },
+        {
+          "label": "Light industry",
+          "values": [
+            "5.5",
+            "8.2",
+            "6.4"
+          ]
+        },
+        {
+          "label": "Housing",
+          "values": [
+            "5.7",
+            "19.7",
+            "19.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "sources": "State Statistical Bureau, Statistical yearbook of China, 1986, 373, 375; and State Statistical Bureau, Chung-kuo t'ung-chi chai-yao, 1987, 65–66.",
+  "source_preserved": [
+    "The first row reads Gross value output of industry: total; no missing of was supplied."
+  ],
+  "evidence": "tmp/volume15/chapter06-native/p-429.png",
+  "source_identity": {
+    "pdf_page": 429,
+    "printed_page": 507,
+    "size": [
+      1771,
+      2706
+    ],
+    "stream_sha256": "1fef84249cd12aca86fed49dc525227285670b36e19b1f77b4f897a6e406bcbd",
+    "tiff_sha256": "e353b1261ef5606d4e26466f7fe7bbcb7a471d73951e38c21bbe43ae4c733ac2",
+    "png_sha256": "7ebfdb3c123b683523bee6e22e05681536d97fe36ded56b71603a63c8e48d6cd",
+    "raw_strip_equal": true,
+    "resampled": false
+  },
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核并授权采用的英文原表技术资源；不含中文译文。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 429,
+    "nominal_printed_page": 507,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1771,
+      2706
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "1fef84249cd12aca86fed49dc525227285670b36e19b1f77b4f897a6e406bcbd",
+    "original_xobject_stream_bytes": 27388,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "native_pixels_equal_reviewed_candidate": true,
+    "pdf_rotate": 0,
+    "table_number": 22,
+    "full_original_page_asset": "第十五卷/assets/tables-21-22-source-page-p429.tiff",
+    "full_asset_sha256": "e353b1261ef5606d4e26466f7fe7bbcb7a471d73951e38c21bbe43ae4c733ac2",
+    "cropped_table_asset": "第十五卷/assets/table-22-source-p429.png",
+    "cropped_table_asset_sha256": "8f9cbe620fea6a98f4daa3386638b56d7eecafe26b17704fc311579ddf56bcfb",
+    "crop_box_native_pixels": [
+      160,
+      1470,
+      1640,
+      2150
+    ],
+    "crop_dimensions": [
+      1480,
+      680
+    ],
+    "crop_pixels_sha256": "c5678fe22b097b9be2487382eef2165df922ff3059cb2541e9a784f1e1997de4",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table22-english.json",
+    "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables21-25-english-candidates.json",
+  "historical_candidate_sha256": "8c55463235c6e9de675e8f778991a0715b1248acbb11faa52e16c4d31cfd81b2",
+  "audit_report": "reports/volume15/2026-11-08_第6章426-461技术审计及候选合并.json"
+}

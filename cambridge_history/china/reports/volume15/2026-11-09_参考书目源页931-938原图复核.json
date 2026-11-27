@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-09",
+  "section": "bibliography",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    931,
+    932,
+    933,
+    934,
+    935,
+    936,
+    937,
+    938
+  ],
+  "source_pdf_printed_pages": [
+    1009,
+    1016
+  ],
+  "source_images": {
+    "931": {
+      "path": "tmp/volume15/backmatter-native/p-931.png",
+      "sha256": "a330cca63d362368a530fa464e30e3e3ae3dcd5a36a27b9de3119d9acc99ac4e"
+    },
+    "932": {
+      "path": "tmp/volume15/backmatter-native/p-932.png",
+      "sha256": "6b5bd96a4519fae9885e3da2d2d311138074513ed9de37e9add4604d12314049"
+    },
+    "933": {
+      "path": "tmp/volume15/backmatter-native/p-933.png",
+      "sha256": "355ee508acf2f2ff82a969eda8d453019c75f14e96f38b5f8b7296af903f4225"
+    },
+    "934": {
+      "path": "tmp/volume15/backmatter-native/p-934.png",
+      "sha256": "125bccee92c9a118dda82d14aa68c156e5e6e0e0640336417b48916a23d2c9fd"
+    },
+    "935": {
+      "path": "tmp/volume15/backmatter-native/p-935.png",
+      "sha256": "70edf438c0e0bfaf416276edcfc3fe174418015d402e4c4a01591874a9b38bc7"
+    },
+    "936": {
+      "path": "tmp/volume15/backmatter-native/p-936.png",
+      "sha256": "e203701d9c758556b616a1acddb2d6a291b11eef4fae798081483f909dd2fbb2"
+    },
+    "937": {
+      "path": "tmp/volume15/backmatter-native/p-937.png",
+      "sha256": "dd388ede137be532a1eba20372d09fc754d8ff1b547a00ed595ed47250e110ed"
+    },
+    "938": {
+      "path": "tmp/volume15/backmatter-native/p-938.png",
+      "sha256": "444047811a86b6cfb077d4e169fa8fa698becc851535f617e0ded3d40ac148a4"
+    }
+  },
+  "extra_images_actually_viewed": [
+    "p-931-bib-sun.png",
+    "p-932-bib-tan.png",
+    "p-933-bib-tang.png",
+    "p-935-bib-tong.png"
+  ],
+  "source_pages_json_sha256": "f19d5f7b32f1d995186af2bca9f6d574c4e08f6fe082210c222162ab91c73997",
+  "source_raw_layer_changed": false,
+  "complete_entries_including_previous_page_continuation": 159,
+  "joined_entries": [
+    {
+      "id": "bib-931-19",
+      "pdf_page": 931,
+      "continues_on_pdf_page": 932
+    },
+    {
+      "id": "bib-937-18",
+      "pdf_page": 937,
+      "continues_on_pdf_page": 938
+    }
+  ],
+  "source_repairs": [
+    "931：恢复蘇紹智、馬克思主義研究、孫敦番及原题名；核正September 12和断词，宋健条续至932。",
+    "932：补齐宋健题名、原刊与译刊；恢复頌歌、大公報、臺灣文藝、竹內實、譚宗級等；期刊沿革及卷次说明全译。",
+    "933：恢复鄭謙、湯廼文、馬惟一、陶凱及党史书刊原题名；核正1971、断词。",
+    "934：恢复鄧小平、鄧力羣及原题名；核正1950–1953、1950–1965、1975–1982等。",
+    "935：恢复鐵竹偉、田心源、田間、丁望、丁偉志、石仲泉、董顯光及题名；核正1953、30、1955–56与断词。",
+    "936：恢复鄒讜、杜鵬程、童懷周及书刊题名；核正1895–1945和257–89，原印新形保留。",
+    "937：恢复資料選編；核正1953、1958、1956、1965、95th、modernizations、断词；国会第99届条跨至938。",
+    "938：接全美国国会书目；核正1950—77、1960—77等刊期、委员会名称及断词；英译缩写与改名说明译入。"
+  ],
+  "manuscript_sha256": "52fcd440d40ab5c3e0c8b8ebacbdc3a88bacb9e3f2bddecc1b6867aa82df6d31",
+  "scope": "以逐条清单保留原始提取段及核图后的中文维护稿；核对字形、数字、书刊定位和跨页接续。原始提取层保持不变。译注由当前翻译代理对照原图和原段整理。",
+  "independent_professional_review": false
+}

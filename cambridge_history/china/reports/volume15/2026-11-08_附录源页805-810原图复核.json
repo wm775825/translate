@@ -1,0 +1,320 @@
+{
+  "date": "2026-11-08",
+  "section": "appendices",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    805,
+    806,
+    807,
+    808,
+    809,
+    810
+  ],
+  "before_pages_sha256": "05640f856817a63cd35f21df62525142f7deff0afa021bce6269f2473c544d03",
+  "after_pages_sha256": "77c5155ef45a80e8e9d493ddbb1d4dee0187ad431784220772be131a25f00f97",
+  "applied_count": 33,
+  "total_main_corrections": 2209,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    {
+      "pdf_page": 805,
+      "find": "High-levelformal' Party meetings, 1966—",
+      "replace": "High-level formal^a Party meetings, 1966–1982",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "I-I 2 Aug. 1966",
+      "replace": "1-12 Aug. 1966",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "18-23 F e °- >978",
+      "replace": "18-23 Feb. 1978",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "i)0-ifS6",
+      "replace": "1949–1986",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "ist plenum, 9th CC, Peking*",
+      "replace": "1st plenum, 9th CC, Peking^b",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "ist plenum, 10th CC, Peking*'",
+      "replace": "1st plenum, 10th CC, Peking^bc",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "ist plenum, nth CC, Peking",
+      "replace": "1st plenum, 11th CC, Peking^b",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "2nd plenum, nth CC",
+      "replace": "2nd plenum, 11th CC",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "3rd plenum, 1 ith CC",
+      "replace": "3rd plenum, 11th CC",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "4th plenum, nth CC",
+      "replace": "4th plenum, 11th CC",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "5th plenum, 11 th CC",
+      "replace": "5th plenum, 11th CC",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "6th plenum, nthCC",
+      "replace": "6th plenum, 11th CC",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "7th plenum, nth CC",
+      "replace": "7th plenum, 11th CC",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 805,
+      "find": "ist plenum, 12th CC, Peking*",
+      "replace": "1st plenum, 12th CC, Peking^b",
+      "evidence": "tmp/volume15/backmatter-native/p-805.png",
+      "evidence_sha256": "09c9e3954e228b55dde8a2a633554c21feb69823df4e027bb229207c1771d44b",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 806,
+      "find": "Party leadership, 196j—1969",
+      "replace": "Party leadership, 1965–1969^a",
+      "evidence": "tmp/volume15/backmatter-native/p-806.png",
+      "evidence_sha256": "be1fb581ef4773572b922caaebf912c61490bd377721760b66454d3592363c71",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 806,
+      "find": "196J",
+      "replace": "1965",
+      "evidence": "tmp/volume15/backmatter-native/p-806.png",
+      "evidence_sha256": "be1fb581ef4773572b922caaebf912c61490bd377721760b66454d3592363c71",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 806,
+      "find": "Li Ching-ch'iian",
+      "replace": "Li Ching-ch'uan",
+      "evidence": "tmp/volume15/backmatter-native/p-806.png",
+      "evidence_sha256": "be1fb581ef4773572b922caaebf912c61490bd377721760b66454d3592363c71",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 806,
+      "find": "Hsu Hiang-ch'ien",
+      "replace": "Hsu Hsiang-ch'ien",
+      "evidence": "tmp/volume15/backmatter-native/p-806.png",
+      "evidence_sha256": "be1fb581ef4773572b922caaebf912c61490bd377721760b66454d3592363c71",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 806,
+      "find": "Full memberf",
+      "replace": "Full members^e",
+      "evidence": "tmp/volume15/backmatter-native/p-806.png",
+      "evidence_sha256": "be1fb581ef4773572b922caaebf912c61490bd377721760b66454d3592363c71",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 806,
+      "find": "Alternate   member/",
+      "replace": "Alternate members^e",
+      "evidence": "tmp/volume15/backmatter-native/p-806.png",
+      "evidence_sha256": "be1fb581ef4773572b922caaebf912c61490bd377721760b66454d3592363c71",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 808,
+      "find": "8-io January 1975",
+      "replace": "8-10 January 1975",
+      "evidence": "tmp/volume15/backmatter-native/p-808.png",
+      "evidence_sha256": "955cc353de6f887cdf5a908a55d7de6b1fbce8b355f9bf96c113e5853d97d4d4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 808,
+      "find": "1 ith CCs 3rd plenum",
+      "replace": "11th CC's 3rd plenum",
+      "evidence": "tmp/volume15/backmatter-native/p-808.png",
+      "evidence_sha256": "955cc353de6f887cdf5a908a55d7de6b1fbce8b355f9bf96c113e5853d97d4d4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 808,
+      "find": "n t h CCs 4th plenum",
+      "replace": "11th CC's 4th plenum",
+      "evidence": "tmp/volume15/backmatter-native/p-808.png",
+      "evidence_sha256": "955cc353de6f887cdf5a908a55d7de6b1fbce8b355f9bf96c113e5853d97d4d4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 808,
+      "find": "n t h CCs ;th plenum",
+      "replace": "11th CC's 5th plenum",
+      "evidence": "tmp/volume15/backmatter-native/p-808.png",
+      "evidence_sha256": "955cc353de6f887cdf5a908a55d7de6b1fbce8b355f9bf96c113e5853d97d4d4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 808,
+      "find": "n t h CCs 5th plenum",
+      "replace": "11th CC's 5th plenum",
+      "evidence": "tmp/volume15/backmatter-native/p-808.png",
+      "evidence_sha256": "955cc353de6f887cdf5a908a55d7de6b1fbce8b355f9bf96c113e5853d97d4d4",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 809,
+      "find": "State leaders, ip6;—ipSj",
+      "replace": "State leaders, 1965–1983^a",
+      "evidence": "tmp/volume15/backmatter-native/p-809.png",
+      "evidence_sha256": "33ea2e24be410dcab6d771370def7d650654660c5eca7885785f739e6290d8dc",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 809,
+      "find": "\"975",
+      "replace": "1975",
+      "evidence": "tmp/volume15/backmatter-native/p-809.png",
+      "evidence_sha256": "33ea2e24be410dcab6d771370def7d650654660c5eca7885785f739e6290d8dc",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 809,
+      "find": "Vice beads ofstatc*",
+      "replace": "Vice heads of state^b",
+      "evidence": "tmp/volume15/backmatter-native/p-809.png",
+      "evidence_sha256": "33ea2e24be410dcab6d771370def7d650654660c5eca7885785f739e6290d8dc",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 809,
+      "find": "1964—6}",
+      "replace": "1964–65",
+      "evidence": "tmp/volume15/backmatter-native/p-809.png",
+      "evidence_sha256": "33ea2e24be410dcab6d771370def7d650654660c5eca7885785f739e6290d8dc",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 809,
+      "find": "Jth (26 February-j March 1978)",
+      "replace": "5th (26 February-5 March 1978)",
+      "evidence": "tmp/volume15/backmatter-native/p-809.png",
+      "evidence_sha256": "33ea2e24be410dcab6d771370def7d650654660c5eca7885785f739e6290d8dc",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 809,
+      "find": "4th and jth NPCs",
+      "replace": "4th and 5th NPCs",
+      "evidence": "tmp/volume15/backmatter-native/p-809.png",
+      "evidence_sha256": "33ea2e24be410dcab6d771370def7d650654660c5eca7885785f739e6290d8dc",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 809,
+      "find": "of the jth NPC.",
+      "replace": "of the 5th NPC.",
+      "evidence": "tmp/volume15/backmatter-native/p-809.png",
+      "evidence_sha256": "33ea2e24be410dcab6d771370def7d650654660c5eca7885785f739e6290d8dc",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 810,
+      "find": "Po 1-po",
+      "replace": "Po I-po",
+      "evidence": "tmp/volume15/backmatter-native/p-810.png",
+      "evidence_sha256": "ad6a579ff42d630a81ef072167d0904356a3df078a141df34476a339f03560d7",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    }
+  ],
+  "scope": "全部所列原图已实际查看；仅这些唯一匹配条目进入修复层。历史事实及其他疑误不由修复程序改写。",
+  "independent_professional_review": false
+}

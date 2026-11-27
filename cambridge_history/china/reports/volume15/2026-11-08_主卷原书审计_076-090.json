@@ -1,0 +1,364 @@
+{
+  "date": "2026-11-08",
+  "scope": "主卷物理76—90原图/原注/OCR技术审计，不翻译，不改中文及进度，不改历史报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "rendering": {
+    "generated_png_pdf_pages": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "resolution_dpi": 130,
+    "directory": "tmp/volume15/main-visual",
+    "body_contacts": [
+      "tmp/volume15/main-visual/main-contact-76-80.jpg",
+      "tmp/volume15/main-visual/main-contact-81-85.jpg",
+      "tmp/volume15/main-visual/main-contact-86-90.jpg"
+    ],
+    "detail_png_pdf_pages": [
+      80,
+      81,
+      82,
+      86,
+      87,
+      89,
+      90
+    ],
+    "detail_resolution_dpi": 260
+  },
+  "actual_visual_review": {
+    "body_contact_pdf_pages": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "lower_page_contact_pdf_pages": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "lower_page_contacts": [
+      "tmp/volume15/main-visual/main-lower-80-83.jpg",
+      "tmp/volume15/main-visual/main-lower-84-87.jpg",
+      "tmp/volume15/main-visual/main-lower-88-90.jpg"
+    ],
+    "detail_note_crop_pdf_pages": [
+      80,
+      81,
+      82,
+      86,
+      87,
+      89,
+      90
+    ],
+    "full_png_pdf_pages": [
+      80
+    ],
+    "scope_limit": "正文联系表用于结构/边界；下半页与列明细图用于注号和明确OCR，非逐句语义复审。"
+  },
+  "note_inventory": [
+    {
+      "pdf_page": 76,
+      "nominal_printed_page": 154,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 77,
+      "nominal_printed_page": 155,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 78,
+      "nominal_printed_page": 156,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 79,
+      "nominal_printed_page": 157,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 80,
+      "nominal_printed_page": 158,
+      "original_note_numbers": [
+        70
+      ]
+    },
+    {
+      "pdf_page": 81,
+      "nominal_printed_page": 159,
+      "original_note_numbers": [
+        71,
+        72
+      ]
+    },
+    {
+      "pdf_page": 82,
+      "nominal_printed_page": 160,
+      "original_note_numbers": [
+        73,
+        74
+      ]
+    },
+    {
+      "pdf_page": 83,
+      "nominal_printed_page": 161,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 84,
+      "nominal_printed_page": 162,
+      "original_note_numbers": [
+        75,
+        76
+      ]
+    },
+    {
+      "pdf_page": 85,
+      "nominal_printed_page": 163,
+      "original_note_numbers": [
+        77,
+        78
+      ]
+    },
+    {
+      "pdf_page": 86,
+      "nominal_printed_page": 164,
+      "original_note_numbers": [
+        79,
+        80,
+        81
+      ]
+    },
+    {
+      "pdf_page": 87,
+      "nominal_printed_page": 165,
+      "original_note_numbers": [
+        82
+      ]
+    },
+    {
+      "pdf_page": 88,
+      "nominal_printed_page": 166,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 89,
+      "nominal_printed_page": 167,
+      "original_note_numbers": [
+        83,
+        84
+      ]
+    },
+    {
+      "pdf_page": 90,
+      "nominal_printed_page": 168,
+      "original_note_numbers": [
+        85,
+        86
+      ]
+    }
+  ],
+  "note_result": {
+    "first": 70,
+    "last": 86,
+    "definitions": 17,
+    "gaps": [],
+    "duplicate_definitions": 0,
+    "cross_page_note_definitions": []
+  },
+  "section_boundaries": [
+    {
+      "pdf_page": 80,
+      "printed_page": 158,
+      "title": "The seizure of power",
+      "position": "页中大节，页首仍续75页上海段落"
+    },
+    {
+      "pdf_page": 80,
+      "printed_page": 158,
+      "title": "The “January Revolution”",
+      "position": "大节标题下；raw devolution为OCR"
+    },
+    {
+      "pdf_page": 88,
+      "printed_page": 166,
+      "title": "The main participants in the “three-in-one combination”",
+      "position": "页中小节，之前段落仍讨论January Revolution性质"
+    }
+  ],
+  "correction_layer": {
+    "path": "data/volume15/volume15-extraction-corrections.json",
+    "sha256": "8dfd94103110e7f808458c9871ffedf66b9f7f0125c9c36974e5483e4a195e79",
+    "applied_in_this_range": [
+      {
+        "pdf_page": 80,
+        "find": "The \"January devolution\"",
+        "replace": "The \"January Revolution\"",
+        "evidence": "tmp/volume15/main-visual/p-80.png，页中小标题，实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 80,
+        "find": "Chang Ch'un-cb'iao",
+        "replace": "Chang Ch'un-ch'iao",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-80.png，原注70，实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 81,
+        "find": "8 8 - I O J .",
+        "replace": "88-105.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-81.png，原注71，实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 81,
+        "find": "Cbang Cb'un-cb'iao",
+        "replace": "Chang Ch'un-ch'iao",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-81.png，原注72，实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 82,
+        "find": "PR, 10.;",
+        "replace": "PR, 10.5",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-82.png，原注73，实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 86,
+        "find": "2 . 4 5 1 - ; ; ;",
+        "replace": "2.451-55;",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-86.png，原注80，实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 86,
+        "find": "44—4;.",
+        "replace": "44-45.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-86.png，原注80，实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 87,
+        "find": "Organising China, 2)3.",
+        "replace": "Organizing China, 253.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-87.png，原注82，实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 89,
+        "find": "8j On Chou",
+        "replace": "83 On Chou",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-89.png，原注83，实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 89,
+        "find": "i 6 j - j i 2",
+        "replace": "165-312",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-89.png，原注83，实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 89,
+        "find": "LJ-shih chiang-i",
+        "replace": "Li-shih chiang-i",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-89.png，原注84，实际查看原图，不按外部书目推算"
+      }
+    ],
+    "raw_fields_preserved": true
+  },
+  "source_cautions": [],
+  "limits": [
+    "原注连续只证明展示编号结构，不证明语义及译文已完整。",
+    "原书PDF、中文稿、翻译进度及历史报告未改。"
+  ],
+  "map_page_number_correction": "reports/volume15/2026-11-08_地图插页定位更正.json",
+  "map_assets": [
+    "第十五卷/assets/map-02-source-p077.tiff",
+    "第十五卷/assets/map-03-source-p079.tiff"
+  ],
+  "map_source_manifests": [
+    "data/volume15/map-02-source.json",
+    "data/volume15/map-03-source.json"
+  ],
+  "map_actual_native_number_crops_viewed": [
+    "tmp/volume15/main-visual/map-02-bottom-page-numbers-native-crop.png",
+    "tmp/volume15/main-visual/map-03-bottom-page-numbers-native-crop.png"
+  ],
+  "cross_map_sentence": {
+    "starts_pdf_page": 75,
+    "end_fragment": "the result of a countermobilization, at least partly spontaneous, by more",
+    "intervening_pdf_pages": [
+      76,
+      77,
+      78,
+      79
+    ],
+    "continues_pdf_page": 80,
+    "start_fragment": "conservative Shanghai citizens.",
+    "handling": "同段同句跨两张地图与两页空白接续，保留75与80各页锚，不在地图处断句或判缺页。"
+  },
+  "detail_numeric_readings": [
+    {
+      "pdf_page": 81,
+      "note": 71,
+      "reading": "88–105"
+    },
+    {
+      "pdf_page": 82,
+      "note": 73,
+      "reading": "PR,10.5 (27January1967),7–9"
+    },
+    {
+      "pdf_page": 86,
+      "note": 80,
+      "reading": "2.451–55；JPRS49,826；44–45"
+    },
+    {
+      "pdf_page": 87,
+      "note": 82,
+      "reading": "253"
+    },
+    {
+      "pdf_page": 89,
+      "note": 83,
+      "reading": "165–312"
+    },
+    {
+      "pdf_page": 90,
+      "note": 85,
+      "reading": "2.271"
+    },
+    {
+      "pdf_page": 90,
+      "note": 86,
+      "reading": "Great trial,passim"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "table_number": 11,
+  "pdf_page": 409,
+  "printed_page": 487,
+  "caption": "Realization of plan targets (actual output as percentage of plan target)",
+  "caption_style": "italic",
+  "years": [
+    "1967",
+    "1969",
+    "1972",
+    "1977",
+    "1979",
+    "1980"
+  ],
+  "left_column_header": null,
+  "units": "Actual output as percentage of plan target; Gross value of industrial output carries the printed qualifier (% increase).",
+  "rows": [
+    {
+      "label": "Gross value of industrial output",
+      "values": [
+        "-",
+        "-",
+        "65.3",
+        "178.8",
+        "106.3",
+        "145.0"
+      ],
+      "label_style": "italic",
+      "qualifier": "(% increase)",
+      "qualifier_style": "ordinary"
+    },
+    {
+      "label": "Light industry",
+      "values": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "115.7",
+        "-"
+      ],
+      "label_style": "ordinary"
+    },
+    {
+      "label": "Heavy industry",
+      "values": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "101.3",
+        "-"
+      ],
+      "label_style": "ordinary"
+    },
+    {
+      "label": "Steel",
+      "values": [
+        "60.5",
+        "83.3",
+        "101.7",
+        "103.2",
+        "107.8",
+        "112.5"
+      ],
+      "label_style": "italic"
+    },
+    {
+      "label": "Coal",
+      "values": [
+        "76.3",
+        "96.7",
+        "106.2",
+        "112.2",
+        "102.4",
+        "93.9"
+      ],
+      "label_style": "italic"
+    },
+    {
+      "label": "Petroleum",
+      "values": [
+        "81.6",
+        "117.5",
+        "101.5",
+        "100.7",
+        "96.5",
+        "100.0"
+      ],
+      "label_style": "italic"
+    },
+    {
+      "label": "Electric power",
+      "values": [
+        "81.5",
+        "95.9",
+        "101.6",
+        "107.1",
+        "-",
+        "103.7"
+      ],
+      "label_style": "italic"
+    },
+    {
+      "label": "Cement",
+      "values": [
+        "67.1",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "label_style": "italic"
+    },
+    {
+      "label": "Chemical fertilizer",
+      "values": [
+        "99.5",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "label_style": "italic"
+    },
+    {
+      "label": "Cotton yarn",
+      "values": [
+        "76.9",
+        "75.9",
+        "103.9",
+        "106.9",
+        "-",
+        "110.5"
+      ],
+      "label_style": "italic"
+    },
+    {
+      "label": "Basic construction investment",
+      "values": [
+        "64.5",
+        "86.2",
+        "94.0",
+        "124.9",
+        "116.3",
+        "144.9"
+      ],
+      "label_style": "italic",
+      "qualifier": "(within budget)",
+      "qualifier_style": "ordinary"
+    }
+  ],
+  "notes": [],
+  "source_note": "Sources: The actual output data were taken from State Statistical Bureau, Statistical yearbook of China, 1981, 225–31, and ibid., 1986, 246–48. The plan data are from Fang Wei-chung, ed., Chung-hua jen-min kung-ho-kuo ching-chi ta-shih-chi (1949–1980) (A record of the major economic events of the Chinese People’s Republic [1949–1980]), 430–31, 451–52, 488–89, 578, 606, 624.",
+  "source_note_italic_segments": [
+    "Sources:",
+    "Statistical yearbook of China, 1981",
+    "1986",
+    "Chung-hua jen-min kung-ho-kuo ching-chi ta-shih-chi (1949–1980)"
+  ],
+  "blank_cell_convention": "All absent values in the source table are displayed dashes, not blank cells.",
+  "source_image": "tmp/volume15/chapter06-native/p-409.png",
+  "source_image_sha256": "b4f70f8666e8dad1f233f3184443e1818a381d8a6673b22d9a0492f84df14c7e",
+  "source_image_dimensions": [
+    1770,
+    2695
+  ],
+  "source_image_resampled": false,
+  "actual_viewed": [
+    "tmp/volume15/main-visual/detail-p-409.png",
+    "tmp/volume15/chapter06-native/p-409.png"
+  ],
+  "second_reader_check": {
+    "pdf_page": 409,
+    "scope": "Only seven specifically requested3/5 glyph checks; not a complete independent transcription of Table11.",
+    "cells": {
+      "Gross value of industrial output/1972": "65.3",
+      "Gross value of industrial output/1979": "106.3",
+      "Heavy industry/1979": "101.3",
+      "Steel/1977": "103.2",
+      "Coal/1967": "76.3",
+      "Coal/1980": "93.9",
+      "Cotton yarn/1972": "103.9"
+    },
+    "evidence": "tmp/volume15/main-visual/detail-p-409.png"
+  },
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核定并授权采用的英文原表技术资源；不含中文翻译。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 409,
+    "nominal_printed_page": 487,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1770,
+      2695
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "96edba0bdd22c19e7cf94d9f6b80345792b4e2e13c8aa73c60ca1f179d2fa1e4",
+    "original_xobject_stream_bytes": 34790,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "pdf_rotate": 0,
+    "table_number": 11,
+    "full_original_page_asset": "第十五卷/assets/table-11-source-page-p409.tiff",
+    "full_asset_sha256": "ad98da9f5a89529e76f34d21a0336b11229b1b2996afaa6c4bd49fb25d042733",
+    "cropped_table_asset": "第十五卷/assets/table-11-source-p409.png",
+    "cropped_table_asset_sha256": "8c1c5c0e89122801c24d3371223552cc63a163acc2d28ff31b77b0184cde45a9",
+    "crop_box_native_pixels": [
+      160,
+      300,
+      1640,
+      1470
+    ],
+    "crop_dimensions": [
+      1480,
+      1170
+    ],
+    "crop_pixels_sha256": "5229a281b85fad35ed3bfda8596d42d1e729f8cf3098c70ab33d5734e25ae02f",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table11-english.json",
+    "note": "完整页TIFF只包裹原CCITT流；PNG按明确原像素坐标裁取表号、图题、表体及全部表注/来源，不重采样、不改字形和原数值。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables08-11-english-candidates.json",
+  "historical_candidate_sha256": "0cce6482fbbe89a0a8a9bcf3fc4df467fa0f6840990e7a10e473f5de04c8cedd",
+  "audit_report": "reports/volume15/2026-11-08_第6章397-425技术审计及候选合并.json"
+}

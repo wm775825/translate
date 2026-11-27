@@ -1603,52 +1603,52 @@
   "notes_scope": "解释性原注已随序言及各章中文通读；纯外文书目按原文保留。原注页码以编号及源页集合追溯，不冒充原注原始分块逐段对应。",
   "current_files": {
     "chapters/第01章 知识的作用（中文）.md": {
-      "sha256": "d7783745cb4df26c003bafcb60be5f48f7eb1b4d828e7852f4a85c20a43f91a4",
-      "chinese_characters": 13197
+      "sha256": "e7343f884e6f2abeab22894c4130c4494783273b7f4ffd53387a5f10e586269b",
+      "chinese_characters": 13196
     },
     "chapters/第02章 决策过程（中文）.md": {
-      "sha256": "b6d784d2b4d00c927e2057992ec9337abe60a9608e75f0bd1e3211b04c75455e",
-      "chinese_characters": 17857
+      "sha256": "73cb687d1b23405a134ada6502958f48d898987cfa24e480135fdcdd05dcfed4",
+      "chinese_characters": 17858
     },
     "chapters/第03章 经济权衡（中文）.md": {
-      "sha256": "3e7609ceda7bc12c49ffa51b48fdf7879ca0ca3d91bd6ca9af3585d4a33e01f3",
-      "chinese_characters": 25992
+      "sha256": "e4a5981fab9f25022a847b91ef9fbba2e821de81939862c3d04948db967bb0c0",
+      "chinese_characters": 26003
     },
     "chapters/第04章 社会权衡（中文）.md": {
-      "sha256": "f51cac0e5d9a1a84d2a063e74633916dc20dad36b4aac88f0f689137b7d6d0df",
-      "chinese_characters": 22372
+      "sha256": "6fbd648202fc1cabaf35501e49edf901c9a1c63a7a5740f3d7c425f8b62000d8",
+      "chinese_characters": 22466
     },
     "chapters/第05章 政治权衡（中文）.md": {
-      "sha256": "17d7a3dba035530d0e0555e1f0ff5b053101a2e750f6bdc2a5cde24e94480c50",
-      "chinese_characters": 24283
+      "sha256": "2deaa39fef676b2fe36e9ccf8608ac8c9a1cc68b488d1d0fafad02c48f2298f6",
+      "chinese_characters": 24558
     },
     "chapters/第06章 总览（中文）.md": {
-      "sha256": "b41d8cb5e3b6ddbfa0fdec8c1635bd13bd96403a84337c88b4bac436cb221917",
-      "chinese_characters": 6170
+      "sha256": "f14925ef7974a8ed6d20721d640415996591ddb455abe7b0a78e46aa83863505",
+      "chinese_characters": 6299
     },
     "chapters/第07章 历史趋势（中文）.md": {
-      "sha256": "f1f4a15b68c2be845d0b43caca40bc766f12b66f8c20f0424b866f1f4c05474d",
-      "chinese_characters": 2112
+      "sha256": "72e3aaa70eb5c5dc17fa197556ad2118df27cd0c79d4123f95b353653be0532f",
+      "chinese_characters": 2217
     },
     "chapters/第08章 经济领域的趋势（中文）.md": {
       "sha256": "1a173eaf9a30ab043404302a8f960a23d8f56207f158abe52699d0be332fbd7f",
       "chinese_characters": 42081
     },
     "chapters/第09章 法律领域的趋势（中文）.md": {
-      "sha256": "cc8caa1997521a62c07a6f1a0ea3a94906fbd99b2bc0e520d3bd899e0bcc6003",
-      "chinese_characters": 45504
+      "sha256": "2e226c113bb31222c96dd8f0c84c16ff3f12d5f9f206334ed07840dde27717e6",
+      "chinese_characters": 59311
     },
     "chapters/第10章 政治领域的趋势（中文）.md": {
-      "sha256": "a862b0fbc7ae21442eada8b9ac781b12bf107426eacfc421fa9b8cadbd5b60c7",
-      "chinese_characters": 57543
+      "sha256": "0c6287224234cca9a1a0d6eb80c17d8fbf1a2ed018ee70e7cd4f99e40a1f038d",
+      "chinese_characters": 57570
     },
     "chapters/版权及原书目录（中文）.md": {
       "sha256": "5f43498a5f15334bcf9c06288c635aba6c6624338894cae810091eaab1a49de4",
       "chinese_characters": 390
     },
     "chapters/1996年版序言（中文）.md": {
-      "sha256": "5a10b67de0eda7b8f8d69cedc7c202a3fd6e16a1c0433a03fb88ffcb571eea53",
-      "chinese_characters": 9262
+      "sha256": "5ea08b5fa9fb45145c22bed6635ab7bee0d0435a3c78c1d9a0368e1935c9aabf",
+      "chinese_characters": 9299
     },
     "chapters/致谢（中文）.md": {
       "sha256": "8a45dd8a1fc384d5c2762b9d78a7210cd3cd166f92ef264b26c1daa06f521cd6",

@@ -991,5 +991,32 @@
     "unmatched_references": [],
     "unmatched_definitions": []
   },
-  "external_translation_service_used": false
+  "external_translation_service_used": false,
+  "subsequent_review": {
+    "date": "2026-11-27T23:26:49+08:00",
+    "scope": "阶段4对照英文修订第7、8、10、13、23—27、29、31章。",
+    "source_language_revision_chapters": [
+      7,
+      8,
+      10,
+      13,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      31
+    ],
+    "current_round_report": "../reports/optimization/volume4-p1.json",
+    "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+  },
+  "optimization_history": [
+    {
+      "date": "2026-11-27T18:48:02+08:00",
+      "record": "../reports/optimization/volume4-p0.json",
+      "pdf_sha256": "fbfec5f5fe55013571b736d2cc45b3badb895e217ec172ff89afc1e5a11e1183",
+      "scope": "逐段对照英文修订第15—18、30章，覆盖92个源PDF页，核对247条原注的归属及两例多声部歌词。"
+    }
+  ]
 }

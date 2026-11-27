@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-08",
+  "chapter": 11,
+  "candidate_record": "data/volume15/chapter11-corrections-candidates-p665-699.json",
+  "candidate_sha256": "8329d984c280c8c5ffffcef5eab91034d31a0b605549dc1940396536c3ffdf90",
+  "applied_count": 150,
+  "total_main_corrections": 1924,
+  "before_pages_sha256": "422b78c16d7fb36438a8097a8c15f020db7452712a8358c68bb187960443292a",
+  "after_pages_sha256": "aabb7d21769fe242902f57388cd54066de5153bed1fa6a6e98eb1336bc5ec16a",
+  "after_corrections_sha256": "1785e6b36f0fb7d253f24b7b6b5fa89bcdd6b9bf42930952fefbacab09afde74",
+  "after_english_sha256": "711391a70a1905e23fc32dc4bc3155d90958d9404730a94700521e2af262e1e8",
+  "validation": "150项技术候选由当前代理阅读，逐项验证原图文件身份与当前/原始唯一匹配；复用已有逐页字段，仅重建记录修复层，不重新提取；全部raw与去页脚原字段保持、665—699以外全部页记录保持。",
+  "root_actually_viewed_now": [
+    665,
+    668
+  ],
+  "root_actually_viewed_note_crops": [
+    669
+  ],
+  "limits": "技术候选的35页原图查看范围见原技术审计；当前代理未在本次重新看全部35页，不据此称独立专业精校。"
+}

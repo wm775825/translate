@@ -507,6 +507,11 @@
         "body_source_pages": "210-226",
         "bibliography_source_pages": "226-230",
         "source_caveats": "哈德良在位年份117–36保留原文并列说明；chorepiskopoi依本章作者释义处理。"
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -602,6 +607,11 @@
         "bibliography_source_pages": "265-268",
         "source_caveats": "本章第38注balneum与正文villa分别译浴场、别墅；第57注Valentinian II，以及439 and 477 until 523原文时间表达，均保留并列说明。",
         "latin_quotations": "正文及注释中的实质性拉丁引文已译出，包括第3、17、29、36、38、44注。"
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -651,6 +661,15 @@
           "金犬按原书保留"
         ],
         "bibliography_checked": true
+      },
+      "optimization_review": {
+        "date": "2026-11-27T22:02:37+08:00",
+        "scope": "厘清柏拉图主义者与基督教作者各自的论点，核对本体、分有、创造及争论所指的时代。",
+        "source_language_revision_chapters": [
+          10
+        ],
+        "current_round_report": "../reports/optimization/volume2-p1.json",
+        "pdf_sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4"
       }
     },
     {
@@ -876,6 +895,15 @@
           "书目Collectio Vetus Vallica经PDF核对确实作Vallica，保留原文",
           "作者称小狄奥尼修为希腊人、使徒训导以叙利亚语写成等判断按原书保留"
         ]
+      },
+      "optimization_review": {
+        "date": "2026-11-27T22:02:37+08:00",
+        "scope": "校理会议立法、主教权限与平信徒同意的关系，保留塔拉戈纳与萨拉戈萨的原书疑点。",
+        "source_language_revision_chapters": [
+          16
+        ],
+        "current_round_report": "../reports/optimization/volume2-p1.json",
+        "pdf_sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4"
       }
     },
     {
@@ -925,6 +953,15 @@
           "奥西乌斯书信343、引马可福音的亲属列表含父亲、过程始于300、梵蒂冈图像称fresco均按原书保留",
           "书目Ekthesis置于Ambrose后、In Matthaeum homiliae置于Augustine后，以及P6、Gelasius PL49等条目和定位按原书保留"
         ]
+      },
+      "optimization_review": {
+        "date": "2026-11-27T22:02:37+08:00",
+        "scope": "分清优西比乌、阿加佩图斯的政治主张与作者对人口变化的解释，保留推算的前提。",
+        "source_language_revision_chapters": [
+          17
+        ],
+        "current_round_report": "../reports/optimization/volume2-p1.json",
+        "pdf_sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4"
       }
     },
     {
@@ -959,6 +996,15 @@
           "亚他那修328年起任四十六年、希拉里论三一后注13同上71、Summa theologiae的i-i定位均依原书保留",
           "文献待刊状态依2007年语境译出"
         ]
+      },
+      "optimization_review": {
+        "date": "2026-11-27T22:02:37+08:00",
+        "scope": "按各派和各时期区分实体、本质、位格等术语，保留君士坦提乌斯卒年异文及诗歌。",
+        "source_language_revision_chapters": [
+          18
+        ],
+        "current_round_report": "../reports/optimization/volume2-p1.json",
+        "pdf_sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4"
       }
     },
     {
@@ -1033,6 +1079,15 @@
           "第551页Slenczka书名缺词或措辞疑点按原书保留，只修复粘连空格；参考文献已初校",
           "正文及脚注没有未恢复的CID字形"
         ]
+      },
+      "optimization_review": {
+        "date": "2026-11-27T22:02:37+08:00",
+        "scope": "疏通受洗前后各项仪节及围绕罪、恩典、意志和神化的争论，保留经文归属与注57疑点。",
+        "source_language_revision_chapters": [
+          20
+        ],
+        "current_round_report": "../reports/optimization/volume2-p1.json",
+        "pdf_sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4"
       }
     },
     {
@@ -1069,6 +1124,11 @@
           "原书De sacerdotio 13.69及会议年代360等均未静默更改",
           "正文和注释无未恢复CID字形，参考文献分类及粘连数字已初校"
         ]
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -1105,6 +1165,11 @@
           "五项网络资源的说明已译出，历史地址的排印波浪号规范为URL半角符号，未另查当前网站",
           "正文及注释无未恢复CID字形"
         ]
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -1141,6 +1206,11 @@
           "第605页Vőőbus的双锐音按原PDF恢复，未改成另一个拼法",
           "无未恢复CID字形，脚注数字与原书完全一致"
         ]
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -1178,6 +1248,11 @@
           "书目Joannou与Ioannou两种拼法、Musonius版本年1990、Brown此书年1989及Pheasont拼法依原书",
           "原书无未恢复CID字形，脚注数字初校通过"
         ]
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -1213,6 +1288,15 @@
           "第626、633、634页21处CID均经原PDF图像确认是实心圆点，在页面缓存与两份英文底稿恢复为Markdown无序列表；无其他未恢复CID",
           "书目Catacheses、De sacramentiis、Le prière等原拼写保留，间断变音及重印说明已初校"
         ]
+      },
+      "optimization_review": {
+        "date": "2026-11-27T22:02:37+08:00",
+        "scope": "按地点厘清入教礼、圣餐祷文、节期和教会年的次序，保留旅行者、讲道者与后世研究者各自的判断。",
+        "source_language_revision_chapters": [
+          25
+        ],
+        "current_round_report": "../reports/optimization/volume2-p1.json",
+        "pdf_sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4"
       }
     },
     {
@@ -1250,6 +1334,15 @@
           "原书Tyrpanis、Catacheses、Cameron书目1996及Davidson书目2002依原书保留，区别本卷其他章的版本年",
           "罗曼诺斯长段对话、格列高利、奥古斯丁及狄奥尼修引文均全文译出，所有解释性注释完整；无未恢复CID字形"
         ]
+      },
+      "optimization_review": {
+        "date": "2026-11-27T22:02:37+08:00",
+        "scope": "复核释经的经文例证、希腊语和拉丁语异读、赞美诗及戏剧性对话，补清作者如何由例证得出结论。",
+        "source_language_revision_chapters": [
+          26
+        ],
+        "current_round_report": "../reports/optimization/volume2-p1.json",
+        "pdf_sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4"
       }
     },
     {
@@ -1289,6 +1382,11 @@
           "六处CID在第665–667页图像确认均为实心圆点，页面缓存及两份英文底稿恢复Markdown无序列表；无其他CID遗留",
           "学术研究状态和论文待刊叙述均保留2007年视角"
         ]
+      },
+      "optimization_review": {
+        "stage": "阶段1 P0",
+        "checked_at": "2026-11-27T17:53:18+08:00",
+        "record": "../reports/optimization/volume2-p0.json"
       }
     },
     {
@@ -1496,7 +1594,7 @@
   ],
   "translated_chapters": 29,
   "next_chapter": null,
-  "last_updated": "2026-10-28",
+  "last_updated": "2026-11-27T22:02:37+08:00",
   "complete_chinese_file": "02 君士坦丁至600年（中文全译）.md",
   "working_chinese_file": "02 君士坦丁至600年（中文全译）.md",
   "source_sha256_verified": true,
@@ -1577,9 +1675,9 @@
   },
   "pdf_export": {
     "status": "complete",
-    "date": "2026-10-31",
+    "date": "2026-11-27",
     "file": "../output/pdf/02 君士坦丁至600年（中文校订版）.pdf",
-    "pages": 726,
+    "pages": 741,
     "paper": "B5",
     "footnotes": 1706,
     "additional_author_acknowledgements": 1,
@@ -1589,29 +1687,208 @@
     "index_entries_and_subentries": 3141,
     "source_page_locators": 725,
     "internal_links": 10869,
-    "sha256": "0d2c51194f8176e1bd303ec6e63ac4ef59c48a4583d42647f3734380206d1c54",
-    "qa": "全文文字覆盖、注释及内部链接、字体和页边界检查通过；本轮视觉范围见版本对齐记录。",
-    "bytes": 9250207,
+    "sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4",
+    "qa": {
+      "pages": 741,
+      "sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4",
+      "text_fragments_checked": 9956,
+      "links": 10869,
+      "missing_paragraphs": [],
+      "broken_internal_links": [],
+      "link_rectangles_outside_page": [],
+      "words_outside_page": [],
+      "words_outside_margins": [],
+      "outline_roots": 71,
+      "font_preflight": {}
+    },
+    "bytes": 9333730,
     "visual_review": {
-      "checked_at": "2026-10-31T23:20:54+08:00",
-      "pdf_sha256": "0d2c51194f8176e1bd303ec6e63ac4ef59c48a4583d42647f3734380206d1c54",
-      "contact_sheets_actually_viewed": [],
-      "all_pages_contact_reviewed": false,
-      "thumbnail_pages_viewed": 0,
+      "checked_at": "2026-11-27T22:02:37+08:00",
+      "pdf_sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4",
+      "contact_sheets_rendered": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png",
+        "contact-10.png",
+        "contact-11.png",
+        "contact-12.png"
+      ],
+      "enlarged_pages_rendered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        18,
+        29,
+        34,
+        39,
+        42,
+        46,
+        47,
+        86,
+        100,
+        143,
+        170,
+        171,
+        189,
+        203,
+        222,
+        240,
+        256,
+        258,
+        270,
+        283,
+        285,
+        286,
+        301,
+        318,
+        319,
+        343,
+        362,
+        379,
+        381,
+        385,
+        390,
+        392,
+        393,
+        395,
+        403,
+        412,
+        414,
+        415,
+        416,
+        418,
+        428,
+        439,
+        441,
+        442,
+        478,
+        480,
+        491,
+        503,
+        505,
+        506,
+        523,
+        542,
+        559,
+        574,
+        576,
+        582,
+        588,
+        590,
+        591,
+        593,
+        601,
+        609,
+        611,
+        612,
+        643,
+        661,
+        687,
+        741
+      ],
+      "contact_sheets_actually_viewed": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png",
+        "contact-10.png",
+        "contact-11.png",
+        "contact-12.png"
+      ],
+      "thumbnail_pages_viewed": 741,
       "enlarged_pages_actually_viewed": [
         1,
         2,
         3,
-        536,
-        546,
-        551,
-        602,
-        726
+        4,
+        5,
+        6,
+        13,
+        18,
+        29,
+        34,
+        39,
+        42,
+        46,
+        47,
+        86,
+        100,
+        143,
+        170,
+        171,
+        189,
+        203,
+        222,
+        240,
+        256,
+        258,
+        270,
+        283,
+        285,
+        286,
+        301,
+        318,
+        319,
+        343,
+        362,
+        379,
+        381,
+        385,
+        390,
+        392,
+        393,
+        395,
+        403,
+        412,
+        414,
+        415,
+        416,
+        418,
+        428,
+        439,
+        441,
+        442,
+        478,
+        480,
+        491,
+        503,
+        505,
+        506,
+        523,
+        542,
+        559,
+        574,
+        576,
+        582,
+        588,
+        590,
+        591,
+        593,
+        601,
+        609,
+        611,
+        612,
+        643,
+        661,
+        687,
+        741
       ],
-      "all_changed_text_pages_enlarged": true,
-      "method": "新旧PDF逐页比较提取文字；实际放大检查全部文字变化页及封面、阅读说明、目录、卷末等代表页；页数及书签定位与旧版一致。",
-      "result": "未见裁切、重叠、缺字、图注脱离或异常空白。",
-      "issues_remaining": []
+      "observations": "查看12张联系表及75个放大页。目录所列七章起始与实页相符。第18、29、34、39页地图、中文图题和图例清楚；第258页希腊文和第395页引文完整。第441、611页各只排章末最后一注，随后另页开章。第687页开始的双栏索引及第741页末项位置正常。"
     }
   },
   "completion_status": "complete",
@@ -1625,11 +1902,12 @@
   "final_pdf_verified": true,
   "pdf_status": "complete",
   "current_pdf": "../output/pdf/02 君士坦丁至600年（中文校订版）.pdf",
-  "current_pdf_pages": 726,
-  "current_pdf_sha256": "0d2c51194f8176e1bd303ec6e63ac4ef59c48a4583d42647f3734380206d1c54",
-  "current_stage": "中文校订版：一致性校订、重点原文复核及版面校核完成。",
-  "next_work": "本轮对齐已完成；校订范围见版本对齐记录。",
-  "last_alignment_checked_at": "2026-10-31T23:20:54+08:00",
-  "final_checked_at": "2026-10-31T23:20:54+08:00",
-  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。"
+  "current_pdf_pages": 741,
+  "current_pdf_sha256": "98e8961aa906b6bd6b0acfb2a32677d83eb34708060eeeed8deb681877f8a3c4",
+  "current_stage": "阶段4对照英文修订第10、16—18、20、25、26章，重点复核哲学与教义论证、礼仪次序、释经例证及长句中的引文归属。",
+  "next_work": "本卷指南所列P0、P1章均已完成。",
+  "last_alignment_checked_at": "2026-11-27T22:02:37+08:00",
+  "final_checked_at": "2026-11-27T22:02:37+08:00",
+  "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。",
+  "current_round_report": "../reports/optimization/volume2-p1.json"
 }

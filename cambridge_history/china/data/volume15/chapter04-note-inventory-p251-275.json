@@ -1,0 +1,297 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "date": "2026-11-08",
+  "chapter": 4,
+  "pdf_page_range": [
+    251,
+    275
+  ],
+  "printed_page_range": [
+    329,
+    353
+  ],
+  "original_note_range": [
+    83,
+    181
+  ],
+  "definitions": 99,
+  "continuous": true,
+  "page_inventory": [
+    {
+      "pdf_page": 251,
+      "original_note_numbers": [
+        83,
+        84,
+        85,
+        86
+      ],
+      "printed_page": 329
+    },
+    {
+      "pdf_page": 252,
+      "original_note_numbers": [
+        87,
+        88,
+        89,
+        90,
+        91
+      ],
+      "printed_page": 330
+    },
+    {
+      "pdf_page": 253,
+      "original_note_numbers": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "printed_page": 331
+    },
+    {
+      "pdf_page": 254,
+      "original_note_numbers": [
+        98,
+        99,
+        100
+      ],
+      "printed_page": 332
+    },
+    {
+      "pdf_page": 255,
+      "original_note_numbers": [
+        101,
+        102,
+        103,
+        104
+      ],
+      "printed_page": 333
+    },
+    {
+      "pdf_page": 256,
+      "original_note_numbers": [
+        105,
+        106,
+        107
+      ],
+      "printed_page": 334,
+      "continuation_of_previous_page_note": 104
+    },
+    {
+      "pdf_page": 257,
+      "original_note_numbers": [
+        108,
+        109,
+        110
+      ],
+      "printed_page": 335
+    },
+    {
+      "pdf_page": 258,
+      "original_note_numbers": [
+        111,
+        112
+      ],
+      "printed_page": 336,
+      "continuation_of_previous_page_note": 110
+    },
+    {
+      "pdf_page": 259,
+      "original_note_numbers": [
+        113
+      ],
+      "printed_page": 337
+    },
+    {
+      "pdf_page": 260,
+      "original_note_numbers": [
+        114,
+        115,
+        116
+      ],
+      "printed_page": 338
+    },
+    {
+      "pdf_page": 261,
+      "original_note_numbers": [
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "printed_page": 339
+    },
+    {
+      "pdf_page": 262,
+      "original_note_numbers": [
+        122,
+        123
+      ],
+      "printed_page": 340
+    },
+    {
+      "pdf_page": 263,
+      "original_note_numbers": [
+        124,
+        125,
+        126,
+        127,
+        128
+      ],
+      "printed_page": 341
+    },
+    {
+      "pdf_page": 264,
+      "original_note_numbers": [
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "printed_page": 342
+    },
+    {
+      "pdf_page": 265,
+      "original_note_numbers": [
+        134,
+        135,
+        136
+      ],
+      "printed_page": 343
+    },
+    {
+      "pdf_page": 266,
+      "original_note_numbers": [],
+      "printed_page": 344
+    },
+    {
+      "pdf_page": 267,
+      "original_note_numbers": [
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "printed_page": 345
+    },
+    {
+      "pdf_page": 268,
+      "original_note_numbers": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148
+      ],
+      "printed_page": 346
+    },
+    {
+      "pdf_page": 269,
+      "original_note_numbers": [
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "printed_page": 347
+    },
+    {
+      "pdf_page": 270,
+      "original_note_numbers": [
+        155,
+        156,
+        157,
+        158
+      ],
+      "printed_page": 348
+    },
+    {
+      "pdf_page": 271,
+      "original_note_numbers": [
+        159,
+        160,
+        161,
+        162
+      ],
+      "printed_page": 349
+    },
+    {
+      "pdf_page": 272,
+      "original_note_numbers": [
+        163,
+        164
+      ],
+      "printed_page": 350
+    },
+    {
+      "pdf_page": 273,
+      "original_note_numbers": [
+        165,
+        166,
+        167
+      ],
+      "printed_page": 351
+    },
+    {
+      "pdf_page": 274,
+      "original_note_numbers": [
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174
+      ],
+      "printed_page": 352
+    },
+    {
+      "pdf_page": 275,
+      "original_note_numbers": [
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ],
+      "printed_page": 353
+    }
+  ],
+  "cross_page_notes": [
+    {
+      "note": 104,
+      "pdf_pages": [
+        255,
+        256
+      ],
+      "split_fragments": [
+        "Lin Li-",
+        "kuo, who took over the controls."
+      ]
+    },
+    {
+      "note": 110,
+      "pdf_pages": [
+        257,
+        258
+      ],
+      "split_fragments": [
+        "one senior his-",
+        "torian recounted the following episode:"
+      ]
+    }
+  ],
+  "note": "本轮仅覆盖第4章251—275，不代表整章原注或正文完成；266为表6及表后续文，无原注定义。"
+}

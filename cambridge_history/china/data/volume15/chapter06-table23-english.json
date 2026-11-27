@@ -1,0 +1,145 @@
+{
+  "table_number": 23,
+  "pdf_page": 439,
+  "printed_page": 517,
+  "caption": "Growth rates of agricultural output (in % per year)",
+  "caption_style": "italic",
+  "years": [
+    "1953–57",
+    "1958–65",
+    "1966–78",
+    "1979–82",
+    "1983–86"
+  ],
+  "left_column_header": null,
+  "units": "% per year",
+  "rows": [
+    {
+      "label": "Grain",
+      "values": [
+        "3.5",
+        "0",
+        "3.5",
+        "3.9",
+        "2.5"
+      ]
+    },
+    {
+      "label": "Cotton",
+      "values": [
+        "4.7",
+        "3.1",
+        "0.2",
+        "13.5",
+        "−0.4"
+      ]
+    },
+    {
+      "label": "Oil-bearing crops",
+      "values": [
+        "0",
+        "−1.8",
+        "2.8",
+        "22.7",
+        "5.7"
+      ]
+    },
+    {
+      "label": "Sugar cane",
+      "values": [
+        "7.9",
+        "3.2",
+        "3.6",
+        "15.0",
+        "8.1"
+      ]
+    },
+    {
+      "label": "Meat",
+      "values": [
+        "3.3",
+        "4.1",
+        "3.4",
+        "12.1",
+        "9.2"
+      ]
+    },
+    {
+      "label": "Gross value of agricultural output (minus sideline output)",
+      "values": [
+        "5.2",
+        "0.9",
+        "3.1",
+        "6.4",
+        "5.8"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "marker": null,
+      "text": "Sideline output, most of which is rural industry, was subtracted from total gross value of output and then all figures were converted into 1980 prices using price indexes derived from Chinese gross agricultural output figures in 1971 given in both 1957 and 1970 prices, and for 1980 given in both 1970 and 1980 prices."
+    }
+  ],
+  "sources": "State Statistical Bureau, Statistical yearbook of China, 1986, 130; and State Statistical Bureau, Chung-kuo t'ung-chi chai-yao, 1987, 28–31.",
+  "evidence": "tmp/volume15/chapter06-native/p-439.png",
+  "source_identity": {
+    "pdf_page": 439,
+    "printed_page": 517,
+    "size": [
+      1771,
+      2702
+    ],
+    "stream_sha256": "0f70d8393ab8c1326c95b2a361687ea4a63ed97c83ca75827eb492eb8409ced1",
+    "tiff_sha256": "e15af3d5e220d9e936a33f4791b4abf2e520b589c8b02ec868029988be3522bf",
+    "png_sha256": "bdfba64ec4ab18803d0de608c9cd02fd0c6036f0bf3f38a5b4c995de3e072466",
+    "raw_strip_equal": true,
+    "resampled": false
+  },
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核并授权采用的英文原表技术资源；不含中文译文。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 439,
+    "nominal_printed_page": 517,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1771,
+      2702
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "0f70d8393ab8c1326c95b2a361687ea4a63ed97c83ca75827eb492eb8409ced1",
+    "original_xobject_stream_bytes": 40776,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "native_pixels_equal_reviewed_candidate": true,
+    "pdf_rotate": 0,
+    "table_number": 23,
+    "full_original_page_asset": "第十五卷/assets/table-23-source-page-p439.tiff",
+    "full_asset_sha256": "e15af3d5e220d9e936a33f4791b4abf2e520b589c8b02ec868029988be3522bf",
+    "cropped_table_asset": "第十五卷/assets/table-23-source-p439.png",
+    "cropped_table_asset_sha256": "e4084e22130d84fc082857db57ac0d4101130fc499b5e0e8fc4e824115d56fe5",
+    "crop_box_native_pixels": [
+      160,
+      300,
+      1650,
+      1160
+    ],
+    "crop_dimensions": [
+      1490,
+      860
+    ],
+    "crop_pixels_sha256": "3b0e47ad82e5f95a55bcbd531bf0fb534e3089bfc4b1f4f3eb3af637fffe172e",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table23-english.json",
+    "note": "原始页TIFF保留CCITT流；PNG在原像素中裁取表号、表题、表体及完整表注/来源，不重采样、不改数值、字形或源行序。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables21-25-english-candidates.json",
+  "historical_candidate_sha256": "8c55463235c6e9de675e8f778991a0715b1248acbb11faa52e16c4d31cfd81b2",
+  "audit_report": "reports/volume15/2026-11-08_第6章426-461技术审计及候选合并.json"
+}

@@ -1,0 +1,780 @@
+{
+  "checked_at": "2026-11-27T18:16:54+08:00",
+  "status": "已核验发布",
+  "source": {
+    "file": "03 中世纪早期基督教.pdf",
+    "sha256": "91e7a7496e357ea10c8739c6ce467398800e9dfa8367b41517aa5d0cc63667cf",
+    "pages": 876,
+    "publication_year": 2008
+  },
+  "previous_output": {
+    "commit": "b0441058f9168bfa50bf6e2585490277ea897117",
+    "file": "../output/pdf/03 中世纪早期基督教（中文校订版）.pdf",
+    "pages": 771,
+    "bytes": 16989293,
+    "sha256": "ebaa3b8f6a3bb93ca3399cf7a31aa81e676aa704fd8237b9a346c0b1577c5914"
+  },
+  "scope": "逐段对照英文修订第17—19章并通读三章中文，覆盖51个源PDF页（含第409页空白）和156条原注。",
+  "maintenance": "第三卷分章中文Markdown",
+  "chapters": {
+    "17": {
+      "title": "景观中的教堂",
+      "source_physical_pages": [
+        392,
+        409
+      ],
+      "printed_body_pages": [
+        363,
+        379
+      ],
+      "notes": 28,
+      "review": "恢复教堂建筑、教会社群、圣餐与聚落组织之间的论证，分清人的圣洁与场所的神圣性。"
+    },
+    "18": {
+      "title": "出生与死亡",
+      "source_physical_pages": [
+        412,
+        427
+      ],
+      "printed_body_pages": [
+        383,
+        398
+      ],
+      "notes": 54,
+      "review": "复核洗礼、代父母、家产及亡者纪念的相互关系，并理清“救赎经济”在本章所指。"
+    },
+    "19": {
+      "title": "罪的补救",
+      "source_physical_pages": [
+        428,
+        444
+      ],
+      "printed_body_pages": [
+        399,
+        415
+      ],
+      "notes": 74,
+      "review": "复核认罪、补赎、和好及重领圣餐在不同制度下的关系，恢复有关悔罪司祭复职的例证；保留原注37所引拉丁文否定式的译校说明。"
+    }
+  },
+  "metric_method": "排除标题、作者、注释、地图及对照表、译校说明和标记。中文正文统一按 U+3400—U+9FFF 计字，英文按 Unicode 单词计数（含数字及词内连字号、撇号）。以逗号、分号、句号分小句，仅计含汉字的小句。合计按原始计数加权。指标用于定位和复查，未据阈值改写标点。 英文章内嵌入正文行的小标题和串入正文的页眉单独剔除。前后使用相同分母。",
+  "metrics": {
+    "17": {
+      "before": {
+        "han": 7606,
+        "english_words": 6852,
+        "clauses": 899,
+        "commas": 648,
+        "periods": 196,
+        "short_clauses": 268,
+        "ratio": 1.11,
+        "chars_clause": 8.46,
+        "commas_period": 3.31,
+        "short_pct": 29.8
+      },
+      "after": {
+        "han": 10724,
+        "english_words": 6852,
+        "clauses": 731,
+        "commas": 421,
+        "periods": 295,
+        "short_clauses": 69,
+        "ratio": 1.565,
+        "chars_clause": 14.67,
+        "commas_period": 1.43,
+        "short_pct": 9.4
+      }
+    },
+    "18": {
+      "before": {
+        "han": 6859,
+        "english_words": 6132,
+        "clauses": 854,
+        "commas": 623,
+        "periods": 187,
+        "short_clauses": 271,
+        "ratio": 1.119,
+        "chars_clause": 8.03,
+        "commas_period": 3.33,
+        "short_pct": 31.7
+      },
+      "after": {
+        "han": 10192,
+        "english_words": 6132,
+        "clauses": 728,
+        "commas": 456,
+        "periods": 259,
+        "short_clauses": 80,
+        "ratio": 1.662,
+        "chars_clause": 14.0,
+        "commas_period": 1.76,
+        "short_pct": 11.0
+      }
+    },
+    "19": {
+      "before": {
+        "han": 6179,
+        "english_words": 6626,
+        "clauses": 824,
+        "commas": 579,
+        "periods": 201,
+        "short_clauses": 275,
+        "ratio": 0.933,
+        "chars_clause": 7.5,
+        "commas_period": 2.88,
+        "short_pct": 33.4
+      },
+      "after": {
+        "han": 10056,
+        "english_words": 6626,
+        "clauses": 712,
+        "commas": 427,
+        "periods": 265,
+        "short_clauses": 88,
+        "ratio": 1.518,
+        "chars_clause": 14.12,
+        "commas_period": 1.61,
+        "short_pct": 12.4
+      }
+    },
+    "combined": {
+      "before": {
+        "han": 20644,
+        "english_words": 19610,
+        "clauses": 2577,
+        "commas": 1850,
+        "periods": 584,
+        "short_clauses": 814,
+        "ratio": 1.053,
+        "chars_clause": 8.01,
+        "commas_period": 3.17,
+        "short_pct": 31.6
+      },
+      "after": {
+        "han": 30972,
+        "english_words": 19610,
+        "clauses": 2171,
+        "commas": 1304,
+        "periods": 819,
+        "short_clauses": 237,
+        "ratio": 1.579,
+        "chars_clause": 14.27,
+        "commas_period": 1.59,
+        "short_pct": 10.9
+      }
+    }
+  },
+  "trial_pdf": "tmp/build-output/03 中世纪早期基督教（中文校订版）.pdf",
+  "published_pdf": "output/pdf/03 中世纪早期基督教（中文校订版）.pdf",
+  "pdf": {
+    "pages": 779,
+    "bytes": 17027556,
+    "sha256": "41a6fa30a29bde70420735c3aba84e886472dc461f1c6c5cf1e5f11dd3fcc385"
+  },
+  "markdown": {
+    "bytes": 2217625,
+    "sha256": "cd4804650dead366f9ab9d4156a5cc2e118c4d808471d0aa66a8b4ca9841f095",
+    "han_characters": 402642
+  },
+  "automatic_qa": {
+    "pages": 779,
+    "sha256": "41a6fa30a29bde70420735c3aba84e886472dc461f1c6c5cf1e5f11dd3fcc385",
+    "text_fragments_checked": 10664,
+    "links": 11129,
+    "missing_paragraphs": [],
+    "broken_internal_links": [],
+    "link_rectangles_outside_page": [],
+    "words_outside_page": [],
+    "words_outside_margins": [],
+    "outline_roots": 71,
+    "font_preflight": {}
+  },
+  "structure": {
+    "project_check": "通过",
+    "collection_check": "生成稿与维护源一致。逐章比对页锚、原注标识、标题与译校说明，合订稿仅三章对应内容改变。",
+    "source_physical_pages": 876,
+    "source_printed_page_locators": 804,
+    "original_notes": 2004,
+    "embedded_images": 13,
+    "maps": 5,
+    "map_label_pairs": 613,
+    "index_entries": 3580,
+    "bibliography_paragraphs": 3315,
+    "unchanged_pdf_sections": {
+      "reading": {
+        "old": [
+          2,
+          2
+        ],
+        "new": [
+          2,
+          2
+        ]
+      },
+      "s00": {
+        "old": [
+          5,
+          52
+        ],
+        "new": [
+          5,
+          52
+        ]
+      },
+      "s01": {
+        "old": [
+          53,
+          67
+        ],
+        "new": [
+          53,
+          67
+        ]
+      },
+      "s02": {
+        "old": [
+          68,
+          68
+        ],
+        "new": [
+          68,
+          68
+        ]
+      },
+      "s03": {
+        "old": [
+          69,
+          90
+        ],
+        "new": [
+          69,
+          90
+        ]
+      },
+      "s04": {
+        "old": [
+          91,
+          105
+        ],
+        "new": [
+          91,
+          105
+        ]
+      },
+      "s05": {
+        "old": [
+          106,
+          122
+        ],
+        "new": [
+          106,
+          122
+        ]
+      },
+      "s06": {
+        "old": [
+          123,
+          139
+        ],
+        "new": [
+          123,
+          139
+        ]
+      },
+      "s07": {
+        "old": [
+          140,
+          156
+        ],
+        "new": [
+          140,
+          156
+        ]
+      },
+      "s08": {
+        "old": [
+          157,
+          175
+        ],
+        "new": [
+          157,
+          175
+        ]
+      },
+      "s09": {
+        "old": [
+          176,
+          176
+        ],
+        "new": [
+          176,
+          176
+        ]
+      },
+      "s10": {
+        "old": [
+          177,
+          191
+        ],
+        "new": [
+          177,
+          191
+        ]
+      },
+      "s11": {
+        "old": [
+          192,
+          205
+        ],
+        "new": [
+          192,
+          205
+        ]
+      },
+      "s12": {
+        "old": [
+          206,
+          217
+        ],
+        "new": [
+          206,
+          217
+        ]
+      },
+      "s13": {
+        "old": [
+          218,
+          230
+        ],
+        "new": [
+          218,
+          230
+        ]
+      },
+      "s14": {
+        "old": [
+          231,
+          243
+        ],
+        "new": [
+          231,
+          243
+        ]
+      },
+      "s15": {
+        "old": [
+          244,
+          244
+        ],
+        "new": [
+          244,
+          244
+        ]
+      },
+      "s16": {
+        "old": [
+          245,
+          264
+        ],
+        "new": [
+          245,
+          264
+        ]
+      },
+      "s17": {
+        "old": [
+          265,
+          282
+        ],
+        "new": [
+          265,
+          282
+        ]
+      },
+      "s18": {
+        "old": [
+          283,
+          304
+        ],
+        "new": [
+          283,
+          304
+        ]
+      },
+      "s19": {
+        "old": [
+          305,
+          317
+        ],
+        "new": [
+          305,
+          317
+        ]
+      },
+      "s20": {
+        "old": [
+          318,
+          331
+        ],
+        "new": [
+          318,
+          331
+        ]
+      },
+      "s22": {
+        "old": [
+          343,
+          343
+        ],
+        "new": [
+          345,
+          345
+        ]
+      },
+      "s25": {
+        "old": [
+          365,
+          378
+        ],
+        "new": [
+          373,
+          386
+        ]
+      },
+      "s26": {
+        "old": [
+          379,
+          395
+        ],
+        "new": [
+          387,
+          403
+        ]
+      },
+      "s27": {
+        "old": [
+          396,
+          409
+        ],
+        "new": [
+          404,
+          417
+        ]
+      },
+      "s28": {
+        "old": [
+          410,
+          421
+        ],
+        "new": [
+          418,
+          429
+        ]
+      },
+      "s29": {
+        "old": [
+          422,
+          422
+        ],
+        "new": [
+          430,
+          430
+        ]
+      },
+      "s30": {
+        "old": [
+          423,
+          435
+        ],
+        "new": [
+          431,
+          443
+        ]
+      },
+      "s31": {
+        "old": [
+          436,
+          451
+        ],
+        "new": [
+          444,
+          459
+        ]
+      },
+      "s32": {
+        "old": [
+          452,
+          468
+        ],
+        "new": [
+          460,
+          476
+        ]
+      },
+      "s33": {
+        "old": [
+          469,
+          488
+        ],
+        "new": [
+          477,
+          496
+        ]
+      },
+      "s34": {
+        "old": [
+          489,
+          506
+        ],
+        "new": [
+          497,
+          514
+        ]
+      },
+      "s35": {
+        "old": [
+          507,
+          520
+        ],
+        "new": [
+          515,
+          528
+        ]
+      },
+      "s36": {
+        "old": [
+          521,
+          533
+        ],
+        "new": [
+          529,
+          541
+        ]
+      },
+      "s37": {
+        "old": [
+          534,
+          701
+        ],
+        "new": [
+          542,
+          709
+        ]
+      },
+      "s38": {
+        "old": [
+          702,
+          770
+        ],
+        "new": [
+          710,
+          778
+        ]
+      },
+      "s39": {
+        "old": [
+          771,
+          771
+        ],
+        "new": [
+          779,
+          779
+        ]
+      }
+    },
+    "comparison_method": "按书签分段，仅剔除各页页末独立页码。封面与38个未改部分提取文字一致。"
+  },
+  "visual_review": {
+    "checked_at": "2026-11-27T18:16:54+08:00",
+    "pdf_sha256": "41a6fa30a29bde70420735c3aba84e886472dc461f1c6c5cf1e5f11dd3fcc385",
+    "rendered": {
+      "contact_sheets": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png",
+        "contact-10.png",
+        "contact-11.png",
+        "contact-12.png",
+        "contact-13.png"
+      ],
+      "enlarged_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        12,
+        20,
+        22,
+        24,
+        30,
+        32,
+        43,
+        48,
+        53,
+        68,
+        69,
+        91,
+        106,
+        123,
+        140,
+        157,
+        176,
+        177,
+        192,
+        206,
+        218,
+        231,
+        244,
+        245,
+        265,
+        283,
+        305,
+        318,
+        332,
+        335,
+        338,
+        343,
+        344,
+        345,
+        346,
+        349,
+        352,
+        357,
+        358,
+        359,
+        362,
+        366,
+        371,
+        372,
+        373,
+        387,
+        404,
+        418,
+        423,
+        426,
+        430,
+        431,
+        444,
+        460,
+        477,
+        483,
+        484,
+        485,
+        497,
+        515,
+        529,
+        542,
+        574,
+        710,
+        727,
+        744,
+        779
+      ]
+    },
+    "contact_sheets_actually_viewed": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png",
+      "contact-12.png",
+      "contact-13.png"
+    ],
+    "thumbnail_pages_viewed": 779,
+    "enlarged_pages_actually_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      12,
+      20,
+      22,
+      24,
+      30,
+      32,
+      43,
+      48,
+      53,
+      68,
+      69,
+      91,
+      106,
+      123,
+      140,
+      157,
+      176,
+      177,
+      192,
+      206,
+      218,
+      231,
+      244,
+      245,
+      265,
+      283,
+      305,
+      318,
+      332,
+      335,
+      338,
+      343,
+      344,
+      345,
+      346,
+      349,
+      352,
+      357,
+      358,
+      359,
+      362,
+      366,
+      371,
+      372,
+      373,
+      387,
+      404,
+      418,
+      423,
+      426,
+      430,
+      431,
+      444,
+      460,
+      477,
+      483,
+      484,
+      485,
+      497,
+      515,
+      529,
+      542,
+      574,
+      710,
+      727,
+      744,
+      779
+    ],
+    "method": "逐张查看13幅全卷联系表；对照19组放大图查看74页，覆盖目录、29章章首、修订章正文及章末注、地图及地名对照、五幅正文图版、书目及索引。",
+    "result": "第68、176、244、345、430页为分编扉页。第332、346、359页起为本轮三章，第344、358、372页的章末注均显示完整。图版和图题相邻，书目与索引可读，未见内容重叠、裁切或异常空白。"
+  },
+  "remaining": "阶段4再复核本卷第13—16、22、23章。",
+  "professional_proofreading_complete": false
+}

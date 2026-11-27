@@ -1,0 +1,427 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "table_number": 6,
+  "pdf_page": 266,
+  "printed_page": 344,
+  "status": "Independent read-only candidate; no shared extraction or permanent assets changed.",
+  "title": "Leadership changes, April 1969 – August 1973",
+  "explanatory_note": "(Names in boldface are of new entrants into the Politburo; names in capitals represent promotions within the Politburo as of the Ninth Congress. At both congresses, only the chairman and vice-chairmen were ranked; the rest were given in order of the number of strokes in the characters of their surnames. The order of the post-Ninth Congress Politburo has been juggled to make it easier to note the changes between 1969 and 1973.)",
+  "columns": [
+    "9th Congress",
+    "10th Congress"
+  ],
+  "display_rows": [
+    {
+      "row_position": 0,
+      "9th_Congress": {
+        "name": "Mao Tse-tung",
+        "status": "PSC"
+      },
+      "10th_Congress": {
+        "name": "Mao Tse-tung",
+        "status": "PSC",
+        "boldface_new_entrant": false,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 1,
+      "9th_Congress": {
+        "name": "Lin Piao",
+        "status": "PSC"
+      },
+      "10th_Congress": null
+    },
+    {
+      "row_position": 2,
+      "9th_Congress": {
+        "name": "Chou En-lai",
+        "status": "PSC"
+      },
+      "10th_Congress": {
+        "name": "Chou En-lai",
+        "status": "PSC VC",
+        "boldface_new_entrant": false,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 3,
+      "9th_Congress": {
+        "name": "Ch'en Po-ta",
+        "status": "PSC"
+      },
+      "10th_Congress": null
+    },
+    {
+      "row_position": 4,
+      "9th_Congress": null,
+      "10th_Congress": {
+        "name": "Wang Hung-wen",
+        "status": "PSC VC",
+        "boldface_new_entrant": true,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 5,
+      "9th_Congress": {
+        "name": "K'ang Sheng",
+        "status": "PSC"
+      },
+      "10th_Congress": {
+        "name": "K'ang Sheng",
+        "status": "PSC VC",
+        "boldface_new_entrant": false,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 6,
+      "9th_Congress": {
+        "name": "Yeh Chien-ying",
+        "status": null
+      },
+      "10th_Congress": {
+        "name": "YEH CHIEN-YING",
+        "status": "PSC VC",
+        "boldface_new_entrant": false,
+        "capitalized_promotion": true
+      }
+    },
+    {
+      "row_position": 7,
+      "9th_Congress": {
+        "name": "Li Te-sheng",
+        "status": "(alt)"
+      },
+      "10th_Congress": {
+        "name": "LI TE-SHENG",
+        "status": "PSC VC",
+        "boldface_new_entrant": false,
+        "capitalized_promotion": true
+      }
+    },
+    {
+      "row_position": 8,
+      "9th_Congress": {
+        "name": "Chu Te",
+        "status": null
+      },
+      "10th_Congress": {
+        "name": "CHU TE",
+        "status": "PSC VC",
+        "boldface_new_entrant": false,
+        "capitalized_promotion": true
+      }
+    },
+    {
+      "row_position": 9,
+      "9th_Congress": {
+        "name": "Chang Ch'un-ch'iao",
+        "status": null
+      },
+      "10th_Congress": {
+        "name": "CHANG CH'UN-CH'IAO",
+        "status": "PSC",
+        "boldface_new_entrant": false,
+        "capitalized_promotion": true
+      }
+    },
+    {
+      "row_position": 10,
+      "9th_Congress": {
+        "name": "Tung Pi-wu",
+        "status": null
+      },
+      "10th_Congress": {
+        "name": "TUNG PI-WU",
+        "status": "PSC",
+        "boldface_new_entrant": false,
+        "capitalized_promotion": true
+      }
+    },
+    {
+      "row_position": 11,
+      "9th_Congress": {
+        "name": "Chiang Ch'ing (f)",
+        "status": null
+      },
+      "10th_Congress": {
+        "name": "Chiang Ch'ing (f)",
+        "status": null,
+        "boldface_new_entrant": false,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 12,
+      "9th_Congress": {
+        "name": "Yeh Ch'ün (f)",
+        "status": null
+      },
+      "10th_Congress": null
+    },
+    {
+      "row_position": 13,
+      "9th_Congress": {
+        "name": "Liu Po-ch'eng",
+        "status": null
+      },
+      "10th_Congress": {
+        "name": "Liu Po-ch'eng",
+        "status": null,
+        "boldface_new_entrant": false,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 14,
+      "9th_Congress": {
+        "name": "Hsu Shih-yu",
+        "status": null
+      },
+      "10th_Congress": {
+        "name": "Hsu Shih-yu",
+        "status": null,
+        "boldface_new_entrant": false,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 15,
+      "9th_Congress": {
+        "name": "Ch'en Hsi-lien",
+        "status": null
+      },
+      "10th_Congress": {
+        "name": "Ch'en Hsi-lien",
+        "status": null,
+        "boldface_new_entrant": false,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 16,
+      "9th_Congress": {
+        "name": "Li Hsien-nien",
+        "status": null
+      },
+      "10th_Congress": {
+        "name": "Li Hsien-nien",
+        "status": null,
+        "boldface_new_entrant": false,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 17,
+      "9th_Congress": {
+        "name": "Li Tso-p'eng",
+        "status": null
+      },
+      "10th_Congress": null
+    },
+    {
+      "row_position": 18,
+      "9th_Congress": {
+        "name": "Wu Fa-hsien",
+        "status": null
+      },
+      "10th_Congress": null
+    },
+    {
+      "row_position": 19,
+      "9th_Congress": {
+        "name": "Ch'iu Hui-tso",
+        "status": null
+      },
+      "10th_Congress": null
+    },
+    {
+      "row_position": 20,
+      "9th_Congress": {
+        "name": "Yao Wen-yuan",
+        "status": null
+      },
+      "10th_Congress": {
+        "name": "Yao Wen-yuan",
+        "status": null,
+        "boldface_new_entrant": false,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 21,
+      "9th_Congress": {
+        "name": "Huang Yung-sheng",
+        "status": null
+      },
+      "10th_Congress": null
+    },
+    {
+      "row_position": 22,
+      "9th_Congress": {
+        "name": "Hsieh Fu-chih",
+        "status": null
+      },
+      "10th_Congress": null
+    },
+    {
+      "row_position": 23,
+      "9th_Congress": null,
+      "10th_Congress": null
+    },
+    {
+      "row_position": 24,
+      "9th_Congress": {
+        "name": "Chi Teng-k'uei",
+        "status": "(alt)"
+      },
+      "10th_Congress": {
+        "name": "CHI TENG-K'UEI",
+        "status": null,
+        "boldface_new_entrant": false,
+        "capitalized_promotion": true
+      }
+    },
+    {
+      "row_position": 25,
+      "9th_Congress": {
+        "name": "Li Hsueh-feng",
+        "status": "(alt)"
+      },
+      "10th_Congress": null
+    },
+    {
+      "row_position": 26,
+      "9th_Congress": {
+        "name": "Wang Tung-hsing",
+        "status": "(alt)"
+      },
+      "10th_Congress": {
+        "name": "WANG TUNG-HSING",
+        "status": null,
+        "boldface_new_entrant": false,
+        "capitalized_promotion": true
+      }
+    },
+    {
+      "row_position": 27,
+      "9th_Congress": null,
+      "10th_Congress": {
+        "name": "Wei Kuo-ch'ing",
+        "status": null,
+        "boldface_new_entrant": true,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 28,
+      "9th_Congress": null,
+      "10th_Congress": {
+        "name": "Hua Kuo-feng",
+        "status": null,
+        "boldface_new_entrant": true,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 29,
+      "9th_Congress": null,
+      "10th_Congress": {
+        "name": "Wu Te",
+        "status": null,
+        "boldface_new_entrant": true,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 30,
+      "9th_Congress": null,
+      "10th_Congress": {
+        "name": "Ch'en Yung-kuei",
+        "status": null,
+        "boldface_new_entrant": true,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 31,
+      "9th_Congress": null,
+      "10th_Congress": {
+        "name": "Wu Kuei-hsien (f)",
+        "status": "(alt)",
+        "boldface_new_entrant": true,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 32,
+      "9th_Congress": null,
+      "10th_Congress": {
+        "name": "Su Chen-hua",
+        "status": "(alt)",
+        "boldface_new_entrant": true,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 33,
+      "9th_Congress": null,
+      "10th_Congress": {
+        "name": "Ni Chih-fu",
+        "status": "(alt)",
+        "boldface_new_entrant": true,
+        "capitalized_promotion": false
+      }
+    },
+    {
+      "row_position": 34,
+      "9th_Congress": null,
+      "10th_Congress": {
+        "name": "Saifudin",
+        "status": "(alt)",
+        "boldface_new_entrant": true,
+        "capitalized_promotion": false
+      }
+    }
+  ],
+  "null_meaning": "A blank cell in the source; position 23 is a blank separator row.",
+  "notes": {
+    "PSC": "Politburo Standing Committee",
+    "VC": "vice-chairman",
+    "alt": "alternate member",
+    "(f)": "female"
+  },
+  "entry_counts": {
+    "9th_Congress": 25,
+    "10th_Congress": 25,
+    "10th_boldface_new_entrants": 9,
+    "10th_capitalized_promotions": 7
+  },
+  "image_evidence": {
+    "tmp_original_page_tiff": "tmp/volume15/main-visual/table-06-source-page-p266.tiff",
+    "original_page_preview_png": "tmp/volume15/main-visual/table-06-source-page-p266.png",
+    "xobject": "/Im0",
+    "filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1785,
+      2714
+    ],
+    "stream_sha256": "3d23cebb5686d04ca5ab3c5d18d7fb44eef916e0d62dcd25ea7feeeb08edf86f",
+    "stream_bytes": 27569,
+    "tiff_sha256": "5db1330909c761f61078b88f94c9b24634d65cccb204b11ee9c204c544ecf4f5",
+    "original_strip_bytes_equal_source": true,
+    "resampled": false,
+    "actually_viewed": [
+      "tmp/volume15/main-visual/detail-p-266.png"
+    ]
+  },
+  "cross_page_body": {
+    "265_to_266": "...Mao's remark in March 1973 at / [table 6] / a central work conference...",
+    "266_to_267": "...their principal tor- / mentor..."
+  },
+  "source_typography_caution": "Critize in the body below the table is genuinely printed; retained, not repaired."
+}

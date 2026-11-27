@@ -1,0 +1,106 @@
+{
+  "status": "Independent English source transcription only; not a Chinese label translation or published asset.",
+  "source_pdf": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "physical_page": 368,
+  "nominal_original_page": 446,
+  "visible_printed_page_number": false,
+  "mediabox": [
+    0,
+    0,
+    414,
+    634.32
+  ],
+  "rotate": 90,
+  "native_image": "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-Im0.tiff",
+  "native_image_sha256": "f22933c27bbba494b7e2001974f8a90e2c6c481a4be79d01fbd202c37c0e64e2",
+  "native_dimensions": [
+    2870,
+    1959
+  ],
+  "native_mode": "1",
+  "crops": [
+    {
+      "path": "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-west-native.png",
+      "sha256": "43d21494a4c56d52f4703a3d06e2440c36c2829aab97f8831d3baf95665211a7",
+      "box": [
+        0,
+        0,
+        1722,
+        1469
+      ],
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-east-native.png",
+      "sha256": "7dbb213a30fd63554939a8316197d63533f43d019594643faf046275f9c29932",
+      "box": [
+        1435,
+        0,
+        2870,
+        1567
+      ],
+      "actually_viewed": true
+    },
+    {
+      "path": "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-legend-caption-native.png",
+      "sha256": "256e3af5fe1526584f84b267d5547205920837e83a9801923e169833c1c228d9",
+      "box": [
+        0,
+        1371,
+        2870,
+        1959
+      ],
+      "actually_viewed": true
+    }
+  ],
+  "map_number": 6,
+  "caption": "China's invasion of Vietnam, 17 February–5 March 1979",
+  "legend": [
+    "Attacks by Chinese forces, February-March 1979",
+    "Vietnamese provincial capitals captured",
+    "Railways",
+    "Roads"
+  ],
+  "scale": {
+    "km": [
+      0,
+      100,
+      200
+    ],
+    "miles": [
+      0,
+      100
+    ]
+  },
+  "visible_geographical_labels": [
+    "CHINA",
+    "KWANGSI CHUANG",
+    "Dong Van",
+    "Ban Nam Coum",
+    "Ha Giang",
+    "Cao Bang",
+    "Nanning",
+    "Lao Cai",
+    "Lai Chau",
+    "Lang Son",
+    "KWANGTUNG",
+    "VIETNAM",
+    "Kep",
+    "Hanoi",
+    "Haiphong",
+    "LAOS",
+    "Gulf of Tonkin"
+  ],
+  "label_count": 17,
+  "captured_capital_stars": [
+    "Lao Cai",
+    "Lai Chau",
+    "Ha Giang",
+    "Cao Bang",
+    "Lang Son"
+  ],
+  "reading_order_note": "Source367句末proxy war越过368整页图到369开头between继续；不按地图文本拆断正文。",
+  "pixel_handling": "PDF内嵌1位TIFF原像素2870×1959已独立提取，未重采样；源PDF为portrait mediabox加Rotate90，显示横向。",
+  "actual_visual_review": "已看180dpi完整页、原像素西/东/图例图题三块；未建立中文对照，不宣称已做中文译名核定。"
+}

@@ -1,0 +1,339 @@
+{
+  "date": "2026-11-08",
+  "volume": 15,
+  "chapter": 2,
+  "record_type": "三图两表的非连续技术试排及排版核查",
+  "status": "本次技术试排自动检查及所列视觉范围通过；不是第2章全章PDF",
+  "scope": {
+    "description": "第2章非连续技术试排快照：图1、图2、图3及图题/来源说明；图1的97项4列地名对照、图2/3的100组3列对照；短正文和原注1。不是完整章或已译范围声明。",
+    "maps": [
+      1,
+      2,
+      3
+    ],
+    "captions_and_source_position_explanations": "保留所抽取地图对应的图题、中文图例及维护稿中的来源定位说明；图2/3共用说明随图3。",
+    "tables": [
+      {
+        "columns": 4,
+        "data_rows": 49,
+        "geographic_items_or_groups": 97,
+        "pages_with_repeated_header": [
+          7,
+          8
+        ]
+      },
+      {
+        "columns": 3,
+        "data_rows": 100,
+        "geographic_items_or_groups": 100,
+        "pages_with_repeated_header": [
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "body_and_notes": "只抽取短正文及原注c02-1，校核技术布局与回链；不将非连续快照计为连续译页或完整章节。",
+    "maintenance_source": "第十五卷/第02章 危机中的中国政权（中文）.md",
+    "maintenance_source_snapshot_sha256": "60443375ca85254a85ccd06db15f1beb675efcb7028db9e1f7509620ee1f37cc",
+    "frozen_snapshot": "tmp/volume15/chapter2-trial-map-tables/map-table-snapshot.md",
+    "frozen_snapshot_sha256": "8b4b2e16a01b91ae62d3c980340877f5054ecfdd2353a3a3bb16dce00c9f3059",
+    "snapshot_processing": "按原块选取非连续内容；仅把图像链接改为指向同一原资产的相对路径，不修改中文维护稿。",
+    "source_block_indices_at_snapshot": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234
+    ]
+  },
+  "pdf": {
+    "path": "tmp/volume15/chapter2-trial-map-tables/第02章地图与地名表（技术试排快照）.pdf",
+    "sha256": "29c25eb137687143371e37f7afc485198b9778df69be9e5a1c352c92e708baf5",
+    "pages": 12,
+    "bytes": 1245324,
+    "formal_chapter_or_volume_pdf": false
+  },
+  "automatic_checks": {
+    "qa_path": "tmp/volume15/chapter2-trial-map-tables/第02章地图与地名表（技术试排快照）.qa.json",
+    "qa_sha256": "14fdf23b9a99d14fd0da975a81ae194ca18cb3340cf0e697e3dd8fedc5e202e5",
+    "passed": true,
+    "issues": [],
+    "independent_source_markdown_probes": 522,
+    "rendered_text_units": 530,
+    "unfound_source_units": 0,
+    "unfound_rendered_units": 0,
+    "source_pdf_page_anchors": [
+      "pdf-029",
+      "pdf-030",
+      "pdf-031",
+      "pdf-032",
+      "pdf-076",
+      "pdf-077",
+      "pdf-078",
+      "pdf-079",
+      "pdf-080"
+    ],
+    "figure_and_table_anchors": [
+      "map-01-figure",
+      "map-02-figure",
+      "map-03-figure",
+      "map-01-names",
+      "map-02-03-names"
+    ],
+    "note_definitions": 1,
+    "note_references": 1,
+    "named_destinations": 21,
+    "links": {
+      "total": 10,
+      "internal": 10,
+      "external": 0
+    },
+    "missing_glyphs": {},
+    "boundary_and_link_rectangle_issues": 0
+  },
+  "map_embedding_verification": {
+    "images": [
+      {
+        "pdf_page": 4,
+        "resource": "/FormXob.82575460d484f0fb3031de0975649d0b",
+        "asset": "第十五卷/assets/map-01-source-p031.jpg",
+        "pixels": [
+          1710,
+          1429
+        ],
+        "filter": "['/ASCII85Decode', '/DCTDecode']",
+        "rgb_pixels_identical": true,
+        "original_jpeg_bytes_identical": true,
+        "rgb_pixel_sha256": "2b3d2630150ee97417d17854604093cc63b2540262404eb1e541c7e8b7aab4ce"
+      },
+      {
+        "pdf_page": 5,
+        "resource": "/FormXob.ab9c14460e68ae90161ea7e5fb29e400",
+        "asset": "第十五卷/assets/map-02-source-p077.tiff",
+        "pixels": [
+          3379,
+          2711
+        ],
+        "filter": "['/ASCII85Decode', '/FlateDecode']",
+        "rgb_pixels_identical": true,
+        "original_jpeg_bytes_identical": null,
+        "rgb_pixel_sha256": "2616086a89f6992a49693d334825c900ccd7cc434215641c5ed1b3a9445cebc8"
+      },
+      {
+        "pdf_page": 6,
+        "resource": "/FormXob.f2cb0ba93eae90d0e24c6d95a2726caf",
+        "asset": "第十五卷/assets/map-03-source-p079.tiff",
+        "pixels": [
+          3335,
+          2697
+        ],
+        "filter": "['/ASCII85Decode', '/FlateDecode']",
+        "rgb_pixels_identical": true,
+        "original_jpeg_bytes_identical": null,
+        "rgb_pixel_sha256": "a24df96f9a74cb1a2a9bfe0b3f2460c636ff7a6abad334b1dd93202a5a125fa9"
+      }
+    ],
+    "method": "比对嵌入图像的像素尺寸及解码RGB像素；JPEG另比对保留的原DCT编码字节。TIFF以Flate无损压缩嵌入，不降采样。",
+    "map_pdf_pages": {
+      "1": 4,
+      "2": 5,
+      "3": 6
+    },
+    "captions_on_same_page": true,
+    "side_by_side_reduction_used": false,
+    "notes": "地图专用目的地随图片整体翻页，实际页为4/5/6；原图底本页码保留，不据其重写本卷页码映射。"
+  },
+  "table_layout_verification": {
+    "map1_table": {
+      "geographic_items": 97,
+      "data_rows": 49,
+      "columns": 4,
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "headers_repeated": true
+    },
+    "map2_map3_table": {
+      "groups": 100,
+      "data_rows": 100,
+      "columns": 3,
+      "pdf_pages": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "headers_repeated": true
+    },
+    "column_widths": "四列表按27%/23%/27%/23%；三列表按37%/37%/26%，给两列原文更多宽度。",
+    "observed": "已核全部表格放大页，行列关系清楚；未见相邻列重叠、裁切、越界或尾页仅剩一行。表题、前置说明与表格首段保持接续。"
+  },
+  "visual_review": {
+    "rendered_pdf_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "render_dpi": 130,
+    "contact_sheets": [
+      "tmp/volume15/chapter2-trial-map-tables/contacts-001-012.jpg"
+    ],
+    "technical_agent_actually_viewed": {
+      "contact_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "enlarged_pdf_pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "enlarged_image_pattern": "tmp/volume15/chapter2-trial-map-tables/render/p-NNN.png"
+    },
+    "root_actually_viewed": {
+      "contact_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "enlarged_pdf_pages": [],
+      "evidence": "根代理明确回报已实际查看最新12页联系表，未发现明显版面问题；本记录不据此增加根代理放大查看范围。"
+    },
+    "conclusion": "在上述实际查看范围内未见明显地图/图题关系、跨页表头、行列、重叠或裁切问题。细小地图文字仍需电子放大阅读，未重画或补造标签。",
+    "separate_local_visual_record": "tmp/volume15/chapter2-trial-map-tables/visual-review.json"
+  },
+  "generic_layout_fixes_verified_in_this_trial": [
+    "兼容CRLF/CR/LF并保持原输入字节哈希身份。",
+    "零高锚与后续内容共同移动；图锚纳入图片KeepTogether。",
+    "表前说明与表保持接续，按英中文列配置列宽，适度收紧单元格留白并限制只留一行的末段。"
+  ],
+  "build_tools": {
+    "scripts/build_volume15_stage.py": "e993a63b3e7a8de39b7699c778f93f0ac26f1488ce94637e45b5771c585e9951",
+    "scripts/volume15_typography.py": "2ae6f886bc6807d64a964eae34a39723896cf60709950c7f744510d98387eb16"
+  },
+  "chapter1_verified_files_unchanged": {
+    "tmp/volume15/pdfs/15-阶段译稿.pdf": "25e24ef00cbcabfd4ade463ee3c1ccf9b3fe73562e6d0728aee331a8fd870f13",
+    "tmp/volume15/pdfs/15-阶段译稿.build.json": "683bb16abbd2e03202b9612de534bc2becdd8daeb7f70f0f64365eaa26d09bbc",
+    "tmp/volume15/pdfs/15-阶段译稿.qa.json": "9d99e72a995e4ace05c3079bb256216cb044a05313ca6d6ca37aea44b1fcae1e"
+  },
+  "bound_files": [
+    {
+      "path": "tmp/volume15/chapter2-trial-map-tables/第02章地图与地名表（技术试排快照）.pdf",
+      "sha256": "29c25eb137687143371e37f7afc485198b9778df69be9e5a1c352c92e708baf5",
+      "bytes": 1245324
+    },
+    {
+      "path": "tmp/volume15/chapter2-trial-map-tables/map-table-snapshot.md",
+      "sha256": "8b4b2e16a01b91ae62d3c980340877f5054ecfdd2353a3a3bb16dce00c9f3059",
+      "bytes": 13805
+    },
+    {
+      "path": "tmp/volume15/chapter2-trial-map-tables/第02章地图与地名表（技术试排快照）.build.json",
+      "sha256": "ef4c850c0102f096fa8e962a2d4e8db4704850a94bfa7264a8ff07736d0a3c84",
+      "bytes": 19872
+    },
+    {
+      "path": "tmp/volume15/chapter2-trial-map-tables/第02章地图与地名表（技术试排快照）.qa.json",
+      "sha256": "14fdf23b9a99d14fd0da975a81ae194ca18cb3340cf0e697e3dd8fedc5e202e5",
+      "bytes": 2400
+    },
+    {
+      "path": "tmp/volume15/chapter2-trial-map-tables/visual-review.json",
+      "sha256": "3217f73929d572e29a5110172a13326c562a32efe7e3f1cb3a39ea6863795136",
+      "bytes": 4578
+    },
+    {
+      "path": "tmp/volume15/chapter2-trial-map-tables/trial-manifest.json",
+      "sha256": "00d3a2f3fb54ebcd5a31e81b4f4acc6980f9535d35d7b0b30465a8c628dc1d26",
+      "bytes": 4212
+    },
+    {
+      "path": "tmp/volume15/chapter2-trial-map-tables/contacts-001-012.jpg",
+      "sha256": "76f9c3358d2655c963e177237e38cbcedd594ad989a34fc65f0ea52cad83843e",
+      "bytes": 373679
+    },
+    {
+      "path": "第十五卷/assets/map-01-source-p031.jpg",
+      "sha256": "457fc6c7d65360e02dd4634bee97aebe7505197bd6b163b198a9a939b4d985c5",
+      "bytes": 309817
+    },
+    {
+      "path": "第十五卷/assets/map-02-source-p077.tiff",
+      "sha256": "43fb194ac3f85a441fa4d740ac79958a8528d070205b5ef6f78c8e6149d20c07",
+      "bytes": 45442
+    },
+    {
+      "path": "第十五卷/assets/map-03-source-p079.tiff",
+      "sha256": "60647d0074725f12ecfce7d361b41b088c147fec45c87743cf7939ba72263abb",
+      "bytes": 45085
+    }
+  ],
+  "limitations_and_next_step": [
+    "这是一份非连续图表技术试排快照，不是第2章全章PDF，也不证明第2章或全卷内容已译齐。",
+    "维护稿仍在持续追加；本次身份仅绑定冻结快照与实际导出的12页PDF，不绑定后续新增译文。",
+    "试排PDF和图片位于项目tmp，不作为正式成果纳入Git；本报告保存其身份和核查依据。",
+    "技术排版核查不代替译文语义复核、中文校订或独立专业精校。",
+    "不再继续局部试排；待第2章译齐后完整导出，重新完成对应自动及实际视觉核验。"
+  ],
+  "chinese_source_modified_by_technical_agent": false,
+  "professional_independent_review": false
+}

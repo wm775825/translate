@@ -1,0 +1,43 @@
+{
+  "map_number": 7,
+  "title_in_directory": "Population",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_pdf_page": 398,
+  "nominal_printed_page": 476,
+  "status": "原图被出版方移除；现存PDF只有说明。没有补造或替代地图。",
+  "visible_notice": "The map which appears here in the printed edition has been removed for ease of use and now appears as an additional resource on the chapter overview page.",
+  "original_image_asset": null,
+  "actual_viewed_notice": "tmp/volume15/main-visual/p-398.png",
+  "notice_sha256": "a58f0dea66f54875991f63163dfff9943a9f84b8217676fb06d509c061fcca73",
+  "following_page399": "实际空白（版权页脚除外）",
+  "body_continuity": "397末private markets and by跨398/399接400首decentralizing some decisions。",
+  "publisher_lookup_2026_11_08": {
+    "chapter_page": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/chinas-economic-policy-and-performance/4F75E3A19F01E39158A17405F331A88C",
+    "chapter_doi": "10.1017/CHOL9780521243377.007",
+    "map_page": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/map-7-population/13FD0DFA170D0DC7928AEB44A2C24D74",
+    "visible_title": "Map 7: Population",
+    "book_doi": "10.1017/CHOL9780521243377",
+    "publisher_preview_link": "https://static.cambridge.org/content/id/urn:cambridge.org:id:book:9781139054829/resource/name/firstPage-9781139054829map4_CBO.jpg",
+    "source_evidence": "出版社第6章目录可见Map7链接，目标页有同名标题和first-page预览链接，正式内容标Get access。",
+    "result": "已找到同卷出版方入口；本机下载公开预览返回HTTP403，未保存到可核地图图像，不视作恢复。",
+    "original_missing_status_unchanged": true
+  },
+  "current_preview_supplement": {
+    "date": "2026-11-08",
+    "asset": "第十五卷/assets/map-07-publisher-preview.jpg",
+    "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+    "dimensions": [
+      800,
+      626
+    ],
+    "recovery_record": "data/volume15/map-07-publisher-recovery-2026-11-08.json",
+    "chinese_record": "data/volume15/map-07-preview-chinese-labels.json",
+    "main_pdf_original_still_missing": true,
+    "high_resolution_recovered": false,
+    "unresolved": [
+      "最高密度档1000前细符号",
+      "尚无可读高清版本，不能保证未见细节"
+    ]
+  }
+}

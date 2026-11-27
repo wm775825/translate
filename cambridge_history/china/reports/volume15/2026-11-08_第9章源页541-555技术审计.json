@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-08",
+  "scope": "541—555全15页260dpi实际看图及逐页原始提取读取；英文OCR、原注和版面技术审计，不是逐句语义精校。",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    541,
+    555
+  ],
+  "printed_page_range": [
+    619,
+    633
+  ],
+  "candidates": {
+    "path": "data/volume15/chapter09-corrections-candidates-p541-555.json",
+    "sha256": "d9edcfd5278b23cfb76d9cec06185a5ee8de4f162e2c183f18bf0487f96b91e0",
+    "count": 42
+  },
+  "headings": [
+    {
+      "pdf_page": 541,
+      "text": "THE COUNTRYSIDE UNDER COMMUNISM",
+      "style": "chapter title"
+    },
+    {
+      "pdf_page": 541,
+      "text": "ESTABLISHING A NEW ECONOMIC AND POLITICAL SYSTEM,1949–1955",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 541,
+      "text": "The fabric of rural Chinese society",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 546,
+      "text": "Land reform",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 550,
+      "text": "Mutual aid",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 555,
+      "text": "REMAKING SOCIETY,1955–1963",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 555,
+      "text": "Collectivization",
+      "style": "centered italic"
+    }
+  ],
+  "author_attribution": {
+    "name": "Richard Madsen",
+    "historical_affiliation": "Professor of Sociology,The University of California,San Diego",
+    "source": "contents PDF9/ix; raw read here, prior actual image available; no byline on541"
+  },
+  "original_notes": {
+    "range": [
+      1,
+      28
+    ],
+    "by_pdf_page": {
+      "541": [
+        1
+      ],
+      "542": [
+        2,
+        3
+      ],
+      "543": [
+        4,
+        5,
+        6
+      ],
+      "544": [
+        7,
+        8
+      ],
+      "545": [
+        9,
+        10
+      ],
+      "546": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "547": [
+        15
+      ],
+      "548": [
+        16
+      ],
+      "549": [
+        17
+      ],
+      "550": [
+        18,
+        19
+      ],
+      "551": [
+        20,
+        21
+      ],
+      "552": [
+        22,
+        23
+      ],
+      "553": [
+        24
+      ],
+      "554": [
+        25,
+        26,
+        27
+      ],
+      "555": [
+        28
+      ]
+    },
+    "cross_page_definitions": []
+  },
+  "source_cautions_preserved": [
+    {
+      "pdf_page": 550,
+      "note": 18,
+      "visible": "Communst China",
+      "decision": "Original title omits i as in raw. Preserve; do not restore from known title."
+    },
+    {
+      "pdf_page": 552,
+      "visible": "proferred solution",
+      "decision": "Original prints proferred. Preserve spelling, do not silently change to proffered."
+    }
+  ],
+  "unresolved": [
+    {
+      "pdf_page": 552,
+      "raw": ": To solve such problems",
+      "decision": "Isolated colon-like mark to the left of paragraph start is visible; retain raw pending a second literal reading, do not delete as noise."
+    }
+  ],
+  "quoted_layout": [
+    {
+      "pdf_page": 541,
+      "kind": "Mao block quotation of four authorities",
+      "note": 1
+    },
+    {
+      "pdf_page": 543,
+      "kind": "Margery Wolf country-shop quotation",
+      "note": 4
+    },
+    {
+      "pdf_page": 553,
+      "kind": "Myrdal block quotation with four-point ellipsis",
+      "note": 24
+    },
+    {
+      "pdf_page": 554,
+      "kind": "Myrdal block quotation with two four-point ellipses",
+      "note": 25
+    }
+  ],
+  "actually_viewed_full_pages_260dpi": [
+    {
+      "path": "tmp/volume15/main-visual/detail-p-541.png",
+      "sha256": "f1738806115f2c4f2d35268b50dfca2f4884ea4391900e998f479371fcc77d09"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-542.png",
+      "sha256": "598f2b3d2f00d6b4562e073199d92f3f401ffea9ffcf5b40a9eb690cb235f724"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-543.png",
+      "sha256": "e48c9b809e0da4564f514222bb1c549d1d3156f716e7364e7caa5d958c0ba36c"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-544.png",
+      "sha256": "e7e44d5e766e1ebab034c288f83cc581f7ee5faaba208b6327fbb6f4480cb495"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-545.png",
+      "sha256": "ec2c62a19ce5be412a699e730a8f326346650c89ac9bf2d69fe4c42b8f454b40"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-546.png",
+      "sha256": "00715ad82ea30e7751026184a3b8f9630e47d3567680a3a060f4cc2ae1fea698"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-547.png",
+      "sha256": "f5b6b8469bd6d17067846a2c8d48a503dfad065a46b7f6efcbe9d956cec6d6c6"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-548.png",
+      "sha256": "2184345ee3232c6f5b1f4495e673df62266fcd7b9fbcf9cd316e3c5f3eb3ecc6"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-549.png",
+      "sha256": "cefd042e46d8f31027b9862991870505064d97e77463f1683668defaba0b197a"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-550.png",
+      "sha256": "8683c10a0513cc9653f5d5eb048841cdfe4f5fab001fb85cf19d2dced45da831"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-551.png",
+      "sha256": "85420d6662d11594eddff6e1507bdf7a300ce7b75e71c0d61b8afe49e7381bc4"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-552.png",
+      "sha256": "852833d4f55651b50471f90b8c9da310a4b0c4321abd958f2e4c33b551b63894"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-553.png",
+      "sha256": "32808b63f56f0848488b036b68492a65bc69eb1b1c09b2e881ca0c0cf917fe8c"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-554.png",
+      "sha256": "82ee47b12cdf1373c0668f34d36375b85a65246b6f4f80fdfffd94b5ffdabdc9"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-555.png",
+      "sha256": "bb26e0646ef9b8bc3e9c4ee84353f7490dc43d83b0bef77b84784bef190965ad"
+    }
+  ],
+  "actually_viewed_native_crops": [
+    "tmp/volume15/chapter09-native/notes-p-542.png",
+    "tmp/volume15/chapter09-native/notes-p-543.png",
+    "tmp/volume15/chapter09-native/notes-p-550.png",
+    "tmp/volume15/chapter09-native/notes-p-551.png",
+    "tmp/volume15/chapter09-native/body-p-552.png"
+  ],
+  "contacts_prepared_not_yet_claimed_viewed": [
+    "541–545",
+    "546–550",
+    "551–555"
+  ],
+  "tables_maps_columns": "No tables/maps or multiple text columns in this range. Block quotations and occasional shared footnote lines need preserved reading order.",
+  "last_boundary": {
+    "pdf_page": 555,
+    "last_body": "happen-",
+    "next_pdf_page": 556,
+    "continues": "ing",
+    "boundary_other_reader_actual_check": true
+  },
+  "shared_layer_chinese_readme_progress_written": false,
+  "pause_reason": "Root reprioritized chapter1–5 stage PDF; this saved technical range may be independently checked later."
+}

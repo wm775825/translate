@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-09",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "manuscript": "第十五卷/卷首（中文）.md",
+  "markdown_sha256": "3c8d44eec7b3e9a2d6713a977ec0c98e084214a4738e03487cce255f5d446b5a",
+  "inventory": "data/volume15/front-matter-inventory.json",
+  "inventory_sha256": "40ac2bcb7b01b356b8f07e2f7c82936a5963db8694387015418a7d0d05379562",
+  "emblem": {
+    "path": "第十五卷/assets/front-title-publisher-emblem.png",
+    "sha256": "791e3600a4d140ac64df799d1bb95e0091c752236224590f0404f0fb56b568a4",
+    "source_pdf_page": 3
+  },
+  "frontmatter_native_pages_actually_viewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "other_divider_pages_actually_viewed_in_contact": [
+    225,
+    226,
+    395,
+    396,
+    539,
+    540
+  ],
+  "part_5_native_record": "reports/volume15/2026-11-08_第12章根代理结构复核.json",
+  "native_evidence": {
+    "1": "9bf08a1740c1cf7fb8703711f354c8dd511438ce2beb9175cbfbad208d44fb9b",
+    "2": "36d11916736ccff8155f3bec56ebabf6a44531623c006c2be8e2b024d3ce2d6d",
+    "3": "7bbe30e46063776961da630f6cc97da53a2934c116533621f442e34fb55e9bf6",
+    "4": "de35555c57d8042a38c6674186fb8de4af1d7640ea0eaecabff3343122ec485f",
+    "5": "1ef2cc4f32bcfc41b96c4b0c25406567af285fb2632f986f6d60fc798ea2424f",
+    "6": "c7ab58891a6cab0e8f9962616f807d308086774996cee3faf57eeae3fb5fc42d",
+    "7": "13ec3e018af6283cd03d0267214eadb1cbf766fc3a4d8f54631f19b870f69225",
+    "8": "9875aaef275616dfff69d729e5ea74db3bb4eeb0e2f58fc81959da9350ab50a4",
+    "9": "48842f8ef9eeeaa561fedbcbaae43e0b055b17744d5038128391dbef5a77f42a",
+    "10": "fcf83055dfb218851a6f8f371f4a7d4f00dff95d36f13db3c8ed63a00827ae3a",
+    "11": "efffec91ff9fb5785d74dbf8c18dcc04061f72e11c82bc3743ca683790381ac9",
+    "12": "f03d8d293fcd2d431f513186bdf8fbb459cd8c750ae160c93a37836098d72e4e",
+    "13": "68f97fc174552aecb3eb88ab396ecaf3e35292669abf4ccf2c5befbe4e3240ef",
+    "14": "daa036303a9d2ba09014ab7a7fade0ebb0eb7d62e11c3a40b474c3d06d5f85a9",
+    "15": "00b0db21ccb01623ea7ac4f70e7ee1571e8060c048d1171cbd4e13c0f1e49c29",
+    "16": "224ffc5e0de286983ec7cc6a68504229a1b49f6fe8f7770a3d7bb6f88629a4d0",
+    "17": "7a70240c3200e09b7d640e9cdc75836868d5fca60c5b839db260310f0e8444ac",
+    "18": "1702a8cabc8ab751fc7f95955a9e99d35e1f27571882fb0dc4ce48e8a049bf8f",
+    "19": "aaf952d6c8fd32c31e98b2eb538bdd16adea4c6e650f4052c6db790b4d7217b0",
+    "20": "36d11916736ccff8155f3bec56ebabf6a44531623c006c2be8e2b024d3ce2d6d",
+    "21": "01bd7a466f2f830ea708afa4cc600c17949ab4ead321eb46c185a9b5447c5b26",
+    "22": "db3badf031a6394923408f3162cb5edd464e200ce4d942c72481588dd79e4c74",
+    "23": "989973c825dfcaec8d7b2c1ef2e4b42bb7930e61e182a0c4890058e2fa906d6e",
+    "24": "54cdf18353bea64cbb57faa5060d0789b82169edb730bd9323bb6f609eaafc9e",
+    "25": "fa32d724eb3847002890dcc0c565d977c1161369b9b1d37112a780e959714035",
+    "26": "36d11916736ccff8155f3bec56ebabf6a44531623c006c2be8e2b024d3ce2d6d",
+    "27": "eed790ec39566b33d0a010f5ada4472b642d891fe0b07ac9d70214b604660fa5",
+    "28": "bb828bb509e02625f1ca0596976dd022e35f81aac8c46f67bc17f0f33bc38189",
+    "225": "1fb4809676e5ca297a331999a6fc41a145ee737818ca3c6a11d2852773efe6f0",
+    "226": "36d11916736ccff8155f3bec56ebabf6a44531623c006c2be8e2b024d3ce2d6d",
+    "395": "bb30d904df970f6a5bc192835f2c0f7e1cd0951bbadfe14ab4ab9fc148344c42",
+    "396": "36d11916736ccff8155f3bec56ebabf6a44531623c006c2be8e2b024d3ce2d6d",
+    "539": "19a42044ac15fe5ac62cf72d1417553944aa98f2241e8749f7388b3c87a37f47",
+    "540": "36d11916736ccff8155f3bec56ebabf6a44531623c006c2be8e2b024d3ce2d6d"
+  },
+  "divider_contact_sha256": "188c638df510240a9bfd3d93f618e1d22da357424f731b2d520114e9da32a831",
+  "parts": [
+    {
+      "part": 1,
+      "file": "第一部分 文化大革命：中国陷入动荡，1966—1969年（中文）.md",
+      "source_pdf_pages": [
+        27,
+        28
+      ],
+      "printed_pages": [
+        105,
+        106
+      ],
+      "markdown_sha256": "0c1d8cf8b94c1669bf62a5b8655895221e3365672da1de9fdc468bb6f72abd6d",
+      "status": "题名已译；背面空白据原图确认并保留页锚"
+    },
+    {
+      "part": 2,
+      "file": "第二部分 文化大革命：接班之争，1969—1982年（中文）.md",
+      "source_pdf_pages": [
+        225,
+        226
+      ],
+      "printed_pages": [
+        303,
+        304
+      ],
+      "markdown_sha256": "da96dde20a6c30c47547a3be88d703805b0d1b6ecade28036f4a4154d5ab36e6",
+      "status": "题名已译；背面空白据原图确认并保留页锚"
+    },
+    {
+      "part": 3,
+      "file": "第三部分 文化大革命及其余波（中文）.md",
+      "source_pdf_pages": [
+        395,
+        396
+      ],
+      "printed_pages": [
+        473,
+        474
+      ],
+      "markdown_sha256": "16d10195e9f91b5e9971903fb62aab22cc37eda63797292dd856035f9e8814a0",
+      "status": "题名已译；背面空白据原图确认并保留页锚"
+    },
+    {
+      "part": 4,
+      "file": "第四部分 共产主义体制下的生活与文学（中文）.md",
+      "source_pdf_pages": [
+        539,
+        540
+      ],
+      "printed_pages": [
+        617,
+        618
+      ],
+      "markdown_sha256": "3cd2e2c78337cfc4d19d05e9cf34593022c792da87474cc7114ebf9fad529cd0",
+      "status": "题名已译；背面空白据原图确认并保留页锚"
+    },
+    {
+      "part": 5,
+      "file": "第五部分 分离的省份（中文）.md",
+      "source_pdf_pages": [
+        735,
+        736
+      ],
+      "printed_pages": [
+        813,
+        814
+      ],
+      "markdown_sha256": "f07451d87a97075db638480f3f3a60611cc85fb1d53576e9fbdf90941337c431",
+      "status": "题名已译；背面空白据原图确认并保留页锚"
+    }
+  ],
+  "blank_pages_with_footer_only": [
+    2,
+    20,
+    26,
+    28,
+    226,
+    396,
+    540,
+    736
+  ],
+  "all_translated_manuscript_source_anchor_totals": {
+    "main": 946,
+    "schram": 99,
+    "duplicate_destinations": 0
+  },
+  "translation_and_comparison": "实际核阅两篇序、版权编目、原书目录及原题；五张拼音对照页按各印刷栏纵向录入，正反拼法差异照录，未按现代规范改表。中译复读时核卷首页边、年份、作者任职和出版名称；目录跳至各源页或具体图表，可核目标133处。",
+  "cross_page_prose_continuations": [
+    {
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "original_opening": "In addition,",
+      "handling": "把过页衔接语放在第6页译文开头。"
+    },
+    {
+      "pdf_pages": [
+        21,
+        22
+      ],
+      "original_opening": "But in addition, in",
+      "handling": "把过页衔接语放在第22页译文开头。"
+    },
+    {
+      "pdf_pages": [
+        22,
+        23
+      ],
+      "original_opening": "We are delighted also to",
+      "handling": "整句放在第23页译文开头。"
+    }
+  ],
+  "ocr_repairs_examples": [
+    "第3页 Henry VIII、1584；第4页邮编CB2 1RP，卷13、14—15、秦汉下限220、分类号951及两处ISBN按印本。",
+    "第8页林彪311、停滞与动荡426；第9页恢复提取遗漏的第9章章号；第12—14页恢复图、表原始编号及页码。",
+    "第15—19页重录大量字母、送气撇号和分音符；与相反方向不一致处保留源字形；第24—25页恢复 BR、HHPYK、JAS、SWB/FE 等。"
+  ],
+  "checked_identity_links": {
+    "Yin Xiaohuang": "https://www.cpp.edu/faculty/zywang/documents/chineseamerican2004.pdf",
+    "Eugene Wu": "https://hollisarchives.lib.harvard.edu/download_collection_pdf/hyl00028.pdf"
+  },
+  "range_exceptions": [
+    "原书第1章1—104缺失，目录条目标注跳至另版补译，细目不造页码链接。",
+    "原书1025—1108索引缺失，原目录和缩略语说明保留其书中定位并标注。",
+    "图7链接至可辨出版方低清预览在译文的位置；图清晰度例外仍在。"
+  ],
+  "independent_professional_review": false,
+  "whole_pdf_verified": false
+}

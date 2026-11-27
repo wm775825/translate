@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-08",
+  "scope": "主卷物理138/原书216页首rustification一词追加技术复核，不改上一轮历史报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "generated_previously": "tmp/volume15/main-visual/detail-p-138.png",
+  "resolution_dpi": 260,
+  "actual_viewed_full_png_pdf_pages": [
+    138
+  ],
+  "visible_text": "or during the rustification programs of later months.",
+  "recorded_correction": {
+    "pdf_page": 138,
+    "find": "ratification programs",
+    "replace": "rustification programs",
+    "evidence": "tmp/volume15/main-visual/detail-p-138.png；实际查看260dpi整页，页首第二行明确rustification programs，不按语境推造原词。"
+  },
+  "correction_layer_sha256": "9506ef1d4f6fd899408bb7a5fbe7604d6f39079a1ad247403800abc88a4296c8",
+  "raw_fields_preserved": true,
+  "unique_match_validation": true,
+  "english_source_rebuilt": true,
+  "limits": "虽实际查看整页，但本次定向技术结论限页首所问词语，不宣称该页逐句语义审计；未改中文或进度。"
+}

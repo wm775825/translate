@@ -1,0 +1,965 @@
+{
+  "checked_at": "2026-11-28T01:26:38+08:00",
+  "status": "已核验发布",
+  "previous_output": {
+    "commit": "f8d356634d7458a680d79c563a353c394138c30f",
+    "file": "../output/pdf/08 世界基督教（1815-1914）（中文校订版）.pdf",
+    "pages": 642,
+    "bytes": 5107604,
+    "sha256": "fc81014364c18c402b83d893f82e8bbda90b9bec2eebab8d2580d8bd9bb1609b"
+  },
+  "previous_review": "volume8-p0.json",
+  "source": {
+    "file": "08 世界基督教（1815-1914）.pdf",
+    "sha256": "3b7b54784a1bfe97337928b38b084d2c382236a4c8f1f87a8cc56fe75475b825",
+    "pages": 702,
+    "publication_year": 2006
+  },
+  "scope": "阶段4完成第2、4、5、9、30、32、35、36章修订。其中第4、5、9、30、36章逐页对照英文，第2、32、35章通读中文并重点回查原文。",
+  "chapter_review": {
+    "2": {
+      "title": "教皇制度",
+      "source_physical_pages": [
+        30,
+        46
+      ],
+      "review": "复核教皇制度、世俗权力与各地教会的关系。"
+    },
+    "4": {
+      "title": "自愿性宗教的增长",
+      "source_physical_pages": [
+        70,
+        86
+      ],
+      "review": "逐页核对自愿结社、苏格兰教会分裂、爱尔兰自治及英美教会的社会事工。"
+    },
+    "5": {
+      "title": "礼拜与灵修中的天主教复兴",
+      "source_physical_pages": [
+        87,
+        100
+      ],
+      "review": "逐页核对法国、意大利与英格兰信众敬礼的传承、改变及罗马教廷的作用。"
+    },
+    "9": {
+      "title": "基督教与英语文学",
+      "source_physical_pages": [
+        153,
+        158
+      ],
+      "review": "逐页核对诗歌、文学作品与作家信仰，重整书名、人物和叙事之间的关系。"
+    },
+    "30": {
+      "title": "东亚的基督教：中国、朝鲜与日本",
+      "source_physical_pages": [
+        510,
+        529
+      ],
+      "review": "逐页复核中国本土传教者、朝鲜平信徒及日本隐匿基督徒，补足教会领导、信仰传承与时代背景。"
+    },
+    "32": {
+      "title": "作为教会与叙事的基督教，以及十九世纪菲律宾民族的诞生",
+      "source_physical_pages": [
+        545,
+        558
+      ],
+      "review": "核对菲律宾殖民教会、民间叙事及民族意识的形成。"
+    },
+    "35": {
+      "title": "埃塞俄比亚主义与现代非洲基督教的根源",
+      "source_physical_pages": [
+        593,
+        609
+      ],
+      "review": "核对殖民背景、道义经济与非洲基督徒自身的行动，区分传教士与本地领袖。"
+    },
+    "36": {
+      "title": "1914年基督教的前景",
+      "source_physical_pages": [
+        610,
+        617
+      ],
+      "review": "逐页复核1914年合一运动、国教地位、民族认同以及作者从战前处境出发的判断。"
+    }
+  },
+  "metrics": {
+    "2": {
+      "before": {
+        "han": 10727,
+        "english_words": 7190,
+        "clauses": 1223,
+        "commas": 821,
+        "periods": 326,
+        "short_clauses": 364,
+        "ratio": 1.492,
+        "chars_clause": 8.77,
+        "commas_period": 2.52,
+        "short_pct": 29.8
+      },
+      "after": {
+        "han": 10994,
+        "english_words": 7190,
+        "clauses": 910,
+        "commas": 504,
+        "periods": 345,
+        "short_clauses": 161,
+        "ratio": 1.529,
+        "chars_clause": 12.08,
+        "commas_period": 1.46,
+        "short_pct": 17.7
+      },
+      "notes": 4,
+      "physical_pages": [
+        30,
+        46
+      ]
+    },
+    "4": {
+      "before": {
+        "han": 8607,
+        "english_words": 6906,
+        "clauses": 1096,
+        "commas": 763,
+        "periods": 279,
+        "short_clauses": 363,
+        "ratio": 1.246,
+        "chars_clause": 7.85,
+        "commas_period": 2.73,
+        "short_pct": 33.1
+      },
+      "after": {
+        "han": 9423,
+        "english_words": 6906,
+        "clauses": 801,
+        "commas": 455,
+        "periods": 312,
+        "short_clauses": 134,
+        "ratio": 1.364,
+        "chars_clause": 11.76,
+        "commas_period": 1.46,
+        "short_pct": 16.7
+      },
+      "notes": 23,
+      "physical_pages": [
+        70,
+        86
+      ]
+    },
+    "5": {
+      "before": {
+        "han": 6615,
+        "english_words": 5555,
+        "clauses": 737,
+        "commas": 571,
+        "periods": 132,
+        "short_clauses": 194,
+        "ratio": 1.191,
+        "chars_clause": 8.98,
+        "commas_period": 4.33,
+        "short_pct": 26.3
+      },
+      "after": {
+        "han": 7529,
+        "english_words": 5555,
+        "clauses": 551,
+        "commas": 356,
+        "periods": 173,
+        "short_clauses": 78,
+        "ratio": 1.355,
+        "chars_clause": 13.66,
+        "commas_period": 2.06,
+        "short_pct": 14.2
+      },
+      "notes": 24,
+      "physical_pages": [
+        87,
+        100
+      ]
+    },
+    "9": {
+      "before": {
+        "han": 3053,
+        "english_words": 2409,
+        "clauses": 342,
+        "commas": 256,
+        "periods": 67,
+        "short_clauses": 89,
+        "ratio": 1.267,
+        "chars_clause": 8.93,
+        "commas_period": 3.82,
+        "short_pct": 26.0
+      },
+      "after": {
+        "han": 3957,
+        "english_words": 2409,
+        "clauses": 290,
+        "commas": 175,
+        "periods": 103,
+        "short_clauses": 39,
+        "ratio": 1.643,
+        "chars_clause": 13.64,
+        "commas_period": 1.7,
+        "short_pct": 13.4
+      },
+      "notes": 2,
+      "physical_pages": [
+        153,
+        158
+      ]
+    },
+    "30": {
+      "before": {
+        "han": 10269,
+        "english_words": 8252,
+        "clauses": 1184,
+        "commas": 835,
+        "periods": 295,
+        "short_clauses": 329,
+        "ratio": 1.244,
+        "chars_clause": 8.67,
+        "commas_period": 2.83,
+        "short_pct": 27.8
+      },
+      "after": {
+        "han": 11361,
+        "english_words": 8252,
+        "clauses": 989,
+        "commas": 598,
+        "periods": 355,
+        "short_clauses": 204,
+        "ratio": 1.377,
+        "chars_clause": 11.49,
+        "commas_period": 1.68,
+        "short_pct": 20.6
+      },
+      "notes": 0,
+      "physical_pages": [
+        510,
+        529
+      ]
+    },
+    "32": {
+      "before": {
+        "han": 6911,
+        "english_words": 4628,
+        "clauses": 766,
+        "commas": 552,
+        "periods": 190,
+        "short_clauses": 176,
+        "ratio": 1.493,
+        "chars_clause": 9.02,
+        "commas_period": 2.91,
+        "short_pct": 23.0
+      },
+      "after": {
+        "han": 7445,
+        "english_words": 4628,
+        "clauses": 612,
+        "commas": 378,
+        "periods": 213,
+        "short_clauses": 91,
+        "ratio": 1.609,
+        "chars_clause": 12.17,
+        "commas_period": 1.77,
+        "short_pct": 14.9
+      },
+      "notes": 52,
+      "physical_pages": [
+        545,
+        558
+      ]
+    },
+    "35": {
+      "before": {
+        "han": 9684,
+        "english_words": 6863,
+        "clauses": 1090,
+        "commas": 768,
+        "periods": 269,
+        "short_clauses": 288,
+        "ratio": 1.411,
+        "chars_clause": 8.88,
+        "commas_period": 2.86,
+        "short_pct": 26.4
+      },
+      "after": {
+        "han": 10385,
+        "english_words": 6863,
+        "clauses": 865,
+        "commas": 531,
+        "periods": 291,
+        "short_clauses": 157,
+        "ratio": 1.513,
+        "chars_clause": 12.01,
+        "commas_period": 1.82,
+        "short_pct": 18.2
+      },
+      "notes": 15,
+      "physical_pages": [
+        593,
+        609
+      ]
+    },
+    "36": {
+      "before": {
+        "han": 3607,
+        "english_words": 2864,
+        "clauses": 396,
+        "commas": 302,
+        "periods": 77,
+        "short_clauses": 113,
+        "ratio": 1.259,
+        "chars_clause": 9.11,
+        "commas_period": 3.92,
+        "short_pct": 28.5
+      },
+      "after": {
+        "han": 4324,
+        "english_words": 2864,
+        "clauses": 320,
+        "commas": 198,
+        "periods": 111,
+        "short_clauses": 48,
+        "ratio": 1.51,
+        "chars_clause": 13.51,
+        "commas_period": 1.78,
+        "short_pct": 15.0
+      },
+      "notes": 14,
+      "physical_pages": [
+        610,
+        617
+      ]
+    },
+    "combined": {
+      "before": {
+        "han": 59473,
+        "english_words": 44667,
+        "clauses": 6834,
+        "commas": 4868,
+        "periods": 1635,
+        "short_clauses": 1916,
+        "ratio": 1.331,
+        "chars_clause": 8.7,
+        "commas_period": 2.98,
+        "short_pct": 28.0
+      },
+      "after": {
+        "han": 65418,
+        "english_words": 44667,
+        "clauses": 5338,
+        "commas": 3195,
+        "periods": 1903,
+        "short_clauses": 912,
+        "ratio": 1.465,
+        "chars_clause": 12.26,
+        "commas_period": 1.68,
+        "short_pct": 17.1
+      }
+    }
+  },
+  "metric_method": "正文中文汉字数除以英文词数。排除标题、注释、表格与定位标记，按逗号、句号和分号切分含汉字的小句。",
+  "trial_pdf": "tmp/build-output/08 世界基督教（1815-1914）（中文校订版）.pdf",
+  "published_pdf": "output/pdf/08 世界基督教（1815-1914）（中文校订版）.pdf",
+  "pdf": {
+    "pages": 646,
+    "bytes": 5129998,
+    "sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d"
+  },
+  "markdown": {
+    "bytes": 1651499,
+    "sha256": "f174c83ab0f3f9ea5583d1dfb83a9ea6ec100544a300a6706b6fc22aa98e4cbe",
+    "han_characters": 372964
+  },
+  "automatic_qa": {
+    "pages": 646,
+    "sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d",
+    "text_fragments_checked": 8916,
+    "links": 7586,
+    "missing_paragraphs": [],
+    "broken_internal_links": [],
+    "link_rectangles_outside_page": [],
+    "words_outside_page": [],
+    "words_outside_margins": [],
+    "outline_roots": 44,
+    "font_preflight": {}
+  },
+  "visual_review": {
+    "checked_at": "2026-11-28T01:26:38+08:00",
+    "pdf_sha256": "52df9426855d0a09492fcd0426ff796baa67f7695dfc8298140f2ad48875dc8d",
+    "contact_sheets_rendered": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png"
+    ],
+    "enlarged_pages_rendered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      21,
+      29,
+      30,
+      32,
+      37,
+      43,
+      45,
+      46,
+      64,
+      66,
+      70,
+      74,
+      76,
+      77,
+      79,
+      82,
+      85,
+      87,
+      88,
+      104,
+      121,
+      136,
+      138,
+      139,
+      141,
+      142,
+      161,
+      176,
+      189,
+      203,
+      204,
+      217,
+      232,
+      241,
+      259,
+      275,
+      295,
+      311,
+      326,
+      345,
+      357,
+      372,
+      386,
+      387,
+      400,
+      413,
+      426,
+      446,
+      448,
+      454,
+      461,
+      463,
+      464,
+      478,
+      480,
+      484,
+      488,
+      490,
+      491,
+      507,
+      521,
+      523,
+      528,
+      534,
+      536,
+      537,
+      539,
+      540,
+      541,
+      543,
+      544,
+      603,
+      646
+    ],
+    "contact_sheets_actually_viewed": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png",
+      "contact-05.png",
+      "contact-06.png",
+      "contact-07.png",
+      "contact-08.png",
+      "contact-09.png",
+      "contact-10.png",
+      "contact-11.png"
+    ],
+    "thumbnail_pages_viewed": 646,
+    "enlarged_pages_actually_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      21,
+      29,
+      30,
+      32,
+      37,
+      43,
+      45,
+      46,
+      64,
+      66,
+      70,
+      74,
+      76,
+      77,
+      79,
+      82,
+      85,
+      87,
+      88,
+      104,
+      121,
+      136,
+      138,
+      139,
+      141,
+      142,
+      161,
+      176,
+      189,
+      203,
+      204,
+      217,
+      232,
+      241,
+      259,
+      275,
+      295,
+      311,
+      326,
+      345,
+      357,
+      372,
+      386,
+      387,
+      400,
+      413,
+      426,
+      446,
+      448,
+      454,
+      461,
+      463,
+      464,
+      478,
+      480,
+      484,
+      488,
+      490,
+      491,
+      507,
+      521,
+      523,
+      528,
+      534,
+      536,
+      537,
+      539,
+      540,
+      541,
+      543,
+      544,
+      603,
+      646
+    ],
+    "observations": "实际查看646页的11张联系表及78个放大页，包括全部修订章、章首、章末注、书目起页544、索引首尾603与646。章末留白、双栏断行、页边界及图文关系均符合阅读版式。"
+  },
+  "structure": {
+    "project_check": "通过",
+    "footnotes": 810,
+    "original_page_locators": 702,
+    "embedded_images": [
+      "pdf-001.png"
+    ],
+    "unchanged_pdf_sections": {
+      "s00": {
+        "title": "卷首资料",
+        "old": [
+          5,
+          20
+        ],
+        "new": [
+          5,
+          20
+        ]
+      },
+      "s01": {
+        "title": "第一章　导论",
+        "old": [
+          21,
+          28
+        ],
+        "new": [
+          21,
+          28
+        ]
+      },
+      "s02": {
+        "title": "第一编　基督教与现代性",
+        "old": [
+          29,
+          29
+        ],
+        "new": [
+          29,
+          29
+        ]
+      },
+      "s04": {
+        "title": "第三章　神学与反抗启蒙运动",
+        "old": [
+          45,
+          62
+        ],
+        "new": [
+          46,
+          63
+        ]
+      },
+      "s07": {
+        "title": "第六章　女性讲道人与新修会",
+        "old": [
+          85,
+          100
+        ],
+        "new": [
+          88,
+          103
+        ]
+      },
+      "s08": {
+        "title": "第七章　教会建筑与宗教艺术",
+        "old": [
+          101,
+          117
+        ],
+        "new": [
+          104,
+          120
+        ]
+      },
+      "s09": {
+        "title": "第八章　音乐潮流与西方教会：“古”与“今”的碰撞",
+        "old": [
+          118,
+          132
+        ],
+        "new": [
+          121,
+          135
+        ]
+      },
+      "s11": {
+        "title": "第十章　基督教社会思想",
+        "old": [
+          138,
+          156
+        ],
+        "new": [
+          142,
+          160
+        ]
+      },
+      "s12": {
+        "title": "第十一章　基督教与科学",
+        "old": [
+          157,
+          171
+        ],
+        "new": [
+          161,
+          175
+        ]
+      },
+      "s13": {
+        "title": "第十二章　历史与《圣经》",
+        "old": [
+          172,
+          184
+        ],
+        "new": [
+          176,
+          188
+        ]
+      },
+      "s14": {
+        "title": "第十三章　城乡民众宗教与不信宗教",
+        "old": [
+          185,
+          198
+        ],
+        "new": [
+          189,
+          202
+        ]
+      },
+      "s15": {
+        "title": "第二编　教会与民族认同",
+        "old": [
+          199,
+          199
+        ],
+        "new": [
+          203,
+          203
+        ]
+      },
+      "s16": {
+        "title": "第十四章　法国的天主教：从王朝复辟到政教分离（1815-1905年）",
+        "old": [
+          200,
+          212
+        ],
+        "new": [
+          204,
+          216
+        ]
+      },
+      "s17": {
+        "title": "第十五章　意大利：教会与民族复兴运动",
+        "old": [
+          213,
+          227
+        ],
+        "new": [
+          217,
+          231
+        ]
+      },
+      "s18": {
+        "title": "第十六章　天主教、爱尔兰与爱尔兰离散群体",
+        "old": [
+          228,
+          236
+        ],
+        "new": [
+          232,
+          240
+        ]
+      },
+      "s19": {
+        "title": "第十七章　大匈牙利与波兰的天主教民族主义",
+        "old": [
+          237,
+          254
+        ],
+        "new": [
+          241,
+          258
+        ]
+      },
+      "s20": {
+        "title": "第十八章　基督教与德意志的建立",
+        "old": [
+          255,
+          270
+        ],
+        "new": [
+          259,
+          274
+        ]
+      },
+      "s21": {
+        "title": "第十九章　圣公会、长老宗与联合王国的宗教认同",
+        "old": [
+          271,
+          290
+        ],
+        "new": [
+          275,
+          294
+        ]
+      },
+      "s22": {
+        "title": "第二十章　新教的主导地位与宗派政治：瑞士和荷兰",
+        "old": [
+          291,
+          306
+        ],
+        "new": [
+          295,
+          310
+        ]
+      },
+      "s23": {
+        "title": "第二十一章　斯堪的纳维亚：路德宗与民族认同",
+        "old": [
+          307,
+          321
+        ],
+        "new": [
+          311,
+          325
+        ]
+      },
+      "s24": {
+        "title": "第二十二章　“基督教美国”与“基督教加拿大”",
+        "old": [
+          322,
+          340
+        ],
+        "new": [
+          326,
+          344
+        ]
+      },
+      "s25": {
+        "title": "第二十三章　西班牙与葡萄牙：教会面临的挑战",
+        "old": [
+          341,
+          352
+        ],
+        "new": [
+          345,
+          356
+        ]
+      },
+      "s26": {
+        "title": "第二十四章　拉丁美洲：教会与民族独立",
+        "old": [
+          353,
+          367
+        ],
+        "new": [
+          357,
+          371
+        ]
+      },
+      "s27": {
+        "title": "第二十五章　东西方之间：东方天主教（“合一派”）教会",
+        "old": [
+          368,
+          381
+        ],
+        "new": [
+          372,
+          385
+        ]
+      },
+      "s28": {
+        "title": "第三编　基督教的扩展",
+        "old": [
+          382,
+          382
+        ],
+        "new": [
+          386,
+          386
+        ]
+      },
+      "s29": {
+        "title": "第二十六章　非裔美国人的基督教",
+        "old": [
+          383,
+          395
+        ],
+        "new": [
+          387,
+          399
+        ]
+      },
+      "s30": {
+        "title": "第二十七章　基督教传教、反奴隶制与人道诉求（约1813-1873年）",
+        "old": [
+          396,
+          408
+        ],
+        "new": [
+          400,
+          412
+        ]
+      },
+      "s31": {
+        "title": "第二十八章　中东：西方传教事业与东方教会、伊斯兰教、犹太教",
+        "old": [
+          409,
+          421
+        ],
+        "new": [
+          413,
+          425
+        ]
+      },
+      "s32": {
+        "title": "第二十九章　英属印度帝国的基督徒与宗教传统",
+        "old": [
+          422,
+          441
+        ],
+        "new": [
+          426,
+          445
+        ]
+      },
+      "s34": {
+        "title": "第三十一章　印度支那的基督教",
+        "old": [
+          460,
+          473
+        ],
+        "new": [
+          464,
+          477
+        ]
+      },
+      "s36": {
+        "title": "第三十三章　澳大拉西亚与太平洋的基督教",
+        "old": [
+          487,
+          502
+        ],
+        "new": [
+          491,
+          506
+        ]
+      },
+      "s37": {
+        "title": "第三十四章　传教与帝国（约1873-1914年）",
+        "old": [
+          503,
+          516
+        ],
+        "new": [
+          507,
+          520
+        ]
+      },
+      "s40": {
+        "title": "参考书目",
+        "old": [
+          540,
+          598
+        ],
+        "new": [
+          544,
+          602
+        ]
+      },
+      "s41": {
+        "title": "索引",
+        "old": [
+          599,
+          642
+        ],
+        "new": [
+          603,
+          646
+        ]
+      }
+    },
+    "comparison": "除目录与修订章外，34个书签所辖部分扣除页脚页码后逐页文字与上一版一致，包括书目与双栏索引。"
+  },
+  "professional_proofreading_complete": false
+}

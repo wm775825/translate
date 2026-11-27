@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-08",
+  "authorization": "用户要求核对并记录供后续使用；不合并或修改PDF",
+  "sha256": "981d5528312a9a1786fad557e65629f9f3934bdd154e48f1777587a1eb8ba375",
+  "physical_page_count": 252,
+  "relation_to_volume15": "作者序言（物理7页）说明Part 2来自待刊《剑桥中国史》第15卷1949—1976章；作者说有少量编辑改动。未取得同版原章逐句对照，不声明字字一致。",
+  "corresponding_part": "Part 2: Mao Tse-tung’s thought from 1949 to 1976",
+  "body_pdf_pages": [
+    105,
+    203
+  ],
+  "body_printed_pages": [
+    95,
+    193
+  ],
+  "blank_separator_pdf_page": 204,
+  "next_section_pdf_page": 205,
+  "next_section_printed_page": 195,
+  "exclude_from_replacement": "独立专著Introduction和Conclusion为该书另写，不作为第15卷原章组成部分；Part 1为1949年前内容。",
+  "heading_search_candidates": [
+    {
+      "heading": "FROM PEOPLE'S DEMOCRACY TO CONTRADICTIONS AMONG THE PEOPLE",
+      "matches": [
+        {
+          "pdf_page": 107,
+          "printed_page": 97
+        }
+      ]
+    },
+    {
+      "heading": "MAO'S SEARCH FOR A 'CHINESE ROAD'",
+      "matches": [
+        {
+          "pdf_page": 135,
+          "printed_page": 125
+        }
+      ]
+    },
+    {
+      "heading": "CAUSES AND CONSEQUENCES OF THE SINO-SOVIET SPLIT",
+      "matches": [
+        {
+          "pdf_page": 156,
+          "printed_page": 146
+        }
+      ]
+    },
+    {
+      "heading": "THE IDEOLOGY OF THE CULTURAL REVOLUTION",
+      "matches": [
+        {
+          "pdf_page": 181,
+          "printed_page": 171
+        }
+      ]
+    },
+    {
+      "heading": "IN SEARCH OF MAO TSE-TUNG'S IDEOLOGICAL LEGACY",
+      "matches": [
+        {
+          "pdf_page": 195,
+          "printed_page": 185
+        }
+      ]
+    }
+  ],
+  "checks_completed": [
+    "已读取目录、序言、对应部分起止页及后一节首页",
+    "已查看物理5、7、105、203、204、205页原图；204页为空白",
+    "已确认对应部分首尾边界，未作99页逐页完整性审计或翻译"
+  ],
+  "pdf_created_or_modified": false,
+  "original_download_path": "C:\\Users\\11749\\Downloads\\[Stuart_Schram]_The_Thought_of_Mao_Tse-Tung_(Conte(libcats.org).pdf",
+  "source_file": "补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+  "current_source_path": "E:\\codes\\translations\\cambridge_history\\china\\补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+  "pdf_path_from_this_record": "../补充 施拉姆《毛泽东思想》（英文原书）.pdf",
+  "original_filename": "[Stuart_Schram]_The_Thought_of_Mao_Tse-Tung_(Conte(libcats.org).pdf"
+}

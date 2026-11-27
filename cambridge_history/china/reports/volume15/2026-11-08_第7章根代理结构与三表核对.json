@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-08",
+  "status": "当前翻译代理全章结构及三表字段核对通过",
+  "markdown": {
+    "path": "第十五卷/第07章 教育（中文）.md",
+    "sha256": "98fad93d6de2682455c20a7a1c80ce5ce64b772bc10a0dae04c778dde522b136",
+    "bytes": 124997
+  },
+  "language_record": {
+    "path": "data/volume15/chapter7-language-edits.json",
+    "sha256": "c25c18d9ebe8cdfce3a62b528b97ab66a57951d6c1d8cf8140438d24f1e7c390",
+    "bytes": 91153
+  },
+  "anchors": 54,
+  "range": [
+    462,
+    515
+  ],
+  "notes": 54,
+  "note_references": 54,
+  "tables": [
+    {
+      "number": 29,
+      "rows": 15,
+      "fields": 60,
+      "all_fields_equal": true,
+      "english": {
+        "path": "data/volume15/chapter07-table29-english.json",
+        "sha256": "4f063f827065c9d5f1f161e3f6c66e0f7ee0f6ae32c0f70abea769757a0b6ccc",
+        "bytes": 6103
+      },
+      "assets": [
+        {
+          "path": "第十五卷/assets/table-29-source-page-p500.tiff",
+          "sha256": "d1a01a4e5de619065a9aea34689501415e8d66e1fe7c3e2d6912aa76dd025f4f",
+          "bytes": 37428
+        },
+        {
+          "path": "第十五卷/assets/table-29-source-p500.png",
+          "sha256": "285f827cbeb25482e53dac8619c2eb5c05800a85b9354d96093b77746eec031e",
+          "bytes": 48217
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "rows": 23,
+      "fields": 92,
+      "all_fields_equal": true,
+      "english": {
+        "path": "data/volume15/chapter07-table30-english.json",
+        "sha256": "5149a7411686ea5220f950e714bd05232e3b85f2fd9b13b89e15f483b5107939",
+        "bytes": 5199
+      },
+      "assets": [
+        {
+          "path": "第十五卷/assets/table-30-source-page-p503.tiff",
+          "sha256": "7d8f88e0cababc2c7662b27a662c2edf50acd0768d7973eb8583e023de520036",
+          "bytes": 32356
+        },
+        {
+          "path": "第十五卷/assets/table-30-source-p503.png",
+          "sha256": "27b51067fb511b881975ada386cba01b6698a26efd67840d030c14e0c022b727",
+          "bytes": 28719
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "rows": 12,
+      "fields": 72,
+      "all_fields_equal": true,
+      "english": {
+        "path": "data/volume15/chapter07-table31-english.json",
+        "sha256": "cd563a222df9380f199f35844f2102dab50dda6a35ecbf7d5e38a1f39bbd4f76",
+        "bytes": 5351
+      },
+      "assets": [
+        {
+          "path": "第十五卷/assets/table-31-source-page-p504.tiff",
+          "sha256": "c8aacb9d150a644f495f2f06eb303f1c2c888183fa6717ef82f43d1ec88890da",
+          "bytes": 40523
+        },
+        {
+          "path": "第十五卷/assets/table-31-source-p504.png",
+          "sha256": "c801e6b816eea5de3ce6fbe35175c1d7cffa575d810071d37215e0549fe08fd5",
+          "bytes": 21269
+        }
+      ]
+    }
+  ],
+  "total_display_rows": 50,
+  "total_display_fields": 224,
+  "n20_crosspage": "484—485续文11月21/22仍属20，中文定义完整；与原注21分开",
+  "original_exceptions": [
+    "482 Lin’s与前Liu保留译校",
+    "492原指表29为中学数据，表29实际小学，原指向保留另注",
+    "504端点差360万而作者称3million分别保留",
+    "513 expunging前孤立黑痕未猜补",
+    "Chang Hsueh-hsin汉字未核"
+  ],
+  "limits": "结构/字段恒等不是语义完整的证明；逐块原文回看及全章中文通读另录；未进行独立专业精校。"
+}

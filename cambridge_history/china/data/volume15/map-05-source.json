@@ -1,0 +1,106 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_pdf_page": 181,
+  "directory_map_number": 5,
+  "directory_printed_page": 259,
+  "nominal_inserted_printed_page": 259,
+  "caption": "Map5.Sino-Soviet clashes,March and August1969",
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/CCITTFaxDecode",
+  "xobject_indirect_id": 2557,
+  "xobject_color_space": "/DeviceGray",
+  "bits_per_component": 1,
+  "pixel_dimensions": [
+    2570,
+    1879
+  ],
+  "mode": "1",
+  "asset": "第十五卷/assets/map-05-source-p181.tiff",
+  "asset_bytes": 26843,
+  "asset_sha256": "a83c5470c3ef09ceec8193b4b6750d11b5227d971718c80c0a623dc2013d262b",
+  "original_xobject_stream_bytes": 26735,
+  "original_xobject_stream_sha256": "1a186b675a3bee7f5960726aadbbe003ecd426095fac042a3a245626bad86e5d",
+  "tiff_strip_sha256": "1a186b675a3bee7f5960726aadbbe003ecd426095fac042a3a245626bad86e5d",
+  "tiff_strip_bytes_equal_original_xobject_stream": true,
+  "tiff_compression_tag": 4,
+  "decoded_pixels_sha256": "aa49cf3f31a17210da2c7d5c121cbff2fa3ecbf42c73b87f42699cb3d08caad5",
+  "decode_parameters": {
+    "/K": "-1",
+    "/Columns": "2570",
+    "/Rows": "1879",
+    "/BlackIs1": "False",
+    "/EndOfLine": "False",
+    "/EncodedByteAlign": "False"
+  },
+  "exact_encoded_stream_preserved": true,
+  "resampled": false,
+  "image_recompressed": false,
+  "extraction": "CCITTFaxDecode.decode仅给原Group4流加TIFF容器头；重新打开验证条带字节与原XObject._data逐字节相同。",
+  "review_derivatives": {
+    "NW": {
+      "path": "tmp/volume15/main-visual/map-05-NW-native-crop.png",
+      "crop_box": [
+        0,
+        0,
+        1365,
+        1019
+      ]
+    },
+    "NE": {
+      "path": "tmp/volume15/main-visual/map-05-NE-native-crop.png",
+      "crop_box": [
+        1205,
+        0,
+        2570,
+        1019
+      ]
+    },
+    "SW": {
+      "path": "tmp/volume15/main-visual/map-05-SW-native-crop.png",
+      "crop_box": [
+        0,
+        859,
+        1365,
+        1879
+      ]
+    },
+    "SE": {
+      "path": "tmp/volume15/main-visual/map-05-SE-native-crop.png",
+      "crop_box": [
+        1205,
+        859,
+        2570,
+        1879
+      ]
+    },
+    "bottom": {
+      "path": "tmp/volume15/main-visual/map-05-bottom-native-crop.png",
+      "crop_box": [
+        0,
+        1529,
+        2570,
+        1879
+      ]
+    },
+    "left-panel": {
+      "path": "tmp/volume15/main-visual/map-05-left-panel-native-crop.png",
+      "crop_box": [
+        0,
+        0,
+        1285,
+        1879
+      ]
+    },
+    "right-panel": {
+      "path": "tmp/volume15/main-visual/map-05-right-panel-native-crop.png",
+      "crop_box": [
+        1285,
+        0,
+        2570,
+        1879
+      ]
+    }
+  },
+  "note": "保留完整原始XObject；重复在线版权页脚不属该图流，未纳入。页码数字及标签可读性另由视觉审计记录，不从邻页猜底图数字。"
+}

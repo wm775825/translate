@@ -1,0 +1,537 @@
+{
+  "date": "2026-11-08",
+  "scope": "主卷物理46—60（原书124—138）原图、原注和OCR技术审计；不翻译、不改中文维护源或进度，不改历史报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "rendering": {
+    "directory": "tmp/volume15/main-visual",
+    "generated_png_pdf_pages": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "resolution_dpi": 130,
+    "detail_png_pdf_pages": [
+      49,
+      50,
+      52,
+      53,
+      59
+    ],
+    "detail_resolution_dpi": 260,
+    "body_contacts": [
+      "tmp/volume15/main-visual/main-contact-46-50.jpg",
+      "tmp/volume15/main-visual/main-contact-51-55.jpg",
+      "tmp/volume15/main-visual/main-contact-56-60.jpg"
+    ],
+    "lower_page_contacts": [
+      "tmp/volume15/main-visual/main-lower-46-49.jpg",
+      "tmp/volume15/main-visual/main-lower-50-53.jpg",
+      "tmp/volume15/main-visual/main-lower-54-57.jpg",
+      "tmp/volume15/main-visual/main-lower-58-60.jpg"
+    ]
+  },
+  "actual_visual_review": {
+    "body_contact_pdf_pages": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "lower_page_contact_pdf_pages": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "full_png_pdf_pages": [
+      49,
+      50
+    ],
+    "detail_note_crops_pdf_pages": [
+      49,
+      50,
+      52,
+      53,
+      59
+    ],
+    "scope": "全部15页的正文缩略联系表与下半页联系表；列明页260dpi补核。仅对原注分界、页序、边界与明确OCR作结论，非逐句语义复审。"
+  },
+  "body_note_boundaries": [
+    {
+      "pdf_page": 46,
+      "printed_page": 124,
+      "original_note_numbers": [
+        21
+      ],
+      "raw_text_body_note_split_offset": 2561,
+      "raw_body_final_line_before_notes": "Lin Piao had, since the early 1950s, been a victim of chronic illness —",
+      "raw_note_start_hint": "21 On"
+    },
+    {
+      "pdf_page": 47,
+      "printed_page": 125,
+      "original_note_numbers": [
+        22,
+        23,
+        24
+      ],
+      "raw_text_body_note_split_offset": 2582,
+      "raw_body_final_line_before_notes": "ond that was probably the more controversial. The PLA was playing an",
+      "raw_note_start_hint": "22 Harding"
+    },
+    {
+      "pdf_page": 48,
+      "printed_page": 126,
+      "original_note_numbers": [
+        25,
+        26
+      ],
+      "raw_text_body_note_split_offset": 2769,
+      "raw_body_final_line_before_notes": "The dismissal of Lo as chief of staff, and his replacement somewhat later",
+      "raw_note_start_hint": "25 Lo"
+    },
+    {
+      "pdf_page": 49,
+      "printed_page": 127,
+      "original_note_numbers": [
+        27,
+        28
+      ],
+      "raw_text_body_note_split_offset": 2433,
+      "raw_body_final_line_before_notes": "Jui to be a historical analogue for P'eng Te-huai. The extent of Mao's",
+      "raw_note_start_hint": "27 O n"
+    },
+    {
+      "pdf_page": 50,
+      "printed_page": 128,
+      "original_note_numbers": [
+        29
+      ],
+      "raw_text_body_note_split_offset": 2677,
+      "raw_body_final_line_before_notes": "directors of the Propaganda Department, Yao Chen and Hsu Li-ch'iin,",
+      "raw_note_start_hint": "29 Yao"
+    },
+    {
+      "pdf_page": 51,
+      "printed_page": 129,
+      "original_note_numbers": [
+        30
+      ],
+      "raw_text_body_note_split_offset": 2699,
+      "raw_body_final_line_before_notes": "radicals in the outline report and its failure to issue a decisive criticism of",
+      "raw_note_start_hint": "30 \"Outline"
+    },
+    {
+      "pdf_page": 52,
+      "printed_page": 130,
+      "original_note_numbers": [
+        31
+      ],
+      "raw_text_body_note_split_offset": 2596,
+      "raw_body_final_line_before_notes": "Devil     The local areas must produce several more [Monkey Kings] to",
+      "raw_note_start_hint": "31 \"Summary"
+    },
+    {
+      "pdf_page": 53,
+      "printed_page": 131,
+      "original_note_numbers": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "raw_text_body_note_split_offset": 2700,
+      "raw_body_final_line_before_notes": "Chen and Lu Ting-i by accusing the three men of planning, in conspiracy",
+      "raw_note_start_hint": "52 Miscellany"
+    },
+    {
+      "pdf_page": 54,
+      "printed_page": 132,
+      "original_note_numbers": [
+        36
+      ],
+      "raw_text_body_note_split_offset": 2695,
+      "raw_body_final_line_before_notes": "Chen for the February Outline, dissolved the Group of Five, and estab-",
+      "raw_note_start_hint": "}6 \"Circular"
+    },
+    {
+      "pdf_page": 55,
+      "printed_page": 133,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 56,
+      "printed_page": 134,
+      "original_note_numbers": [
+        37
+      ],
+      "raw_text_body_note_split_offset": 2707,
+      "raw_body_final_line_before_notes": "cussion of the political issues raised by the Hai ]ui affair. According to",
+      "raw_note_start_hint": "37 Sun"
+    },
+    {
+      "pdf_page": 57,
+      "printed_page": 135,
+      "original_note_numbers": [
+        38,
+        39
+      ],
+      "raw_text_body_note_split_offset": 2653,
+      "raw_body_final_line_before_notes": "same time, he organized a large number of work teams - perhaps four",
+      "raw_note_start_hint": "38 The"
+    },
+    {
+      "pdf_page": 58,
+      "printed_page": 136,
+      "original_note_numbers": [
+        40,
+        41
+      ],
+      "raw_text_body_note_split_offset": 2622,
+      "raw_body_final_line_before_notes": "But while some students were persuaded to cease political activity, the",
+      "raw_note_start_hint": "40 Sun"
+    },
+    {
+      "pdf_page": 59,
+      "printed_page": 137,
+      "original_note_numbers": [
+        42,
+        43,
+        44
+      ],
+      "raw_text_body_note_split_offset": 2617,
+      "raw_body_final_line_before_notes": "attitudes of higher officials.",
+      "raw_note_start_hint": "42 \"Record"
+    },
+    {
+      "pdf_page": 60,
+      "printed_page": 138,
+      "original_note_numbers": [
+        45,
+        46,
+        47
+      ],
+      "raw_text_body_note_split_offset": 2586,
+      "raw_body_final_line_before_notes": "session, which convened in early August, was probably attended only by",
+      "raw_note_start_hint": "45 \"Quarterly"
+    }
+  ],
+  "note_result": {
+    "first": 21,
+    "last": 47,
+    "definitions": 27,
+    "gaps": [],
+    "duplicates": 0,
+    "cross_page_note_definitions": [],
+    "page_without_new_notes": [
+      55
+    ],
+    "warning": "正文多有跨页接续；注序连续不等于语义/翻译完整。"
+  },
+  "section_boundaries": [
+    {
+      "title": "Lo Jui-ch’ing",
+      "pdf_page": 46,
+      "printed_page": 124,
+      "position": "页中斜体分项，页首仍续45页前段"
+    },
+    {
+      "title": "Wu Han and P’eng Chen",
+      "pdf_page": 49,
+      "printed_page": 127,
+      "position": "页首先续48页Lo相关最后一段，随后斜体分项"
+    },
+    {
+      "title": "The May Politburo meeting",
+      "pdf_page": 53,
+      "printed_page": 131,
+      "position": "页中斜体分项"
+    },
+    {
+      "title": "The Fifty Days",
+      "pdf_page": 56,
+      "printed_page": 134,
+      "position": "页首先续55页旧段，首段结束后开始该分项"
+    },
+    {
+      "title": "The Eleventh Plenum",
+      "pdf_page": 60,
+      "printed_page": 138,
+      "position": "页顶；59页前一分项完整结束，60页最后段跨61页"
+    }
+  ],
+  "requested_detail_findings": [
+    {
+      "pdf_page": 49,
+      "note": 28,
+      "reading": "JPRS,42,349…(25 August1967),3",
+      "evidence": "detail-notes-p-49.png"
+    },
+    {
+      "pdf_page": 50,
+      "note": 29,
+      "reading": "CB,783 (21 March1966),1–18",
+      "evidence": "detail-notes-p-50.png"
+    },
+    {
+      "pdf_page": 52,
+      "note": 31,
+      "reading": "PR,10.25 (2 June1967),10–16",
+      "handling": "原图日期确2；不按期号推算更改。",
+      "evidence": "detail-notes-p-52.png"
+    },
+    {
+      "pdf_page": 53,
+      "note": 33,
+      "reading": "Ahn,Chinese politics,207",
+      "handling": "IOJ为OCR；图上207可见，非205。",
+      "evidence": "detail-notes-p-53.png"
+    },
+    {
+      "pdf_page": 59,
+      "note": 42,
+      "reading": "Record of Major Events,25",
+      "handling": "原图25清楚，raw2)为OCR。",
+      "evidence": "detail-notes-p-59.png"
+    },
+    {
+      "pdf_page": 60,
+      "note": 45,
+      "reading": "CQ,28 (October–December1966),149–52",
+      "evidence": "main-lower-58-60.jpg"
+    },
+    {
+      "pdf_page": 60,
+      "note": 46,
+      "reading": "Ch’en,Mao papers,26–30",
+      "evidence": "main-lower-58-60.jpg"
+    },
+    {
+      "pdf_page": 60,
+      "note": 47,
+      "reading": "Sun Tun-fan,Li-shih chiang-i,2.250",
+      "evidence": "main-lower-58-60.jpg"
+    }
+  ],
+  "source_cautions": [
+    {
+      "pdf_page": 49,
+      "printed_page": 127,
+      "source_spelling": "Chia-ch'ing",
+      "handling": "原图皇帝转写确有撇号；明代海瑞语境下存在原书转写疑点，不作为OCR去撇号修复。中文处理与译校说明由主代理决定。",
+      "evidence": "tmp/volume15/main-visual/p-49.png"
+    },
+    {
+      "pdf_page": 52,
+      "printed_page": 130,
+      "original_note": 31,
+      "source_reading": "PR, 10.25 (2 June 1967), 10-16",
+      "handling": "260dpi原图确印2 June，期号亦25；保留两者，不按期号推算改日期，另作源书待核定位。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-52.png"
+    }
+  ],
+  "correction_layer": {
+    "path": "data/volume15/volume15-extraction-corrections.json",
+    "sha256": "547911f56bc2067c70a70865d248ad5c8bc91c72fb7fe1f77ae84d9eedf1092c",
+    "applied_in_this_range": [
+      {
+        "pdf_page": 49,
+        "find": "December 11)66,",
+        "replace": "December 1966,",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-49.png，原注28，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 49,
+        "find": "(2; August 1967), 5.",
+        "replace": "(25 August 1967), 3.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-49.png，原注28，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 50,
+        "find": "Wen-bui pao",
+        "replace": "Wen-hui pao",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-50.png，原注29，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 50,
+        "find": "CB, 78}",
+        "replace": "CB, 783",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-50.png，原注29，260dpi据原图核定；未借外部书目猜补"
+      },
+      {
+        "pdf_page": 46,
+        "find": "1 9 5 9 ^ 0",
+        "replace": "1959, Lo",
+        "evidence": "tmp/volume15/main-visual/main-lower-46-49.jpg，正文专名/接续，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 46,
+        "find": "Lo Jui-cb'ing",
+        "replace": "Lo Jui-ch'ing",
+        "evidence": "tmp/volume15/main-visual/main-lower-46-49.jpg，原注21，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 46,
+        "find": "32-7J.",
+        "replace": "32-75.",
+        "evidence": "tmp/volume15/main-visual/main-lower-46-49.jpg，原注21，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 47,
+        "find": "Lojui-cb'ing",
+        "replace": "Lo Jui-ch'ing",
+        "evidence": "tmp/volume15/main-visual/main-lower-46-49.jpg，原注22，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 48,
+        "find": "Lang live the victory ojPeople's War",
+        "replace": "Long live the victory of People's War",
+        "evidence": "tmp/volume15/main-visual/main-lower-46-49.jpg，原注25，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 49,
+        "find": "Politics 0/ the Cultural Revolution",
+        "replace": "Politics of the Cultural Revolution",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-49.png，原注27，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 51,
+        "find": "1967, 7-' 2 -",
+        "replace": "1967, 7-12.",
+        "evidence": "tmp/volume15/main-visual/main-lower-50-53.jpg，原注30，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 52,
+        "find": "Hat Jut",
+        "replace": "Hai Jui",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-52.png，正文专名/接续，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 53,
+        "find": "52 Miscellany ofMao Tse-tung Thought",
+        "replace": "32 Miscellany of Mao Tse-tung Thought",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-53.png，原注32，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 53,
+        "find": "33 Ahn, Chinesepo/ifics, IOJ.",
+        "replace": "33 Ahn, Chinese politics, 207.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-53.png，原注33，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 54,
+        "find": "}6 \"Circular",
+        "replace": "36 \"Circular",
+        "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注36，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 54,
+        "find": "Chiang Cb'ing",
+        "replace": "Chiang Ch'ing",
+        "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注36，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 56,
+        "find": "LJ-shib cbiang-i",
+        "replace": "Li-shih chiang-i",
+        "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注37，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 56,
+        "find": "Hai ]ui",
+        "replace": "Hai Jui",
+        "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，正文专名/接续，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 57,
+        "find": "59 On the Fifty Days",
+        "replace": "39 On the Fifty Days",
+        "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注39，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 57,
+        "find": "A history oj the Chinese Cultural",
+        "replace": "A history of the Chinese Cultural",
+        "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注39，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 57,
+        "find": "Organising China",
+        "replace": "Organizing China",
+        "evidence": "tmp/volume15/main-visual/main-lower-54-57.jpg，原注39，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 58,
+        "find": "LJ-shib cbiang-i",
+        "replace": "Li-shih chiang-i",
+        "evidence": "tmp/volume15/main-visual/main-lower-58-60.jpg，原注40，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 59,
+        "find": "\"Record of Major Events,\" 2).",
+        "replace": "\"Record of Major Events,\" 25.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-59.png，原注42，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 59,
+        "find": "Organising China",
+        "replace": "Organizing China",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-59.png，原注44，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 60,
+        "find": "Cj2, 28",
+        "replace": "CQ, 28",
+        "evidence": "tmp/volume15/main-visual/main-lower-58-60.jpg，原注45，实际查看原图，未借外部书目猜补"
+      },
+      {
+        "pdf_page": 60,
+        "find": "L.i-sbib cbiang-i",
+        "replace": "Li-shih chiang-i",
+        "evidence": "tmp/volume15/main-visual/main-lower-58-60.jpg，原注47，实际查看原图，未借外部书目猜补"
+      }
+    ],
+    "raw_fields_preserved": true
+  },
+  "limits": [
+    "没有改写原书Chia-ch’ing皇帝转写；疑点保留。",
+    "没有把PR期号与日期的不协调当成OCR自行改日期。",
+    "没有翻译正文、原注或地图中文标签。",
+    "本报告为新增，未覆盖上一轮记录。"
+  ]
+}

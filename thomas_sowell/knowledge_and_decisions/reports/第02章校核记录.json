@@ -7,10 +7,10 @@
     74
   ],
   "chinese_file": "chapters/第02章 决策过程（中文）.md",
-  "chinese_sha256": "b6d784d2b4d00c927e2057992ec9337abe60a9608e75f0bd1e3211b04c75455e",
+  "chinese_sha256": "73cb687d1b23405a134ada6502958f48d898987cfa24e480135fdcdd05dcfed4",
   "source_blocks_read_and_mapped": 100,
   "source_english_words": 10334,
-  "chinese_characters": 17857,
+  "chinese_characters": 17858,
   "original_notes": 13,
   "translation_scope": "本章全部正文、标题和原注；解释性原注已译，纯书目信息保留原文。",
   "review_scope": {
@@ -123,5 +123,23 @@
       "markdown_level": 2
     }
   ],
-  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。"
+  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。",
+  "本轮优化": {
+    "范围": "全书检索后定点调整措辞和标点。",
+    "指标": {
+      "before": {
+        "ratio": 1.711,
+        "chars_per_clause": 12.3,
+        "commas_per_period": 2.56,
+        "short_clause_percent": 13.6
+      },
+      "after": {
+        "ratio": 1.711,
+        "chars_per_clause": 12.32,
+        "commas_per_period": 2.55,
+        "short_clause_percent": 13.6
+      }
+    },
+    "总记录": "reports/本轮译文优化.json"
+  }
 }

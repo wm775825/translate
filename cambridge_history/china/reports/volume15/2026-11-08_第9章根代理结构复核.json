@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-08",
+  "status": "当前翻译代理第9章结构复核通过",
+  "markdown": {
+    "path": "第十五卷/第09章 共产主义体制下的农村（中文）.md",
+    "sha256": "96b437925c0e66020c603be0a03423c251b5a60335495d939269754d47241147",
+    "bytes": 142386
+  },
+  "language_record": {
+    "path": "data/volume15/chapter9-language-edits.json",
+    "sha256": "25d5e770471d5106d759495bbc49989737f0173b5ae015c5419c6abf2482866c",
+    "bytes": 38348
+  },
+  "range": [
+    541,
+    603
+  ],
+  "printed_range": [
+    619,
+    681
+  ],
+  "anchors": 63,
+  "notes": 110,
+  "note_references": 110,
+  "note_order_continuous": true,
+  "reference_pages_all_match_original_definition_pages": true,
+  "source_note_inventory": {
+    "path": "data/volume15/chapter09-note-inventory.json",
+    "sha256": "815ce0e515f7e139216a194ad6bfa54cf55c94f2857d9ba3f2c383a076bc16fd",
+    "bytes": 3666
+  },
+  "tables": 0,
+  "maps": 0,
+  "illustrations": 0,
+  "heading_hierarchy": "原书章题、五个主要部分及十一个下级标题逐项对应；原注为译本附加整理层。",
+  "current_translator_actually_viewed_source_pages": [
+    541,
+    552,
+    565,
+    577,
+    583,
+    586,
+    603
+  ],
+  "source_observations": [
+    "541开篇四种权威及1原注，603末段与110原注完整。",
+    "552段首细痕、577community后孤立痕迹不猜造引号或注。",
+    "565原印1989s而次段1980s，中文分别保留并说明。",
+    "583原印wraithful，中文依鬼魂比喻译出；586运动年份1971/1973照原图另注。"
+  ],
+  "limits": "结构与页码一致不证明语义完整；逐块原文核对、185单元及全部110原注的中文通读另录。尚未本章PDF核验，非独立专业逐句复审。"
+}

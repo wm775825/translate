@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-08",
+  "chapter": 12,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774,
+    775
+  ],
+  "before_pages_sha256": "27bcecbb62c774913a077ab0f4c2f95a1f451ca51cd63405ca3d9a9b2e58cfbf",
+  "after_pages_sha256": "68d0d427582751c4b17a00634c4069592bd23c641f950a0b922732189977203e",
+  "applied_count": 8,
+  "total_main_corrections": 2134,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    {
+      "pdf_page": 768,
+      "find": "Kao Yii-shu",
+      "replace": "Kao Yü-shu",
+      "evidence": "tmp/volume15/chapter12-native/p-768.png",
+      "evidence_sha256": "e37089504ec44e5fbebfa557ecd98b95c5c2b4795ea1d5407dbc8134844421ce",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 769,
+      "find": "By i960",
+      "replace": "By 1960",
+      "evidence": "tmp/volume15/chapter12-native/p-769.png",
+      "evidence_sha256": "9b3dd4a057be8f6e8bebdfbb13031ef69914cae36d8dff46f4b30cf4007cf428",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 770,
+      "find": "3 5 percent",
+      "replace": "35 percent",
+      "evidence": "tmp/volume15/chapter12-native/p-770.png",
+      "evidence_sha256": "bdda79a1844c15400e57f9273f0b047dfc9afd97e9ef644a6260feb871c82022",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 770,
+      "find": "Emily Martin Ahem",
+      "replace": "Emily Martin Ahern",
+      "evidence": "tmp/volume15/chapter12-native/p-770.png",
+      "evidence_sha256": "bdda79a1844c15400e57f9273f0b047dfc9afd97e9ef644a6260feb871c82022",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 770,
+      "find": "Tbe Taiwan experience, tpjo-ifSo",
+      "replace": "The Taiwan experience, 1950-1980",
+      "evidence": "tmp/volume15/chapter12-native/p-770.png",
+      "evidence_sha256": "bdda79a1844c15400e57f9273f0b047dfc9afd97e9ef644a6260feb871c82022",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 771,
+      "find": "Tbe Taiwan experi-",
+      "replace": "The Taiwan experi-",
+      "evidence": "tmp/volume15/chapter12-native/p-771.png",
+      "evidence_sha256": "dfcddc37ad0713dc4ecb767c479158cbdbac8f7c5eb470708dd856d9b46d50fd",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 772,
+      "find": "with,it",
+      "replace": "with it",
+      "evidence": "tmp/volume15/chapter12-native/p-772.png",
+      "evidence_sha256": "138a9129a971884404ad1d67a262a14dc87dbc592482ab0cab43479c2d704aa0",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 772,
+      "find": "tbe Republic of China",
+      "replace": "the Republic of China",
+      "evidence": "tmp/volume15/chapter12-native/p-772.png",
+      "evidence_sha256": "138a9129a971884404ad1d67a262a14dc87dbc592482ab0cab43479c2d704aa0",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    }
+  ],
+  "scope": "全部所列原图已实际查看；仅这些唯一匹配条目进入修复层。历史事实及其他疑误不由修复程序改写。",
+  "independent_professional_review": false
+}

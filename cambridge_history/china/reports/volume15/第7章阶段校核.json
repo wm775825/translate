@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-08",
+  "status": "第7章可得全文与原注译齐，中文通读和定向语言整理、520页阶段PDF自动及实际视觉核验完成",
+  "markdown": "第十五卷/第07章 教育（中文）.md",
+  "markdown_sha256": "8efaa89d8a60482ef7c234f9dc5f20bc7cf2a09d6db7ea69f972851df19076b2",
+  "full_pdf_pages": [
+    462,
+    515
+  ],
+  "partial_pdf_page": null,
+  "partial_page_end": null,
+  "notes": {
+    "references": 54,
+    "definitions": 54,
+    "display_range": [
+      1,
+      54
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 54,
+    "range": [
+      462,
+      515
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "本章按分块完整翻译并回看英文，现已另通读161段主要中文及全部54条原注，239项定向语言/语序整理落盘。重点复核干部子女五类归属、刘邓派工作组、军队事实上成为决定力量等；原印Lin’s/刘及表29中学交叉指向、1770万至1410万与原说3million差异分明保留。三表此前与原像素及正式英文JSON逐格比对；语义与结构检查分述，不称独立专业逐句精校。",
+  "next": "全卷继续第9章；本章后续纳入全书术语及排版终核。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T20:53:23.599121+08:00",
+    "local_images": [],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "ca1d639660f09cab6d052cff72b6971e9ab08cae0071c743a97a23a2ece3e4a2",
+      "full_pdf_pages": [
+        462,
+        465
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "462—465逐段回看原文及通读中文。学校双重角色/动员和巩固两阶段、毛路线与权力斗争的作者解释、聂大字报与停止高考时序完整；《通知》/社论等长引文依英文回译，原注1—3齐，跨462—463/463—464/464—465句段连续。署名据目录9/ix，胡素珊核名见规范。",
+      "next": "主卷PDF466／原书544，接Targets and participants后续。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "0a74dcf642ac5cb2a662ba969e2f216cafc5e9ee81cf07af6531b5f0fa675044",
+      "full_pdf_pages": [
+        462,
+        465
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "462—465逐段回看原文及通读中文，重核socialist transformation of the economy为对经济进行社会主义改造。学校双重角色/两阶段、毛路线与权力斗争作者解释及聂大字报/停止高考时序完整，长引文依英文回译，原注1—3全。",
+      "next": "主卷PDF466／原书544，接Targets and participants后续。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "ccd5a82d3ba52f3a393c5e139aa1998d97c4229ef337ba8466bf6342d9c74496",
+      "full_pdf_pages": [
+        462,
+        470
+      ],
+      "partial_pdf_page": 471,
+      "partial_page_end": "A popular practice at mass criticism meetings was “jet-planing” or forcing the accused to stand bowed during the proceedings with arms stretched out behind them.",
+      "content_review": "466工作组至471夺权小节前逐段回看英文并通读中文。党组织上下渠道/地方行动、红黑五类与派别非绝对界线、教师与非党对象、暴力及十月造反派支持转移的作者归属完整；1300万等数字与June10–July31五十天原说保留。原注4—6全，跨466—467/467—468/468—469/469—470/470—471连续。",
+      "next": "主卷PDF471／原书549，Power seizure小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "1cf3b6d59d435bb2fa89ee2118d967fb4b90963afef3c5f57e9db5b525611a94",
+      "full_pdf_pages": [
+        462,
+        474
+      ],
+      "partial_pdf_page": 475,
+      "partial_page_end": "In Kwangtung province, the conservative groups rallied under the banner of the East Wind Faction, while the radicals followed the Red Flag Faction.",
+      "content_review": "471夺权标题至475春季派别段逐段回看英文并通读中文。毛意图的不确定限定、群众组织与国家权力不同、文化革命委员会/革命委员会区分、三结合与军队/阶级路线、本人不含子女的排除规则及派别重组完整；原注7—10全，跨471—472/472—473连续。",
+      "next": "主卷PDF475／原书553，But the radicals could not regain the initiative…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "ce9f346c34bdd21948380eb71186e815e2fdbcc795f584dbe0545ad9b7b73a96",
+      "full_pdf_pages": [
+        462,
+        478
+      ],
+      "partial_pdf_page": 479,
+      "partial_page_end": "It would destroy the breeding ground for intellectual aristocrats together with their imposing airs and hereditary treasures.",
+      "content_review": "475激进派主动权段至479政策规定末逐段回看英文并通读中文。武斗升级与中央收束、工军进校/清队与权力重建、动员至巩固以及教育各项政策的作者论证及不确定性完整。原注11—16全译，14长书目全部保留及Hsaio-ai原印异拼标明；跨475—476/476—477/477—478句段连续。",
+      "next": "主卷PDF479／原书557，EDUCATION IN THE GPCR及The Maoist-Red Guard critique of education。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "7a423389826e4227754078a90469267f33a4337564501edce807b99cc926fefc",
+      "full_pdf_pages": [
+        462,
+        485
+      ],
+      "partial_pdf_page": 486,
+      "partial_page_end": "Arrayed against them would be former rebel intellectuals such as Chou P’ei-yuan, supported by Chou En-lai, and ultimately allied with the Cultural Revolution’s main targets, both power holders and bourgeois academics.",
+      "content_review": "479教育批评标题至486派别术语反转段逐段回看英文并通读中文。退学/毕业分配/复员时序、保守激进不同利益、批评体系十项及毛主义转化的叙述归属完整。根实际看482原像素，Lin’s与前Liu差异照录并明示，不补人名。原注17—21齐，20跨484—485长注与11月21日续行正确接齐，未误作新注；跨页各句接续完整。",
+      "next": "主卷PDF486／原书564，The new education system that emerged after 1968…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c8a73972dc5940b2eed654aea8b927d4ed41d730c28520534db4a09f4cf4d0d5",
+      "full_pdf_pages": [
+        462,
+        490
+      ],
+      "partial_pdf_page": 491,
+      "partial_page_end": "It was this formula, together with other measures designed to boost rural attendance rates, which made it possible to claim that primary school education was “almost universal” with 95 percent of all school-age children, or 150 million, in attendance at the end of the Cultural Revolution decade.",
+      "content_review": "486新制度实验性质段至491民办公助普及率段逐段回看英文并通读中文。行政/人事/经费双重归属、党支部/革委会统一、干部等级与教师调配、三项管理变化、正规不正规与固定等级区分、各地受访叙述及95%指标归属完整；原注22—25齐，Chang Hsueh-hsin未核汉字保留原拼，跨486—487/488—489/489—490/490—491连续。",
+      "next": "主卷PDF491／原书569，The only area where interviewees report…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "a5ad92615db2a650bcdb5d9b7ac739f8e012ea73b1cabf7fb047b0501f58a743",
+      "full_pdf_pages": [
+        462,
+        496
+      ],
+      "partial_pdf_page": 497,
+      "partial_page_end": "They were concerned that standards were too low; that education was now concerned only with the present and not with future needs; that universities were not engaged in theoretical and scientific research; and that intellectuals could not work properly so long as they continued to be derided as “damned intellectuals.”",
+      "content_review": "491闽南华侨段至497教育革命否定标题前逐段回看英文并通读中文。华侨办学例外、中小学扩张与内容质量各措施、高教精英培训取舍/推荐招生不同群体、1973反潮流与1975争论完整；原注26—31齐，31死亡日期依作者原印。跨491—492/492—493/494—495/495—496/496—497接续完整。",
+      "next": "主卷PDF497／原书575，THE NEGATION OF THE EDUCATIONAL REVOLUTION。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "602363b0fabeb01657352ed8e0e7743490a832178a7e92d70ba1ba3db9d851eb",
+      "full_pdf_pages": [
+        462,
+        496
+      ],
+      "partial_pdf_page": 497,
+      "partial_page_end": "They were concerned that standards were too low; that education was now concerned only with the present and not with future needs; that universities were not engaged in theoretical and scientific research; and that intellectuals could not work properly so long as they continued to be derided as “damned intellectuals.”",
+      "content_review": "491—497本块逐段原文回看和中文通读完成；重核并理顺高教入学前体力劳动资格句，保留所有青年中学离校后劳动及大学资格前提。华侨例外、中小学内容与质量、高教招生与1973—75路线争论完整，原注26—31齐，跨页接续完整。",
+      "next": "主卷PDF497／原书575，THE NEGATION OF THE EDUCATIONAL REVOLUTION。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "738ba8c56451590d8d9c8bfe484476cbef6f38c6eff0076a8a12b7bed35eca1f",
+      "full_pdf_pages": [
+        462,
+        500
+      ],
+      "partial_pdf_page": 501,
+      "partial_page_end": "Birth control was enforced unevenly before 1979, but some areas, notably Shanghai, were already closing and merging primary schools at that time because of the reduced size of the school-age population.",
+      "content_review": "497否定教育革命标题至501小学小节末，逐段回看英文并通读中文。官方论战/权力与政策逆转、两战略取舍、小学农村损失及生育率限定完整；根实际看表29 PNG，15行45数据格含空白与正式英文JSON逐格相同，两个a标与长表注/来源全译，1965统计差异为作者原注不修算，95+学年定位保留。原注32—36完整，跨497—498/499—500/500—501连续。",
+      "next": "主卷PDF501／原书579，Secondary schooling；后接表30、31。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "24e46807633e3cee4b899fa294e70b93aa90ebbf9762b8a322d89b26aba249f9",
+      "full_pdf_pages": [
+        462,
+        504
+      ],
+      "partial_pdf_page": 505,
+      "partial_page_end": "The course was therefore regarded as a failure.",
+      "content_review": "501中等教育至505职业课程例末逐段回看英文并通读中文。缩减与人口/职业教育不同步、城乡入学数与政治代价、金字塔及数量质量批评、职业训练失配例完整；根实看表30/31原像素PNG，15+8及8+4展示行同英文JSON全部字段/数字/空白逐项比，分项归属与来源说明全译。1770万至1410万原文3million概数保留说明，原注37—42齐，跨页各句连续。",
+      "next": "主卷PDF505／原书583，The old work-study idea was revived briefly…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "f65644cebb3410195ad01fae869b60497ce5565442a1340b5c640ea61c23252e",
+      "full_pdf_pages": [
+        462,
+        509
+      ],
+      "partial_pdf_page": 510,
+      "partial_page_end": "Any lessons that may have been learned from the Yenan experience should be relegated firmly back to the rural sector that initially inspired them.",
+      "content_review": "505半工半读复活段至510高教小节末逐段回看英文并通读中文。农村拒绝农中、重点学校恢复/分流和1981公开争论、蒋南翔原解释归属、高教数字与外援/集中课程及知识分子/精神污染讨论完整。原注43—47齐，跨505—506/506—507/507—508/508—509/509—510连续。504入学数3million与端点360万差异表述改为分别照录，不无证断为概数。",
+      "next": "主卷PDF510／原书588，Employment and youth。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "232017de3ee97948f09720e1d55b6fd9b54c2ba4b9c05b988316a216df40f18f",
+      "full_pdf_pages": [
+        462,
+        515
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "510就业青年至515章末逐段回看英文并通读中文。返城就业与七岁入学/青海/1983运动的作者分析、两中国模式与国际教育发展背景、世界银行指标的净/毛入学率、财源和生师比、结论反事实与限定完整；44亿元等单位核，原注48—54齐，跨510—511/511—512/512—513/513—514/514—515接续完整。513 expunging前原图孤立黑痕未猜为新引号或引述来源，原English未静改；中文按可辨完整论述译出。",
+      "next": "第7章正文462—515与54原注/三表已译齐；下一步中文独立通读、定向语言整理、三表与全章结构复核，再冻结供阶段PDF；全卷继续。"
+    }
+  ],
+  "language_review": {
+    "record": {
+      "path": "data/volume15/chapter7-language-edits.json",
+      "sha256": "c25c18d9ebe8cdfce3a62b528b97ab66a57951d6c1d8cf8140438d24f1e7c390",
+      "bytes": 91153
+    },
+    "items": 239,
+    "scope": "全部161主要中文段及54条原注独立于逐块翻译过程另行通读；当前翻译代理完成，非独立专业译者精校",
+    "after_sha256": "98fad93d6de2682455c20a7a1c80ce5ce64b772bc10a0dae04c778dde522b136"
+  },
+  "root_structure_tables_record": {
+    "path": "reports/volume15/2026-11-08_第7章根代理结构与三表核对.json",
+    "sha256": "9adb61137473034fcec03a7ca6a8f6c912172cee318d8ef0e3081de45caaf24f",
+    "bytes": 3474
+  },
+  "stage_pdf_review": {
+    "pdf_sha256": "5bd64fd701b94ea0c4c2a8b02b37bd5e5ce9a0a64e8a33a0fe28c7c28d91b6fd",
+    "report": "reports/volume15/第1—8章阶段PDF校核.json",
+    "passed": true
+  },
+  "publication_notice_history": [
+    {
+      "markdown_sha256": "98fad93d6de2682455c20a7a1c80ce5ce64b772bc10a0dae04c778dde522b136",
+      "report_sha256": "5c7f26b3306158275e25516f18c6bd10802fa5c3b55494625dc028e4b6e520e5"
+    }
+  ],
+  "publication_notice_revision": "仅更新章首译校说明；正文、页锚、原注、图表完全相同。此稿与之前阶段PDF的哈希不同。",
+  "previous_newline_sha256": "1d8ad78e0c38b0a38743f27bbbd82c3a047d4f06964b55f762ea14527c963974"
+}

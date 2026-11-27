@@ -7,9 +7,9 @@
     193
   ],
   "chinese_file": "chapters/第05章 政治权衡（中文）.md",
-  "chinese_sha256": "17d7a3dba035530d0e0555e1f0ff5b053101a2e750f6bdc2a5cde24e94480c50",
+  "chinese_sha256": "2deaa39fef676b2fe36e9ccf8608ac8c9a1cc68b488d1d0fafad02c48f2298f6",
   "source_blocks_read_and_mapped": 129,
-  "chinese_characters": 24283,
+  "chinese_characters": 24558,
   "original_notes": 41,
   "translation_scope": "全部正文、标题与原注；实质性说明译成中文，纯书目信息保留原文。",
   "review_scope": {
@@ -309,5 +309,23 @@
       "markdown_level": 2
     }
   ],
-  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。"
+  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。",
+  "本轮优化": {
+    "范围": "通读本章中文，校订句读并回查疑难原文。",
+    "指标": {
+      "before": {
+        "ratio": 1.488,
+        "chars_per_clause": 9.98,
+        "commas_per_period": 3.05,
+        "short_clause_percent": 18.2
+      },
+      "after": {
+        "ratio": 1.505,
+        "chars_per_clause": 11.46,
+        "commas_per_period": 2.49,
+        "short_clause_percent": 14.8
+      }
+    },
+    "总记录": "reports/本轮译文优化.json"
+  }
 }

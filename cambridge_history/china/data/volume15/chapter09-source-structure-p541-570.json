@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-08",
+  "chapter": 9,
+  "title": "The countryside under communism",
+  "author": "Richard Madsen",
+  "historical_affiliation": "Professor of Sociology, The University of California, San Diego",
+  "opening_pdf_page": 541,
+  "opening_printed_page": 619,
+  "byline_on_opening_page": false,
+  "author_evidence": {
+    "path": "tmp/volume15/main-visual/detail-p-9.png",
+    "sha256": "93e9f2daa94a072527bc6207f2cb385b45a716ce3a7ed3e44845c6ac26f8c539"
+  },
+  "author_evidence_printed_page": "ix",
+  "toc_actually_viewed_in_this_addendum": true,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "audited_pdf_page_range": [
+    541,
+    570
+  ],
+  "audited_printed_page_range": [
+    619,
+    648
+  ],
+  "chapter_end_not_yet_audited": true,
+  "headings": [
+    {
+      "pdf_page": 541,
+      "text": "THE COUNTRYSIDE UNDER COMMUNISM",
+      "style": "chapter title"
+    },
+    {
+      "pdf_page": 541,
+      "text": "ESTABLISHING A NEW ECONOMIC AND POLITICAL SYSTEM,1949–1955",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 541,
+      "text": "The fabric of rural Chinese society",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 546,
+      "text": "Land reform",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 550,
+      "text": "Mutual aid",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 555,
+      "text": "REMAKING SOCIETY,1955–1963",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 555,
+      "text": "Collectivization",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 568,
+      "printed_page": 646,
+      "subheading": "Retrenchment",
+      "scope": "within assigned range"
+    }
+  ],
+  "maps_tables_illustrations_in_audited_range": [],
+  "complex_columns_in_audited_range": false,
+  "reports": [
+    {
+      "path": "reports/volume15/2026-11-08_第9章源页541-555技术审计.json",
+      "sha256": "eedbb2747ea0ce076849a98ae551fafb69b37df8fcea05df2ca9378439a0c886"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_第9章源页556-570技术审计.json",
+      "sha256": "a8d5b2e890b4d039592be87cfb1766a9ff077892bd57fa4d7fabe952a22dbe15"
+    }
+  ],
+  "note_inventory": {
+    "path": "data/volume15/chapter09-note-inventory-p541-570.json",
+    "sha256": "5750d1f0afdc7f895b9137572966d489cdcb0b7b6a6be469850ec2bf8fb61e6f"
+  }
+}

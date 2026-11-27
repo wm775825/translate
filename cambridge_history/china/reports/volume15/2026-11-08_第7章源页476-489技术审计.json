@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-08",
+  "status": "第7章476–489技术候选保存，未应用",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    476,
+    489
+  ],
+  "scope": "实际查看14页260dpi全页，核英文提取、标题、原注和跨页；不是逐句语义审计。",
+  "candidates": {
+    "file": "data/volume15/chapter07-corrections-candidates-p476-489.json",
+    "count": 33,
+    "sha256": "f498401d28a9150aee50f5c73dd8d093c9476b83a2f2bd910fcf77ba0500f9d1"
+  },
+  "original_notes": {
+    "range": [
+      11,
+      23
+    ],
+    "by_pdf_page": {
+      "476": [
+        11
+      ],
+      "477": [
+        12,
+        13
+      ],
+      "478": [
+        14,
+        15
+      ],
+      "479": [
+        16
+      ],
+      "480": [
+        17,
+        18,
+        19
+      ],
+      "481": [],
+      "482": [],
+      "483": [],
+      "484": [
+        20
+      ],
+      "485": [
+        21
+      ],
+      "486": [],
+      "487": [
+        22
+      ],
+      "488": [],
+      "489": [
+        23
+      ]
+    },
+    "cross_page_definitions": [
+      {
+        "note": 20,
+        "starts_pdf_page": 484,
+        "continues_pdf_page": 485,
+        "continuation_starts": "21 November,22 November1967",
+        "continuation_ends": "306–8.",
+        "ends_before_new_note": 21,
+        "caution": "Continuation begins with calendar day21, not a second note21."
+      }
+    ]
+  },
+  "source_cautions_preserved": [
+    {
+      "pdf_page": 477,
+      "visible": "sbout",
+      "handling": "原图如此，独立复核相合；不静默改about。"
+    },
+    {
+      "pdf_page": 478,
+      "note": 14,
+      "visible": "Dai Hsaio-ai",
+      "handling": "原图H-s-a-i-o，独立复核相合；不据外部书目重排。"
+    },
+    {
+      "pdf_page": 478,
+      "note": 14,
+      "visible": "In the eye of the typhoon an American",
+      "handling": "原图typhoon与an之间未见冒号，照原书保留。"
+    },
+    {
+      "pdf_page": 480,
+      "note": 18,
+      "visible": "Commitee",
+      "handling": "原图单t，独立复核相合；期号852为另项可核OCR修复。"
+    },
+    {
+      "pdf_page": 482,
+      "visible": "Lin's strategy",
+      "handling": "原图n单拱，与同段Liu的u可对比；保留源书姓名差异。"
+    },
+    {
+      "pdf_page": 484,
+      "note": 20,
+      "visible": "tran. in",
+      "handling": "原图缩写少s，保留，不擅加s。"
+    },
+    {
+      "pdf_page": 485,
+      "visible": "initally",
+      "handling": "原图缺第二个i，与同页initially可对比，独立复核相合。"
+    },
+    {
+      "pdf_page": 489,
+      "visible": "namely, The nationwide",
+      "handling": "原图The首字母大写，保留。"
+    }
+  ],
+  "headings": [
+    {
+      "pdf_page": 478,
+      "text": "The consolidation phase"
+    },
+    {
+      "pdf_page": 479,
+      "text": "EDUCATION IN THE GPCR / The Maoist–Red Guard critique of education"
+    },
+    {
+      "pdf_page": 485,
+      "text": "The Maoist transformation: national adaptation of the Yenan experience"
+    },
+    {
+      "pdf_page": 486,
+      "text": "Leadership and administration."
+    },
+    {
+      "pdf_page": 489,
+      "text": "Quantitative and structural changes at the primary and secondary levels."
+    }
+  ],
+  "actual_viewed": [
+    {
+      "path": "tmp/volume15/main-visual/detail-p-476.png",
+      "sha256": "20d38069c6bc2e57f6412a7bcdda49b96bdbf5e4b2a58db8f3827fea5641f688"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-477.png",
+      "sha256": "30ed2c616ae6ac9145ebc5b359bf6784604eb4f04f2ca80bca7112963451a548"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-478.png",
+      "sha256": "9fc9e0dd412630f1698ea417aebb60e80bf83f7cbaf912e6f77634f55e6ce0df"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-479.png",
+      "sha256": "9ac34f9d453e9b83ea96fe4a09294c7bc039f60fe036c2bae134a193f6aad5e7"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-480.png",
+      "sha256": "1644bb586ebd160557d80fd9c60af5ab7c1a4dbdced37d3a59ffffd78ed2c355"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-481.png",
+      "sha256": "7ed6098d4ab77c6174a48c7d292ea6d2def7284025da8fe9ec8dcaa3e29788df"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-482.png",
+      "sha256": "768a193dabb967bfa6951cf577c8a577a204de75f75b7103417b94fb9f985ce2"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-483.png",
+      "sha256": "f2f81c76e5de457e5d39e0a4acb427deab3c702fa705a72a20f94f61f7238fcb"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-484.png",
+      "sha256": "f598aebd575ce77dfc2a4c45e51d063a57da7852dd1b42f1577e914ec34dece3"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-485.png",
+      "sha256": "19575728f1bc81bb94cb6fa0cf9c3bd27d6b9b488278cfc8eaa33b3067680780"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-486.png",
+      "sha256": "986fb7e1fb4f7f26977d3ff693b97079930c26acf4829c66ffef57ee5cfd953e"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-487.png",
+      "sha256": "83bd88c7a5b8c4ecfe87fc96bce2aff46e52a093b11322a88dc3f9034d983623"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-488.png",
+      "sha256": "ac04ca55fa07deae3604961415932b3b7a9b3aaafe021a148f577917ca412106"
+    },
+    {
+      "path": "tmp/volume15/main-visual/detail-p-489.png",
+      "sha256": "b1a4bb89b515530001fc33c8d6d537c0f8fecf49f1c078d0ba27d65fc7317f84"
+    }
+  ],
+  "prepared_not_claimed_viewed": {
+    "130dpi_pages": [
+      476,
+      489
+    ],
+    "native_pixels": [
+      476,
+      489
+    ],
+    "body_lower_contacts": "462–489生成，但本主核未声称全部联系表已看。"
+  },
+  "independent_literal_check": "tmp/volume15/chapter07-five-literal-check-independent.json",
+  "no_tables_or_maps_in_range": true,
+  "last_boundary": {
+    "pdf_page": 489,
+    "ends": "Students",
+    "next_page_text_read_only": 490,
+    "continues": "attended their nearest neighborhood school.",
+    "qualification": "490仅文字上下文已读，未计作本轮看图审计。"
+  },
+  "shared_source_chinese_progress_readme_written": false
+}

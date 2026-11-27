@@ -1,0 +1,167 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "chapter": 5,
+  "pdf_page_range": [
+    376,
+    394
+  ],
+  "printed_page_range": [
+    454,
+    472
+  ],
+  "original_note_range": [
+    101,
+    125
+  ],
+  "definitions": 25,
+  "continuous": true,
+  "cross_page_footnote_definitions": [],
+  "previous_page_note_check": {
+    "pdf_page": 375,
+    "note": 100,
+    "complete_on_page": true,
+    "evidence": "tmp/volume15/main-visual/detail-notes-p-375.png",
+    "comment": "376首行接续的是375正文引文superpowers，非跨页脚注100。"
+  },
+  "page_inventory": [
+    {
+      "pdf_page": 376,
+      "original_note_numbers": [
+        101,
+        102,
+        103
+      ],
+      "printed_page": 454
+    },
+    {
+      "pdf_page": 377,
+      "original_note_numbers": [
+        104
+      ],
+      "printed_page": 455
+    },
+    {
+      "pdf_page": 378,
+      "original_note_numbers": [
+        105
+      ],
+      "printed_page": 456
+    },
+    {
+      "pdf_page": 379,
+      "original_note_numbers": [
+        106
+      ],
+      "printed_page": 457
+    },
+    {
+      "pdf_page": 380,
+      "original_note_numbers": [
+        107
+      ],
+      "printed_page": 458
+    },
+    {
+      "pdf_page": 381,
+      "original_note_numbers": [
+        108
+      ],
+      "printed_page": 459
+    },
+    {
+      "pdf_page": 382,
+      "original_note_numbers": [
+        109
+      ],
+      "printed_page": 460
+    },
+    {
+      "pdf_page": 383,
+      "original_note_numbers": [
+        110,
+        111
+      ],
+      "printed_page": 461
+    },
+    {
+      "pdf_page": 384,
+      "original_note_numbers": [
+        112,
+        113
+      ],
+      "printed_page": 462
+    },
+    {
+      "pdf_page": 385,
+      "original_note_numbers": [
+        114,
+        115,
+        116
+      ],
+      "printed_page": 463
+    },
+    {
+      "pdf_page": 386,
+      "original_note_numbers": [
+        117
+      ],
+      "printed_page": 464
+    },
+    {
+      "pdf_page": 387,
+      "original_note_numbers": [
+        118
+      ],
+      "printed_page": 465
+    },
+    {
+      "pdf_page": 388,
+      "original_note_numbers": [
+        119,
+        120
+      ],
+      "printed_page": 466
+    },
+    {
+      "pdf_page": 389,
+      "original_note_numbers": [
+        121
+      ],
+      "printed_page": 467
+    },
+    {
+      "pdf_page": 390,
+      "original_note_numbers": [
+        122,
+        123
+      ],
+      "printed_page": 468
+    },
+    {
+      "pdf_page": 391,
+      "original_note_numbers": [],
+      "printed_page": 469
+    },
+    {
+      "pdf_page": 392,
+      "original_note_numbers": [],
+      "printed_page": 470
+    },
+    {
+      "pdf_page": 393,
+      "original_note_numbers": [
+        124,
+        125
+      ],
+      "printed_page": 471
+    },
+    {
+      "pdf_page": 394,
+      "original_note_numbers": [],
+      "printed_page": 472
+    }
+  ],
+  "last_note_of_chapter": 125
+}

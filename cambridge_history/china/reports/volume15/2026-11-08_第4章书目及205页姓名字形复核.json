@@ -1,0 +1,401 @@
+{
+  "date": "2026-11-08",
+  "created_utc": "2026-11-08T09:48:28.506256+00:00",
+  "status": "39条字形候选经授权应用，共有839→878条；原注247末已核原印61—62，保留不改。",
+  "source_pdf": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "candidate_file": "data/volume15/volume15-glyph-additional-candidates.json",
+  "candidate_sha256": "39fbeb19526ee5d31ea975023caea78e84cd60b52511a33d00abb88bb464d954",
+  "requested_previous_glyph_items": 36,
+  "previous_items_confirmed": 36,
+  "requested_previous_items_unconfirmed": 0,
+  "extra_earlier_separate_issues_confirmed": [
+    {
+      "pdf_page": 228,
+      "location": "note4 long/short titles"
+    },
+    {
+      "pdf_page": 236,
+      "location": "note33 final locator613 and titles"
+    }
+  ],
+  "extra_parent_requested_name_check": {
+    "pdf_page": 205,
+    "original_page": 283,
+    "source_reading": "Liu Hsin-ch'ü",
+    "suffix_after_name": "would",
+    "has_umlaut": true,
+    "has_an_after_u": false,
+    "candidate_handling": "只恢复提取丢失的ü；不补an，不以原转写推定汉名。",
+    "embedded_image_file": "tmp/volume15/ch4-bibliography-glyph-review/name-p205/embedded-Im0.tiff",
+    "embedded_image_sha256": "e1a0df2c3e2d1b611989e7a7c348401a1672685ed6065b8f957c16cd7f82a259",
+    "native_image_dimensions": [
+      1767,
+      2739
+    ],
+    "native_mode": "1",
+    "native_crop_box": [
+      100,
+      420,
+      1300,
+      720
+    ],
+    "render_dpi": 520,
+    "evidence": [
+      "tmp/volume15/ch4-bibliography-glyph-review/name-p205/liu-hsin-name-p205-native-crop.png",
+      "tmp/volume15/ch4-bibliography-glyph-review/name-p205/liu-hsin-name-p205-520dpi.png"
+    ],
+    "actually_viewed_native_crop_and520_render": true
+  },
+  "candidate_count": 39,
+  "unique_target_pages": [
+    205,
+    228,
+    230,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    244,
+    245,
+    246,
+    247,
+    250,
+    301,
+    302,
+    303,
+    307,
+    308,
+    309,
+    310,
+    312,
+    317
+  ],
+  "input_snapshots": [
+    {
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/source-snapshot.json",
+      "sha256": "e24b0b4f476242340d2dec21ce09c1bcde10737dde3f94bc241ec4225c8da5ab",
+      "shared_applied_count_at_freeze": 724
+    },
+    {
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/extra-input-snapshot.json",
+      "sha256": "493921038898faa49ecb05b9ab20a1b41ac75d504449b3af4218faf479688571",
+      "shared_applied_count_at_freeze": 839
+    }
+  ],
+  "render_manifest": "tmp/volume15/ch4-bibliography-glyph-review/render-manifest.json",
+  "render_manifest_sha256": "9177317ddd29ed24288e7fcfab510b1428bae0af8d533176060b50ab0190637e",
+  "actual_visual_review": [
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 230,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p230.png",
+      "sha256": "3f7d0ce4854431823b177853842b76ca26ef65bc76c8250d50dee60f591bf775"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 233,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p233.png",
+      "sha256": "b17c351038ae3086c35f1a334c6d4911a1ec7ccc52c2f3a1ccf069bd7b1007d3"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 234,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p234.png",
+      "sha256": "33677c18d3d2ed25aae7d99f64f33481a9f74602a16f895b9d1e5eb9b6a462c3"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 235,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p235.png",
+      "sha256": "33ae9cb96e638553870c6e9fc14a0fb307d9af42bd8f69d8e249eb42ad2a31c8"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 237,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p237.png",
+      "sha256": "ce646aa417b7c1ec06f441b6c2c37d58dcfa721b81bed4583fe0aa6926e32a64"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 238,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p238.png",
+      "sha256": "795f58adf586ea2ab8d8043418450c4029ecf593701b2ed0af44f9435ada910e"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 239,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p239.png",
+      "sha256": "024206c4953faa21d92b92e8eaf0fcd826c574d1f030a07cd2b799dfed455358"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 240,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p240.png",
+      "sha256": "7cf209555e2685a88f824dfad9a56650168525495f7d49e9949ba7a568b9e7cb"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 241,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p241.png",
+      "sha256": "3cf322cbd21056a8f2386d1a93a04291d0adb50a1b7c16d7ce60fd3891c99e51"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 242,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p242.png",
+      "sha256": "5bc2a62a82b7bf2378923a7d325bbc6c6c738b9bf2dc1163cc7ce0f36cd4f814"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 244,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p244.png",
+      "sha256": "37271208b2d6f99dfe2604985e42074eb2a976de01cd8989c3545d2face30658"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 245,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p245.png",
+      "sha256": "c04b8e6aa85d4986d08a6e2d975ea8f01cc58e7571af5310aac4091b7c0a458c"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 246,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p246.png",
+      "sha256": "54ff6eda64fb6e8366329178d549f9e86693af5f935017556609ab3f666241e4"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 247,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p247.png",
+      "sha256": "9f341baddf40953f154d106f3cb1ac735ec57dc157fa0133d7e818530fd44abd"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 250,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p250.png",
+      "sha256": "19b62b0600c03b52a71d8d8fdedd5d79c1f9b0b2f8553e9cd0b42014f5a3b19d"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 301,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p301.png",
+      "sha256": "226c8b1ac6fdf327978c4e6bfec37829d269b54c6e07a6f8c8622336280b63d6"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 302,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p302.png",
+      "sha256": "9a540a71be069541865fbf6ef6460661fe1332d871cd264a9ca9117685eeeafd"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 303,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p303.png",
+      "sha256": "2a39920e21898d94c7be3dbff6911e612559906d1bff7c51cec444131bc13885"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 307,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p307.png",
+      "sha256": "62b0b0df9f6751fb11700523912ae52659acaf61f9e8c6aaf3f688fab525d307"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 308,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p308.png",
+      "sha256": "3b5ba8f3207e72bc80d0ef7ebdadaf9d1b294b3a18a62d5e8f4a33abb802e332"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 309,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p309.png",
+      "sha256": "5e8178894eeea268d9d4c365b1cd9c172d84a83e62455676d8e01c5867f74fb3"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 310,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p310.png",
+      "sha256": "ca27712f46517429e5a23ee6a08f111d9f03f6c1f0547bd87aa51c94214a4958"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 312,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p312.png",
+      "sha256": "1d7e333d20f7db7560c6e2feeba0de7096cd2e6d3a0bb5b5cc7086b39317c985"
+    },
+    {
+      "kind": "360dpi_source_crop",
+      "pdf_page": 317,
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/detail-images/notes-p317.png",
+      "sha256": "1f2069043e11852f5be344e1e4ba7f03a1ed4ac436b7df5600775559fa816dfa"
+    },
+    {
+      "kind": "native_pixel_title_crop",
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/native-title-details/p230-native-footer.png",
+      "sha256": "4f8005314eadb4117fa7bf03c6c51323e06dbc6415db1ea1581fe457f778535e"
+    },
+    {
+      "kind": "native_pixel_title_crop",
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/native-title-details/p307-native-footer.png",
+      "sha256": "74658c65814f11c5146b1c588edea47c3f7be7ca20ee790a664d34293648da6f"
+    },
+    {
+      "kind": "native_pixel_title_crop",
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/native-title-details/p309-native-footer.png",
+      "sha256": "55b02a1f870b4f263a02e751d9cfe9924a5b75ca83432ce27a8a49e2b878bd7b"
+    },
+    {
+      "kind": "native_pixel_extra_crop",
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/extra-unresolved/p228-native-footer.png",
+      "sha256": "d011b702ef2ee3e2023153b083cb9bde20e2b45cf05485dca217188447fdc60c"
+    },
+    {
+      "kind": "native_pixel_extra_crop",
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/extra-unresolved/p236-native-footer.png",
+      "sha256": "5c9a2d6645076fdd7d601c86705bc8ccfa8593a8efd706eefdba96606ddd322e"
+    },
+    {
+      "kind": "native_pixel_crop",
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/name-p205/liu-hsin-name-p205-native-crop.png",
+      "sha256": "a976ecf5fa1ee270fe96f5bc22a7d798246c784a37e463ad66d751e452e11ac7"
+    },
+    {
+      "kind": "520dpi_source_crop",
+      "path": "tmp/volume15/ch4-bibliography-glyph-review/name-p205/liu-hsin-name-p205-520dpi.png",
+      "sha256": "adbb71da2a59b17ce12a9afc42a8cb36d249ad8771adb6945dd1be92756fba5a"
+    }
+  ],
+  "validation": {
+    "source_pdf_hash_verified": true,
+    "all39_spans_unique_in_corrected_and_original_footer_removed_fields": true,
+    "all39_can_apply_sequentially_in_memory": true,
+    "shared_selected_fields_unchanged_when_saved": true,
+    "shared_page_json_sha256_when_saved": "68cbd429bd9696e572d9fea76f8e04bf8bb81e623b5fbb0361b520c46ead9b45",
+    "shared_applied_count_when_saved": 839,
+    "shared_source_files_written": false,
+    "original_ambiguities_preserved_in_simulated_output": true
+  },
+  "notable_faithful_readings": [
+    "230/307/309的ch'üan按原像素恢复ü。",
+    "244页原印Mao chia-wan保留空格，不改成其他页的Mao-chia-wan。",
+    "246页原印shan、jiao保留，不据熟悉转写改字。",
+    "205页ü后直接would，无an。"
+  ],
+  "limits": [
+    "只确认所列39个跨度，未宣称整页、整注或全卷所有字形已净。",
+    "205只证明原印ü及无an；对应中文姓名、职务和任期由根代理另据资料判断。",
+    "保留233页1948/1949、242页注56两个23、308/310页March/February、311页n.304及309页原印[sic]。",
+    "应用39条并重建主卷英文派生；未改raw、中文、进度、README或阅读PDF。"
+  ],
+  "written_paths": [
+    "data/volume15/volume15-glyph-additional-candidates.json",
+    "reports/volume15/2026-11-08_第4章书目及205页姓名字形复核.json",
+    "data/volume15/volume15-extraction-corrections.json",
+    "data/volume15/volume15-pages.json",
+    "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md",
+    "data/volume15/extraction-manifest.json"
+  ],
+  "note247_verification": {
+    "pdf_page": 215,
+    "original_page": 293,
+    "note": 247,
+    "source_reading": "FBIS Daily Report: China, 2 February 1975, 61–62",
+    "is_numeric61_62": true,
+    "is_G1_G2": false,
+    "handling": "原印数字，未添加修复；相邻原注246的G1字形可作图上对照。",
+    "native_image_dimensions": [
+      1779,
+      2738
+    ],
+    "native_mode": "1",
+    "native_crop_box": [
+      0,
+      1779,
+      1779,
+      2655
+    ],
+    "native_image_file": "tmp/volume15/ch4-bibliography-glyph-review/note247-p215/embedded-Im0.tiff",
+    "native_image_sha256": "5d41617831e2877d37fdddb1f3ed26db5d8db60e12fe01636383c007635aeee0",
+    "render_dpi": 520,
+    "evidence": [
+      {
+        "path": "tmp/volume15/ch4-bibliography-glyph-review/note247-p215/note247-native-footer.png",
+        "sha256": "be93fb28862ac94019f18429cb63707b8a707c8a337cd03e839a360d51c22396",
+        "actually_viewed": true
+      },
+      {
+        "path": "tmp/volume15/ch4-bibliography-glyph-review/note247-p215/note247-footer-520dpi.png",
+        "sha256": "df4010bdfe7d9aa9ab5e85edd78a9930e8e547f318f562ab839f64963b64ba47",
+        "actually_viewed": true
+      }
+    ],
+    "input_snapshot": "tmp/volume15/ch4-bibliography-glyph-review/note247-p215/input-snapshot.json",
+    "input_snapshot_sha256": "47cef2798a92711282a57112e8e548855d2dadf46cfc55891c54b0f83c96cd1b"
+  },
+  "application": {
+    "authorized_by": "parent /root instruction following839-layer release;39 authorized plus note247 only if OCR, which it was not",
+    "applied_utc": "2026-11-08T09:50:36.094489+00:00",
+    "candidate_input_sha256": "3d010c57e0d1fcd598e63a83478ad6b44d646af7b803cab497346d523fa83b1a",
+    "candidate_output_sha256": "39fbeb19526ee5d31ea975023caea78e84cd60b52511a33d00abb88bb464d954",
+    "batch_count": 39,
+    "previous_total": 839,
+    "new_total": 878,
+    "changed_text_pages": [
+      205,
+      228,
+      230,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      244,
+      245,
+      246,
+      247,
+      250,
+      301,
+      302,
+      303,
+      307,
+      308,
+      309,
+      310,
+      312,
+      317
+    ],
+    "unchanged_corrected_pages_outside_targets": 919,
+    "all_raw_and_original_footer_removed_fields_unchanged": true,
+    "previous839_correction_records_preserved": true,
+    "all878_find_spans_uniquely_match": true,
+    "main_english_page_anchors": 946,
+    "note247_page215_text_unchanged": true,
+    "source_month_and_note_reference_discrepancies_preserved": true,
+    "before_hashes": {
+      "data/volume15/volume15-extraction-corrections.json": "8441a812f3ee3d4ec7a7356c85d9f4fb925bd625c79460dc61b9170f3a94c76a",
+      "data/volume15/volume15-pages.json": "68cbd429bd9696e572d9fea76f8e04bf8bb81e623b5fbb0361b520c46ead9b45",
+      "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md": "72ed9951745b230d82ec28861c904a38c2ed039f2fb1ae50deb314ae7c6970b7",
+      "data/volume15/extraction-manifest.json": "0f403672a4171298fed7e0c8705553d6f4974b70bdd606f347b6ac6ffce6558c"
+    },
+    "after_hashes": {
+      "data/volume15/volume15-extraction-corrections.json": "a85a371f06c23799286cec6e8068e32a1a0d430a059e12eb31e71d69bf82f350",
+      "data/volume15/volume15-pages.json": "5678a09c81a741604abc16002a0debe8f2ec07e1a8d84f1a64c8ab4af23ef6fc",
+      "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md": "58988c113499bfedb60169d29ce58d3d9fb9c8c86881014f978727dc2757dc17",
+      "data/volume15/extraction-manifest.json": "5177285c13062dbf2cd946ccb4019b1a6c2ff7a60511bbeefa29055120757f6c"
+    },
+    "Schram_files_not_rewritten": true,
+    "Chinese_progress_README_not_written": true
+  }
+}

@@ -1272,5 +1272,30 @@
       "before": "Acts Pet. 1 2 apos.",
       "after": "Acts Pet. 12 apos."
     }
+  ],
+  "subsequent_review": {
+    "date": "2026-11-27T21:18:15+08:00",
+    "scope": "对照英文修订第14—17、27—30章，复核作者引述、统计估计、证据限度及有关政治与宗教的论证。",
+    "source_language_revision_chapters": [
+      14,
+      15,
+      16,
+      17,
+      27,
+      28,
+      29,
+      30
+    ],
+    "current_round_report": "../reports/optimization/volume1-p1.json"
+  },
+  "optimization_history": [
+    {
+      "date": "2026-11-27T19:30:19+08:00",
+      "scope": "第13章《真理与传统：爱任纽》逐页对照英文修订，覆盖原书第261—273页（源PDF第310—322页）和23条原注。",
+      "source_language_revision_chapters": [
+        13
+      ],
+      "current_round_report": "../reports/optimization/volume1-p0.json"
+    }
   ]
 }

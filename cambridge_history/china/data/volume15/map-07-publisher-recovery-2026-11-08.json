@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-08",
+  "map_number": 7,
+  "title": "Population",
+  "status": "Publisher public low-resolution preview obtained separately; high-resolution/original PDF map not recovered.",
+  "source_pdf": {
+    "file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "map_directory_pdf_page": 12,
+    "map_directory_printed_target_page": 476,
+    "removed_map_placeholder_pdf_page": 398,
+    "placeholder_visible_printed_page_number": false,
+    "map_in_original_pdf_present": false,
+    "basis": "Actual native rendered views of physical12and398; directory and existing source-status agree."
+  },
+  "publisher_page": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/map-7-population/13FD0DFA170D0DC7928AEB44A2C24D74",
+  "chapter_overview_page": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/chinas-economic-policy-and-performance/4F75E3A19F01E39158A17405F331A88C",
+  "publisher_print_year": 1991,
+  "publisher_online_publication_date": "2008-03-28",
+  "preview_source_url": "https://static.cambridge.org/content/id/urn:cambridge.org:id:book:9781139054829/resource/name/firstPage-9781139054829map4_CBO.jpg",
+  "current_public_page_img_src": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Abook%3A9781139054829/resource/name/firstPage-9781139054829map4_CBO.jpg",
+  "preview": {
+    "provided_existing_download": "tmp/volume15/map7-publisher-recovery/publisher-map7-preview.jpg",
+    "asset": "第十五卷/assets/map-07-publisher-preview.jpg",
+    "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57",
+    "bytes": 109432,
+    "format": "JPEG",
+    "width": 800,
+    "height": 626,
+    "asset_bytes_equal_existing_download": true,
+    "reencoded": false,
+    "resized": false,
+    "pixel_enhancement_performed": false,
+    "asset_newly_created": true,
+    "acquisition_note": "Existing public preview supplied by root before this audit; hash/size/dimensions independently verified and its public source URL confirmed in the publisher page. This audit copies those exact bytes only.",
+    "actual_viewed": true,
+    "actual_visual_scope": "Whole800x626preview including map frame, density legend, histogram, city key, scale and caption. No certification that every tiny label is legible.",
+    "visible_caption": "MAP 7. Population"
+  },
+  "public_pdf_request": {
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/13FD0DFA170D0DC7928AEB44A2C24D74/9781139054829map4_CBO.pdf/map-7-population.pdf",
+    "url_found_in": "Explicit citation_pdf_url meta tag in saved map-detail public HTML; not guessed.",
+    "http_status": 200,
+    "final_url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/map-7-population/13FD0DFA170D0DC7928AEB44A2C24D74",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 707850,
+    "response_sha256": "8188c925e08ed2866153862fbaee7271626703a41de6b0b83408caf31d7dff57",
+    "response_file": "tmp/volume15/map7-publisher-recovery/publisher-map7-public-pdf-response.html",
+    "pdf_signature_found": false,
+    "result": "PDF link resolved back to the public abstract/detail HTML; no PDF file obtained.",
+    "authentication_supplied": false
+  },
+  "additional_resource_check": {
+    "pages_checked": [
+      "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/map-7-population/13FD0DFA170D0DC7928AEB44A2C24D74",
+      "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/chinas-economic-policy-and-performance/4F75E3A19F01E39158A17405F331A88C"
+    ],
+    "method": "Read public rendered-page text and saved public HTML; inspect actual img/meta/href resource attributes.",
+    "result": "Only the firstPage JPEG preview is exposed for this map in these public pages. No separate larger image/srcset/original-image link or map-specific downloadable supplementary file found.",
+    "preview_tag_data_zoomable": true,
+    "larger_public_image_url_found": false,
+    "srcset_attribute_on_preview": false,
+    "generic_additional_resources_menu_is_not_map_asset": true,
+    "zoom_modal_interaction_tested": false,
+    "access_limits": "Stopped at public links and resulting access page; no authentication, subscription bypass, token acquisition, URL-size guessing or private endpoint enumeration."
+  },
+  "quality_limits": [
+    "This is800x626publisher preview resolution; enlarging it cannot restore absent detail.",
+    "Overall density pattern and inset structure are visible; fine labels, hatch boundaries and small numeric text require a clearer source for full certification.",
+    "Do not describe this as same-edition high-resolution map recovery or restoration of the original main PDF.",
+    "Original source PDF and its removal notice remain unchanged; the current webpage preview is a separate source artifact."
+  ],
+  "saved_source_evidence": [
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/map7-detail-public-page.html",
+      "bytes": 707851,
+      "sha256": "085ed34f1d266c76ab6f4f8c298d40afb96aeb2297283ae8172376212f2438b7"
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/chapter6-overview-public-page.html",
+      "bytes": 757742,
+      "sha256": "7f82aa3204ad780cae4cf408a62fa494c2b0d5c1b98ff26e3bf6469e81957acd"
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/public-page-inspection.json",
+      "bytes": 38368,
+      "sha256": "f022f131bf28220e450009d4ddcd43d046ed2db6f53ece9d82f02d3e6ad915f0"
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/public-pdf-fetch.json",
+      "bytes": 1100,
+      "sha256": "fe4e472ed7b30a4647256ccd993ca43d329f5166157d0be689501e2a5122195b"
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/publisher-map7-public-pdf-response.html",
+      "bytes": 707850,
+      "sha256": "8188c925e08ed2866153862fbaee7271626703a41de6b0b83408caf31d7dff57"
+    },
+    {
+      "path": "tmp/volume15/map7-publisher-recovery/public-access-resource-findings.json",
+      "bytes": 18363,
+      "sha256": "045a2403174864245c5617f9f93282380e0e1f00c364d0d3c169e28876cd65eb"
+    }
+  ],
+  "actual_viewed_source_pages": [
+    {
+      "pdf_page": 12,
+      "role": "Map directory lists Map7 Population at printed476.",
+      "image": "tmp/volume15/main-visual/detail-p-12.png",
+      "image_sha256": "dad4406d6fd9321743a867d23cd79c678503434352a96ac0f47cdaf8e65b60fa",
+      "dpi": 260,
+      "actual_viewed": true
+    },
+    {
+      "pdf_page": 398,
+      "role": "Publisher removal notice is visible; no actual map and no visible printed folio.",
+      "image": "tmp/volume15/main-visual/detail-p-398.png",
+      "image_sha256": "2b5e9bf583d783d0212ef6cb0b79a5833e8753385b8c2048ec290dead553eec1",
+      "dpi": 260,
+      "actual_viewed": true
+    },
+    {
+      "pdf_page": 411,
+      "role": "Cross-check page is printed489 industrial-development text, not the map-removal placeholder.",
+      "image": "tmp/volume15/main-visual/detail-p-411.png",
+      "image_sha256": "3362f6cc724bc778007075e1551a3b08f4d128474526ce6544e0cade368d18f5",
+      "dpi": 260,
+      "actual_viewed": true
+    }
+  ],
+  "previous_status_and_403_report_preserved": [
+    {
+      "path": "data/volume15/map-07-source-status.json",
+      "sha256": "1de8bf3cc59da43af991c18696595dbaef5053bd04d1d2a8b7375fa87d5ca955"
+    },
+    {
+      "path": "reports/volume15/2026-11-08_图7出版方入口检索.json",
+      "sha256": "324470254151693dac8c3e9d1417f2b5bafb5dd074bb4dd913d5199a4be2ae38"
+    }
+  ],
+  "shared_extraction_chinese_readme_progress_modified": false,
+  "english_label_transcription_performed": false,
+  "english_transcription_note": "Only the readily visible caption is recorded. Full fine-label transcription is outside this source-retrieval check and is not inferred from geography.",
+  "next_step": "Root may use the preview with an explicit publisher-preview/low-resolution note; obtain a legitimately accessible clearer publisher file or printed-source scan before certifying all fine labels."
+}

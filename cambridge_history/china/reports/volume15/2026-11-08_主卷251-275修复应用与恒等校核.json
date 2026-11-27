@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-08",
+  "scope": "251—275已核定179条技术提取修复的授权串行应用及重建验证；不涉及中文。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_pages": 946,
+  "candidate_file": "data/volume15/chapter04-corrections-candidates-p251-275.json",
+  "candidate_file_sha256": "913cf65018c5bebbd4c93d1a4bb2d508d1a74a8d5425afe5cca266095842a448",
+  "candidate_count": 179,
+  "candidate_file_kept_historical_unapplied_status": true,
+  "note": "历史候选JSON的applied=false保留其形成时状态；实际应用以本报告和当前共有修复清单为准。",
+  "application": {
+    "prior_count": 493,
+    "added_count": 179,
+    "current_count": 672,
+    "prior_493_rows_preserved_exactly": true,
+    "raw_fields_equal_all_946_pages": true,
+    "outside_251_275_corrected_text_and_ids_unchanged_921_pages": true,
+    "all_expected_current_text_matches_in_memory_simulation": true,
+    "supplement_json_and_english_manuscript_byte_identical": true,
+    "original_pdf_sha256_unchanged": true,
+    "historical_candidates_byte_identical": true,
+    "chinese_progress_readme_modified_by_operation": false,
+    "unresolved_260_note114_retained_raw": true,
+    "source_anomalies_retained": [
+      "262 Repulic",
+      "266 critize",
+      "267 Offce",
+      "269 familes",
+      "272 suble"
+    ]
+  },
+  "current_identity": {
+    "volume15_pages_sha256": "20905a58a3fafb8b3ab4071ec6328c518d5b9dbdd10f0cfe50775493b980fb3c",
+    "main_correction_layer_sha256": "8570579a114702c29b60a8f5237e608e0fcfedac086160ffbf549cd86418ae9e",
+    "main_english_manuscript_sha256": "8b9a03448423158e3b4afd552733a1603ac2f5ad82406d4775ee04e06933bcd4",
+    "extraction_manifest_sha256": "26294b8c1fb43fb074de6030e00136faf025c88e0378356257b7013424b0d866"
+  },
+  "table6": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "table_number": 6,
+    "source_pdf_page": 266,
+    "nominal_printed_page": 344,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1785,
+      2714
+    ],
+    "full_original_page_asset": "第十五卷/assets/table-06-source-page-p266.tiff",
+    "full_asset_sha256": "5db1330909c761f61078b88f94c9b24634d65cccb204b11ee9c204c544ecf4f5",
+    "original_xobject_stream_sha256": "3d23cebb5686d04ca5ab3c5d18d7fb44eef916e0d62dcd25ea7feeeb08edf86f",
+    "original_xobject_stream_bytes": 27569,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "cropped_table_asset": "第十五卷/assets/table-06-source-p266.png",
+    "cropped_table_asset_sha256": "8afca27e12a32aae2d639e3cceae31ea4e2a97b4b297a644234da9032c18a4d2",
+    "crop_box_native_pixels": [
+      170,
+      280,
+      1640,
+      2240
+    ],
+    "crop_dimensions": [
+      1470,
+      1960
+    ],
+    "crop_pixels_sha256": "22f2f1cafc4f31ce0653d002e65fc3c43bf09ef6ae947e85b42e24aae5b5a30d",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "english_transcription": "data/volume15/chapter04-table06-english.json",
+    "font_semantics": {
+      "boldface": "new entrants into the Politburo",
+      "capitals": "promotions within the Politburo as of the Ninth Congress"
+    },
+    "note": "完整原始页XObject以不改CCITT压缩流的TIFF容器保留；PNG按列明原像素坐标裁去页眉和表外正文，不重采样、不改原字形、粗体或大写。主技术代理已查看裁片；候选转录另经独立第二技术读者逐项复核。"
+  },
+  "actual_new_visual_review": [
+    "tmp/volume15/main-visual/table-06-crop-proposed-p266.png"
+  ],
+  "prior_visual_and_independent_review_reports": [
+    "reports/volume15/2026-11-08_主卷原书审计_251-275_候选.json",
+    "reports/volume15/2026-11-08_表6独立技术复核.json"
+  ],
+  "claim_limit": "唯一命中和文本恒等比较证明本次应用范围及稳定性，不证明全页正文语义已审清。未提交Git。"
+}

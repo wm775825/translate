@@ -1,0 +1,34 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_pdf_page": 31,
+  "directory_map_number": 1,
+  "directory_printed_page": 108,
+  "printed_page_mapping": "Physical30 blank + physical31 complete landscape map correspond to original108—109 range; no visible Arabic number on map1 image.",
+  "caption": "MAP 1. China's physical features",
+  "xobject_resource": "/Im0",
+  "xobject_filter": "/DCTDecode",
+  "xobject_color_space": "/DeviceGray",
+  "bits_per_component": 8,
+  "pixel_dimensions": [
+    1710,
+    1429
+  ],
+  "mode": "L",
+  "asset": "第十五卷/assets/map-01-source-p031.jpg",
+  "asset_bytes": 309817,
+  "asset_sha256": "457fc6c7d65360e02dd4634bee97aebe7505197bd6b163b198a9a939b4d985c5",
+  "original_xobject_stream_sha256": "457fc6c7d65360e02dd4634bee97aebe7505197bd6b163b198a9a939b4d985c5",
+  "decoded_pixels_sha256": "63d6ce5536dfd659192a4705c6f830bcc1035ba8dfd786bd9fd0551d951d6635",
+  "exact_encoded_stream_preserved": true,
+  "resampled": false,
+  "jpeg_reencoded": false,
+  "extraction": "Wrote original DCTDecode XObject encoded bytes unchanged; reopened JPEG and verified dimensions. Did not save page.images.data because that convenience export changes encoded JPEG bytes and decoded pixel values.",
+  "pypdf_convenience_encoded_bytes_differ": true,
+  "pypdf_convenience_decoded_pixels_differ": true,
+  "source_page_size_pt": [
+    820.8,
+    685.92
+  ],
+  "note": "Image asset excludes the separately overlaid Cambridge Histories Online copyright footer; the source PDF remains unchanged."
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-08",
+  "url": "https://assets.cambridge.org/97805212/43377/index/9780521243377_index.pdf",
+  "provider": "Cambridge University Press",
+  "retrieval_status": "网页工具解析到书名、编辑、ISBN及84页；两次直接下载HTTP503 Back-end server is at capacity，网页截图超时；尚未取得本地PDF，不计为已恢复或已译索引。",
+  "web_header_identity": {
+    "isbn": "978-0-521-24337-7",
+    "title": "The Cambridge History of China: Volume 15: The People’s Republic, Part 2: Revolutions Within the Chinese Revolution 1966–1982",
+    "editors": [
+      "Roderick MacFarquhar",
+      "John K. Fairbank"
+    ],
+    "pages_reported": 84
+  },
+  "printed_page_range": "尚待实际文件与首末页核验；原卷目录范围1025—1108为84页",
+  "next": "保留缺索引状态。若取得可核同版索引原件，另行审计原书1025—1108页后逐项翻译并链接对应源页。",
+  "additional_retrieval_attempts": [
+    {
+      "method": "curl original public URL",
+      "result": "HTTP503，未取得文件"
+    },
+    {
+      "method": "curl same public URL with download=1",
+      "result": "SSL/TLS handshake failed，未取得文件"
+    },
+    {
+      "date": "2026-11-09",
+      "public_pdf_url": "https://assets.cambridge.org/97805212/43377/index/9780521243377_index.pdf",
+      "web_fetch": "TimeoutError",
+      "ordinary_https_download_with_download_true_query": "HTTP503 Back-end server is at capacity",
+      "valid_pdf_saved": false
+    },
+    {
+      "date": "2026-11-09",
+      "publisher_catalogue_url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/index/A1B9F870D3E996A4D393A54B85266F8C",
+      "publisher_catalogue_printed_pages": [
+        1025,
+        1108
+      ],
+      "publisher_catalogue_print_publication_year": 1991,
+      "publisher_catalogue_scope": "公开页确认原书页范围，提示预览和获取权限；未获得索引全文。",
+      "public_assets_retries": [
+        {
+          "url": "https://assets.cambridge.org/97805212/43377/index/9780521243377_index.pdf",
+          "web": "fetch timeout",
+          "direct_https": "HTTP 503"
+        },
+        {
+          "url": "https://assets.cambridge.org/isbn13/97805212/43377/index/9780521243377_index.pdf",
+          "web": "not accessible",
+          "direct_https": "HTTP 503"
+        }
+      ],
+      "valid_pdf_saved": false
+    },
+    {
+      "date": "2026-11-09",
+      "method": "再次核对出版社缓存页和公开PDF访问",
+      "official_pdf_cached_text": "搜索缓存定位到词汇索引正文及原书1108末页，确认其属于ISBN 978-0-521-24337-7；缓存未作为可供逐页核对的PDF原件。",
+      "head_status": "HTTP 503 Service Unavailable: Back-end server is at capacity",
+      "first_and_last_page_image_status": "抓取首页和末页截图均超时。",
+      "valid_pdf_saved": false
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "date": "2026-11-08",
+  "status": "第4章内容译齐，53项定向语言整理及核名完成，PDF待核验",
+  "markdown": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
+  "markdown_sha256": "fd4cc6638882fdf02ee32c2c4a8299b7d868b3829f3fa1b0fcc58f3213251fe4",
+  "full_pdf_pages": [
+    227,
+    323
+  ],
+  "partial_pdf_page": null,
+  "partial_page_end": null,
+  "notes": {
+    "references": 337,
+    "definitions": 337,
+    "display_range": [
+      1,
+      337
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 97,
+    "range": [
+      227,
+      323
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "全章逐块原文对照和中文通读后，本轮53项主谓标点/指代/语义定向整理，另6项核名修订及208/324补来源。梁效据北大校史，牛坊小学据同日同事对应（明确推定），帕金斯据复旦主办方译名。原注337、97页锚与四表分类不变；非独立专业逐句复审，PDF待核验。",
+  "next": "第4章内容译齐，统一语言与术语整理完成；进行四表及原注排版核验，随后第5章324页。",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T19:16:18.070534+08:00",
+    "local_images": [],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "972a0af84d21c951d120fdd5fe92ff4484bc2e00437d8a0e1e4b8ee79125ee0e",
+      "full_pdf_pages": [
+        227,
+        229
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "227—229导论及军事化开头已逐段回看英文并通读中文；After Mao三个问题及制度层次、王朝军事化论证均保留。原注1—9齐，注4三段与不编号作者致谢全部译入；统计定义不同未合并。",
+      "next": "主卷PDF230／原书308表4。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "6b9892a238d42c8d570b342c378fd54917e77bb73fef030788c1424ed4ebe7c3",
+      "full_pdf_pages": [
+        227,
+        245
+      ],
+      "partial_pdf_page": 246,
+      "partial_page_end": "Finally, on 29 April, at a central meeting called to discuss progress in the anti-Ch’en Po-ta rectification campaign, Chou En-lai accused Huang Yung-sheng, Wu Fa-hsien, Yeh Ch’ün, Li Tso-p’eng, and Ch’iu Hui-tso of mistakes in political line and factionalism.",
+      "content_review": "230表4及231—246完整段落已逐段回看英文并通读中文；原图表4实际查看，25人/13粗体/3大写类别/8实际排序及全部统计表注核对。林陈权力动机和政策分歧保留作者推测，57、66等原书时间矛盾另注。原注10—72完整含跨244—245长注66；注40转写字形待核。",
+      "next": "主卷PDF246／原书324，Mixing in sand段起；随后247重组北京军区。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "75008c474580ee16c259a29ddc60686b21644a7225a8187ce3b1b2ca484609e5",
+      "full_pdf_pages": [
+        227,
+        249
+      ],
+      "partial_pdf_page": 250,
+      "partial_page_end": "Talking to them, he described the activities of Lin Piao’s allies at the Second Plenum as a “two-line struggle,” thus equating it with the cases of Liu Shao-ch’i, P’eng Te-huai, Kao Kang, and other anathematized former leaders.",
+      "content_review": "246掺沙子段至250南巡两条路线段已回看英文与通读中文。表5原图实际查看，20人分类/职务及a4、b5、c2、括号问号/0190均保留，未核汉字的Chou Chien-p’ing保留转写。原注76长篇证据来源及版本不确定性全文译入。238/239追加字形已由技术原图核定，注40tung已修正。",
+      "next": "主卷PDF250／原书328，At first, refraining from blaming Lin Piao by name…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "7289d0c3e47271662b321eb7db46e6ddc67b5133052ac52d8aeb6b7c5f64510f",
+      "full_pdf_pages": [
+        227,
+        252
+      ],
+      "partial_pdf_page": 253,
+      "partial_page_end": "This time the commander telephoned Peking.",
+      "content_review": "250末至253警卫致电北京段已回看英文并通读中文。保留毛反军事支配论证、暗杀多方案与推测语气；85/91/92/97多版本和出处不确定性全文译入。豆豆原书Bean Curd释义单标保留；Liu Hsi-ming汉字未核，未猜改为熟悉姓名。原注83—97齐。",
+      "next": "主卷PDF253／原书331，When the report reached Premier Chou En-lai at about 10:30 P.M.…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "55d570707c4a1ca792663ef7a1e66b27f4a44451e6a3b326946c923d1cbd604f",
+      "full_pdf_pages": [
+        227,
+        257
+      ],
+      "partial_pdf_page": 258,
+      "partial_page_end": "While the turbulence and purges of the early years of the Cultural Revolution probably disillusioned most of Mao’s closest colleagues, the fall of Lin Piao almost certainly spread that disillusionment among a far wider group, and would be a source of political malaise when Mao’s successors tried to rebuild after his death.",
+      "content_review": "253末—258林垮台影响小节完，逐段回看英文并通读中文。保留0:32/2:30时间、八男一女及各版本出处；104跨255—256与110跨257—258长注全部译入，未把传闻当既定事实。军方机构/非军人主导及毛声望的论证完整，107汪王转写及110原交叉号另注。",
+      "next": "主卷PDF258／原书336，THE RISE AND FALL OF THE GANG OF FOUR小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "3b76e00b5a699e82c407cd382cef7b1e6d3ee73e50995d0a750d85b88e930182",
+      "full_pdf_pages": [
+        227,
+        263
+      ],
+      "partial_pdf_page": 264,
+      "partial_page_end": "The radicals resumed their offensive.",
+      "content_review": "258四人帮小节至264反左攻势结束逐段回看英文并通读中文。三群体定义/两线接班制度/邓复出/王晋升及工农业反左时序完整，钢粮统计以百万吨等值换万吨，所有年份数值核对；脚注127长篇伍豪事件未概述替代。114转写疑点仍单列，原注112—129齐。",
+      "next": "主卷PDF264／原书342，The Tenth Party Congress小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "3f63427c555d1bab7d78ff93c98e6aa962285a8993ee97c582eff49a9775a1a3",
+      "full_pdf_pages": [
+        227,
+        266
+      ],
+      "partial_pdf_page": 267,
+      "partial_page_end": "This was an oblique but unmistakable critique of Chou’s rehabilitation of senior cadres, particularly clear to those who knew that this passage referred to the actions of Chou’s namesake, the great statesman of the twelfth century B.C. the Duke of Chou.",
+      "content_review": "264十大至267论语引文段，逐段回看英文并通读中文。表6原像素PNG实际查看，九大/十大各25人、9粗体新增、7大写晋升、女/候补/常委/副主席与所有空白按英文数据核定。未把文学helicoptered或Stakhanovite当实有交通/专名；137诗作未知仍完整保留作者自述。130—139原注齐。",
+      "next": "主卷PDF267／原书345，While this article was being debated up and down China…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "f292f99357e59c636caff3f34076e8a09eeeeffd245664eb95b91ee22f7eb30a",
+      "full_pdf_pages": [
+        227,
+        270
+      ],
+      "partial_pdf_page": 271,
+      "partial_page_end": "The issue was the PLA’s role in the polity.",
+      "content_review": "267余段至271邓获任第一副总理段，逐段回看英文并通读中文。批林批孔真实目标与小组事后否认并列，江青婚姻多版本保留作者归属与条件，未合并成确定事实。140—162原注齐；Liang Hsiao暂按英释两校回译待核笔名；namesake改为周公称号/周姓呼应，未误称同姓。",
+      "next": "主卷PDF271／原书349，Mao had told a Politburo conference on 12 December 1973…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "03d134f5b82e0108923b5badb4629c3a36c5634e253aad2727672dd94842e825",
+      "full_pdf_pages": [
+        227,
+        275
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "271余段至275末已逐段回看英文并通读中文。八大军区对调与军方退政治的交换、邓1975年军工农教改革及三文件论证完整；165长注替代动机/中风传闻保留归属，171四铁路全译；180文件引语及three great weeds回译注明未核中文原件。原注163—181齐。",
+      "next": "主卷PDF276／原书354，Teng’s actions must have aroused alarm…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "ffe12dd789887924401fa760d3551c68dbf9b50a56aa56bb54526b61f987d840",
+      "full_pdf_pages": [
+        227,
+        278
+      ],
+      "partial_pdf_page": 279,
+      "partial_page_end": "Far from being able to preserve Maoism, a radical premier would precipitate a backlash that would remove both person and program.",
+      "content_review": "276—279激进派总理反弹段逐段回看英文并通读中文。宋江类比/毛双重政策/三问回扣、张玉凤长引及毛远新传话、反右风教育背景与周悼词均完整，作者医疗归因及生涯判断按原文保持；182—195原注齐，194对文革初周态度的不同说法保留。",
+      "next": "主卷PDF279／原书357，So Mao had to choose a beneficiary of the Cultural Revolution…跨280。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "b6ea944b0542a1c5d4341c24a7701870e0157355b0197516eabd4c458b19940a",
+      "full_pdf_pages": [
+        227,
+        281
+      ],
+      "partial_pdf_page": 282,
+      "partial_page_end": "In the weeks that followed there was evidence from all around the country of the popularity of Chou and the unpopularity of his enemies.",
+      "content_review": "279受益者选择段至282民众悼周段逐段回看英文并通读中文。表7原图实际查看，5/9/9共23人、7粗体常委、12大写正式委员、4候补、2括号及a/b长注完整。华任命动机/197注代理多解释/198政治病均保留作者推论，未静默改事实；原注196—205齐。",
+      "next": "主卷PDF282／原书360，The Gang’s reaction was not to lie low for a time…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "3516e818ffd315ba08589508c9c9bb938f407c97ea2d881e87a69460c74ac133",
+      "full_pdf_pages": [
+        227,
+        285
+      ],
+      "partial_pdf_page": 286,
+      "partial_page_end": "By 9:45 P.M., the carnage was over and the wounded members of the “masses” were taken away for interrogation.",
+      "content_review": "282余段至286四五清场完整段，逐段回看英文并通读中文；悼词及十一行诗全部回译并保留行次，206—224解释与目击来源完整。二百万、一万、数百/四千、388被捕及非共产党百人死亡报道的不同范围/归属分别保留，未合并成已核统计；Cow Lane校名暂回译保留英文。",
+      "next": "主卷PDF286／原书364，Meeting that evening, the Politburo concluded…跨287。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "e7eb66976a2b9dbb834c7d7cff2763b4187437244776e884ad28a190a6da64c6",
+      "full_pdf_pages": [
+        227,
+        289
+      ],
+      "partial_pdf_page": 290,
+      "partial_page_end": "Pictures published on the occasion of the obsequies for the late Chairman were designed to accustom the public to the idea of Chiang Ch’ing emerging as his successor.",
+      "content_review": "286余段至290江青接班宣传段已逐段回看英文并通读中文。225邓南方获保护未知中文证据、232邓引文来源不清、233军衔取消、238两种遗嘱措辞及240越权不确定性全部保留；唐山数字/财政单位等值核对。原注225—242齐。",
+      "next": "主卷PDF290／原书368，The Gang pressed for a swift decision…跨291。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "053f9876b4e8e56bead972f1c3f80fab7c9457522d11c720e6f31e50f38d037d",
+      "full_pdf_pages": [
+        227,
+        294
+      ],
+      "partial_pdf_page": 295,
+      "partial_page_end": "At any rate, he rejected the demands of Ch’en and Wang and even refused to allow their speeches to be printed in the conference record.",
+      "content_review": "290余段至295拒印陈王发言段逐段回看英文并通读中文。250跨292—293及254跨294—295长注全部译入；逮捕不同地点时间版本并列。root实际看293原图，原印9月7日与前文冲突明确另注；246655—66按原印保留，未改655—56。114ü已据原图释读但其后撇号仍未辨，另注。原注243—256齐。",
+      "next": "主卷PDF295／原书373，There is no suggestion in Chinese accounts of this work conference…跨296。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "fe558eba582850e938dc9b6a6b6b91b3d880b7eeb9edabb6ff5e0e3573a9f42e",
+      "full_pdf_pages": [
+        227,
+        298
+      ],
+      "partial_pdf_page": 299,
+      "partial_page_end": "This, too, would be used against him.",
+      "content_review": "295余段至299华大跃进小节结束，逐段回看英文并通读中文。叶李对邓的复杂态度、邓函支持华的未公开/推测、十一大邓妥协及领导层比例范围完整；钢油产量/投资/1974—76损失等值单位逐项核对。原注257—264齐，262未刊讲稿转交细节全译。",
+      "next": "主卷PDF299／原书377，The Third Plenum小节，跨300。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "8e320e4e9b883e3c2dfc11cb46a6431e3c109bbefbe3306ca5bdf4955089d561",
+      "full_pdf_pages": [
+        227,
+        303
+      ],
+      "partial_pdf_page": 304,
+      "partial_page_end": "When he addressed the annual session of the NPC in June, he had to announce that rather than press ahead at the hectic speed he had espoused a year earlier, reassessment by the State Council since the Third Plenum had led to a decision to dedicate the years 1979–81 to “readjusting, restructuring, consolidating and improving” the economy.",
+      "content_review": "299三中全会起至304工业调整段逐段回看英文并通读中文。真理文章三个标题、胡福明原稿与改稿/否认、罗瑞卿作用、真理与毛关系长引均保留；农村公报跨303—304长引全部译入，所有权/决定权/人力资金产品物资/按劳/自留地副业集市/三级所有核算齐。265—285原注完整，前段75%/70%分母进一步明确为十大中央委员类别。",
+      "next": "主卷PDF304／原书382，Democracy Wall小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "b4e1058f008257b1d9cba9a0702041c60f0a73e43c643becd9b707b4a523601f",
+      "full_pdf_pages": [
+        227,
+        307
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "304民主墙至307小节完，逐段回看英文并通读中文。八行诗逐行完整回译；初期正面/随后转折、干部军官动机、对越战争解释与推测、四原则原文proletariat、邓长引及魏案/删宪法部分完整，286—296原注齐。303公报引文按英文去除误添的各尽所劳，只保留按劳分配。",
+      "next": "主卷PDF308／原书386，The fall of Hua Kuo-feng小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "9f8abe606e68351d1051a382d0aafc074540967c75eac2a0e55f4bf8a9f8867f",
+      "full_pdf_pages": [
+        227,
+        309
+      ],
+      "partial_pdf_page": 310,
+      "partial_page_end": "The Hua interregnum had formally ended.",
+      "content_review": "308华垮台至310过渡期结束，逐段回看英文并通读中文。root实看308五中全会月份原图，3月与前文/注304的2月差异分别保留；pragmatic原作者sic明示，华先免实权后去头衔及汪候补末位完整。297—304原注齐。",
+      "next": "主卷PDF310／原书388，TENG HSIAO-P’ING’S PROGRAM小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "a283064862427310baa571429258f3c7eb0e20a42750c30998ea721cff3bb7eb",
+      "full_pdf_pages": [
+        227,
+        313
+      ],
+      "partial_pdf_page": 314,
+      "partial_page_end": "Hu Yao-pang and, to a lesser extent, Chao Tzu-yang had their networks, too, but they were not comparable in power and prestige as allies for governing China.",
+      "content_review": "310邓纲领起至314关系网络段逐段回看英文并通读中文。接班训练、保毛与党正当性张力、审判近73万/近3.5万人数字的指控归属、决议长引及功过平衡、民主制度化质疑完整。保留308/309三个省略号及文献276/278定位，305原交叉304另注未静改，312灰色领袖模型长注齐；原注305—316完整。",
+      "next": "主卷PDF314／原书392，Partly it was a question of emergent factionalism…跨315。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "2f96f3dc4e48f85e4f383db1ae3c6a6d1c87ae20a55a62bf52da0e7db7a38bac",
+      "full_pdf_pages": [
+        227,
+        317
+      ],
+      "partial_pdf_page": 318,
+      "partial_page_end": "As the above account has indicated, how its political influence will be utilized will depend on the CCP’s program and policies.",
+      "content_review": "314派系因素至318党军关系小节结束，逐段回看英文并通读中文。代际/关系/派系/才干/党军多因素均保留，1982国家军委与党的军委逐项区分；彭真长引、双军委关系/作者推测、1987后预测保持原著语境，未改写为今日制度；317—323原注齐，323关于九大合法性长注完整。",
+      "next": "主卷PDF318／原书396，After Mao, what?最后小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "0b9ab8ed569767435c899c492bab7951d1bbe210c13a91cf674780e169313393",
+      "full_pdf_pages": [
+        227,
+        323
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "318末小节至323章末逐段回看英文并通读中文。农村利益/干部转型/城乡改革得失四群体、红专阴阳比喻、意识形态与党正当性/党政关系/法制及最后1989年预叙均完整；337官僚主义全部表现逐项译入，333西欧比较长注完整。root实际看321整页核334formal原注与正文，原样保留未补正文。324—337注齐，全章97页锚、337原注、四中文表已译齐；PDF待核验。",
+      "next": "第4章已译齐；章节复核、表格与原注排版核验后继续主卷PDF324／原书402第5章。"
+    }
+  ],
+  "tables": {
+    "4": {
+      "source_pdf_page": 230,
+      "root_actually_viewed": "第十五卷/assets/table-04-source-p230.png",
+      "main_rows": 25,
+      "bold": 13,
+      "capitals_represented_by_tag": 3,
+      "actual_ranking_ordinary": 8,
+      "source_caption_notes_and_stats": "已完整翻译，所有数量及分类保留；姓名/职务二栏标题为中文阅读所加"
+    },
+    "5": {
+      "source_pdf_page": 249,
+      "root_actually_viewed": "第十五卷/assets/table-05-source-p249.png",
+      "persons": 20,
+      "note_marker_counts": {
+        "a": 4,
+        "b": 5,
+        "c": 2
+      },
+      "handling": "未改原职务及分类，跨页句完成后放表；郑维山括号问号/0190/Chou Chien-p’ing未核汉字保留"
+    },
+    "6": {
+      "source_pdf_page": 266,
+      "root_actually_viewed": "第十五卷/assets/table-06-source-p266.png",
+      "members_per_congress": [
+        25,
+        25
+      ],
+      "boldface_new_entrants": 9,
+      "capitals_promotions_as_tag": 7,
+      "handling": "同排四栏及空白按原图，女与候补/常委/副主席完整；跨页句完成后放表"
+    },
+    "7": {
+      "source_pdf_page": 281,
+      "root_actually_viewed": "第十五卷/assets/table-07-source-p281.png",
+      "group_counts": [
+        5,
+        9,
+        9
+      ],
+      "bold_standing": 7,
+      "capitals_full_as_tag": 12,
+      "alternates": 4,
+      "parentheses": 2,
+      "table_notes": "a及b长注完整翻译，空白及分组按原图"
+    }
+  },
+  "unresolved": [
+    "原注23题名1948/英释1949分别保留",
+    "原注56起讫23日与两天半不合，照原书说明",
+    "原注66最近庐山全会与1969疏散时间不合，照原文说明",
+    "中文史料引文依英文回译，未另核中文原典",
+    "Chou Chien-p’ing汉字名未核；余表5姓名的外部核字依据另列，不改原书职务",
+    "Liu Hsi-ming汉字名未核，保留原转写与原文争议归属",
+    "148/149 CQ58原月份4—5月保留",
+    "114原图可辨ü，其后独立撇号仍未辨，中文按可辨部分明示，英文共有层未改",
+    "原书293页9月7日同前文毛死/四人帮被捕日期冲突，按原图保留并另注",
+    "308五中全会原印3月23—29与前文/注304的2月有别，原图保留",
+    "原注334说formal，321原图正文未印此词，原注照录，未补改正文",
+    "北京第27机车车辆厂与上海第17国营棉纺厂名称仍依英文回译，未另核中文原称"
+  ],
+  "specific_source_visual_checks_by_root": [
+    "tmp/volume15/main-visual/detail-p-293.png",
+    "tmp/volume15/main-visual/detail-note114-transliteration-p260-520.png",
+    "tmp/volume15/main-visual/detail-note114-word-p260-520.png",
+    "tmp/volume15/ch4-source-audit-301-323/detail-images/fifth-plenum-month-p308.png",
+    "tmp/volume15/ch4-source-audit-301-323/source-images/source-pdf-321.png"
+  ],
+  "language_review": {
+    "record": "data/volume15/chapter4-language-edits.json",
+    "language_edits": 53,
+    "name_edits": 6,
+    "scope": "全章逐块回看英文及通读中文，本轮定向整理；非独立专业逐句复审"
+  },
+  "name_checks": {
+    "Liang Hsiao": {
+      "chinese": "梁效",
+      "source": "https://zys.pku.edu.cn/wwbh/wwxx/6bazys362.htm",
+      "note": "只核汉字及两校谐音，未借外部材料改变成立人数和日期"
+    },
+    "Cow Lane Primary School": {
+      "chinese": "牛坊小学",
+      "source": "https://cpc.people.com.cn/n1/2016/0819/c69113-28649477.html",
+      "note": "据同日献首个花圈的同一事件作名称对应，明示推定"
+    },
+    "Dwight Perkins": {
+      "chinese": "德怀特·帕金斯",
+      "source": "https://econ.fudan.edu.cn/info/1024/3417.htm",
+      "note": "译名来自主办方官方报告，未更新原著职衔"
+    }
+  },
+  "layout_source_review": {
+    "before_sha256": "930cb1d5f9af4dd5bba01e398f0792d164136f09582ffaaa0565b726a5d81af6",
+    "after_sha256": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74",
+    "root_actually_viewed": "tmp/volume15/ch4-source-audit-301-323/detail-images/poem-and-ellipsis-p306.png",
+    "change": "八行诗第4行后补回节间空行，按原图保留4+4分节；文字与注290不变，PDF须按新hash重建。"
+  },
+  "stage_pdf_review": {
+    "record": "reports/volume15/第1—4章阶段PDF校核.json",
+    "pdf": "tmp/volume15/pdfs/chapter1-4/15-阶段译稿.pdf",
+    "sha256": "c21fac223416472a7d3c7697ec6536234feb6d9fca1b7d2f2bba1dc973603429",
+    "bytes": 3778963,
+    "pages": 329,
+    "scope": "收录第1章另版补译（施拉姆专著物理105—203页／书95—193页）、第2章同版全文（主源物理29—139页／原书107—217页）、第3章同版全文（物理140—224页／原书218—302页）及第4章同版全文（物理227—323页／原书305—401页），共1024条原注、392个来源物理页锚。全卷其余内容仍在翻译。",
+    "path_from_progress": "../tmp/volume15/pdfs/chapter1-4/15-阶段译稿.pdf",
+    "automatic_check": "通过：3767独立Markdown文字单元、3865构建单元、1024原注、392物理来源页锚及16图表锚、2253内部/21外部链接；问题0",
+    "visual_check": "主技术读者全部28联系表与40放大页，第二技术读者241—329联系表及28放大页（合计54个不同放大页）；根代理另实际查看248、250、263、274、283、298、309、329页。五图原始RGB像素一致。",
+    "formal_full_volume": false,
+    "translation_current": true,
+    "note": "第1章另版补译及第2—4章同版全文；当前在译第5章未收入。",
+    "root_actually_viewed_pages": [
+      248,
+      250,
+      263,
+      274,
+      283,
+      298,
+      309,
+      329
+    ]
+  },
+  "previous_newline_sha256": "fb98ab095b185720f97c15a05542f41c62158b55519e71cf4920bdd399c48a74"
+}

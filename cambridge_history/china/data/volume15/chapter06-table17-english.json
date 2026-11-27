@@ -1,0 +1,130 @@
+{
+  "table": 17,
+  "pdf_page": 421,
+  "printed_page": 499,
+  "title": "Economic indicators during the first phase of the readjustment period, 1979–1981",
+  "columns": [
+    "1979",
+    "1980",
+    "1981"
+  ],
+  "rows": [
+    [
+      "Heavy industry",
+      "7.7",
+      "1.4",
+      "−4.7"
+    ],
+    [
+      "Light industry",
+      "9.6",
+      "18.4",
+      "14.1"
+    ],
+    [
+      "All industry",
+      "8.5",
+      "8.7",
+      "4.1"
+    ],
+    [
+      "Agriculture",
+      "8.6",
+      "2.7",
+      "5.7"
+    ],
+    [
+      "Investment in capital construction[a]",
+      "4.2",
+      "7.9",
+      "−20.7"
+    ],
+    [
+      "Exports[a] / Nominal",
+      "26.2",
+      "28.7",
+      "35.0"
+    ],
+    [
+      "Exports[a] / Real",
+      "25.6",
+      "20.3",
+      "10.6"
+    ],
+    [
+      "Imports[a] / Nominal",
+      "29.6",
+      "20.0",
+      "26.2"
+    ],
+    [
+      "Imports[a] / Real",
+      "15.7",
+      "6.5",
+      "−6.7"
+    ]
+  ],
+  "source_as_printed": "State Statistical Bureau, Statistical yearbook of China, 1981, 136, 210, 299, 357, 390.",
+  "notes": [
+    {
+      "marker": "a",
+      "text": "Data for capital construction, exports, and imports are in current prices. All other percentages were derived from data in constant prices."
+    }
+  ],
+  "evidence": "tmp/volume15/chapter06-native/p-421.png",
+  "row_heading_as_printed": "Growth rates (%)",
+  "italic_labels": [
+    "Heavy industry",
+    "Light industry",
+    "All industry",
+    "Agriculture",
+    "Investment in capital construction",
+    "Exports",
+    "Imports"
+  ],
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核定并授权采用的英文原表技术资源；不含中文翻译。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 421,
+    "nominal_printed_page": 499,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1773,
+      2699
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "52acfdc0c7893ed7a83452cf230eabb7c9804c0fca11b6c2fbac1dfcd96d2392",
+    "original_xobject_stream_bytes": 32219,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "pdf_rotate": 0,
+    "table_number": 17,
+    "full_original_page_asset": "第十五卷/assets/table-17-source-page-p421.tiff",
+    "full_asset_sha256": "154eab4f1a72bf26e066a6fa4d63db3f473609fb85e276f084331de1d312e64f",
+    "cropped_table_asset": "第十五卷/assets/table-17-source-p421.png",
+    "cropped_table_asset_sha256": "4ed88ae83ab19c46e56cc43ca09769af19bf0760a7540b7e2e11f11f906ce359",
+    "crop_box_native_pixels": [
+      160,
+      280,
+      1650,
+      1320
+    ],
+    "crop_dimensions": [
+      1490,
+      1040
+    ],
+    "crop_pixels_sha256": "c11def5c78002519c21a9fe49876ab8e9b4fb318d63a9bf08f835f05d3ab72f8",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table17-english.json",
+    "note": "完整页TIFF只包裹原CCITT流；PNG按明确原像素坐标裁取表号、图题、表体及全部表注/来源，不重采样、不改字形和原数值。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables12-20-english-candidate.json",
+  "historical_candidate_sha256": "80e1c6d420d36ba1152800baf7033d786d23fd2cf7dd4b115ef98cc7372e3d01",
+  "audit_report": "reports/volume15/2026-11-08_第6章397-425技术审计及候选合并.json"
+}

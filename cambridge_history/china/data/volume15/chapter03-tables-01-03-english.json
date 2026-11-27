@@ -1,0 +1,696 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "scope": "按原图逐格英文技术转录，不译中文。范围/约数/加减号/表注归属及空白单独保留；看得见的原表疑误不重算。字距和换行规范化；[a]等表示原书字母表注。",
+  "tables": [
+    {
+      "table_number": 1,
+      "source_pdf_page": 219,
+      "original_page": 297,
+      "caption": "Soviet and Chinese force levels,1969-1976[a]",
+      "parts": [
+        {
+          "group": "Soviet Union",
+          "columns": [
+            "Year",
+            "Total Force",
+            "Total Army[b]",
+            "Total Divisions",
+            "Infantry",
+            "Mechanized",
+            "Airborne",
+            "Border Troops"
+          ],
+          "rows": [
+            [
+              "1969-70",
+              "3.30",
+              "2.00",
+              "147",
+              "90",
+              "50",
+              "7",
+              "250"
+            ],
+            [
+              "1970-71",
+              "3.30",
+              "2.00",
+              "157",
+              "100",
+              "50",
+              "7",
+              "230"
+            ],
+            [
+              "1971-72",
+              "3.38",
+              "2.00",
+              "160",
+              "102",
+              "51",
+              "7",
+              "300"
+            ],
+            [
+              "1972-73",
+              "3.38",
+              "2.00",
+              "164",
+              "106",
+              "51",
+              "7",
+              "300"
+            ],
+            [
+              "1973-74",
+              "3.42",
+              "2.05",
+              "164",
+              "107",
+              "50",
+              "7",
+              "300"
+            ],
+            [
+              "1974-75",
+              "3.52",
+              "2.30",
+              "167",
+              "110",
+              "50",
+              "7",
+              "300"
+            ],
+            [
+              "1975-76",
+              "3.58",
+              "2.32",
+              "166",
+              "110",
+              "49",
+              "7",
+              "300"
+            ],
+            [
+              "Change",
+              "+0.28",
+              "+0.32",
+              "+19",
+              "+20",
+              "-1",
+              "+0",
+              "+0"
+            ]
+          ]
+        },
+        {
+          "group": "China",
+          "columns": [
+            "Year",
+            "Total Force",
+            "Total Army[b]",
+            "Total Divisions",
+            "Infantry",
+            "Mechanized",
+            "Airborne",
+            "Border Troops"
+          ],
+          "rows": [
+            [
+              "1969-70",
+              "2.82",
+              "2.50",
+              "118[c]",
+              "108",
+              "8",
+              "2",
+              "300"
+            ],
+            [
+              "1970-71",
+              "2.78",
+              "2.45",
+              "118",
+              "108",
+              "8",
+              "2",
+              "300"
+            ],
+            [
+              "1971-72",
+              "2.88",
+              "2.55",
+              "120",
+              "110",
+              "8",
+              "2",
+              "300"
+            ],
+            [
+              "1972-73",
+              "2.88",
+              "2.50",
+              "130",
+              "120",
+              "8",
+              "2",
+              "300"
+            ],
+            [
+              "1973-74",
+              "2.90",
+              "2.50",
+              "130",
+              "120",
+              "8",
+              "2",
+              "300"
+            ],
+            [
+              "1974-75",
+              "3.00",
+              "2.50",
+              "136",
+              "119",
+              "11",
+              "6",
+              "300"
+            ],
+            [
+              "1975-76",
+              "3.25",
+              "2.80",
+              "142",
+              "125",
+              "11",
+              "6",
+              "300"
+            ],
+            [
+              "Change",
+              "+0.43",
+              "+0.30",
+              "+24",
+              "+17",
+              "+3",
+              "+4",
+              "+0"
+            ]
+          ]
+        }
+      ],
+      "notes": {
+        "a": "Total forces and total army in millions.Border troops in thousands.",
+        "b": "Includes air defense forces.",
+        "c": "Includes main forces divisions only,not local forces divisions."
+      },
+      "source_note": "The Military Balance(London:International Institute for Strategic Studies[IISS],yearly),and author’s conversations with American,Chinese,and Soviet officials,1974-84.",
+      "original_print_cautions": [
+        {
+          "cell": "Soviet Union/Change/Border Troops",
+          "visible": " +0",
+          "handling": "原图确+0，未按250到300重算为+50。"
+        }
+      ],
+      "asset_manifest": "data/volume15/table-01-source.json"
+    },
+    {
+      "table_number": 2,
+      "source_pdf_page": 221,
+      "nominal_original_page": 299,
+      "caption": "Soviet and Chinese force dispositions,1969-1976(divisions)",
+      "parts": [
+        {
+          "group": "Soviet Union",
+          "columns": [
+            "Year",
+            "Eastern Europe",
+            "European USSR",
+            "Central USSR",
+            "South USSR",
+            "Soviet Far East(including Trans-Baikal)"
+          ],
+          "rows": [
+            [
+              "1968-69",
+              null,
+              null,
+              null,
+              null,
+              "22"
+            ],
+            [
+              "1969-70",
+              "32",
+              "60",
+              "8",
+              "19",
+              "28(2 in Mongolia)"
+            ],
+            [
+              "1970-71",
+              "31",
+              "60",
+              "8",
+              "21",
+              "37(3 in Mongolia)"
+            ],
+            [
+              "1971-72",
+              "31",
+              "60",
+              "8",
+              "21",
+              "40(2 in Mongolia)"
+            ],
+            [
+              "1972-73",
+              "31",
+              "60",
+              "8",
+              "21",
+              "44(2 in Mongolia)"
+            ],
+            [
+              "1973-74",
+              "31",
+              "60",
+              "5",
+              "23",
+              "45(2 in Mongolia)"
+            ],
+            [
+              "1974-75",
+              "31",
+              "63",
+              "5",
+              "23",
+              "45(2 in Mongolia)"
+            ],
+            [
+              "1975-76",
+              "31",
+              "63",
+              "6",
+              "23",
+              "43(2 in Mongolia)"
+            ],
+            [
+              "Change",
+              "-1",
+              "+3",
+              "-2",
+              "+4",
+              "21"
+            ]
+          ]
+        },
+        {
+          "group": "China",
+          "columns": [
+            "Year",
+            "Fukien",
+            "Canton/Wuhan",
+            "Hainan",
+            "Southwest",
+            "Tibet",
+            "Peking,Northeast,Inner Mongolia",
+            "Lanchow",
+            "Sinkiang",
+            "Total Sino-Soviet border"
+          ],
+          "rows": [
+            [
+              "1969-70",
+              "28",
+              "25",
+              "3",
+              "12",
+              "3",
+              "32",
+              "11",
+              "4",
+              "47"
+            ],
+            [
+              "1970-71",
+              "28",
+              "25",
+              "3",
+              "12",
+              "3",
+              "32",
+              "11",
+              "4",
+              "47"
+            ],
+            [
+              "1971-72",
+              "28",
+              "25",
+              "3",
+              "12",
+              "3",
+              "33",
+              "11",
+              "5[a]",
+              "49"
+            ],
+            [
+              "1972-73",
+              "25",
+              "17",
+              "3",
+              "12",
+              "8[a]",
+              "40",
+              "15",
+              "10[a]",
+              "65"
+            ],
+            [
+              "1973-74",
+              "20",
+              "17",
+              "3",
+              "12",
+              "8[a]",
+              "45",
+              "15",
+              "10[a]",
+              "70"
+            ],
+            [
+              "1974-75",
+              "25",
+              "17",
+              "3",
+              "12",
+              "6[a]",
+              "50",
+              "15",
+              "8[a]",
+              "73"
+            ],
+            [
+              "1975-76",
+              "25",
+              "18",
+              "3",
+              "12",
+              "6",
+              "55",
+              "15",
+              "8",
+              "78"
+            ],
+            [
+              "Change",
+              "-3",
+              "-7",
+              "0",
+              "0",
+              "+5",
+              "+23",
+              "+4",
+              "+4",
+              "+31"
+            ]
+          ],
+          "grouped_headers": [
+            {
+              "label": "Sino-Soviet border",
+              "columns": [
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": {
+        "a": "The IISS Military Balance for these years combines the divisional location listings for the Tibet and Sinkiang Military Regions.We assume the ratio is the same during previous years,i.e.,3 Tibet and4 Sinkiang."
+      },
+      "blank_cell_convention": "null表示原图留空，不改作零或沿用其他行数值。",
+      "original_print_cautions": [
+        {
+          "cell": "China/Change/Tibet",
+          "visible": "+5",
+          "handling": "原图确+5，未按首末3与6重算。"
+        },
+        {
+          "cell": "Soviet Union/Change/Soviet Far East",
+          "visible": "21",
+          "handling": "原图未见前导加号，保留21。"
+        }
+      ],
+      "asset_manifest": "data/volume15/table-02-source.json"
+    },
+    {
+      "table_number": 3,
+      "source_pdf_page": 222,
+      "original_page": 300,
+      "caption": "Soviet and Chinese nuclear delivery vehicles,1969-1976",
+      "parts": [
+        {
+          "group": "Soviet Union",
+          "columns": [
+            "Year",
+            "ICBM",
+            "MRBM/IRBM",
+            "SLBM",
+            "Tu-20,Tu-95,Mya-4",
+            "Tu-16",
+            "Tu-22",
+            "SSM[a]",
+            "Total[b]"
+          ],
+          "rows": [
+            [
+              "1969-70",
+              "1050",
+              "700",
+              "159",
+              "150",
+              "600",
+              "150",
+              "900",
+              "3709"
+            ],
+            [
+              "1970-71",
+              "1300",
+              "700",
+              "280",
+              "140",
+              "550",
+              "150",
+              "900",
+              "4020"
+            ],
+            [
+              "1971-72",
+              "1510",
+              "700",
+              "440",
+              "140",
+              "500",
+              "200",
+              "900",
+              "4390"
+            ],
+            [
+              "1972-73",
+              "1530",
+              "600",
+              "560",
+              "140",
+              "500",
+              "200",
+              "900",
+              "4430"
+            ],
+            [
+              "1973-74",
+              "1527",
+              "600",
+              "628",
+              "140",
+              "500",
+              "200",
+              "900",
+              "4495"
+            ],
+            [
+              "1974-75",
+              "1575",
+              "600",
+              "720",
+              "140",
+              "500",
+              "200",
+              "900",
+              "4635"
+            ],
+            [
+              "1975-76",
+              "1618",
+              "600",
+              "784",
+              "135",
+              "475",
+              "170",
+              "1000",
+              "4782"
+            ],
+            [
+              "Change",
+              "+568",
+              "-100",
+              "+625",
+              "-15",
+              "-125",
+              "+20",
+              "+100",
+              "+1073"
+            ]
+          ]
+        },
+        {
+          "group": "China",
+          "columns": [
+            "Year",
+            "ICBM",
+            "MRBM",
+            "IRBM",
+            "SLBM",
+            "Il-28",
+            "Tu-16",
+            "SSM",
+            "Total"
+          ],
+          "rows": [
+            [
+              "1969-70",
+              "-",
+              "-",
+              "-",
+              "-",
+              "150",
+              "-",
+              "-",
+              "150"
+            ],
+            [
+              "1970-71",
+              "-",
+              "-",
+              "-",
+              "-",
+              "150",
+              "10-20",
+              "-",
+              "120-60"
+            ],
+            [
+              "1971-72",
+              "-",
+              "c.20",
+              "-",
+              "-",
+              "150",
+              "c.30",
+              "-",
+              "200"
+            ],
+            [
+              "1972-73",
+              "-",
+              "20-30",
+              "15-20",
+              "-",
+              "200",
+              "c.100",
+              "-",
+              "335-50"
+            ],
+            [
+              "1973-74",
+              "-",
+              "c.50",
+              "15-20",
+              "-",
+              "200",
+              "c.100",
+              "-",
+              "365-70"
+            ],
+            [
+              "1974-75",
+              "-",
+              "c.50",
+              "20-30",
+              "-",
+              "200",
+              "c.100",
+              "-",
+              "370-80"
+            ],
+            [
+              "1975-76",
+              "2",
+              "c.50",
+              "20-30",
+              "-",
+              "300",
+              "c.60",
+              "-",
+              "432-42"
+            ],
+            [
+              "Change",
+              "+2",
+              "+50",
+              "+30",
+              "-",
+              "+150",
+              "+60",
+              "-",
+              "+282-92"
+            ]
+          ]
+        }
+      ],
+      "general_note": "Calculating China’s totals at20% of Soviet totals for1975 would give the following figures:ICBM,329;MRBM/IRBM,125;SLBM,175;Mya-4,27;Tu-16,95;Tu-22,34;SSM,200;total,985.",
+      "notes": {
+        "a": "SSM=surface-to-surface missiles:the IISS figure.These are integral to ground units.Tactical nuclear warheads,other than SSMs,are not listed as there is no accurate estimate,aside from the IISS figure of3,500 for1970-71,which would include the900 SSMs.",
+        "b": "Totals do not include any Soviet fighter-bomber aircraft,such as MiG-17s,-19s,-21s,-23s,etc.,most of which are nuclear-capable.It is assumed that all these aircraft,like comparable Chinese planes,are devoted to interceptor duty or non-nuclear tactical air support."
+      },
+      "original_print_cautions": [
+        {
+          "cell": "China/1970-71/Total",
+          "visible": "120-60",
+          "handling": "原图明确如此，按图保留，不按同排部件重新求和或推成其他范围。"
+        }
+      ],
+      "asset_manifest": "data/volume15/table-03-source.json"
+    }
+  ],
+  "verification": "本代理据原图逐格转录后，技术复核子代理逐格独立比较；三表未发现与原图不一致。只核转录一致，不核外部数据真伪或重新求和。",
+  "independent_technical_review": {
+    "agent": "verify_chapter3_early_notes",
+    "row_labels_checked": 49,
+    "non_year_data_cells_checked": 357,
+    "blank_null_cells_included": 4,
+    "table02_letter_a_cells_checked": 7,
+    "differences_found": 0,
+    "actual_viewed_full_native_pngs": [
+      "第十五卷/assets/table-01-source-p219.png",
+      "第十五卷/assets/table-02-source-p221.png",
+      "第十五卷/assets/table-03-source-p222.png"
+    ],
+    "note": "表2第二次以original detail看完整原尺寸；不表示独立专业统计审计。"
+  }
+}

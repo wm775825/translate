@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-08",
+  "chapter": 12,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    753,
+    754,
+    755,
+    756,
+    757,
+    758,
+    759
+  ],
+  "before_pages_sha256": "ffd243407890ba73ff5f8dd301b9c23cf8f57ba31f92f4a4ced2d56b56a5327d",
+  "after_pages_sha256": "544eedb953a45bce69625ebba533982c5a790cc75ac5b7c121bcec19aa588633",
+  "applied_count": 9,
+  "total_main_corrections": 2111,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    {
+      "pdf_page": 753,
+      "find": "Greenplums anda bamboo horse",
+      "replace": "Greenplums and a bamboo horse",
+      "evidence": "tmp/volume15/chapter12-native/p-753.png",
+      "evidence_sha256": "062315e96b1945d913695a2d1803dbfbf766929335c200ae9a18cf6b38c5113a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 753,
+      "find": "The Formosan Taiwanaang",
+      "replace": "The Formosan Taiwandang",
+      "evidence": "tmp/volume15/chapter12-native/p-753.png",
+      "evidence_sha256": "062315e96b1945d913695a2d1803dbfbf766929335c200ae9a18cf6b38c5113a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 756,
+      "find": "kuoju",
+      "replace": "kuo yü",
+      "evidence": "tmp/volume15/chapter12-native/p-756.png",
+      "evidence_sha256": "55ccd497c56d5e404b7ca8a396263d20f7bab6d2e054c90b658876974b4f9510",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 756,
+      "find": "again in i960",
+      "replace": "again in 1960",
+      "evidence": "tmp/volume15/chapter12-native/p-756.png",
+      "evidence_sha256": "55ccd497c56d5e404b7ca8a396263d20f7bab6d2e054c90b658876974b4f9510",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 757,
+      "find": "5 00 percent",
+      "replace": "500 percent",
+      "evidence": "tmp/volume15/chapter12-native/p-757.png",
+      "evidence_sha256": "4541398f319c1fd4a2ff8a3c8b1c86e3f7563921eec840cb71ecc4477719823c",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 757,
+      "find": "1 j The most",
+      "replace": "15 The most",
+      "evidence": "tmp/volume15/chapter12-native/p-757.png",
+      "evidence_sha256": "4541398f319c1fd4a2ff8a3c8b1c86e3f7563921eec840cb71ecc4477719823c",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 757,
+      "find": "Galenson, ed..",
+      "replace": "Galenson, ed.,",
+      "evidence": "tmp/volume15/chapter12-native/p-757.png",
+      "evidence_sha256": "4541398f319c1fd4a2ff8a3c8b1c86e3f7563921eec840cb71ecc4477719823c",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 758,
+      "find": "i960 averaged",
+      "replace": "1960 averaged",
+      "evidence": "tmp/volume15/chapter12-native/p-758.png",
+      "evidence_sha256": "d003d72c401fdd203aee8fc9af5e0e7b66e1cd55260060954e3abb9a95c1ed55",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 759,
+      "find": "the joint Commission",
+      "replace": "the Joint Commission",
+      "evidence": "tmp/volume15/chapter12-native/p-759.png",
+      "evidence_sha256": "1ad4cf123c27e5074f57fb643a85ce71ea033d09aadc0ec6d26451e99ffdabd1",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    }
+  ],
+  "scope": "全部所列原图已实际查看；仅这些唯一匹配条目进入修复层。历史事实及其他疑误不由修复程序改写。",
+  "independent_professional_review": false
+}

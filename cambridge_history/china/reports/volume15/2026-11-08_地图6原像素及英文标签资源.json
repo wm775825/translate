@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "scope": "地图6原始像素/压缩流保存及已核英文标签采用，不涉及中文。",
+  "source_record": "data/volume15/map-06-source.json",
+  "english_record": "data/volume15/map-06-english-labels.json",
+  "assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "map_number": 6,
+    "source_pdf_page": 368,
+    "nominal_printed_page": 446,
+    "visible_printed_page_number": false,
+    "pdf_mediabox": [
+      0.0,
+      0.0,
+      414.0,
+      634.32
+    ],
+    "pdf_rotate": 90,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      2870,
+      1959
+    ],
+    "bits_per_component": 1,
+    "asset_tiff": "第十五卷/assets/map-06-source-p368.tiff",
+    "asset_tiff_sha256": "8a47ea1eefca636abd91bb24b8776853d7a1f3d99e462174fc30d2a2bbcb854f",
+    "asset_png": "第十五卷/assets/map-06-source-p368.png",
+    "asset_png_sha256": "74a5c5982b30a2ca47fed1e932f9cb6e3dce8c96e0b546c02daa34e6930395a7",
+    "original_xobject_stream_bytes": 25299,
+    "original_xobject_stream_sha256": "a3182c51248628dd2dd1068b922e16a72fc7d16b109f8a8a46ae1cba0ac52ace",
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "decoded_pixels_sha256": "6af631be40df970ee5342dd2d09561f47a0c8b871dbb91be5560ebdac285b825",
+    "native_pixels_equal_previously_reviewed_candidate": true,
+    "png_lossless_pixel_equality": true,
+    "resampled": false,
+    "cropped": false,
+    "english_labels": "data/volume15/map-06-english-labels.json",
+    "body_continuity": "物理367正文末first “proxy war”越过368全页地图，续369首between the Soviet Union and China。",
+    "note": "TIFF只包裹原CCITT压缩流；PNG是同一1位原像素解码图，不裁切、不重采样、不描绘或改标签。"
+  },
+  "actual_visual_review": {
+    "actually_viewed": [
+      "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-west-native.png",
+      "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-east-native.png",
+      "tmp/volume15/ch5-source-audit-351-375/map6-native/map6-legend-caption-native.png"
+    ],
+    "result": "实际查看原像素西部/东部/图例及图题三块，17个地理标签、5个被占省会星号、4项图例、比例尺和17 February–5 March 1979图题与候选一致；不补外部地名或日期。"
+  },
+  "prior_independent_review": "reports/volume15/2026-11-08_第5章源页351-375技术审计.json",
+  "caption": "China's invasion of Vietnam, 17 February–5 March 1979",
+  "legend": [
+    "Attacks by Chinese forces, February-March 1979",
+    "Vietnamese provincial capitals captured",
+    "Railways",
+    "Roads"
+  ],
+  "visible_geographical_label_count": 17,
+  "captured_capital_stars": [
+    "Lao Cai",
+    "Lai Chau",
+    "Ha Giang",
+    "Cao Bang",
+    "Lang Son"
+  ],
+  "verification": {
+    "original_ccitt_stream_preserved_byte_for_byte": true,
+    "native_pixels_equal_previously_reviewed_source": true,
+    "png_lossless_roundtrip": true,
+    "no_resampling_or_cropping": true,
+    "shared_source_three_files_byte_identical": true,
+    "historical_candidate_file_byte_identical": true,
+    "chinese_progress_readme_modified": false,
+    "original_pdf_modified": false,
+    "git_commit_made": false
+  },
+  "claim_limit": "只按图上实际标签及符号记录；未做中文译名、地理或战史事实改订。"
+}

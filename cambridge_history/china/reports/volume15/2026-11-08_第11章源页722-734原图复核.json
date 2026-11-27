@@ -1,0 +1,597 @@
+{
+  "date": "2026-11-08",
+  "chapter": 11,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    722,
+    723,
+    724,
+    725,
+    726,
+    727,
+    728,
+    729,
+    730,
+    731,
+    732,
+    733,
+    734
+  ],
+  "before_pages_sha256": "8c98004acbf80ec490b6842f847af153f2e5dddda6e4543ec21e489a08f9d117",
+  "after_pages_sha256": "7529a91b60c8b099316d2753d475313443469a60f9643aed82a55ab79661c315",
+  "applied_count": 63,
+  "total_main_corrections": 2083,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    {
+      "pdf_page": 722,
+      "find": "{Shang-hen)",
+      "replace": "(Shang-hen)",
+      "evidence": "tmp/volume15/main-visual/detail-p-722.png",
+      "evidence_sha256": "9144f4744c0ff0c01072dd195ea834e8df5baea1c087228184d09da10fc86435",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 722,
+      "find": "Pan chu-jeri",
+      "replace": "Pan chu-jen",
+      "evidence": "tmp/volume15/main-visual/detail-p-722.png",
+      "evidence_sha256": "9144f4744c0ff0c01072dd195ea834e8df5baea1c087228184d09da10fc86435",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 723,
+      "find": "from thefieldsof",
+      "replace": "from the fields of",
+      "evidence": "tmp/volume15/main-visual/detail-p-723.png",
+      "evidence_sha256": "588eec83af43065057e26d3f5a3ada2afef9fec796d69c3cdc9fcbcb19934b26",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 723,
+      "find": "Wo at\nmei-i-p'ien fit-yeA",
+      "replace": "Wo ai\nmei-i-p'ien lü-yeh",
+      "evidence": "tmp/volume15/main-visual/detail-p-723.png",
+      "evidence_sha256": "588eec83af43065057e26d3f5a3ada2afef9fec796d69c3cdc9fcbcb19934b26",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 723,
+      "find": "Shang-hai wen-hsueb",
+      "replace": "Shang-hai wen-hsueh",
+      "evidence": "tmp/volume15/main-visual/detail-p-723.png",
+      "evidence_sha256": "588eec83af43065057e26d3f5a3ada2afef9fec796d69c3cdc9fcbcb19934b26",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 723,
+      "find": "ture for the rpfof",
+      "replace": "ture for the 1980s",
+      "evidence": "tmp/volume15/main-visual/detail-p-723.png",
+      "evidence_sha256": "588eec83af43065057e26d3f5a3ada2afef9fec796d69c3cdc9fcbcb19934b26",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 724,
+      "find": "K'an-k'an shui chiayufu",
+      "replace": "K'an-k'an shui chia yu fu",
+      "evidence": "tmp/volume15/main-visual/detail-p-724.png",
+      "evidence_sha256": "24b6e5f76fb3355f9a74f18460421c079e56e7576711729292f5e0962c878d45",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 724,
+      "find": "Jen-jao chih chieri",
+      "replace": "Jen-yao chih chien",
+      "evidence": "tmp/volume15/main-visual/detail-p-724.png",
+      "evidence_sha256": "24b6e5f76fb3355f9a74f18460421c079e56e7576711729292f5e0962c878d45",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 725,
+      "find": "Yeh tiyen",
+      "replace": "Yeh ti yen",
+      "evidence": "tmp/volume15/main-visual/detail-p-725.png",
+      "evidence_sha256": "cccfbd1c69b25242fb9938c0efe3620d25ad0e183406272c8357bb8f12d7325a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 725,
+      "find": "Yu-yu ts'un-ts'ao hsiri",
+      "replace": "Yu-yu ts'un-ts'ao hsin",
+      "evidence": "tmp/volume15/main-visual/detail-p-725.png",
+      "evidence_sha256": "cccfbd1c69b25242fb9938c0efe3620d25ad0e183406272c8357bb8f12d7325a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 725,
+      "find": "wei-pd",
+      "replace": "wei-pa",
+      "evidence": "tmp/volume15/main-visual/detail-p-725.png",
+      "evidence_sha256": "cccfbd1c69b25242fb9938c0efe3620d25ad0e183406272c8357bb8f12d7325a",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 726,
+      "find": "[Chi-ch'u)",
+      "replace": "(Chi-ch'u)",
+      "evidence": "tmp/volume15/main-visual/detail-p-726.png",
+      "evidence_sha256": "07fcc349eac075e366031140225df60d3b6223766861ec0c1ec073932afcf868",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 726,
+      "find": "Ju Chih-chiian (b.",
+      "replace": "Ju Chih-chüan (b.",
+      "evidence": "tmp/volume15/main-visual/detail-p-726.png",
+      "evidence_sha256": "07fcc349eac075e366031140225df60d3b6223766861ec0c1ec073932afcf868",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 726,
+      "find": "Ju Chih-chiian's",
+      "replace": "Ju Chih-chüan's",
+      "evidence": "tmp/volume15/main-visual/detail-p-726.png",
+      "evidence_sha256": "07fcc349eac075e366031140225df60d3b6223766861ec0c1ec073932afcf868",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 726,
+      "find": "Pai-bo-bua",
+      "replace": "Pai-ho-hua",
+      "evidence": "tmp/volume15/main-visual/detail-p-726.png",
+      "evidence_sha256": "07fcc349eac075e366031140225df60d3b6223766861ec0c1ec073932afcf868",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 726,
+      "find": "{Chien-chi ts'o-le ti ku-sbih)",
+      "replace": "(Chien-chi ts'o-le ti ku-shih)",
+      "evidence": "tmp/volume15/main-visual/detail-p-726.png",
+      "evidence_sha256": "07fcc349eac075e366031140225df60d3b6223766861ec0c1ec073932afcf868",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 726,
+      "find": "K'o-neng fa-bsien tsai 2,000 nien ti pei-cb'u",
+      "replace": "K'o-neng fa-hsien tsai 2,000 nien ti pei-chü",
+      "evidence": "tmp/volume15/main-visual/detail-p-726.png",
+      "evidence_sha256": "07fcc349eac075e366031140225df60d3b6223766861ec0c1ec073932afcf868",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 726,
+      "find": "{Tsaifei-bsu sbang)",
+      "replace": "(Tsai fei-hsü shang)",
+      "evidence": "tmp/volume15/main-visual/detail-p-726.png",
+      "evidence_sha256": "07fcc349eac075e366031140225df60d3b6223766861ec0c1ec073932afcf868",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 726,
+      "find": "j o Roger",
+      "replace": "50 Roger",
+      "evidence": "tmp/volume15/main-visual/detail-p-726.png",
+      "evidence_sha256": "07fcc349eac075e366031140225df60d3b6223766861ec0c1ec073932afcf868",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 727,
+      "find": "Ta-ch'iang bsia ti hungy'u-lari",
+      "replace": "Ta-ch'iang hsia ti hung yü-lan",
+      "evidence": "tmp/volume15/main-visual/detail-p-727.png",
+      "evidence_sha256": "f54c98d6572eee717dae948c04d0188ea3a1e183bca6f25d0b5d1d8ceeaa3288",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 727,
+      "find": "i-tien-tieri",
+      "replace": "i-tien-tien",
+      "evidence": "tmp/volume15/main-visual/detail-p-727.png",
+      "evidence_sha256": "f54c98d6572eee717dae948c04d0188ea3a1e183bca6f25d0b5d1d8ceeaa3288",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 727,
+      "find": "Sheng-buo ti hi",
+      "replace": "Sheng-huo ti lu",
+      "evidence": "tmp/volume15/main-visual/detail-p-727.png",
+      "evidence_sha256": "f54c98d6572eee717dae948c04d0188ea3a1e183bca6f25d0b5d1d8ceeaa3288",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 727,
+      "find": "Li Shun-ta tsao wti",
+      "replace": "Li Shun-ta tsao wu",
+      "evidence": "tmp/volume15/main-visual/detail-p-727.png",
+      "evidence_sha256": "f54c98d6572eee717dae948c04d0188ea3a1e183bca6f25d0b5d1d8ceeaa3288",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 727,
+      "find": "L,i-sbih a, ni shen-p'an wo pa",
+      "replace": "Li-shih a, ni shen-p'an wo pa",
+      "evidence": "tmp/volume15/main-visual/detail-p-727.png",
+      "evidence_sha256": "f54c98d6572eee717dae948c04d0188ea3a1e183bca6f25d0b5d1d8ceeaa3288",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 727,
+      "find": "Ch'ien Yii-hsiang",
+      "replace": "Ch'ien Yü-hsiang",
+      "evidence": "tmp/volume15/main-visual/detail-p-727.png",
+      "evidence_sha256": "f54c98d6572eee717dae948c04d0188ea3a1e183bca6f25d0b5d1d8ceeaa3288",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 727,
+      "find": "Liang-tai Jen",
+      "replace": "Liang-tai jen",
+      "evidence": "tmp/volume15/main-visual/detail-p-727.png",
+      "evidence_sha256": "f54c98d6572eee717dae948c04d0188ea3a1e183bca6f25d0b5d1d8ceeaa3288",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 727,
+      "find": "Shao Ch'iian-lin",
+      "replace": "Shao Ch'üan-lin",
+      "evidence": "tmp/volume15/main-visual/detail-p-727.png",
+      "evidence_sha256": "f54c98d6572eee717dae948c04d0188ea3a1e183bca6f25d0b5d1d8ceeaa3288",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 728,
+      "find": "{Ai sbihpu-neng wang-chi ti)",
+      "replace": "(Ai shih pu-neng wang-chi ti)",
+      "evidence": "tmp/volume15/main-visual/detail-p-728.png",
+      "evidence_sha256": "b96835a404e6323f3902d7d4f0c40768e159a017b74ac62b5bc8793b9c44c8ad",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 728,
+      "find": "jeti-bsing",
+      "replace": "jen-hsing",
+      "evidence": "tmp/volume15/main-visual/detail-p-728.png",
+      "evidence_sha256": "b96835a404e6323f3902d7d4f0c40768e159a017b74ac62b5bc8793b9c44c8ad",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 728,
+      "find": "Ti-erh t^'u wo-shou",
+      "replace": "Ti-erh tz'u wo-shou",
+      "evidence": "tmp/volume15/main-visual/detail-p-728.png",
+      "evidence_sha256": "b96835a404e6323f3902d7d4f0c40768e159a017b74ac62b5bc8793b9c44c8ad",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 728,
+      "find": "{Jen a,Jen)",
+      "replace": "(Jen a, jen)",
+      "evidence": "tmp/volume15/main-visual/detail-p-728.png",
+      "evidence_sha256": "b96835a404e6323f3902d7d4f0c40768e159a017b74ac62b5bc8793b9c44c8ad",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 729,
+      "find": "An-Men shih-wen chi)^",
+      "replace": "An-Men shih-wen chi)51",
+      "evidence": "tmp/volume15/main-visual/detail-p-729.png",
+      "evidence_sha256": "82a29b01495f5861d07ba2bbff631c169342e486ed21743e987e9db25f671225",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 729,
+      "find": "Chiang-ch'un, pu-neng che-jang tso",
+      "replace": "Chiang-chün, pu-neng che-yang tso",
+      "evidence": "tmp/volume15/main-visual/detail-p-729.png",
+      "evidence_sha256": "82a29b01495f5861d07ba2bbff631c169342e486ed21743e987e9db25f671225",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 729,
+      "find": "{Chih jiri)",
+      "replace": "(Chih yin)",
+      "evidence": "tmp/volume15/main-visual/detail-p-729.png",
+      "evidence_sha256": "82a29b01495f5861d07ba2bbff631c169342e486ed21743e987e9db25f671225",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 729,
+      "find": "{meng-lung,",
+      "replace": "(meng-lung,",
+      "evidence": "tmp/volume15/main-visual/detail-p-729.png",
+      "evidence_sha256": "82a29b01495f5861d07ba2bbff631c169342e486ed21743e987e9db25f671225",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 729,
+      "find": "j 1 The collection",
+      "replace": "51 The collection",
+      "evidence": "tmp/volume15/main-visual/detail-p-729.png",
+      "evidence_sha256": "82a29b01495f5861d07ba2bbff631c169342e486ed21743e987e9db25f671225",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 729,
+      "find": "{Yang-kuang, shiiijibpu-ntng lung-tuari)",
+      "replace": "(Yang-kuang, shui yeh pu-neng lung-tuan)",
+      "evidence": "tmp/volume15/main-visual/detail-p-729.png",
+      "evidence_sha256": "82a29b01495f5861d07ba2bbff631c169342e486ed21743e987e9db25f671225",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 730,
+      "find": "Hsueh-hsieri",
+      "replace": "Hsueh-hsien",
+      "evidence": "tmp/volume15/main-visual/detail-p-730.png",
+      "evidence_sha256": "1942872bdb2a55b5b67bf74706951a4260cc72cffb3918793e17a886880511bf",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 730,
+      "find": "{Tseng pieb)",
+      "replace": "(Tseng pieh)",
+      "evidence": "tmp/volume15/main-visual/detail-p-730.png",
+      "evidence_sha256": "1942872bdb2a55b5b67bf74706951a4260cc72cffb3918793e17a886880511bf",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 730,
+      "find": "{Wen)",
+      "replace": "(Wen)",
+      "evidence": "tmp/volume15/main-visual/detail-p-730.png",
+      "evidence_sha256": "1942872bdb2a55b5b67bf74706951a4260cc72cffb3918793e17a886880511bf",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 730,
+      "find": "Ko-ti-pa-ho ts'ai-bsiang",
+      "replace": "Ko-ti-pa-ho ts'ai-hsiang",
+      "evidence": "tmp/volume15/main-visual/detail-p-730.png",
+      "evidence_sha256": "1942872bdb2a55b5b67bf74706951a4260cc72cffb3918793e17a886880511bf",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 730,
+      "find": "j 3 Trans, in",
+      "replace": "53 Trans. in",
+      "evidence": "tmp/volume15/main-visual/detail-p-730.png",
+      "evidence_sha256": "1942872bdb2a55b5b67bf74706951a4260cc72cffb3918793e17a886880511bf",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 730,
+      "find": "Notesfrom the city",
+      "replace": "Notes from the city",
+      "evidence": "tmp/volume15/main-visual/detail-p-730.png",
+      "evidence_sha256": "1942872bdb2a55b5b67bf74706951a4260cc72cffb3918793e17a886880511bf",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 730,
+      "find": "Shib-k'an",
+      "replace": "Shih-k'an",
+      "evidence": "tmp/volume15/main-visual/detail-p-730.png",
+      "evidence_sha256": "1942872bdb2a55b5b67bf74706951a4260cc72cffb3918793e17a886880511bf",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 731,
+      "find": "Feng-jeh hung le ti shih-hou",
+      "replace": "Feng-yeh hung le ti shih-hou",
+      "evidence": "tmp/volume15/main-visual/detail-p-731.png",
+      "evidence_sha256": "ce2707e8afb2a98909862374c99e237cbe8e72c444ab4e003158fb05cad16a0e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 731,
+      "find": "{Shen-chou feng-lei)",
+      "replace": "(Shen-chou feng-lei)",
+      "evidence": "tmp/volume15/main-visual/detail-p-731.png",
+      "evidence_sha256": "ce2707e8afb2a98909862374c99e237cbe8e72c444ab4e003158fb05cad16a0e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 731,
+      "find": "Ch'uanj'u fa",
+      "replace": "Ch'üan yü fa",
+      "evidence": "tmp/volume15/main-visual/detail-p-731.png",
+      "evidence_sha256": "ce2707e8afb2a98909862374c99e237cbe8e72c444ab4e003158fb05cad16a0e",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 732,
+      "find": "Chia-ju wo sbih chen-ti",
+      "replace": "Chia-ju wo shih chen-ti",
+      "evidence": "tmp/volume15/main-visual/detail-p-732.png",
+      "evidence_sha256": "4ec84f01db35c8d15ff1a9f6c92ffde90f2dbfd613c1cafa215d549cdc5d17c9",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 732,
+      "find": "Tso-iin ju-she",
+      "replace": "Tso-lin yu-she",
+      "evidence": "tmp/volume15/main-visual/detail-p-732.png",
+      "evidence_sha256": "4ec84f01db35c8d15ff1a9f6c92ffde90f2dbfd613c1cafa215d549cdc5d17c9",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 732,
+      "find": "A. girl thief",
+      "replace": "A girl thief",
+      "evidence": "tmp/volume15/main-visual/detail-p-732.png",
+      "evidence_sha256": "4ec84f01db35c8d15ff1a9f6c92ffde90f2dbfd613c1cafa215d549cdc5d17c9",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 732,
+      "find": "Nu-tsei",
+      "replace": "Nü-tsei",
+      "evidence": "tmp/volume15/main-visual/detail-p-732.png",
+      "evidence_sha256": "4ec84f01db35c8d15ff1a9f6c92ffde90f2dbfd613c1cafa215d549cdc5d17c9",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 732,
+      "find": "Man-Ian",
+      "replace": "Man-lan",
+      "evidence": "tmp/volume15/main-visual/detail-p-732.png",
+      "evidence_sha256": "4ec84f01db35c8d15ff1a9f6c92ffde90f2dbfd613c1cafa215d549cdc5d17c9",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 732,
+      "find": "5 5 By Sha Yeh-hsin",
+      "replace": "55 By Sha Yeh-hsin",
+      "evidence": "tmp/volume15/main-visual/detail-p-732.png",
+      "evidence_sha256": "4ec84f01db35c8d15ff1a9f6c92ffde90f2dbfd613c1cafa215d549cdc5d17c9",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 732,
+      "find": "Tie cheat {P'ien-tsti)",
+      "replace": "The cheat (P'ien-tsu)",
+      "evidence": "tmp/volume15/main-visual/detail-p-732.png",
+      "evidence_sha256": "4ec84f01db35c8d15ff1a9f6c92ffde90f2dbfd613c1cafa215d549cdc5d17c9",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 733,
+      "find": "Yii Lo-chin's",
+      "replace": "Yü Lo-chin's",
+      "evidence": "tmp/volume15/main-visual/detail-p-733.png",
+      "evidence_sha256": "45f6076fc0cc476ad04881c39ce4762209d1370dc8deef682e7718f29bc67e24",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 733,
+      "find": "{1-k.o tung-t'ien ti",
+      "replace": "(I-ko tung-t'ien ti",
+      "evidence": "tmp/volume15/main-visual/detail-p-733.png",
+      "evidence_sha256": "45f6076fc0cc476ad04881c39ce4762209d1370dc8deef682e7718f29bc67e24",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 733,
+      "find": "t'ung-hud)",
+      "replace": "t'ung-hua)",
+      "evidence": "tmp/volume15/main-visual/detail-p-733.png",
+      "evidence_sha256": "45f6076fc0cc476ad04881c39ce4762209d1370dc8deef682e7718f29bc67e24",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 733,
+      "find": "K'u-lieri",
+      "replace": "K'u-lien",
+      "evidence": "tmp/volume15/main-visual/detail-p-733.png",
+      "evidence_sha256": "45f6076fc0cc476ad04881c39ce4762209d1370dc8deef682e7718f29bc67e24",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 733,
+      "find": "i i - i 2 (1979)",
+      "replace": "11-12 (1979)",
+      "evidence": "tmp/volume15/main-visual/detail-p-733.png",
+      "evidence_sha256": "45f6076fc0cc476ad04881c39ce4762209d1370dc8deef682e7718f29bc67e24",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 733,
+      "find": "wen-t'i' (Some current",
+      "replace": "wen-t'i\" (Some current",
+      "evidence": "tmp/volume15/main-visual/detail-p-733.png",
+      "evidence_sha256": "45f6076fc0cc476ad04881c39ce4762209d1370dc8deef682e7718f29bc67e24",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 734,
+      "find": "thefleshand blood",
+      "replace": "the flesh and blood",
+      "evidence": "tmp/volume15/main-visual/detail-p-734.png",
+      "evidence_sha256": "12d787169293eaa0e6f05de3903585cb90b1a51fc463b3f02ef7fc716c8c6a04",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 734,
+      "find": "j8 Alexander",
+      "replace": "58 Alexander",
+      "evidence": "tmp/volume15/main-visual/detail-p-734.png",
+      "evidence_sha256": "12d787169293eaa0e6f05de3903585cb90b1a51fc463b3f02ef7fc716c8c6a04",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 734,
+      "find": "The radiantfuture",
+      "replace": "The radiant future",
+      "evidence": "tmp/volume15/main-visual/detail-p-734.png",
+      "evidence_sha256": "12d787169293eaa0e6f05de3903585cb90b1a51fc463b3f02ef7fc716c8c6a04",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    }
+  ],
+  "scope": "全部所列原图已实际查看；仅这些唯一匹配条目进入修复层。历史事实及其他疑误不由修复程序改写。",
+  "independent_professional_review": false
+}

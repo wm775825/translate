@@ -1,0 +1,360 @@
+{
+  "date": "2026-11-08",
+  "status": "第7章490–503原书技术审计；候选未应用",
+  "source": {
+    "path": "E:\\codes\\translations\\cambridge_history\\china\\15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "sha_verified_this_run": true,
+    "unchanged": true
+  },
+  "pdf_page_range": [
+    490,
+    503
+  ],
+  "printed_page_range": [
+    568,
+    581
+  ],
+  "scope": "All14target pages actually viewed in full at260dpi, raw text read in full; original table29/30 pixels additionally viewed. Boundary pages489/504 viewed for adjacency;504 table31 additionally read for requested independent numeric/letter check. Technical English extraction/layout audit only, not sentence-by-sentence semantic/Chinese review.",
+  "headings": [
+    {
+      "pdf_page": 492,
+      "printed_page": 570,
+      "text": "Content and quality at the primary and secondary levels.",
+      "style": "run-in italic"
+    },
+    {
+      "pdf_page": 494,
+      "printed_page": 572,
+      "text": "The tertiary level.",
+      "style": "run-in italic"
+    },
+    {
+      "pdf_page": 495,
+      "printed_page": 573,
+      "text": "The reverse current.",
+      "style": "run-in italic"
+    },
+    {
+      "pdf_page": 497,
+      "printed_page": 575,
+      "text": "THE NEGATION OF THE EDUCATIONAL REVOLUTION",
+      "style": "major centered"
+    },
+    {
+      "pdf_page": 499,
+      "printed_page": 577,
+      "text": "Primary schooling",
+      "style": "centered italic"
+    },
+    {
+      "pdf_page": 501,
+      "printed_page": 579,
+      "text": "Secondary schooling",
+      "style": "centered italic"
+    }
+  ],
+  "footnotes": {
+    "displayed_range": [
+      24,
+      39
+    ],
+    "count": 16,
+    "by_pdf_page": {
+      "490": [
+        24
+      ],
+      "491": [
+        25
+      ],
+      "492": [
+        26
+      ],
+      "493": [
+        27
+      ],
+      "494": [
+        28
+      ],
+      "495": [
+        29,
+        30
+      ],
+      "496": [],
+      "497": [
+        31
+      ],
+      "498": [
+        32
+      ],
+      "499": [
+        33,
+        34
+      ],
+      "500": [],
+      "501": [
+        35,
+        36,
+        37
+      ],
+      "502": [
+        38,
+        39
+      ],
+      "503": []
+    },
+    "cross_page_definitions": [],
+    "missing_raw_bottom_line": {
+      "pdf_page": 501,
+      "note": 37,
+      "visible_last_line": "30.",
+      "decision": "Restore same-page footnote final line; not a continuation onto502."
+    }
+  },
+  "tables": [
+    {
+      "table_number": 29,
+      "pdf_page": 500,
+      "printed_page": 578
+    },
+    {
+      "table_number": 30,
+      "pdf_page": 503,
+      "printed_page": 581
+    }
+  ],
+  "maps": [],
+  "body_continuations": [
+    {
+      "from_pdf_page": 489,
+      "to_pdf_page": 490,
+      "from": "Students",
+      "to": "attended their nearest neighborhood school."
+    },
+    {
+      "from_pdf_page": 490,
+      "to_pdf_page": 491,
+      "from": "At the secondary level where",
+      "to": "the cost-benefit equation"
+    },
+    {
+      "from_pdf_page": 491,
+      "to_pdf_page": 492,
+      "from": "contributions from Overseas Chinese",
+      "to": "in Southeast Asia."
+    },
+    {
+      "from_pdf_page": 492,
+      "to_pdf_page": 493,
+      "from": "But the mot-",
+      "to": "toes of the period"
+    },
+    {
+      "from_pdf_page": 494,
+      "to_pdf_page": 495,
+      "from": "workers, peasants,",
+      "to": "and even revolutionary cadres’ children"
+    },
+    {
+      "from_pdf_page": 495,
+      "to_pdf_page": 496,
+      "from": "which progressed",
+      "to": "after1970 at all levels"
+    },
+    {
+      "from_pdf_page": 496,
+      "to_pdf_page": 497,
+      "from": "education was now con-",
+      "to": "cerned only with the present"
+    },
+    {
+      "from_pdf_page": 497,
+      "to_pdf_page": 498,
+      "from": "new po-",
+      "to": "litical enemies"
+    },
+    {
+      "from_pdf_page": 499,
+      "to_pdf_page": 500,
+      "from": "augment the family income by",
+      "to": "putting their children to work"
+    },
+    {
+      "from_pdf_page": 500,
+      "to_pdf_page": 501,
+      "from": "in1977 to93",
+      "to": "percent two years later."
+    },
+    {
+      "from_pdf_page": 501,
+      "to_pdf_page": 502,
+      "from": "Kuang-",
+      "to": "ming Daily"
+    },
+    {
+      "from_pdf_page": 502,
+      "to_pdf_page": 503,
+      "from": "coordinate the",
+      "to": "closing of secondary schools"
+    },
+    {
+      "from_pdf_page": 503,
+      "to_pdf_page": 504,
+      "from": "junior secondary edu-",
+      "to": "cation were maintained"
+    }
+  ],
+  "source_preserved": [
+    {
+      "pdf_page": 491,
+      "find": "sustanied",
+      "evidence": "tmp/volume15/main-visual/detail-p-491.png",
+      "decision": "Original visibly prints sustanied. Retain source typo, do not silently change to sustained."
+    },
+    {
+      "pdf_page": 492,
+      "find": "enrollments as shown in Table 29",
+      "evidence": "tmp/volume15/main-visual/detail-p-492.png",
+      "decision": "Original secondary-school passage refers to Table 29; Table 29 actually concerns primary schools. Preserve original cross-reference and flag discrepancy separately."
+    },
+    {
+      "pdf_page": 495,
+      "find": "suppositioin",
+      "evidence": "tmp/volume15/main-visual/detail-p-495.png",
+      "decision": "Original visibly prints suppositioin. Retain source typo."
+    },
+    {
+      "pdf_page": 500,
+      "item": "table29 note a",
+      "decision": "Original explicitly discusses contradictory1965 school/age-group figures between sources. Preserve1,681,900/84.7 in table and682,000/70 in note; do not harmonize."
+    },
+    {
+      "pdf_page": 503,
+      "item": "table30 Sources",
+      "decision": "Original explicitly flags disagreement in1976/1979 school counts with other sources. Preserve192,152 and144,233; do not harmonize."
+    },
+    {
+      "pdf_page": 489,
+      "find": "The nationwide program",
+      "evidence": "tmp/volume15/main-visual/detail-p-489.png",
+      "decision": "Boundary-only recheck: original has capital T following preceding namely,. No change proposed outside this range."
+    }
+  ],
+  "unresolved": [],
+  "additional_table31_read": {
+    "pdf_page": 504,
+    "evidence": "tmp/volume15/chapter07-native/p-504.png",
+    "caption": "Secondary schools and students: specialized secondary",
+    "professional_header": "Professional (chuan-yeh) technical and teacher training",
+    "vocational_header": "Vocational/agricultural (Chih-yeh) (nung-yeh)",
+    "1965_vocational_agricultural_students": "4,433,000",
+    "1980_vocational_agricultural_schools": "3,314",
+    "1980_vocational_schools": "390",
+    "1980_agricultural_schools": "2,924",
+    "1981_professional_schools": "3,132",
+    "scope": "Only requested independent literal/numeric check here; full table31 audit belongs to parent504–515."
+  },
+  "visual": {
+    "generated_130dpi_pages": [
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504
+    ],
+    "generated_260dpi_pages": [
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504
+    ],
+    "actually_viewed_full_260dpi_pages": [
+      489,
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504
+    ],
+    "actually_viewed_body_contacts": [
+      "tmp/volume15/main-visual/main-contact-490-494.jpg",
+      "tmp/volume15/main-visual/main-contact-495-499.jpg",
+      "tmp/volume15/main-visual/main-contact-500-503.jpg"
+    ],
+    "actually_viewed_native": [
+      "tmp/volume15/chapter07-native/p-500-table.png",
+      "tmp/volume15/chapter07-native/p-503-table.png",
+      "tmp/volume15/chapter07-native/p-504.png"
+    ],
+    "crop490_first_attempt": "p-490-notes.png contained blank lower margin; actually inspected and replaced for evidence by p-490-notes-y2150-2550.png, no overwrite.",
+    "generated_lower_contacts_not_claimed_viewed": true,
+    "actually_viewed_file_hashes": {
+      "tmp/volume15/main-visual/detail-p-489.png": "b1a4bb89b515530001fc33c8d6d537c0f8fecf49f1c078d0ba27d65fc7317f84",
+      "tmp/volume15/main-visual/detail-p-490.png": "740136245aac14a3667e7452d97479723fe7f5f6baec0cdb39b4b4f782963d05",
+      "tmp/volume15/main-visual/detail-p-491.png": "29af4973edb06ec72e83f4cab7ae17e88cb384deff8c7725d86baa39eafbb37a",
+      "tmp/volume15/main-visual/detail-p-492.png": "bc305654ecd388b7e473bdbd7f599b7e6001df0fbc4195b17d1cb26f0e6c55fc",
+      "tmp/volume15/main-visual/detail-p-493.png": "d10e008894d6dc55ae094f22f2d18f5e33bac0bb1dd9968adcc2ac93f9f61ad9",
+      "tmp/volume15/main-visual/detail-p-494.png": "cebd5bb6f27992f9f9a0b076e87877f67020b79bdf0cfd0dece6380f87c980e9",
+      "tmp/volume15/main-visual/detail-p-495.png": "a78c1aadbbd8a72e999acbf5525a17ffb692b07dcc0b8553189cdb83bcf19360",
+      "tmp/volume15/main-visual/detail-p-496.png": "e5d96d7a7e5add9f90e3e0db77ff7d8442c47204b29cab4dd859e3cfd2da2e38",
+      "tmp/volume15/main-visual/detail-p-497.png": "e772cf7f7e07f3aee866b34a9e0c41ff088b7d15a8d8ac4428210bfa6db01501",
+      "tmp/volume15/main-visual/detail-p-498.png": "48f58e1a83edd69acbaafd89883ca8968c397bdeed7e28270cdbec8224cae939",
+      "tmp/volume15/main-visual/detail-p-499.png": "4afd7f4fd1b4826619ae15858a61eebfe4dfa9b2ba2dd35b6c10102c398b416a",
+      "tmp/volume15/main-visual/detail-p-500.png": "7c66d1b6238445115eeb8dcb21ddafc833841861997d174bfee6c6caadfe67b9",
+      "tmp/volume15/main-visual/detail-p-501.png": "cddfce7ba77860657777464fbac33dda6ed2fa0d98f894598bf5add3f50d1675",
+      "tmp/volume15/main-visual/detail-p-502.png": "f22cd01133236c206fad398f3d34e4a44dc4aeb400f27e4cfa178e5ee76ad3ca",
+      "tmp/volume15/main-visual/detail-p-503.png": "32c1c0aac9396c728f4ac8501fc2f57dc406e5defd180d8299da1c63c5f74f0d",
+      "tmp/volume15/main-visual/detail-p-504.png": "e8912e49db9f07db617d42527123348403a41de1a47b34e550f889e123280d9e",
+      "tmp/volume15/main-visual/main-contact-490-494.jpg": "0c5a147b0e8bd6d5c3c92eb831861d0f81b40c1ec2da1458e21483f13e9492e9",
+      "tmp/volume15/main-visual/main-contact-495-499.jpg": "d9b96b9f1ec4ab6feb5f765823126928d191e2eed5b06fb4a1cc83944e4134f1",
+      "tmp/volume15/main-visual/main-contact-500-503.jpg": "2154000cb88456ca29085b3216e4021f5dba3b24b313a3eb871ca278c409e69b",
+      "tmp/volume15/chapter07-native/p-490-notes.png": "000f398bd00554ac407364ad10627b73e159551539d77ccd17019f11bac64b5e",
+      "tmp/volume15/chapter07-native/p-490-notes-y2150-2550.png": "89afa93ab8a3a45ecb7c59da69db1d67fbfe457b7e7dfc5317f529caaee3b947",
+      "tmp/volume15/chapter07-native/p-500-table.png": "30c7cf4c3ca663d09c2c4ac6aea12666950fb256be745c5efab6d099476a46b9",
+      "tmp/volume15/chapter07-native/p-503-table.png": "bb5ffe21816986d257c0af3408601459053da9825bdf7c222bf53276e7005f10",
+      "tmp/volume15/chapter07-native/p-504.png": "05d210e6efc2e0da736ed4a8a60c29b5a7a5c8ba493f4c41732d6a60aab5f829"
+    }
+  },
+  "candidate_file": "data\\volume15\\chapter07-corrections-candidates-p490-503.json",
+  "candidate_count": 39,
+  "table_candidate_file": "data\\volume15\\chapter07-tables29-30-english-candidates.json",
+  "validation": {
+    "raw_unique_match_every_row": true,
+    "sequential_in_memory_unique_match_every_row": true,
+    "same_page_find_ranges_nonoverlapping": true,
+    "shared_source_files_modified": false
+  },
+  "candidate_sha256": "3e86dc34bf806a516efc1121542c2bb71d79d4e71ae00c470ae1268643afc961",
+  "table_candidate_sha256": "3d2b8b3ece80f7e7d7ed1ac659c9bcb26051743a0a352f07cc411654bfd25a0e"
+}

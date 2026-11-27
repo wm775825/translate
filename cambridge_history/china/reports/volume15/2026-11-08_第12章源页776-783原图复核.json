@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-08",
+  "chapter": 12,
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "root_actually_viewed_full_pages": [
+    776,
+    777,
+    778,
+    779,
+    780,
+    781,
+    782,
+    783
+  ],
+  "before_pages_sha256": "68d0d427582751c4b17a00634c4069592bd23c641f950a0b922732189977203e",
+  "after_pages_sha256": "b842eda46310c13a2603ddfdeb4ac2dfa86c233539f0c53f742bc79e39037091",
+  "applied_count": 12,
+  "total_main_corrections": 2146,
+  "raw_fields_unchanged": true,
+  "all_other_pages_unchanged": true,
+  "corrections": [
+    {
+      "pdf_page": 778,
+      "find": "aloofness\".",
+      "replace": "aloofness.",
+      "evidence": "tmp/volume15/chapter12-native/p-778.png",
+      "evidence_sha256": "2116bb4689e400b257f4270244d91dc7f630a6eaa10c69d234bc4dd895a9a67d",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 778,
+      "find": "Intellectualftrmtnt",
+      "replace": "Intellectual ferment",
+      "evidence": "tmp/volume15/chapter12-native/p-778.png",
+      "evidence_sha256": "2116bb4689e400b257f4270244d91dc7f630a6eaa10c69d234bc4dd895a9a67d",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 778,
+      "find": "1971-197).",
+      "replace": "1971-1973.",
+      "evidence": "tmp/volume15/chapter12-native/p-778.png",
+      "evidence_sha256": "2116bb4689e400b257f4270244d91dc7f630a6eaa10c69d234bc4dd895a9a67d",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 782,
+      "find": "Statisticalyearbook",
+      "replace": "Statistical yearbook",
+      "evidence": "tmp/volume15/chapter12-native/p-782.png",
+      "evidence_sha256": "cdd8289ba4250a69e5b1b6bfce2dbfb979131b18e7847d4c0c71e41144b6ca56",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 782,
+      "find": "China, ipSo,",
+      "replace": "China, 1980,",
+      "evidence": "tmp/volume15/chapter12-native/p-782.png",
+      "evidence_sha256": "cdd8289ba4250a69e5b1b6bfce2dbfb979131b18e7847d4c0c71e41144b6ca56",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 782,
+      "find": "tpjo—ipSo",
+      "replace": "1950–1980",
+      "evidence": "tmp/volume15/chapter12-native/p-782.png",
+      "evidence_sha256": "cdd8289ba4250a69e5b1b6bfce2dbfb979131b18e7847d4c0c71e41144b6ca56",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 783,
+      "find": "86l",
+      "replace": "861",
+      "evidence": "tmp/volume15/chapter12-native/p-783.png",
+      "evidence_sha256": "a2094fd1f8029286c9b1b58e56d79bae814cd7d948770d4b423e96fcbf629900",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 783,
+      "find": "i960",
+      "replace": "1960",
+      "evidence": "tmp/volume15/chapter12-native/p-783.png",
+      "evidence_sha256": "a2094fd1f8029286c9b1b58e56d79bae814cd7d948770d4b423e96fcbf629900",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 783,
+      "find": "Modem Literature",
+      "replace": "Modern Literature",
+      "evidence": "tmp/volume15/chapter12-native/p-783.png",
+      "evidence_sha256": "a2094fd1f8029286c9b1b58e56d79bae814cd7d948770d4b423e96fcbf629900",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 783,
+      "find": "belong.\"*'",
+      "replace": "belong.\"29",
+      "evidence": "tmp/volume15/chapter12-native/p-783.png",
+      "evidence_sha256": "a2094fd1f8029286c9b1b58e56d79bae814cd7d948770d4b423e96fcbf629900",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 783,
+      "find": "Jcannette",
+      "replace": "Jeannette",
+      "evidence": "tmp/volume15/chapter12-native/p-783.png",
+      "evidence_sha256": "a2094fd1f8029286c9b1b58e56d79bae814cd7d948770d4b423e96fcbf629900",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    },
+    {
+      "pdf_page": 783,
+      "find": "1917-19)7",
+      "replace": "1917-1957",
+      "evidence": "tmp/volume15/chapter12-native/p-783.png",
+      "evidence_sha256": "a2094fd1f8029286c9b1b58e56d79bae814cd7d948770d4b423e96fcbf629900",
+      "reason": "当前翻译代理已实际查看本页原图，定向修复OCR字形、数字、转写或空格；不改原印事实。",
+      "reviewer": "current_translator_source_image_review"
+    }
+  ],
+  "scope": "全部所列原图已实际查看；仅这些唯一匹配条目进入修复层。历史事实及其他疑误不由修复程序改写。",
+  "independent_professional_review": false
+}

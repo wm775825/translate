@@ -1,0 +1,658 @@
+{
+  "date": "2026-11-08",
+  "chapter": 9,
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page_range": [
+    541,
+    555
+  ],
+  "printed_page_range": [
+    619,
+    633
+  ],
+  "candidate_count": 42,
+  "applied": false,
+  "status": "只读技术候选保存，转优先前五章PDF；未应用共有英文层。",
+  "corrections": [
+    {
+      "pdf_page": 541,
+      "printed_page": 619,
+      "find": "SYSTEM, 1 9 4 9 - 1 9 5 5",
+      "replace": "SYSTEM, 1949–1955",
+      "reason": "Major heading original dates.",
+      "evidence": "tmp/volume15/main-visual/detail-p-541.png",
+      "evidence_sha256": "f1738806115f2c4f2d35268b50dfca2f4884ea4391900e998f479371fcc77d09",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c001"
+    },
+    {
+      "pdf_page": 541,
+      "printed_page": 619,
+      "find": "Mao Tie-twig, 1.44.",
+      "replace": "Mao Tse-tung, 1.44.",
+      "reason": "Original note1 author romanization.",
+      "evidence": "tmp/volume15/main-visual/detail-p-541.png",
+      "evidence_sha256": "f1738806115f2c4f2d35268b50dfca2f4884ea4391900e998f479371fcc77d09",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c002"
+    },
+    {
+      "pdf_page": 542,
+      "printed_page": 620,
+      "find": "z For analyses",
+      "replace": "2 For analyses",
+      "reason": "Original note2 number.",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "evidence_sha256": "598f2b3d2f00d6b4562e073199d92f3f401ffea9ffcf5b40a9eb690cb235f724",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c003"
+    },
+    {
+      "pdf_page": 542,
+      "printed_page": 620,
+      "find": "j See Morton Fried",
+      "replace": "3 See Morton Fried",
+      "reason": "Original note3 number.",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "evidence_sha256": "598f2b3d2f00d6b4562e073199d92f3f401ffea9ffcf5b40a9eb690cb235f724",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c004"
+    },
+    {
+      "pdf_page": 542,
+      "printed_page": 620,
+      "find": "study ofChinese famil-",
+      "replace": "study of Chinese famil-",
+      "reason": "Original note2 word space.",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "evidence_sha256": "598f2b3d2f00d6b4562e073199d92f3f401ffea9ffcf5b40a9eb690cb235f724",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c005"
+    },
+    {
+      "pdf_page": 542,
+      "printed_page": 620,
+      "find": "The bouse of Urn: a",
+      "replace": "The house of Lim: a",
+      "reason": "Original note2 book title.",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "evidence_sha256": "598f2b3d2f00d6b4562e073199d92f3f401ffea9ffcf5b40a9eb690cb235f724",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c006"
+    },
+    {
+      "pdf_page": 542,
+      "printed_page": 620,
+      "find": "Chinese society, a study",
+      "replace": "Chinese society: a study",
+      "reason": "Original note3 subtitle delimiter.",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "evidence_sha256": "598f2b3d2f00d6b4562e073199d92f3f401ffea9ffcf5b40a9eb690cb235f724",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c007"
+    },
+    {
+      "pdf_page": 542,
+      "printed_page": 620,
+      "find": "  William Skinner, \"Marketing and social structure in rural C h i n a . \" / ^ ^ , 24 (1964-65).",
+      "replace": "  William Skinner, \"Marketing and social structure in rural China,\" JAS, 24 (1964-65).",
+      "reason": "Original note3 complete journal-title line.",
+      "evidence": "tmp/volume15/main-visual/detail-p-542.png",
+      "evidence_sha256": "598f2b3d2f00d6b4562e073199d92f3f401ffea9ffcf5b40a9eb690cb235f724",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c008"
+    },
+    {
+      "pdf_page": 543,
+      "printed_page": 621,
+      "find": "kan-cb'ing",
+      "replace": "kan-ch'ing",
+      "reason": "Body romanization first occurrence.",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "evidence_sha256": "e48c9b809e0da4564f514222bb1c549d1d3156f716e7364e7caa5d958c0ba36c",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c009"
+    },
+    {
+      "pdf_page": 543,
+      "printed_page": 621,
+      "find": "The bouse of Lim, 22.",
+      "replace": "The house of Lim, 22.",
+      "reason": "Original note4 book title.",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "evidence_sha256": "e48c9b809e0da4564f514222bb1c549d1d3156f716e7364e7caa5d958c0ba36c",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c010"
+    },
+    {
+      "pdf_page": 543,
+      "printed_page": 621,
+      "find": "j One of the most",
+      "replace": "5 One of the most",
+      "reason": "Original note5 number.",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "evidence_sha256": "e48c9b809e0da4564f514222bb1c549d1d3156f716e7364e7caa5d958c0ba36c",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c011"
+    },
+    {
+      "pdf_page": 543,
+      "printed_page": 621,
+      "find": "Thefabric of Chinese society",
+      "replace": "The fabric of Chinese society",
+      "reason": "Original note5 book word space.",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "evidence_sha256": "e48c9b809e0da4564f514222bb1c549d1d3156f716e7364e7caa5d958c0ba36c",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c012"
+    },
+    {
+      "pdf_page": 543,
+      "printed_page": 621,
+      "find": "99-'34-",
+      "replace": "99–134.",
+      "reason": "Original note5 page range.",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "evidence_sha256": "e48c9b809e0da4564f514222bb1c549d1d3156f716e7364e7caa5d958c0ba36c",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c013"
+    },
+    {
+      "pdf_page": 543,
+      "printed_page": 621,
+      "find": "organisation in southeastern China.",
+      "replace": "organization in southeastern China.",
+      "reason": "Original note6 source title visibly uses z.",
+      "evidence": "tmp/volume15/main-visual/detail-p-543.png",
+      "evidence_sha256": "e48c9b809e0da4564f514222bb1c549d1d3156f716e7364e7caa5d958c0ba36c",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c014"
+    },
+    {
+      "pdf_page": 544,
+      "printed_page": 622,
+      "find": "documentary ojrevolution",
+      "replace": "documentary of revolution",
+      "reason": "Original note7 book title.",
+      "evidence": "tmp/volume15/main-visual/detail-p-544.png",
+      "evidence_sha256": "e7e44d5e766e1ebab034c288f83cc581f7ee5faaba208b6327fbb6f4480cb495",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c015"
+    },
+    {
+      "pdf_page": 544,
+      "printed_page": 622,
+      "find": "village'. Ten Mile Inn",
+      "replace": "village: Ten Mile Inn",
+      "reason": "Original note7 subtitle delimiter.",
+      "evidence": "tmp/volume15/main-visual/detail-p-544.png",
+      "evidence_sha256": "e7e44d5e766e1ebab034c288f83cc581f7ee5faaba208b6327fbb6f4480cb495",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c016"
+    },
+    {
+      "pdf_page": 546,
+      "printed_page": 624,
+      "find": "mid-i93os",
+      "replace": "mid-1930s",
+      "reason": "Body decade numeral.",
+      "evidence": "tmp/volume15/main-visual/detail-p-546.png",
+      "evidence_sha256": "00715ad82ea30e7751026184a3b8f9630e47d3567680a3a060f4cc2ae1fea698",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c017"
+    },
+    {
+      "pdf_page": 546,
+      "printed_page": 624,
+      "find": "LJu Sbao-ch'i hsuan-cbi",
+      "replace": "Liu Shao-ch'i hsuan-chi",
+      "reason": "Original note11 book title.",
+      "evidence": "tmp/volume15/main-visual/detail-p-546.png",
+      "evidence_sha256": "00715ad82ea30e7751026184a3b8f9630e47d3567680a3a060f4cc2ae1fea698",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c018"
+    },
+    {
+      "pdf_page": 546,
+      "printed_page": 624,
+      "find": "Fansben, 280-47J.",
+      "replace": "Fanshen, 280–475.",
+      "reason": "Original note12 title and page range.",
+      "evidence": "tmp/volume15/main-visual/detail-p-546.png",
+      "evidence_sha256": "00715ad82ea30e7751026184a3b8f9630e47d3567680a3a060f4cc2ae1fea698",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c019"
+    },
+    {
+      "pdf_page": 546,
+      "printed_page": 624,
+      "find": "socialism, if 49—1916.",
+      "replace": "socialism, 1949–1956.",
+      "reason": "Original note14 book-title year range.",
+      "evidence": "tmp/volume15/main-visual/detail-p-546.png",
+      "evidence_sha256": "00715ad82ea30e7751026184a3b8f9630e47d3567680a3a060f4cc2ae1fea698",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c020"
+    },
+    {
+      "pdf_page": 547,
+      "printed_page": 625,
+      "find": "agricultural mechanisation in China",
+      "replace": "agricultural mechanization in China",
+      "reason": "Original note15 title visibly uses z.",
+      "evidence": "tmp/volume15/main-visual/detail-p-547.png",
+      "evidence_sha256": "f5b6b8469bd6d17067846a2c8d48a503dfad065a46b7f6efcbe9d956cec6d6c6",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c021"
+    },
+    {
+      "pdf_page": 548,
+      "printed_page": 626,
+      "find": "Fansben, 280—475",
+      "replace": "Fanshen, 280—475",
+      "reason": "Original note16 book title.",
+      "evidence": "tmp/volume15/main-visual/detail-p-548.png",
+      "evidence_sha256": "2184345ee3232c6f5b1f4495e673df62266fcd7b9fbcf9cd316e3c5f3eb3ecc6",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c022"
+    },
+    {
+      "pdf_page": 549,
+      "printed_page": 627,
+      "find": "Fansben, 564—68.",
+      "replace": "Fanshen, 564—68.",
+      "reason": "Original note17 book title.",
+      "evidence": "tmp/volume15/main-visual/detail-p-549.png",
+      "evidence_sha256": "cefd042e46d8f31027b9862991870505064d97e77463f1683668defaba0b197a",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c023"
+    },
+    {
+      "pdf_page": 550,
+      "printed_page": 628,
+      "find": "{fa chia Mb fu)",
+      "replace": "(fa chia chih fu)",
+      "reason": "Body original romanization and parenthesis.",
+      "evidence": "tmp/volume15/main-visual/detail-p-550.png",
+      "evidence_sha256": "8683c10a0513cc9653f5d5eb048841cdfe4f5fab001fb85cf19d2dced45da831",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c024"
+    },
+    {
+      "pdf_page": 550,
+      "printed_page": 628,
+      "find": "Ideology and organisation in",
+      "replace": "Ideology and organization in",
+      "reason": "Original note18 book title visibly uses z; genuine Communst is retained.",
+      "evidence": "tmp/volume15/main-visual/detail-p-550.png",
+      "evidence_sha256": "8683c10a0513cc9653f5d5eb048841cdfe4f5fab001fb85cf19d2dced45da831",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c025"
+    },
+    {
+      "pdf_page": 550,
+      "printed_page": 628,
+      "find": "146-5 2;",
+      "replace": "146–52;",
+      "reason": "Original note19 page range.",
+      "evidence": "tmp/volume15/main-visual/detail-p-550.png",
+      "evidence_sha256": "8683c10a0513cc9653f5d5eb048841cdfe4f5fab001fb85cf19d2dced45da831",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c026"
+    },
+    {
+      "pdf_page": 551,
+      "printed_page": 629,
+      "find": "155-57. F ° r",
+      "replace": "155–57. For",
+      "reason": "Original note20 connective and page range.",
+      "evidence": "tmp/volume15/main-visual/detail-p-551.png",
+      "evidence_sha256": "85420d6662d11594eddff6e1507bdf7a300ce7b75e71c0d61b8afe49e7381bc4",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c027"
+    },
+    {
+      "pdf_page": 551,
+      "printed_page": 629,
+      "find": "1 0 2 -\n   43-",
+      "replace": "102–\n   43.",
+      "reason": "Original note20 page range and terminal period.",
+      "evidence": "tmp/volume15/main-visual/detail-p-551.png",
+      "evidence_sha256": "85420d6662d11594eddff6e1507bdf7a300ce7b75e71c0d61b8afe49e7381bc4",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c028"
+    },
+    {
+      "pdf_page": 551,
+      "printed_page": 629,
+      "find": "community in Mao's China, j 2.",
+      "replace": "community in Mao's China, 52.",
+      "reason": "Original note21 page52.",
+      "evidence": "tmp/volume15/main-visual/detail-p-551.png",
+      "evidence_sha256": "85420d6662d11594eddff6e1507bdf7a300ce7b75e71c0d61b8afe49e7381bc4",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c029"
+    },
+    {
+      "pdf_page": 552,
+      "printed_page": 630,
+      "find": "transition. 153-91;",
+      "replace": "transition, 153-91;",
+      "reason": "Original note23 bibliographic delimiter.",
+      "evidence": "tmp/volume15/main-visual/detail-p-552.png",
+      "evidence_sha256": "852833d4f55651b50471f90b8c9da310a4b0c4321abd958f2e4c33b551b63894",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c030"
+    },
+    {
+      "pdf_page": 553,
+      "printed_page": 631,
+      "find": "hisfledglingMAT:",
+      "replace": "his fledgling MAT:",
+      "reason": "Body word spaces.",
+      "evidence": "tmp/volume15/main-visual/detail-p-553.png",
+      "evidence_sha256": "32808b63f56f0848488b036b68492a65bc69eb1b1c09b2e881ca0c0cf917fe8c",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c031"
+    },
+    {
+      "pdf_page": 553,
+      "printed_page": 631,
+      "find": "for another But it",
+      "replace": "for another.... But it",
+      "reason": "Original Myrdal quotation has four-point ellipsis after another.",
+      "evidence": "tmp/volume15/main-visual/detail-p-553.png",
+      "evidence_sha256": "32808b63f56f0848488b036b68492a65bc69eb1b1c09b2e881ca0c0cf917fe8c",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c032"
+    },
+    {
+      "pdf_page": 553,
+      "printed_page": 631,
+      "find": "to befirst.Because",
+      "replace": "to be first. Because",
+      "reason": "Original quotation word spaces.",
+      "evidence": "tmp/volume15/main-visual/detail-p-553.png",
+      "evidence_sha256": "32808b63f56f0848488b036b68492a65bc69eb1b1c09b2e881ca0c0cf917fe8c",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c033"
+    },
+    {
+      "pdf_page": 553,
+      "printed_page": 631,
+      "find": "seed infirst.In the end",
+      "replace": "seed in first. In the end",
+      "reason": "Original quotation word spaces.",
+      "evidence": "tmp/volume15/main-visual/detail-p-553.png",
+      "evidence_sha256": "32808b63f56f0848488b036b68492a65bc69eb1b1c09b2e881ca0c0cf917fe8c",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c034"
+    },
+    {
+      "pdf_page": 553,
+      "printed_page": 631,
+      "find": "Report from a Cbintu village",
+      "replace": "Report from a Chinese village",
+      "reason": "Original note24 title.",
+      "evidence": "tmp/volume15/main-visual/detail-p-553.png",
+      "evidence_sha256": "32808b63f56f0848488b036b68492a65bc69eb1b1c09b2e881ca0c0cf917fe8c",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c035"
+    },
+    {
+      "pdf_page": 554,
+      "printed_page": 632,
+      "find": "myfieldthan",
+      "replace": "my field than",
+      "reason": "Original quotation word spaces.",
+      "evidence": "tmp/volume15/main-visual/detail-p-554.png",
+      "evidence_sha256": "82ee47b12cdf1373c0668f34d36375b85a65246b6f4f80fdfffd94b5ffdabdc9",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c036"
+    },
+    {
+      "pdf_page": 554,
+      "printed_page": 632,
+      "find": "myfieldtoday",
+      "replace": "my field today",
+      "reason": "Original quotation word spaces.",
+      "evidence": "tmp/volume15/main-visual/detail-p-554.png",
+      "evidence_sha256": "82ee47b12cdf1373c0668f34d36375b85a65246b6f4f80fdfffd94b5ffdabdc9",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c037"
+    },
+    {
+      "pdf_page": 554,
+      "printed_page": 632,
+      "find": "all such questions But,",
+      "replace": "all such questions.... But,",
+      "reason": "Original Myrdal quotation has four-point ellipsis after questions.",
+      "evidence": "tmp/volume15/main-visual/detail-p-554.png",
+      "evidence_sha256": "82ee47b12cdf1373c0668f34d36375b85a65246b6f4f80fdfffd94b5ffdabdc9",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c038"
+    },
+    {
+      "pdf_page": 554,
+      "printed_page": 632,
+      "find": "it wasn't easy There",
+      "replace": "it wasn't easy.... There",
+      "reason": "Original Myrdal quotation has four-point ellipsis after easy.",
+      "evidence": "tmp/volume15/main-visual/detail-p-554.png",
+      "evidence_sha256": "82ee47b12cdf1373c0668f34d36375b85a65246b6f4f80fdfffd94b5ffdabdc9",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c039"
+    },
+    {
+      "pdf_page": 554,
+      "printed_page": 632,
+      "find": "end of 195 3",
+      "replace": "end of 1953",
+      "reason": "Body year spacing.",
+      "evidence": "tmp/volume15/main-visual/detail-p-554.png",
+      "evidence_sha256": "82ee47b12cdf1373c0668f34d36375b85a65246b6f4f80fdfffd94b5ffdabdc9",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c040"
+    },
+    {
+      "pdf_page": 555,
+      "printed_page": 633,
+      "find": "REMAKING SOCIETY, I 9 5 5 — I 96 3",
+      "replace": "REMAKING SOCIETY, 1955–1963",
+      "reason": "Major heading source dates.",
+      "evidence": "tmp/volume15/main-visual/detail-p-555.png",
+      "evidence_sha256": "bb26e0646ef9b8bc3e9c4ee84353f7490dc43d83b0bef77b84784bef190965ad",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c041"
+    },
+    {
+      "pdf_page": 555,
+      "printed_page": 633,
+      "find": "Collectivisation",
+      "replace": "Collectivization",
+      "reason": "Subheading source visibly uses z.",
+      "evidence": "tmp/volume15/main-visual/detail-p-555.png",
+      "evidence_sha256": "bb26e0646ef9b8bc3e9c4ee84353f7490dc43d83b0bef77b84784bef190965ad",
+      "raw_unique_match_count": 1,
+      "sequential_unique_match_count": 1,
+      "applied": false,
+      "candidate_id": "chapter09-p541-555-c042"
+    }
+  ],
+  "original_notes": {
+    "range": [
+      1,
+      28
+    ],
+    "by_pdf_page": {
+      "541": [
+        1
+      ],
+      "542": [
+        2,
+        3
+      ],
+      "543": [
+        4,
+        5,
+        6
+      ],
+      "544": [
+        7,
+        8
+      ],
+      "545": [
+        9,
+        10
+      ],
+      "546": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "547": [
+        15
+      ],
+      "548": [
+        16
+      ],
+      "549": [
+        17
+      ],
+      "550": [
+        18,
+        19
+      ],
+      "551": [
+        20,
+        21
+      ],
+      "552": [
+        22,
+        23
+      ],
+      "553": [
+        24
+      ],
+      "554": [
+        25,
+        26,
+        27
+      ],
+      "555": [
+        28
+      ]
+    },
+    "cross_page_definitions": []
+  },
+  "source_cautions_preserved": [
+    {
+      "pdf_page": 550,
+      "note": 18,
+      "visible": "Communst China",
+      "decision": "Original title omits i as in raw. Preserve; do not restore from known title."
+    },
+    {
+      "pdf_page": 552,
+      "visible": "proferred solution",
+      "decision": "Original prints proferred. Preserve spelling, do not silently change to proffered."
+    }
+  ],
+  "unresolved": [
+    {
+      "pdf_page": 552,
+      "raw": ": To solve such problems",
+      "decision": "Isolated colon-like mark to the left of paragraph start is visible; retain raw pending a second literal reading, do not delete as noise."
+    }
+  ],
+  "validation": {
+    "raw_unique_every_row": true,
+    "sequential_current_unique_every_row": true,
+    "nonoverlapping_raw_find_spans": true,
+    "shared_layer_modified": false
+  }
+}

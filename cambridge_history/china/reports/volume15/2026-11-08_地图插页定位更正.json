@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "scope": "纠正当前派生页码数据及英文reader对地图2/3图内页码的旧辨读；历史审计报告保持原版本。",
+  "previous_misreading": "旧联系表辨读将物理77图内页码说成154—155、79说成156—157；这不是已正确读出的原图数字。",
+  "actually_viewed_native_crops": [
+    "tmp/volume15/main-visual/map-02-bottom-page-numbers-native-crop.png",
+    "tmp/volume15/main-visual/map-03-bottom-page-numbers-native-crop.png"
+  ],
+  "current_findings": [
+    {
+      "map": 2,
+      "pdf_page": 77,
+      "directory_printed_page": 154,
+      "insertion_position_range": [
+        154,
+        155
+      ],
+      "image_printed_numbers": [
+        52,
+        53
+      ]
+    },
+    {
+      "map": 3,
+      "pdf_page": 79,
+      "directory_printed_page": 156,
+      "insertion_position_range": [
+        156,
+        157
+      ],
+      "image_printed_numbers": [
+        54,
+        55
+      ]
+    }
+  ],
+  "blank_pages": [
+    76,
+    78
+  ],
+  "surrounding_prose": {
+    "pdf75": "visible153",
+    "pdf80": "visible158"
+  },
+  "handling": "目录/正文插页位置与底图内自带页码分开保存；不把底图52—55当作本章正文页码，不臆测差异原因。",
+  "updated_derived_data": [
+    "data/volume15/page-map.json",
+    "data/volume15/source-audit.json"
+  ],
+  "updated_generator": "scripts/audit_volume15.py",
+  "historical_reports_unchanged": [
+    "reports/volume15/原书结构审计.json",
+    "reports/volume15/2026-11-08_主卷原书审计_029-045.json",
+    "reports/volume15/2026-11-08_主卷原书审计_046-060.json"
+  ],
+  "chinese_manuscripts_modified": false,
+  "source_pdf_modified": false
+}

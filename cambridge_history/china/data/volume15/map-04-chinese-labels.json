@@ -1,0 +1,180 @@
+{
+  "map": 4,
+  "source_pdf_page": 180,
+  "source_image_sha256": "73139fc3e402145cd30faa1e2673822e15f37b85b393628907a261054856ad41",
+  "source_english_audit": "data/volume15/map-04-english-labels.json",
+  "translator": "当前翻译代理",
+  "entries": [
+    {
+      "original": "USSR",
+      "chinese": "苏联"
+    },
+    {
+      "original": "Tyumen",
+      "chinese": "秋明"
+    },
+    {
+      "original": "Yakutsk",
+      "chinese": "雅库茨克"
+    },
+    {
+      "original": "Bratsk",
+      "chinese": "布拉茨克"
+    },
+    {
+      "original": "Irkutsk",
+      "chinese": "伊尔库茨克"
+    },
+    {
+      "original": "Sakhalin",
+      "chinese": "萨哈林岛（库页岛）"
+    },
+    {
+      "original": "Aral Sea",
+      "chinese": "咸海"
+    },
+    {
+      "original": "L. Balkhash",
+      "chinese": "巴尔喀什湖"
+    },
+    {
+      "original": "L. Baikal",
+      "chinese": "贝加尔湖"
+    },
+    {
+      "original": "Amur R.",
+      "chinese": "黑龙江"
+    },
+    {
+      "original": "Khabarovsk",
+      "chinese": "哈巴罗夫斯克"
+    },
+    {
+      "original": "Vladivostok",
+      "chinese": "符拉迪沃斯托克"
+    },
+    {
+      "original": "MANCHURIA",
+      "chinese": "满洲"
+    },
+    {
+      "original": "Harbin",
+      "chinese": "哈尔滨"
+    },
+    {
+      "original": "Ulan Bator",
+      "chinese": "乌兰巴托"
+    },
+    {
+      "original": "MONGOLIA",
+      "chinese": "蒙古"
+    },
+    {
+      "original": "Karakorum",
+      "chinese": "哈拉和林"
+    },
+    {
+      "original": "Shenyang (Mukden)",
+      "chinese": "沈阳（奉天）"
+    },
+    {
+      "original": "INNER MONGOLIA",
+      "chinese": "内蒙古"
+    },
+    {
+      "original": "Peking",
+      "chinese": "北京"
+    },
+    {
+      "original": "T’ang-shan",
+      "chinese": "唐山"
+    },
+    {
+      "original": "Liaotung Peninsula",
+      "chinese": "辽东半岛"
+    },
+    {
+      "original": "N KOREA",
+      "chinese": "朝鲜"
+    },
+    {
+      "original": "S KOREA",
+      "chinese": "韩国"
+    },
+    {
+      "original": "SEA of JAPAN",
+      "chinese": "日本海"
+    },
+    {
+      "original": "YELLOW SEA",
+      "chinese": "黄海"
+    },
+    {
+      "original": "JAPAN",
+      "chinese": "日本"
+    },
+    {
+      "original": "CHINA",
+      "chinese": "中国"
+    },
+    {
+      "original": "TIBET",
+      "chinese": "西藏"
+    },
+    {
+      "original": "SINKIANG",
+      "chinese": "新疆"
+    },
+    {
+      "original": "ILI TERRITORY",
+      "chinese": "伊犁地区"
+    },
+    {
+      "original": "Tashkent",
+      "chinese": "塔什干"
+    },
+    {
+      "original": "Alma-Ata",
+      "chinese": "阿拉木图"
+    },
+    {
+      "original": "Pamir Mts",
+      "chinese": "帕米尔山地"
+    },
+    {
+      "original": "Kashgar",
+      "chinese": "喀什"
+    },
+    {
+      "original": "Yarkand",
+      "chinese": "叶尔羌"
+    },
+    {
+      "original": "Khotan",
+      "chinese": "和田"
+    },
+    {
+      "original": "Karakoram Pass",
+      "chinese": "喀喇昆仑山口"
+    },
+    {
+      "original": "AFGHANISTAN",
+      "chinese": "阿富汗"
+    },
+    {
+      "original": "KASHMIR",
+      "chinese": "克什米尔"
+    },
+    {
+      "original": "PAKISTAN",
+      "chinese": "巴基斯坦"
+    },
+    {
+      "original": "INDIA",
+      "chinese": "印度"
+    }
+  ],
+  "caption_and_scale_translated": true,
+  "source_image_unchanged": true,
+  "reading_scope": "根代理实际查看原尺寸分区PNG，图4五片，图5左右分图及底部三片；仅据原图标签翻译，未补造文字图例。"
+}

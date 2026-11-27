@@ -1,0 +1,187 @@
+{
+  "table_number": 29,
+  "pdf_page": 500,
+  "printed_page": 578,
+  "title": "Primary schools and enrollments",
+  "columns": [
+    "Year",
+    "Number of schools",
+    "Number of students",
+    "% of age group"
+  ],
+  "rows": [
+    [
+      "1949",
+      "346,800",
+      "24,000,000",
+      "25"
+    ],
+    [
+      "1965",
+      "1,681,900",
+      "116,000,000",
+      "84.7"
+    ],
+    [
+      "1966",
+      null,
+      "103,417,000",
+      null
+    ],
+    [
+      "1971",
+      null,
+      "112,112,000",
+      null
+    ],
+    [
+      "1972",
+      null,
+      "125,492,000",
+      null
+    ],
+    [
+      "1973",
+      null,
+      "135,704,000",
+      null
+    ],
+    [
+      "1974",
+      null,
+      "144,814,000",
+      null
+    ],
+    [
+      "1975",
+      null,
+      "150,941,000",
+      null
+    ],
+    [
+      "1976",
+      "1,044,300",
+      "150,055,000",
+      "95+"
+    ],
+    [
+      "1977",
+      null,
+      "146,176,000",
+      null
+    ],
+    [
+      "1978",
+      null,
+      "146,240,000",
+      null
+    ],
+    [
+      "1979",
+      "923,500",
+      "146,629,000",
+      "93"
+    ],
+    [
+      "1980",
+      null,
+      "146,270,000",
+      null
+    ],
+    [
+      "1981",
+      "894,074",
+      "143,328,000",
+      null
+    ],
+    [
+      "1982",
+      null,
+      "139,720,000",
+      null
+    ]
+  ],
+  "cell_note_markers": [
+    {
+      "year": "1965",
+      "column": "Number of schools",
+      "marker": "a"
+    },
+    {
+      "year": "1965",
+      "column": "% of age group",
+      "marker": "a"
+    }
+  ],
+  "notes": {
+    "a": "Official statistics issued in the early 1980s for the Cultural Revolution decade are roughly similar to those given earlier in other sources. One source of confusion in the later official compilations is the failure to distinguish between the academic and calendar years. For a comparison between the later statistics as shown here and those issued earlier, see Suzanne Pepper, \"Chinese education after Mao,\" CQ (March 1980), 6, table. One major unexplained discrepancy appears in the figures for 1965. The World Bank figures (China: socialist economic development, 3.134) show 682,000 primary schools instead of 1,681,900 as given in the source cited, and 70 percent of the age group enrolled instead of 84.7 percent. The number of students in school is, however, the same in all sources that cite this figure."
+  },
+  "sources": "The number of schools from 1949–79 is from Chung-kuo pai-k'o nien-chien, 1980, 535. The number of schools in 1981 is from the same publication in 1982, 568. The number of students and percent of age group for 1949 and 1965 is from PR, 5 (3 February 1978), 16–17. The number of students from 1966–81 is from Chung-kuo t'ung-chi nien-chien, 1981, 441. The number of students in 1982 is from ibid., 1983, 511. The figure of 95+ percent of the age group was given at the end of the 1976–77 academic year together with a 150 million primary school enrollment figure, by a representative of the Education Ministry, in an interview with the author, 19 July 1977; see also, CQ, 72 (December 1977), 815–16. The 93 percent of the age group figure is from China: socialist economic development, 3.134.",
+  "evidence": "tmp/volume15/chapter07-native/p-500-table.png",
+  "evidence_sha256": "30c7cf4c3ca663d09c2c4ac6aea12666950fb256be745c5efab6d099476a46b9",
+  "native_identity": {
+    "pdf_page": 500,
+    "printed_page": 578,
+    "size": [
+      1778,
+      2965
+    ],
+    "original_stream_sha256": "1298de12cfa08319b3a90544d8c29de256d8b1d460ba4bec39d457616337b895",
+    "tiff_sha256": "d1a01a4e5de619065a9aea34689501415e8d66e1fe7c3e2d6912aa76dd025f4f",
+    "png_sha256": "29e613bb29ef911691624f0186b28954380c3c030c257cbccfe9d17e94cc7d24",
+    "raw_strip_equal": true,
+    "resampled": false,
+    "crop_box": [
+      0,
+      133,
+      1778,
+      2401
+    ]
+  },
+  "caption": "Primary schools and enrollments",
+  "status": "原图核定的英文表格技术资源，不含中文译文。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "source_assets": {
+    "table_number": 29,
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 500,
+    "printed_page": 578,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "bits_per_component": 1,
+    "pixel_dimensions": [
+      1778,
+      2965
+    ],
+    "pdf_rotate": 0,
+    "original_xobject_stream_sha256": "1298de12cfa08319b3a90544d8c29de256d8b1d460ba4bec39d457616337b895",
+    "original_xobject_stream_bytes": 37320,
+    "original_stream_preserved": true,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "full_original_page_asset": "第十五卷/assets/table-29-source-page-p500.tiff",
+    "full_asset_sha256": "d1a01a4e5de619065a9aea34689501415e8d66e1fe7c3e2d6912aa76dd025f4f",
+    "cropped_table_asset": "第十五卷/assets/table-29-source-p500.png",
+    "cropped_table_asset_sha256": "285f827cbeb25482e53dac8619c2eb5c05800a85b9354d96093b77746eec031e",
+    "crop_box_native_pixels": [
+      180,
+      290,
+      1620,
+      2080
+    ],
+    "crop_dimensions": [
+      1440,
+      1790
+    ],
+    "crop_pixels_sha256": "f9880cfd01d262b697438bdb4b96a4b07eea1381e52a693b6f8d8972b0dd9ed6",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_viewed_preview_bytes": true,
+    "english_transcription": "data/volume15/chapter07-table29-english.json",
+    "scope": "完整表号、表题、分组表头、表体及全表注/来源，裁片不重采样；整页TIFF保留原始CCITT图像流。"
+  },
+  "historical_candidate_file": "data/volume15/chapter07-tables29-30-english-candidates.json",
+  "historical_candidate_sha256": "3d2b8b3ece80f7e7d7ed1ac659c9bcb26051743a0a352f07cc411654bfd25a0e",
+  "text_correction_layer_status": "本次资源操作不应用任何新候选，不改共有英文提取层。"
+}

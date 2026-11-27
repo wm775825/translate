@@ -1,0 +1,516 @@
+{
+  "date": "2026-11-08",
+  "status": "第6章可得正文、66原注与21表译齐；201项语言整理、结构及阶段PDF自动与实际视觉核验完成",
+  "markdown": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
+  "markdown_sha256": "3c5a5b75e021c6e1ce4c024658273ed04e8386e0309b6678189bea7fec265ed7",
+  "full_pdf_pages": [
+    397,
+    461
+  ],
+  "partial_pdf_page": null,
+  "partial_page_end": null,
+  "notes": {
+    "references": 66,
+    "definitions": 66,
+    "display_range": [
+      1,
+      66
+    ],
+    "missing": []
+  },
+  "anchors": {
+    "count": 65,
+    "range": [
+      397,
+      461
+    ],
+    "ordered_unique": true
+  },
+  "content_review": "全章主体171段及66条原注独立中文通读，201项语序/指代/机械标点整理记录chapter6-language-edits.json；本轮未改原表数字、原注ID或来源页锚。正文分块均回看原文，21表184行940格根逐表看原像素/核字串。图7出版方800×626原预览另附，根实看整图及图例/17城/直方图局部，所有可辨说明与地名译齐，最高密度档细符号未辨明示；未称高清恢复。433注33据像素修复hsuan-tzu，地图110项English独立核对无漏。仍非独立专业精校，PDF未纳入本章。",
+  "next": "继续第7章及其后章节；全卷未完成",
+  "independent_professional_review": false,
+  "formal_pdf": false,
+  "automatic_structure_check": {
+    "tool": "scripts/record_volume15_block.py",
+    "checked_at": "2026-11-08T20:26:43.132297+08:00",
+    "local_images": [
+      {
+        "target": "assets/map-07-publisher-preview.jpg",
+        "path": "第十五卷/assets/map-07-publisher-preview.jpg",
+        "sha256": "29c97faf2a87027a98bd7e30a3b2eeff7e99d552b69fbaee5060d5292aa70d57"
+      },
+      {
+        "target": "assets/map-08-source-p406.tiff",
+        "path": "第十五卷/assets/map-08-source-p406.tiff",
+        "sha256": "d78f256a65f7595d465ce8d0db930c7548e464ec5efa8a88316aae95bc5b8d67"
+      },
+      {
+        "target": "assets/map-09-source-p407.tiff",
+        "path": "第十五卷/assets/map-09-source-p407.tiff",
+        "sha256": "05a49203a5e273b226fff009b2c4a1fe260d50df83218c9897029adc7b29c681"
+      },
+      {
+        "target": "assets/map-10-source-p426.tiff",
+        "path": "第十五卷/assets/map-10-source-p426.tiff",
+        "sha256": "765b17832aba228208013da3d093a3da0f0246e952fd691c25adbe26fc0896e1"
+      },
+      {
+        "target": "assets/map-11-source-p427.tiff",
+        "path": "第十五卷/assets/map-11-source-p427.tiff",
+        "sha256": "58245b430ca8cae1950c121c1c6bf3e79f618349905a7fed1e5bcd6f7a3540a6"
+      }
+    ],
+    "limits": "只验证申报范围的结构及身份；不据页锚、注数或参数宣称语义完整或独立专业精校。"
+  },
+  "map7_status_record": "data/volume15/map-07-source-status.json",
+  "root_source_images_actually_viewed": [
+    "tmp/volume15/main-visual/detail-p-398.png",
+    "tmp/volume15/main-visual/detail-p-399.png"
+  ],
+  "recorded_review_history": [
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c8bc8aa041b3bf2e74b48c5e86bb39bf0b0fff0ae368630542613577dea290e5",
+      "full_pdf_pages": [
+        397,
+        401
+      ],
+      "partial_pdf_page": 402,
+      "partial_page_end": "But even policies designed to do little more than respond to short-run considerations can over time add up to a long-run strategy of a sort.",
+      "content_review": "397章首至402导论末，逐段回看英文并通读中文。苏联模式/1957调整/大跃进与恢复分歧、毛介入及孙冶方财务指标论证完整，原注1齐。根代理实看398、399原图，确认前者出版方移图说明、后者除版权页脚空白；两页锚保留于397—400连续句，原图说明放段后，未虚构人口地图。",
+      "next": "主卷PDF402／原书480，DISRUPTION IN THE ECONOMY, 1966–1969小节。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "a0725f2b1d80309c6cb2ede3114630bd893411b731189be97c586f8b5b8d297f",
+      "full_pdf_pages": [
+        397,
+        404
+      ],
+      "partial_pdf_page": 405,
+      "partial_page_end": "Overall, the growth rate of national product in the 3rd Five-Year Plan (FYP) period (1966–70) may have averaged as much as 6 percent per year.",
+      "content_review": "402经济中断小节至405三五增长段，逐段回看英文并通读中文。表8—10原像素PNG根代理实际查看，27数据行/243数值逐格与核定英文资源相等，单位保留百万/十亿，表9总重量/养分表注全译；115.35、棉花指数52与ton/km原印保留另注。跨402—404被三表分开的句先接齐再放表，原注2—3齐，百分率及作者短/长时段论证未省略。",
+      "next": "主卷PDF405／原书483，The contrast between the disruption caused by the Cultural Revolution…"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "04afdd8a033ef74b7eb57eb3e0b505f4ca5ec972fb30f4f73b2abc897710df62",
+      "full_pdf_pages": [
+        397,
+        404
+      ],
+      "partial_pdf_page": 405,
+      "partial_page_end": "The Soviet withdrawal of technical assistance in 1960 with only two weeks notice, of course, had more than a little to do with the slowness of this recovery.",
+      "content_review": "405粮棉/猪与工业恢复两段逐段回看英文并通读中文。26%/38%以1958峰为基、猪52%以1957为基，1958—59工业峰值虚增与计划既投产能的反事实、1965最早复原及苏援撤离双因果完整；原注4—5齐。下一段跨两地图，待原图图例/地名全核后连续接译。",
+      "next": "主卷PDF405／原书483，In many respects the best comparisons of the degree of disruption…跨406—407图至408。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "b5fe9a1cb8d472c672102ea6dc7b184f5917637c297de8fd19b166fc409b05dc",
+      "full_pdf_pages": [
+        397,
+        404
+      ],
+      "partial_pdf_page": 405,
+      "partial_page_end": "The Soviet withdrawal of technical assistance in 1960 with only two weeks notice, of course, had more than a little to do with the slowness of this recovery.",
+      "content_review": "本轮放大复辨表8，根代理实际查看QA最近邻二倍放大图，确认水泥1962=30/1967=73、化肥1969=73、布1962=35；这四处是旧英文数据把3误作5，并非原书错误。中文四格先据原像素修正，独立技术读者正在同步核定英文JSON与共有层。其他27行/243数值不变，不能把上一轮相等检查当作新表已再次通过。",
+      "next": "主卷PDF405／原书483，In many respects the best comparisons of the degree of disruption…跨406—407图至408。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c24568582d628bf5a2ee30ed2cf3ed32d661479aa296e7d90f00eb96a3c21003",
+      "full_pdf_pages": [
+        397,
+        407
+      ],
+      "partial_pdf_page": 408,
+      "partial_page_end": "More fundamental changes in strategy were required, but Chinese planners did not fully realize this until a decade later.",
+      "content_review": "405末至408中断小节末逐段回看英文并通读中文。资本产出比较1958—65/1966—78两分母、短期中断与长期战略损害区分完整。根代理实际看406/407两幅原像素全图，保留原TIFF，图题/图例/两比例尺、20编号地区和143项地图文字均列中文对应；Tukung/Tukou未核、Lupanshui对应明示推定。跨405—408句不被两图割断，图后再接末段；原注仍1—5。",
+      "next": "主卷PDF408／原书486，INDUSTRIAL DEVELOPMENT STRATEGY, 1966–1976小节；后续正文插在“## 地图地名对照”之前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c1aa885e8586ed42153f1dd73a7273756b09aa6a3cb2df234acbe7dcb73119bd",
+      "full_pdf_pages": [
+        397,
+        409
+      ],
+      "partial_pdf_page": 410,
+      "partial_page_end": "Thus, even the turmoil of a year such as 1976, which saw the deaths of Chou En-lai and Mao Tse-tung plus the T’ang-shan earthquake, did not have a lasting impact on economic performance comparable to that of 1967–68 and even less to that of the Great Leap Forward.",
+      "content_review": "408工业战略起至410林死/1976经济表现段，逐段回看英文并通读中文。战略延续与瘫痪原因、316官员两种比例非同一清洗统计、计划仍有作用的限定完整；表11根代理实际看原像素PNG，11行66格（含原短横）逐格同英文资源，原斜体及增长百分比/预算内/来源说明保留。新正文在地图对照前，未打乱主文本顺序，原注仍1—5。",
+      "next": "主卷PDF410／原书488，What was the industrial strategy that Chinese planners pursued so consistently? 继续正文放在“## 地图地名对照”前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "6b6356dc181ed76c0f28dbe2611daf0c9e9d436583ba1b4d7ac335f6f962fd2f",
+      "full_pdf_pages": [
+        397,
+        412
+      ],
+      "partial_pdf_page": 413,
+      "partial_page_end": "Once the recovery was over, the share going to producer goods jumped back to Great Leap Forward levels.",
+      "content_review": "410模型介绍至413首段逐段回看英文并通读中文。两模型假设、消费短长期结果、外贸占比与投资换算限定、各国比较和文革进口解释完整；表12/13根代理实际看原像素PNG，10行50数值及13行78数值逐格与英文JSON相同。表13两小计64.7/35.4原印不合100.0明示保留；跨411—412句连续，原注6—10全译。",
+      "next": "主卷PDF413／原书491，This strategy, according to the model on which it was based…；正文继续插在地图地名对照前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "9f450b7cf94ae674da95239754bdb39aa23b98a066b9c21b07792e9ea15c5f59",
+      "full_pdf_pages": [
+        397,
+        416
+      ],
+      "partial_pdf_page": 417,
+      "partial_page_end": "At a 5 percent growth rate, consumption per capita would have risen fourfold between 1952 and 1980, and real wages would not have stagnated.",
+      "content_review": "413模型效果段至417消费比较段逐段回看英文并通读中文。资本产出率定义/数据局限、时滞与通胀限定、军费与消费关系及反事实5%完整；根代理实看表14—16原像素PNG并同核定英文逐格对比，31数据行134格含短横/表注a相等。煤炭二行及小数、tons/km和1953–5原印异常明示保留；三表注、原注11—12译齐，跨页段句连续。",
+      "next": "主卷PDF417／原书495，CHANGING INDUSTRIAL STRATEGIES, 1977–1980；正文继续插在地图地名对照前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "b2759290ab3029bbea8a31072179f17728439d9aa95332f06076209341d75457",
+      "full_pdf_pages": [
+        397,
+        420
+      ],
+      "partial_pdf_page": 421,
+      "partial_page_end": "True modernization required first the upgrading of Chinese technology that could then form the base for the design and manufacture of advanced weapons systems.",
+      "content_review": "417战略变化标题至421军费段逐段回看英文并通读中文。十年规划项目/外汇单位、进口技术与消费激励矛盾、陈云及调整时序、进出口实值名义值和军备技术前提完整；表17实际看原像素PNG，9行27格逐格同英文JSON，斜体及原表注a含实际值的口径照录另说明。跨417—418/418—419/419—420/420—421段句连续，原注13—21完整。",
+      "next": "主卷PDF421／原书499，This dramatic shift in priorities may in part…；正文继续插在地图地名对照前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c5893668bf69ab2a5b1201137de5679a37b9c4556256b007afd249c5b740ea91",
+      "full_pdf_pages": [
+        397,
+        424
+      ],
+      "partial_pdf_page": 425,
+      "partial_page_end": "To continue the low-growth-rate targets of the readjustment period with this accumulating surplus made little economic sense.",
+      "content_review": "421优先转移末段至425外汇盈余段逐段回看英文并通读中文。能源约束、增长重启来源、贸易/贷款/合资法律与关系、外汇储备论证完整；根代理实看表18—20原像素PNG，21行105格含n.a./正负号/表注a，逐格同英文资源。表18两面板不同年栏和单位、表19其中各占总额、表20年平均原注及1979替代注明；两表出口差异保留。原注22—23全，跨页句连续。",
+      "next": "主卷PDF425／原书503，Finally the Chinese leadership…跨426—427地图至428；保持句法连续，正文插在地图地名对照前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "7f993c5aedf214bf3ceeaf7a92547a706b1ca4b1abc504d316632d9b9f4fa0d9",
+      "full_pdf_pages": [
+        397,
+        430
+      ],
+      "partial_pdf_page": 431,
+      "partial_page_end": "Whether China would just make this target or surpass it would depend on the severity of the foreign exchange constraint and the overall progress of economic reform.",
+      "content_review": "425农业繁荣段至431工业周期段逐段回看英文并通读中文。三约束/预算内外投资/农村工业分包/外汇短缺及改革展望完整；跨两图粮食进口句接齐（880/1610/600万吨），图10/11原像素全PNG根实看，图题图例比例尺及67/43地理文字均由根代理译，技术读者另在复核English清单。原图11 1984与五特区海南标记明示保留。表21/22根实看PNG，18行66格逐格同英文JSON，双面板及全部表注全译；原注24—29完整，跨428—429/429—430/430—431句连续。",
+      "next": "主卷PDF431／原书509，Reforming the industrial system；正文插在地图地名对照前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "8e0d6aff58c0c66a4d1384a3ecbf79ed75873af626aebb63f46e3d48ab5fa05d",
+      "full_pdf_pages": [
+        397,
+        435
+      ],
+      "partial_pdf_page": 436,
+      "partial_page_end": "The efforts to promote rural and other collective industries in the mid-1980s, therefore, had the effect of reinforcing pressures to move toward more market-oriented reforms.",
+      "content_review": "431工业体制改革至436小型企业段逐段回看英文并通读中文。企业投入/投资银行机制、陈云立场相对变化及1984/1987政治进程、市场五要素及全部例证/限定、所有制展望完整。原注30—36全译；433注33根实际看原像素裁图，末词转写未可靠核定，中文明确待核保留英文副题/页码，未冒用提取乱码为原拼。跨431—432/434—435/435—436句连续。",
+      "next": "主卷PDF436／原书514，RURAL DEVELOPMENT STRATEGY；正文插在地图地名对照前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "cae24be5acd4c2050ca7b41913a409e0b37e54767cd31994f3a2a13397bcdcb8",
+      "full_pdf_pages": [
+        397,
+        441
+      ],
+      "partial_pdf_page": 442,
+      "partial_page_end": "For that period the residual is at least positive, meaning that there is some part of the rise in crop output left over to be explained by factors other than the increase in modern inputs or the direct application of more labor and machinery to crops.",
+      "content_review": "436农村战略至442增长核算首段，逐段回看英文并通读中文。自力更生两特征、产权/工分激励、动员成效与现代投入归因的替代解释和局限完整；根实看表23—25原像素PNG，19行96格同英文资源，表24全部单元/行标a—d与表25五长注完整译出。根实看441原注41公式裁图，依原印F/t等记法而非猜偏导；原注37—42齐，跨页句/段连续。",
+      "next": "主卷PDF442／原书520，Slightly different assumptions would lead to somewhat different results…；表25及五长表注已译齐。正文插在地图地名对照前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "e49cf298966bc9f14e7fe9a888d2cf5be16f09aff048c9509bf9b794139e5ddb",
+      "full_pdf_pages": [
+        397,
+        445
+      ],
+      "partial_pdf_page": 446,
+      "partial_page_end": "As such they were discussed earlier, in the section on industrial strategies, and that discussion will not be repeated here.",
+      "content_review": "442两假设分析段至446农村小工业小节末逐段回看英文并通读中文。现代投入/劳动动员替代解释及限度、南北水技术差异、农村小厂运输维修优势与浪费关闭评估完整；大寨与林县并称counties原文称谓差异明示。根实际看表26原像素PNG，11行33格同英文JSON，1972在1971—75之前原序及表注保留；原注43—48齐，跨442—443/443—444/445—446接续完整。",
+      "next": "主卷PDF446／原书524，RURAL POLICY CHANGES AFTER 1979；正文插在地图地名对照前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "4ad80a591b1e2b47aebed2eb74deca692a77662bbdd6428eac6046fdb89efc2d",
+      "full_pdf_pages": [
+        397,
+        452
+      ],
+      "partial_pdf_page": 453,
+      "partial_page_end": "Given those kinds of choices, it is hardly surprising that some reformers, at least, preferred a more market-oriented policy to encourage farmer incentives combined with vigorous export promotion to meet the foreign exchange requirements of anticipated increases in food imports.",
+      "content_review": "446农村政策变化标题至453收入分配标题前逐段回看英文并通读中文。私人活动与责任制时序、市场基础与强制合同限定、保守派粮食危机忧虑、价格双轨及外汇反事实/东亚土地约束/短长期供需论证完整。根实看表27 PNG，7行21格逐格同英文JSON，表注a/净出口负号原义保留。451 early1980未印s处明确语境解释，不静默修作者年份；原注49—61全译（53/54长参考、56/60解释齐），跨页接续完整。",
+      "next": "主卷PDF453／原书531，Income distribution；正文插在地图地名对照前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "c9ae88b01f5cef214fa242acf900862cbdb444337c30e5d86985657e2e899dbc",
+      "full_pdf_pages": [
+        397,
+        455
+      ],
+      "partial_pdf_page": 456,
+      "partial_page_end": "The gap did in fact widen in 1986, although the quality of the data in Table 28 are such that strong conclusions cannot be drawn from small differences in the estimates.",
+      "content_review": "453收入分配至456结论标题前逐段回看英文并通读中文。集体内/地区间收入差异、四种平等措施与代价、迁移限制与消费差距趋势的证据局限完整。根实看表28PNG，7行21数值同英文，Nonrural如实译非农村；根实看454图，正文.227与注63.277差异保留并注。原注62—66齐。注33已依根及独立读者原像素复辨与共有修复1687同步hsuan-tzu，旧未决保留历史。",
+      "next": "主卷PDF456／原书534，CONCLUSIONS；表28与全部66原注已译齐，章末结论仍待译。正文插在地图地名对照前。"
+    },
+    {
+      "date": "2026-11-08",
+      "markdown_sha256": "e3977173d6d3f12535ae4e158a03b8cedce40573840e1511392f5a1fff91b047",
+      "full_pdf_pages": [
+        397,
+        461
+      ],
+      "partial_pdf_page": null,
+      "partial_page_end": null,
+      "content_review": "456结论至461章末逐段回看英文并通读中文。工业/农村战略与激励机制、增长投资效率区分、对外开放与体制改革时序、农业土地/小企业经济约束及长期展望完整；原文1981结论时序与前文1982恢复差异明示照录。全章65主卷物理页锚、66注、表8—28、四幅保留原图/两地图对照均已落盘；图7尚仅有出版方低清预览待标示处理，不称同版高清图已恢复。",
+      "next": "第6章正文397—461已译齐；下一步独立通读中文、定向语言整理、核定图7低清补源说明及全章结构检查，然后合并阶段PDF核验；整卷任务继续。"
+    }
+  ],
+  "tables8_10": {
+    "root_actually_viewed": [
+      "第十五卷/assets/table-08-source-p403.png",
+      "第十五卷/assets/table-09-source-p403.png",
+      "第十五卷/assets/table-10-source-p404.png"
+    ],
+    "numeric_rows": 27,
+    "numeric_cells": 243,
+    "all_cells_match_english_data": true,
+    "exceptions_preserved": [
+      "表9化肥供给1970原印115.35",
+      "表9棉花1962指数52",
+      "表10原单位ton/km未静改吨公里"
+    ],
+    "prior_data_comparison": "此前与旧技术转录相等，后发现表8四格转录3/5误辨，不再据旧比较称原表全部无误。",
+    "table8_recheck": {
+      "root_actually_viewed": [
+        "第十五卷/assets/table-08-source-p403.png",
+        "tmp/volume15/chapter06-table8-glyph-review/table08-qa-enlargement.png"
+      ],
+      "qa_enlargement": "2倍最近邻仅用于辨字，不改原资产",
+      "corrections": [
+        {
+          "row": "水泥",
+          "year": 1962,
+          "old": "50",
+          "source": "30"
+        },
+        {
+          "row": "水泥",
+          "year": 1967,
+          "old": "75",
+          "source": "73"
+        },
+        {
+          "row": "化肥",
+          "year": 1969,
+          "old": "75",
+          "source": "73"
+        },
+        {
+          "row": "布",
+          "year": 1962,
+          "old": "55",
+          "source": "35"
+        }
+      ],
+      "english_data_sync": "四格已完成独立原图复辨与英文JSON/共有层串行再纠错；根代理重新逐格核对表8—10全部243格，全部相等。",
+      "source_report": "reports/volume15/2026-11-08_表8四格再纠错应用与恒等校核.json",
+      "independent_81_cell_report": "reports/volume15/2026-11-08_表8全81格独立复核追加.json"
+    }
+  },
+  "maps8_9": {
+    "root_actually_viewed": [
+      "第十五卷/assets/map-08-source-p406.png",
+      "第十五卷/assets/map-09-source-p407.png"
+    ],
+    "english_record": "data/volume15/map08-09-all-geographical-labels-candidate.json",
+    "chinese_record": "data/volume15/map08-09-chinese-labels.json",
+    "labels_by_map": [
+      81,
+      62
+    ],
+    "numbered_regions": 20,
+    "unresolved_hanzi": [
+      "Tukung",
+      "Tukou"
+    ],
+    "inferred_correspondence": [
+      "Lupanshui→六盘水，原拼保留"
+    ],
+    "body_append_boundary": "## 地图地名对照之前，不能把后续正文追加到地名表之后。"
+  },
+  "table11": {
+    "root_actually_viewed": "第十五卷/assets/table-11-source-p409.png",
+    "rows": 11,
+    "data_cells_including_dashes": 66,
+    "all_cells_match_english_data": true,
+    "qualifiers_and_source_note": "增长百分比、预算内、两类来源已译齐，原斜体按表保留"
+  },
+  "tables12_22": {
+    "root_actually_viewed": [
+      "第十五卷/assets/table-12-source-p412.png",
+      "第十五卷/assets/table-13-source-p413.png",
+      "第十五卷/assets/table-14-source-p414.png",
+      "第十五卷/assets/table-15-source-p415.png",
+      "第十五卷/assets/table-16-source-p416.png",
+      "第十五卷/assets/table-17-source-p421.png",
+      "第十五卷/assets/table-18-source-p423.png",
+      "第十五卷/assets/table-19-source-p424.png",
+      "第十五卷/assets/table-20-source-p424.png",
+      "第十五卷/assets/table-21-source-p429.png",
+      "第十五卷/assets/table-22-source-p429.png"
+    ],
+    "data_rows": 102,
+    "data_cells_including_dashes_na_a": 460,
+    "comparison": "每表落盘时用逐格字串与核定英文资源对比，相等；结构相等不当作独立语义精校。",
+    "source_exceptions": [
+      "表13两个小计64.7及35.4与100.0不合",
+      "表14煤炭原印仅两行，.011等按原行名照录；tons/km、1953–5保留",
+      "表17表注a与进出口实际值并列保留",
+      "表18mai-i/表19mao-yi原拼分别保留",
+      "表18/19多年的出口总额不同分别照录",
+      "表20原注年平均及1978栏a为1979原义保留"
+    ]
+  },
+  "maps10_11": {
+    "root_actually_viewed": [
+      "第十五卷/assets/map-10-source-p426.png",
+      "第十五卷/assets/map-11-source-p427.png"
+    ],
+    "root_chinese_labels": "data/volume15/map10-11-chinese-labels.json",
+    "labels_by_map": [
+      67,
+      43
+    ],
+    "map11_source_caution": "图题1984、图例五个经济特区和海南标记均原印照录；未作静默年代修改。",
+    "technical_all_label_comparison": {
+      "report": "reports/volume15/2026-11-08_地图10-11中文对照表英文字段独立核对.json",
+      "missing": 0,
+      "extra_or_duplicate": 0,
+      "spelling_difference": 0,
+      "map11_category_difference": 0,
+      "limit": "只读English字段/分类比较，非独立中文翻译审查。"
+    }
+  },
+  "tables23_25": {
+    "root_actually_viewed": [
+      "第十五卷/assets/table-23-source-p439.png",
+      "第十五卷/assets/table-24-source-p440.png",
+      "第十五卷/assets/table-25-source-p442.png"
+    ],
+    "data_rows": 19,
+    "data_cells_including_na": 96,
+    "all_numeric_strings_match_english_json": true,
+    "notes": "表24行/格a—d及表25五长注全译；未以数值相等替代语义复核。"
+  },
+  "formula_note41": {
+    "root_actually_viewed": "tmp/volume15/chapter06-note41-qa.png",
+    "notation": "F/t、F/C、F/L、F/Ld按原印斜线记法保留，不改偏导；公式正文无K项不自行补。"
+  },
+  "language_review": {
+    "record": "data/volume15/chapter6-language-edits.json",
+    "items": 201,
+    "body_paragraphs_read": 171,
+    "all_66_notes_read": true,
+    "professional_independent": false
+  },
+  "all_tables": {
+    "numbers": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "tables": 21,
+    "data_rows": 184,
+    "data_cells": 940,
+    "root_viewed_all_original_png": true,
+    "independent_technical_check": {
+      "report": "reports/volume15/2026-11-08_第6章二十一表中文技术只读核对.json",
+      "bound_manuscript_sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c",
+      "tables": 21,
+      "data_rows": 184,
+      "data_cells": 940,
+      "mismatch": 0,
+      "note_items": 22,
+      "note_marker_locations": 21
+    }
+  },
+  "tables26_28": {
+    "root_actually_viewed": [
+      "第十五卷/assets/table-26-source-p445.png",
+      "第十五卷/assets/table-27-source-p451.png",
+      "第十五卷/assets/table-28-source-p456.png"
+    ],
+    "data_rows": 25,
+    "data_cells_including_dashes": 75,
+    "all_cells_match_english_json": true
+  },
+  "map7_preview": {
+    "record": "data/volume15/map-07-preview-chinese-labels.json",
+    "separate_low_resolution_source": true,
+    "cities": 17,
+    "unresolved_operator": true,
+    "high_resolution_recovered": false
+  },
+  "note33_resolved": {
+    "report": "reports/volume15/2026-11-08_第6章原注33末词修复应用与恒等校核.json",
+    "literal": "hsuan-tzu",
+    "old_unresolved_history_retained": true
+  },
+  "whole_structure_readonly": {
+    "report": "reports/volume15/2026-11-08_第6章中文结构与资源技术只读核对.json",
+    "bound_manuscript_sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c",
+    "anchors": 65,
+    "notes": 66,
+    "all_4_map_labels": 253,
+    "preview_cities": 17,
+    "issues": 0,
+    "meaning_limit": "技术结构核对，不称独立语义/专业精校。"
+  },
+  "source1774_structure_check": {
+    "report": "tmp/volume15/checks/chapter6-complete-source1774.json",
+    "errors": 0,
+    "warnings": 0,
+    "info": "当前章尚未入旧阶段PDF"
+  },
+  "stage_pdf_check": {
+    "pdf": {
+      "path": "tmp/volume15/pdfs/chapter1-6/15-阶段译稿.pdf",
+      "sha256": "941efdd5135faf7a9c6ce55d49ed2d6c57351f7c51f3398e38d60e3ff31e2388",
+      "bytes": 5331276
+    },
+    "pages": 461,
+    "report": {
+      "path": "reports/volume15/第1—6章阶段PDF校核.json",
+      "sha256": "c6666e869daa5e870be0da49db80d15539216e21639155bac8d687788fd5ead1",
+      "bytes": 19875
+    },
+    "included": true
+  },
+  "previous_newline_sha256": "1f248b10256a744de4f01b18c3ced4c1ea9ed1ab4633ccaa636044cda78c2e3c"
+}

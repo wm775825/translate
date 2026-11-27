@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-08",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "scope": "表4及表5原图提取、完整英文数据及独立技术核对；不含翻译，不是本章正文语义复审。",
+  "tables": [
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "table_number": 4,
+      "source_pdf_page": 230,
+      "nominal_printed_page": 308,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1797,
+        2711
+      ],
+      "full_original_page_asset": "第十五卷/assets/table-04-source-page-p230.tiff",
+      "full_asset_sha256": "e441d33bcdb8ca6c0f7c09df069bd8807d85e78e74bdd0b32bc8f8b5f5c4471b",
+      "original_xobject_stream_sha256": "2c88a9319c9d1bb123402811e59de2adb4f1c98469f51f844ac2e692553887d2",
+      "original_xobject_stream_bytes": 31868,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "cropped_table_asset": "第十五卷/assets/table-04-source-p230.png",
+      "cropped_table_asset_sha256": "87c8f988214fe91f48a58fd32535e868ae3ac2c6deb287ad58ff311213ebc8f8",
+      "crop_box_native_pixels": [
+        170,
+        260,
+        1640,
+        2510
+      ],
+      "crop_dimensions": [
+        1470,
+        2250
+      ],
+      "crop_pixels_sha256": "0c0a68782ff807f2f8ce03f0d6a4478aa02cac3c71f859a03814cd272a34fbb7",
+      "resampled": false,
+      "crop_png_lossless_roundtrip_verified": true,
+      "crop_equals_actually_viewed_proposal_byte_for_byte": true,
+      "english_transcription": "data/volume15/chapter04-table04-english.json",
+      "note": "完整页原始CCITT压缩流以TIFF容器保存；PNG仅按原像素裁切，不重采样，保留字体、变音符、注标和全部表注。表5裁片不含表后正文及原注78。两位技术读者各自逐项看原图核对，不修改共有英文提取。"
+    },
+    {
+      "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+      "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+      "table_number": 5,
+      "source_pdf_page": 249,
+      "nominal_printed_page": 327,
+      "xobject_resource": "/Im0",
+      "xobject_filter": "/CCITTFaxDecode",
+      "pixel_dimensions": [
+        1776,
+        2702
+      ],
+      "full_original_page_asset": "第十五卷/assets/table-05-source-page-p249.tiff",
+      "full_asset_sha256": "c1874c3f4860bbd7bd28c760af88afa67ac336256e0ffb232c24eb258536b4be",
+      "original_xobject_stream_sha256": "d4e6e90814885a2ec84883995ccf7a191adf7b64f3fcc03077e2534c143dade6",
+      "original_xobject_stream_bytes": 29753,
+      "tiff_strip_bytes_equal_original_stream": true,
+      "original_stream_preserved": true,
+      "cropped_table_asset": "第十五卷/assets/table-05-source-p249.png",
+      "cropped_table_asset_sha256": "1d4d3da0f389876648edbacd0a56aa8a7f90d55cfe87a5404491cd0ea4e58631",
+      "crop_box_native_pixels": [
+        170,
+        300,
+        1630,
+        1780
+      ],
+      "crop_dimensions": [
+        1460,
+        1480
+      ],
+      "crop_pixels_sha256": "2a8dcfc5e63c7b8f13cfebaa9510e41ddcb71d6853c7ade53b6986129ec620cc",
+      "resampled": false,
+      "crop_png_lossless_roundtrip_verified": true,
+      "crop_equals_actually_viewed_proposal_byte_for_byte": true,
+      "english_transcription": "data/volume15/chapter04-table05-english.json",
+      "note": "完整页原始CCITT压缩流以TIFF容器保存；PNG仅按原像素裁切，不重采样，保留字体、变音符、注标和全部表注。表5裁片不含表后正文及原注78。两位技术读者各自逐项看原图核对，不修改共有英文提取。"
+    }
+  ],
+  "table4_typography": {
+    "main_membership_count": 25,
+    "groups": [
+      2,
+      3,
+      16,
+      4
+    ],
+    "ordinary_1956_1958": 9,
+    "capitals_added_1966": 3,
+    "boldface_added_after_ninth_congress": 13,
+    "actual_ranking_separate": {
+      "rows": 8,
+      "all_ordinary": true,
+      "not_inherit_main_name_styles": true
+    }
+  },
+  "table5_counts": {
+    "people": 20,
+    "top": 2,
+    "allies_politburo": 4,
+    "allies_others": 1,
+    "joint_fleet": 13,
+    "marker_a": 4,
+    "marker_b": 5,
+    "marker_c": 2
+  },
+  "independent_reviews": {
+    "table4": "第二技术读者独立转录；主技术代理完整看原始图及拟裁片，逐项比对英文数据无差异。",
+    "table5": "主技术代理独立转录；第二技术读者完整看原始图及拟裁片，逐项比对英文数据无差异。"
+  },
+  "actually_viewed": {
+    "primary": [
+      "tmp/volume15/main-visual/table-04-source-page-p230.png",
+      "tmp/volume15/main-visual/table-05-source-page-p249.png",
+      "tmp/volume15/main-visual/table-04-crop-proposed-p230.png",
+      "tmp/volume15/main-visual/table-05-crop-proposed-p249.png"
+    ],
+    "second_reader": [
+      "tmp/volume15/main-visual/detail-p-230.png",
+      "tmp/volume15/main-visual/table-04-source-page-p230.png",
+      "tmp/volume15/main-visual/table-05-source-page-p249.png",
+      "tmp/volume15/main-visual/table-05-crop-proposed-p249.png"
+    ]
+  },
+  "verification": {
+    "original_strip_byte_equality": true,
+    "native_pixels_no_resampling": true,
+    "lossless_png_roundtrip": true,
+    "permanent_crops_equal_viewed_proposals": true,
+    "shared_source_three_files_byte_identical": true,
+    "chinese_progress_readme_modified": false,
+    "original_pdf_modified": false,
+    "git_commit_made": false
+  },
+  "shared_source_hashes_unchanged": {
+    "data/volume15/volume15-pages.json": "5678a09c81a741604abc16002a0debe8f2ec07e1a8d84f1a64c8ab4af23ef6fc",
+    "data/volume15/volume15-extraction-corrections.json": "a85a371f06c23799286cec6e8068e32a1a0d430a059e12eb31e71d69bf82f350",
+    "第十五卷/15 中华人民共和国下册（英文提取底稿·缺第1章及索引）.md": "58988c113499bfedb60169d29ce58d3d9fb9c8c86881014f978727dc2757dc17"
+  },
+  "limitations": "只核原书实际展示英文及格式，不外部改正原书人物职务或统计，也不添加原书没有的列头。"
+}

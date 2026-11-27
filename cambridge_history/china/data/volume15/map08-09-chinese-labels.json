@@ -1,0 +1,1026 @@
+{
+  "date": "2026-11-08",
+  "translation_by": "根代理",
+  "english_candidate": "data/volume15/map08-09-all-geographical-labels-candidate.json",
+  "candidate_sha256": "e4ee8a7aef6bbb41351c78f19346fec1e3739b21eec4d4a34ddaacc91d5b61fc",
+  "root_actually_viewed": [
+    "第十五卷/assets/map-08-source-p406.png",
+    "第十五卷/assets/map-09-source-p407.png"
+  ],
+  "maps": [
+    {
+      "map_number": 8,
+      "source_pdf_page": 406,
+      "labels": [
+        {
+          "candidate_id": "map08-body-label-001",
+          "english": "USSR",
+          "chinese": "苏联",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png"
+        },
+        {
+          "candidate_id": "map08-body-label-002",
+          "english": "MONGOLIA",
+          "chinese": "蒙古",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png"
+        },
+        {
+          "candidate_id": "map08-body-label-003",
+          "english": "NORTH KOREA",
+          "chinese": "朝鲜",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-004",
+          "english": "SOUTH KOREA",
+          "chinese": "韩国",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-005",
+          "english": "TAIWAN",
+          "chinese": "台湾",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-006",
+          "english": "UlanBator",
+          "chinese": "乌兰巴托",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png"
+        },
+        {
+          "candidate_id": "map08-body-label-007",
+          "english": "Manchouli",
+          "chinese": "满洲里",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-008",
+          "english": "Tsitsihar",
+          "chinese": "齐齐哈尔",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-009",
+          "english": "Harbin",
+          "chinese": "哈尔滨",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-010",
+          "english": "Vladivostok",
+          "chinese": "符拉迪沃斯托克（海参崴）",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-011",
+          "english": "Changchun",
+          "chinese": "长春",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-012",
+          "english": "Kirin",
+          "chinese": "吉林",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-013",
+          "english": "Yenki",
+          "chinese": "延吉",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-014",
+          "english": "Shenyang",
+          "chinese": "沈阳",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-015",
+          "english": "Chihfeng",
+          "chinese": "赤峰",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-016",
+          "english": "Chinchow",
+          "chinese": "锦州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-017",
+          "english": "Erhlien",
+          "chinese": "二连",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png"
+        },
+        {
+          "candidate_id": "map08-body-label-018",
+          "english": "to Urumchi",
+          "chinese": "往乌鲁木齐",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png"
+        },
+        {
+          "candidate_id": "map08-body-label-019",
+          "english": "Ansi",
+          "chinese": "安西",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png"
+        },
+        {
+          "candidate_id": "map08-body-label-020",
+          "english": "Tsining",
+          "chinese": "集宁",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png"
+        },
+        {
+          "candidate_id": "map08-body-label-021",
+          "english": "Huhehot",
+          "chinese": "呼和浩特",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northwest.png"
+        },
+        {
+          "candidate_id": "map08-body-label-022",
+          "english": "Paot'ou",
+          "chinese": "包头",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-023",
+          "english": "Kalgan",
+          "chinese": "张家口",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-024",
+          "english": "Peking",
+          "chinese": "北京",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-025",
+          "english": "Tatung",
+          "chinese": "大同",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-026",
+          "english": "Tientsin",
+          "chinese": "天津",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-027",
+          "english": "Luta",
+          "chinese": "旅大",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-northeast.png"
+        },
+        {
+          "candidate_id": "map08-body-label-028",
+          "english": "Yentai",
+          "chinese": "烟台",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-029",
+          "english": "Yumen",
+          "chinese": "玉门",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-030",
+          "english": "Yinchuan",
+          "chinese": "银川",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-031",
+          "english": "Shihchiachuang",
+          "chinese": "石家庄",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-032",
+          "english": "Taiyuan",
+          "chinese": "太原",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-033",
+          "english": "Tehchow",
+          "chinese": "德州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-034",
+          "english": "Tsinan",
+          "chinese": "济南",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-035",
+          "english": "Tsingtao",
+          "chinese": "青岛",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-036",
+          "english": "Golmud",
+          "chinese": "格尔木",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-037",
+          "english": "Hsining",
+          "chinese": "西宁",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-038",
+          "english": "Lanchow",
+          "chinese": "兰州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-039",
+          "english": "Tienshui",
+          "chinese": "天水",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-040",
+          "english": "Paoki",
+          "chinese": "宝鸡",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-041",
+          "english": "Tungkwan",
+          "chinese": "潼关",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-042",
+          "english": "Sian",
+          "chinese": "西安",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-043",
+          "english": "Loyang",
+          "chinese": "洛阳",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-044",
+          "english": "Chengchow",
+          "chinese": "郑州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-045",
+          "english": "Kaifeng",
+          "chinese": "开封",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-046",
+          "english": "Lienyunkang",
+          "chinese": "连云港",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-047",
+          "english": "Suchow",
+          "chinese": "徐州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-048",
+          "english": "Nanking",
+          "chinese": "南京",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-049",
+          "english": "Hofei",
+          "chinese": "合肥",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-050",
+          "english": "Shanghai",
+          "chinese": "上海",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-051",
+          "english": "Wuhu",
+          "chinese": "芜湖",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-052",
+          "english": "Siangfan",
+          "chinese": "襄樊",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-053",
+          "english": "Chengtu",
+          "chinese": "成都",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-054",
+          "english": "Wuhan",
+          "chinese": "武汉",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-055",
+          "english": "Hangchow",
+          "chinese": "杭州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-056",
+          "english": "Ningpo",
+          "chinese": "宁波",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-057",
+          "english": "Kiukiang",
+          "chinese": "九江",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-058",
+          "english": "Chungking",
+          "chinese": "重庆",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-059",
+          "english": "Ipin",
+          "chinese": "宜宾",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-060",
+          "english": "Hsichang",
+          "chinese": "西昌",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-061",
+          "english": "Nanchang",
+          "chinese": "南昌",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-062",
+          "english": "Changsha",
+          "chinese": "长沙",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-063",
+          "english": "Wenchow",
+          "chinese": "温州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-064",
+          "english": "Kweiyang",
+          "chinese": "贵阳",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-065",
+          "english": "Hengyang",
+          "chinese": "衡阳",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-066",
+          "english": "Foochow",
+          "chinese": "福州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-067",
+          "english": "Kunming",
+          "chinese": "昆明",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-068",
+          "english": "Kweilin",
+          "chinese": "桂林",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-069",
+          "english": "Amoy",
+          "chinese": "厦门",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-070",
+          "english": "Taipei",
+          "chinese": "台北",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-071",
+          "english": "Liuchow",
+          "chinese": "柳州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-072",
+          "english": "Canton",
+          "chinese": "广州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-073",
+          "english": "Tainan",
+          "chinese": "台南",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-074",
+          "english": "Kaohsiung",
+          "chinese": "高雄",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-075",
+          "english": "Kowloon",
+          "chinese": "九龙",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-076",
+          "english": "Nanning",
+          "chinese": "南宁",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-077",
+          "english": "Hokow",
+          "chinese": "河口",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-078",
+          "english": "Chankiang",
+          "chinese": "湛江",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        },
+        {
+          "candidate_id": "map08-body-label-079",
+          "english": "Hwang-ho",
+          "chinese": "黄河",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-080",
+          "english": "Yangtze",
+          "chinese": "长江",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-middle.png"
+        },
+        {
+          "candidate_id": "map08-body-label-081",
+          "english": "Si",
+          "chinese": "西江",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-08-south.png"
+        }
+      ]
+    },
+    {
+      "map_number": 9,
+      "source_pdf_page": 407,
+      "labels": [
+        {
+          "candidate_id": "map09-body-label-001",
+          "english": "USSR",
+          "chinese": "苏联",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-002",
+          "english": "MONGOLIA",
+          "chinese": "蒙古",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png"
+        },
+        {
+          "candidate_id": "map09-body-label-003",
+          "english": "NORTH KOREA",
+          "chinese": "朝鲜",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-004",
+          "english": "SOUTH KOREA",
+          "chinese": "韩国",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-005",
+          "english": "TAIWAN",
+          "chinese": "台湾",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png"
+        },
+        {
+          "candidate_id": "map09-body-label-006",
+          "english": "Yakoshih",
+          "chinese": "牙克石",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-007",
+          "english": "Hailar",
+          "chinese": "海拉尔",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png"
+        },
+        {
+          "candidate_id": "map09-body-label-008",
+          "english": "Ichun",
+          "chinese": "伊春",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-009",
+          "english": "Hokang",
+          "chinese": "鹤岗",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-010",
+          "english": "Tsitsihar",
+          "chinese": "齐齐哈尔",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-011",
+          "english": "Taching",
+          "chinese": "大庆",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-012",
+          "english": "Harbin",
+          "chinese": "哈尔滨",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-013",
+          "english": "Chihsi",
+          "chinese": "鸡西",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-014",
+          "english": "Changchun",
+          "chinese": "长春",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-015",
+          "english": "Shenyang",
+          "chinese": "沈阳",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-016",
+          "english": "Anshan",
+          "chinese": "鞍山",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-017",
+          "english": "Huhehot",
+          "chinese": "呼和浩特",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png"
+        },
+        {
+          "candidate_id": "map09-body-label-018",
+          "english": "Paot'ou",
+          "chinese": "包头",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png"
+        },
+        {
+          "candidate_id": "map09-body-label-019",
+          "english": "Peking",
+          "chinese": "北京",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png"
+        },
+        {
+          "candidate_id": "map09-body-label-020",
+          "english": "Tatung",
+          "chinese": "大同",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png"
+        },
+        {
+          "candidate_id": "map09-body-label-021",
+          "english": "Tientsin",
+          "chinese": "天津",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-022",
+          "english": "Luta",
+          "chinese": "旅大",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northeast.png"
+        },
+        {
+          "candidate_id": "map09-body-label-023",
+          "english": "Yinchuan",
+          "chinese": "银川",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-024",
+          "english": "Shihchiachuang",
+          "chinese": "石家庄",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-025",
+          "english": "Taiyuan",
+          "chinese": "太原",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-026",
+          "english": "Tsinan",
+          "chinese": "济南",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-027",
+          "english": "Tsingtao",
+          "chinese": "青岛",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-028",
+          "english": "Hsining",
+          "chinese": "西宁",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-029",
+          "english": "Linfen",
+          "chinese": "临汾",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-030",
+          "english": "Anyang",
+          "chinese": "安阳",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-031",
+          "english": "Lanchow",
+          "chinese": "兰州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-032",
+          "english": "Loyang",
+          "chinese": "洛阳",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-033",
+          "english": "Chengchow",
+          "chinese": "郑州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-034",
+          "english": "Huaipei",
+          "chinese": "淮北",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-035",
+          "english": "Pengpu",
+          "chinese": "蚌埠",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-036",
+          "english": "Sian",
+          "chinese": "西安",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-037",
+          "english": "Pingtingshan",
+          "chinese": "平顶山",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-038",
+          "english": "Shihyen",
+          "chinese": "十堰",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-039",
+          "english": "Hsiangfan",
+          "chinese": "襄樊",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-040",
+          "english": "Hofei",
+          "chinese": "合肥",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-041",
+          "english": "Nanking",
+          "chinese": "南京",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-042",
+          "english": "Maanshan",
+          "chinese": "马鞍山",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-043",
+          "english": "Shanghai",
+          "chinese": "上海",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-044",
+          "english": "Wuhan",
+          "chinese": "武汉",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-045",
+          "english": "Tungling",
+          "chinese": "铜陵",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-046",
+          "english": "Huangshi",
+          "chinese": "黄石",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-047",
+          "english": "Hangchow",
+          "chinese": "杭州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-048",
+          "english": "Ichang",
+          "chinese": "宜昌",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-049",
+          "english": "Chengtu",
+          "chinese": "成都",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-050",
+          "english": "Neikiang",
+          "chinese": "内江",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-051",
+          "english": "Tukung",
+          "chinese": "汉字未核，保留Tukung",
+          "status": "unresolved_hanzi",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png"
+        },
+        {
+          "candidate_id": "map09-body-label-052",
+          "english": "Chungking",
+          "chinese": "重庆",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-053",
+          "english": "Changsha",
+          "chinese": "长沙",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png"
+        },
+        {
+          "candidate_id": "map09-body-label-054",
+          "english": "Lupanshui",
+          "chinese": "六盘水〔按原拼与图位对应〕",
+          "status": "inferred_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png"
+        },
+        {
+          "candidate_id": "map09-body-label-055",
+          "english": "Tukou",
+          "chinese": "汉字未核，保留Tukou",
+          "status": "unresolved_hanzi",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png"
+        },
+        {
+          "candidate_id": "map09-body-label-056",
+          "english": "Kweiyang",
+          "chinese": "贵阳",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png"
+        },
+        {
+          "candidate_id": "map09-body-label-057",
+          "english": "Kunming",
+          "chinese": "昆明",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png"
+        },
+        {
+          "candidate_id": "map09-body-label-058",
+          "english": "Canton",
+          "chinese": "广州",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png"
+        },
+        {
+          "candidate_id": "map09-body-label-059",
+          "english": "Hwang-ho",
+          "chinese": "黄河",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-northwest.png"
+        },
+        {
+          "candidate_id": "map09-body-label-060",
+          "english": "Yangtze",
+          "chinese": "长江",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        },
+        {
+          "candidate_id": "map09-body-label-061",
+          "english": "Si",
+          "chinese": "西江",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-south.png"
+        },
+        {
+          "candidate_id": "map09-body-label-062",
+          "english": "Liukia Gorge",
+          "chinese": "刘家峡",
+          "status": "translated_correspondence",
+          "source_crop": "tmp/volume15/map08-09-geography/map-09-middle.png"
+        }
+      ]
+    }
+  ],
+  "name_check_note": "Lupanshui据拼写与图位对应六盘水，原拼保留并明示推定；标准拼写Liupanshui/六盘水对照见六盘水统计局年鉴封面 https://tjj.gzlps.gov.cn/bmxxgk/zfxxgk/fdzdgknr/zdly/tjnj_5712553/202106/P020210615688566297673.pdf 。Tukung、Tukou未核汉字，不按位置猜写。"
+}

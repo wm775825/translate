@@ -1,0 +1,496 @@
+{
+  "date": "2026-11-08",
+  "scope": "只做地图1英文像素辨认追加审计，不译中文，不修改既有英文/中文对照、译文或翻译进度。明确区别完整词形、单行/单词及未辨部分。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "pdf_page": 31,
+  "map_number": 1,
+  "image_asset": "第十五卷/assets/map-01-source-p031.jpg",
+  "asset_sha256": "457fc6c7d65360e02dd4634bee97aebe7505197bd6b163b198a9a939b4d985c5",
+  "source_image_identity_check": {
+    "xobject": "/Im0",
+    "original_encoded_stream_matches_asset": true,
+    "pixel_dimensions": [
+      1710,
+      1429
+    ],
+    "mode": "L",
+    "pypdf_convenience_image_not_used": "page.images的便利导出会重编码，故只以原始DCTDecode字节对应的既有asset为依据。"
+  },
+  "baseline_english_record": {
+    "path": "data/volume15/map-01-english-labels.json",
+    "sha256": "65e897c5f0cc2af6707d50e7c48fb292cd89e03408f0cdb956511dbaabeed8a2",
+    "geographic_name_entries_excluding_caption_scale_and_legend": 96,
+    "modified": false
+  },
+  "confirmed_additional_text": [
+    {
+      "text": "Irkutsk",
+      "transcription_scope": "complete_name",
+      "original_pixel_bbox": [
+        850,
+        130,
+        985,
+        195
+      ],
+      "location": "north of Mongolia; west of the lake shape, near the 100° meridian",
+      "evidence": [
+        "tmp/volume15/main-visual/map-01-additional-audit/irkutsk-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/irkutsk-nearest4.png",
+        "tmp/volume15/main-visual/map-01-NE-native-crop.png"
+      ],
+      "reading_note": "按原图字形读取，不补充行政类别或现代拼写。"
+    },
+    {
+      "text": "Nerchinsk",
+      "transcription_scope": "complete_name",
+      "original_pixel_bbox": [
+        1060,
+        125,
+        1235,
+        200
+      ],
+      "location": "north of Mongolia, to the east of Irkutsk and north of the Argun river label",
+      "evidence": [
+        "tmp/volume15/main-visual/map-01-additional-audit/nerchinsk-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/nerchinsk-nearest4.png",
+        "tmp/volume15/main-visual/map-01-NE-native-crop.png"
+      ],
+      "reading_note": "保留图中英文字形；地形线较重，但文字主干可辨。"
+    },
+    {
+      "text": "Kiakhta",
+      "transcription_scope": "complete_name",
+      "original_pixel_bbox": [
+        905,
+        215,
+        1070,
+        285
+      ],
+      "location": "north of Ulan Bator, just below the lake/river area",
+      "evidence": [
+        "tmp/volume15/main-visual/map-01-additional-audit/kiakhta-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/kiakhta-nearest4.png"
+      ],
+      "reading_note": "起始按图读作Kia，不擅改成其他常见转写。"
+    },
+    {
+      "text": "Ulan Bator",
+      "transcription_scope": "name_line_only",
+      "original_pixel_bbox": [
+        895,
+        270,
+        1050,
+        350
+      ],
+      "location": "inside northern Mongolia, west of the Kerulen river label",
+      "evidence": [
+        "tmp/volume15/main-visual/map-01-additional-audit/ulan-bator-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/ulan-bator-nearest4.png",
+        "tmp/volume15/main-visual/map-02-NE-native-crop.png",
+        "tmp/volume15/main-visual/map-03-mongolia-native-crop.png"
+      ],
+      "reading_note": "此行Ulan Bator可读；下方另有被阴影压住的小字/括注，未恢复其全文。地图2/3同位置Ulan Bator只作互证，不能代替地图1下行。"
+    },
+    {
+      "text": "Karakoram",
+      "transcription_scope": "word_only",
+      "original_pixel_bbox": [
+        100,
+        620,
+        290,
+        745
+      ],
+      "location": "southwest of Khotan, west of the Kun-lun mountain-belt label",
+      "evidence": [
+        "tmp/volume15/main-visual/map-01-additional-audit/karakoram-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/karakoram-nearest4.png"
+      ],
+      "reading_note": "只确认Karakoram这个词形，不补入未逐字辨清的后缀、缩写或第二行。"
+    }
+  ],
+  "counts": {
+    "complete_name_transcriptions": 3,
+    "name_line_only": 1,
+    "word_only": 1,
+    "unresolved_areas": 6
+  },
+  "still_uncertain": [
+    {
+      "location": "Urumchi city label",
+      "original_pixel_bbox": [
+        325,
+        385,
+        555,
+        495
+      ],
+      "readable_base_letters": "Urumchi",
+      "unresolved": "变音符的有无及具体形态仍不能逐字确认；不把无变音符的ASCII写法视为完整外交式转录。",
+      "symbol_note": "词右侧孤立黑点为地图城市点符号，未当成文字末尾的句点。",
+      "cross_reference": "地图2同位置可清楚读Urumchi，但它不足以证明地图1的变音符。",
+      "evidence": [
+        "tmp/volume15/main-visual/map-01-additional-audit/urumchi-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/urumchi-nearest3.png",
+        "tmp/volume15/main-visual/map-02-NW-native-crop.png"
+      ]
+    },
+    {
+      "location": "east/northeast of L. Balkhash, north of Kuldja (Ili)",
+      "original_pixel_bbox": [
+        340,
+        320,
+        495,
+        395
+      ],
+      "readable_fragments": [
+        "Zung...arian",
+        "Gate"
+      ],
+      "fragment_policy": "省略号是本次审计的未辨字占位，不是原图印刷字符。",
+      "unresolved": "第一行中段与地形墨线叠合，无法决定额外辅音/全部拼写；不得直接合成完整地名。",
+      "evidence": [
+        "tmp/volume15/main-visual/map-01-additional-audit/zungarian-gate-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/zungarian-gate-nearest3.png"
+      ]
+    },
+    {
+      "location": "mountain belt south of Urumchi and north of Tarim Basin",
+      "original_pixel_bbox": [
+        160,
+        420,
+        700,
+        550
+      ],
+      "readable_fragments": [],
+      "unresolved": "山名大字与阴影重叠，送气号、分词及全部字母均不作为本轮已核准的新转录；未按地理常识填成T’ien Shan或Tien Shan。",
+      "evidence": [
+        "tmp/volume15/main-visual/map-01-additional-audit/tien-shan-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/tien-shan-nearest3.png"
+      ]
+    },
+    {
+      "location": "lake north-west of Sining",
+      "original_pixel_bbox": [
+        660,
+        650,
+        840,
+        740
+      ],
+      "readable_base_letters": "Tsinghai",
+      "unresolved": "末尾是否另印L.仍落在地形阴影中，保持既有未决状态。",
+      "evidence": [
+        "tmp/volume15/main-visual/map-01-additional-audit/tsinghai-lake-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/tsinghai-lake-nearest3.png"
+      ]
+    },
+    {
+      "location": "fine labels southeast of Ch’amdo, around and below Batang",
+      "original_pixel_bbox": [
+        550,
+        730,
+        900,
+        1110
+      ],
+      "readable_fragments": [],
+      "unresolved": "山地线、河线与细字叠合；旋转只改变观看方向，未由此得到可逐字确认的新山名或河名，不补写预期词形。",
+      "evidence": [
+        "tmp/volume15/main-visual/map-01-additional-audit/east-tibet-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/east-tibet-nearest3.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/east-tibet-rotated-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/east-tibet-rotated-nearest3.png"
+      ]
+    },
+    {
+      "location": "north rim of the Tsaidam Basin, below Tunhuang",
+      "original_pixel_bbox": [
+        590,
+        580,
+        810,
+        715
+      ],
+      "readable_fragments": [],
+      "unresolved": "此范围细字与地形相混，未据预期地理名称补写一个山名。",
+      "evidence": [
+        "tmp/volume15/main-visual/map-01-additional-audit/nanshan-native.png",
+        "tmp/volume15/main-visual/map-01-additional-audit/nanshan-nearest4.png"
+      ]
+    }
+  ],
+  "cross_reference_assets": [
+    {
+      "path": "第十五卷/assets/map-02-source-p077.tiff",
+      "sha256": "43fb194ac3f85a441fa4d740ac79958a8528d070205b5ef6f78c8e6149d20c07"
+    },
+    {
+      "path": "第十五卷/assets/map-03-source-p079.tiff",
+      "sha256": "60647d0074725f12ecfce7d361b41b088c147fec45c87743cf7939ba72263abb"
+    }
+  ],
+  "crop_coordinate_system": "[left, top, right, bottom], original 1710×1429 asset pixels, top-left origin; right/bottom exclusive.",
+  "image_operations": "从既有原始JPEG按整数像素裁片；观看放大仅使用3倍/4倍最近邻；藏东另作90度旋转。未锐化、补画、生成式增强或重新写入原图，放大不增加原始信息。",
+  "generated_images": [
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/east-tibet-native.png",
+      "sha256": "6afdf6b54e4ff2fbb9919e0b669f0765b13ecbd1bba969f7f6b040968909f519",
+      "pixel_dimensions": [
+        350,
+        380
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/east-tibet-nearest3.png",
+      "sha256": "9d12924ab1a31074955102040953b0d65c9c2ded286e0dbc11b1bfed66fa8fd8",
+      "pixel_dimensions": [
+        1050,
+        1140
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/east-tibet-rotated-native.png",
+      "sha256": "d178a0f01cf78d4931680b17336ebc19688318704a0d8295d651d69f1b461c32",
+      "pixel_dimensions": [
+        380,
+        350
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/east-tibet-rotated-nearest3.png",
+      "sha256": "d8cf92573889abe4feb3810500e2ac5deca7c4b3409d8ee513cca5044bd856d3",
+      "pixel_dimensions": [
+        1140,
+        1050
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/irkutsk-native.png",
+      "sha256": "75dc723c12954dfeb104aae6cdc06650e2a140c1d47da7e6f547f200a075cce5",
+      "pixel_dimensions": [
+        135,
+        65
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/irkutsk-nearest4.png",
+      "sha256": "89df4b14d5ccc451e21f869bb1114cec613e927ce1265897ea2bf18895bff234",
+      "pixel_dimensions": [
+        540,
+        260
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/karakoram-native.png",
+      "sha256": "59fad4423c42e02990d1e6002bbb64db5dfca8275321ac857b501112e644b712",
+      "pixel_dimensions": [
+        190,
+        125
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/karakoram-nearest4.png",
+      "sha256": "c68d5b84f587de83280ef03aada20e8b8314ed8a9901ff5023e19275d8fca023",
+      "pixel_dimensions": [
+        760,
+        500
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/kiakhta-native.png",
+      "sha256": "498d9c9a7922bf15984fa976ee0b80a86aacc11bd26e2214a18c5780d9530c90",
+      "pixel_dimensions": [
+        165,
+        70
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/kiakhta-nearest4.png",
+      "sha256": "0d4de4142483c5a98b6f9d4e1f241a3a537e4a544b6fcdcbbe201e038a87ef74",
+      "pixel_dimensions": [
+        660,
+        280
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/nanshan-native.png",
+      "sha256": "91b37433f20ed423caf83abdd4ce6b8812c87ee9f38c93e5886249a943b12b97",
+      "pixel_dimensions": [
+        220,
+        135
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/nanshan-nearest4.png",
+      "sha256": "460f053d733a4f2bc18b285775fa05db3e149945591c27e76a4314dced870e04",
+      "pixel_dimensions": [
+        880,
+        540
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/nerchinsk-native.png",
+      "sha256": "8d50c343cb2cf0e0c30f0ff582544532be20b13d8f8633cc481585c1d7395ee5",
+      "pixel_dimensions": [
+        175,
+        75
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/nerchinsk-nearest4.png",
+      "sha256": "0ab3ebbcfaec67d95c3ce4943f6441b60a1eabfdac05403657ebc660f1571296",
+      "pixel_dimensions": [
+        700,
+        300
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/north-cities-native.png",
+      "sha256": "d2090324e0085d01cc3a870486da1b50c58b907c46ad7f685c74efff3ecf451e",
+      "pixel_dimensions": [
+        490,
+        225
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/north-cities-nearest3.png",
+      "sha256": "a6bc2850fabbd87f31c1e9aa79cf95a855d97acb80fd1bd72725988c9587bd3b",
+      "pixel_dimensions": [
+        1470,
+        675
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/tien-shan-native.png",
+      "sha256": "8c71022a0fdbec614b41d11750f9676169ba00681b1b49d4985959be8b2f063c",
+      "pixel_dimensions": [
+        540,
+        130
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/tien-shan-nearest3.png",
+      "sha256": "9c10197798219ec82784b2aa347dd8eda5a87e0e5cd52ac96f1b557c0b574435",
+      "pixel_dimensions": [
+        1620,
+        390
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/tsinghai-lake-native.png",
+      "sha256": "6baeb53706dfa532734c9fa3392266040c1b87b6e5480cbc0d668546f0055526",
+      "pixel_dimensions": [
+        180,
+        90
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/tsinghai-lake-nearest3.png",
+      "sha256": "85bf39b6ffee08da378a5480e4dd58241749a7716a77b800a08cd1bb5f8c7325",
+      "pixel_dimensions": [
+        540,
+        270
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/ulan-bator-native.png",
+      "sha256": "c576666e9b80b1d5e834d393847d88026595d4ed232b8dd79911d959af1c1041",
+      "pixel_dimensions": [
+        155,
+        80
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/ulan-bator-nearest4.png",
+      "sha256": "72120aa6fd1fb222f2822eb8a79377003d5a013bc4dadac0d618e2777da23bf1",
+      "pixel_dimensions": [
+        620,
+        320
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/urumchi-native.png",
+      "sha256": "207806b299b7e95444efcc06c32b81d7b4627187d2987c6184d80b251f3b1825",
+      "pixel_dimensions": [
+        230,
+        110
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/urumchi-nearest3.png",
+      "sha256": "2c68706fe7fd2416b7cc0140c3cb32a079277c363a55da8c5d518bee024db85b",
+      "pixel_dimensions": [
+        690,
+        330
+      ],
+      "actually_viewed_as_separate_file": true
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/zungarian-gate-native.png",
+      "sha256": "b01a111fa86206c56f191d2ac8f9e6e578e7d7ec46b4f502fa76b4bcd9d1a2e5",
+      "pixel_dimensions": [
+        155,
+        75
+      ],
+      "actually_viewed_as_separate_file": false
+    },
+    {
+      "path": "tmp/volume15/main-visual/map-01-additional-audit/zungarian-gate-nearest3.png",
+      "sha256": "7278beb4c1723a55a0d622a2b1597c0b192bd9950cd06becc29134d2564251cb",
+      "pixel_dimensions": [
+        465,
+        225
+      ],
+      "actually_viewed_as_separate_file": true
+    }
+  ],
+  "actually_viewed_images": [
+    "第十五卷/assets/map-01-source-p031.jpg",
+    "tmp/volume15/main-visual/map-01-NW-native-crop.png",
+    "tmp/volume15/main-visual/map-01-NE-native-crop.png",
+    "tmp/volume15/main-visual/map-01-SW-native-crop.png",
+    "tmp/volume15/main-visual/map-01-SE-native-crop.png",
+    "tmp/volume15/main-visual/map-02-NW-native-crop.png",
+    "tmp/volume15/main-visual/map-02-NE-native-crop.png",
+    "tmp/volume15/main-visual/map-03-mongolia-native-crop.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/urumchi-nearest3.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/zungarian-gate-nearest3.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/tien-shan-nearest3.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/north-cities-nearest3.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/east-tibet-nearest3.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/tsinghai-lake-nearest3.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/irkutsk-nearest4.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/nerchinsk-nearest4.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/kiakhta-nearest4.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/ulan-bator-nearest4.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/karakoram-nearest4.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/nanshan-nearest4.png",
+    "tmp/volume15/main-visual/map-01-additional-audit/east-tibet-rotated-nearest3.png"
+  ],
+  "limits": [
+    "未称所有剩余细字已读清。",
+    "未用地图2/3清晰标签替代地图1不清楚的拼写或变音符。",
+    "未使用OCR输出作为确定读法；地图1原有文本层大部分乱码，没有据它补字。",
+    "词形转录与中文译名选择分开；本报告没有选择或修改中文译法。"
+  ]
+}

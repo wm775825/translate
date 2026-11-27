@@ -1,0 +1,106 @@
+{
+  "table": 15,
+  "pdf_page": 415,
+  "printed_page": 493,
+  "title": "The marginal capital-output ratio",
+  "columns": [
+    "(1) Accumulation (as % of net material product)",
+    "(2) Growth rate of real net material product in 1980 prices",
+    "(3) Implied capital-output ratio: (1) ÷ (2)"
+  ],
+  "rows": [
+    [
+      "1953–57",
+      "24.2",
+      "6.62",
+      "3.66"
+    ],
+    [
+      "1958–62",
+      "30.8",
+      "−4.30",
+      "–"
+    ],
+    [
+      "1963–65",
+      "22.7",
+      "8.05",
+      "2.82"
+    ],
+    [
+      "1966–70",
+      "26.3",
+      "6.50",
+      "4.05"
+    ],
+    [
+      "1971–75",
+      "33.0",
+      "5.26",
+      "6.27"
+    ],
+    [
+      "1976–80",
+      "33.2",
+      "5.57",
+      "5.96"
+    ],
+    [
+      "1981–85",
+      "30.8",
+      "9.95",
+      "3.10"
+    ]
+  ],
+  "source_as_printed": "State Statistical Bureau, Statistical yearbook of China, 1986, 40, 41, 49.",
+  "notes": [
+    "The estimates of the growth rate of net material product (national income in Chinese terminology) were estimated by first deriving the sectoral deflation indexes and then using those deflation indexes to convert net material product in current prices into net material product in constant prices."
+  ],
+  "evidence": "tmp/volume15/chapter06-native/p-415.png",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核定并授权采用的英文原表技术资源；不含中文翻译。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 415,
+    "nominal_printed_page": 493,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1770,
+      2704
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "735be36dac5eb2969971437162576d0d857bea81debffd7871f5aa9fe1deda70",
+    "original_xobject_stream_bytes": 39358,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "pdf_rotate": 0,
+    "table_number": 15,
+    "full_original_page_asset": "第十五卷/assets/table-15-source-page-p415.tiff",
+    "full_asset_sha256": "54922a67d4d697cd641d7435330ff3b764c0a7dc7a6a6e1980d3f5e133bf5215",
+    "cropped_table_asset": "第十五卷/assets/table-15-source-p415.png",
+    "cropped_table_asset_sha256": "74625e8b3b85d48f858160c70bcc5715233368ef93dbfd18c3ba37da819fa9ae",
+    "crop_box_native_pixels": [
+      160,
+      280,
+      1650,
+      1170
+    ],
+    "crop_dimensions": [
+      1490,
+      890
+    ],
+    "crop_pixels_sha256": "d4bf7bb58fb8aaef3f8e2045df2a7442f91bdf48440dd49ae24a59c6169cebbe",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table15-english.json",
+    "note": "完整页TIFF只包裹原CCITT流；PNG按明确原像素坐标裁取表号、图题、表体及全部表注/来源，不重采样、不改字形和原数值。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables12-20-english-candidate.json",
+  "historical_candidate_sha256": "80e1c6d420d36ba1152800baf7033d786d23fd2cf7dd4b115ef98cc7372e3d01",
+  "audit_report": "reports/volume15/2026-11-08_第6章397-425技术审计及候选合并.json",
+  "independent_dense_digit_check": "21数格双读相合；首年另据同页字形复核1953–57。"
+}

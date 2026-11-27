@@ -1,0 +1,644 @@
+{
+  "date": "2026-11-08",
+  "chapter": 12,
+  "markdown": "第十五卷/第12章 国民党统治下的台湾：1949—1982年（中文）.md",
+  "before_sha256": "2f4a36088e117a35f9e25b3e5a1f1b451639bbd500ff6c8eb177e416414d6599",
+  "after_sha256": "f2d1209a6dcc03cf6b8309275af2d12aa66264e7bf8851a104eb1bedb32d21b2",
+  "review_scope": "当前翻译代理已逐块通读全章中文、图12说明及全部37条原注；按完整241段落块读取，未把提取成功或结构数量当作语义复核。",
+  "original_paragraph_blocks": 241,
+  "edit_count": 122,
+  "edits": [
+    {
+      "find": "当前为分块续译维护稿，实际完成范围见翻译进度。",
+      "replace": "可得正文、37条原注及图12已译齐，已作全章中文通读、定向原文复核与结构检查，尚待合并PDF核验。",
+      "source_page_context": null
+    },
+    {
+      "find": "台湾的经济发展，主要以",
+      "replace": "台湾的经济发展主要以",
+      "source_page_context": 737
+    },
+    {
+      "find": "国民党统治下台湾的历史，始终围绕",
+      "replace": "国民党统治下台湾的历史始终围绕",
+      "source_page_context": 739
+    },
+    {
+      "find": "为同中国十亿人口保持富有成效的关系",
+      "replace": "为同拥有十亿人口的中国保持富有成效的关系",
+      "source_page_context": 740
+    },
+    {
+      "find": "台湾经济发展，被广泛认为",
+      "replace": "台湾经济发展被广泛认为",
+      "source_page_context": 740
+    },
+    {
+      "find": "它来自一些不同寻常的条件的结合",
+      "replace": "它是一些不同寻常的条件共同作用的结果",
+      "source_page_context": 740
+    },
+    {
+      "find": "国民党在中国大陆的防线，崩溃得",
+      "replace": "国民党在中国大陆的防线崩溃得",
+      "source_page_context": 741
+    },
+    {
+      "find": "军事失败与经济崩溃，使国民党高层",
+      "replace": "军事失败与经济崩溃使国民党高层",
+      "source_page_context": 741
+    },
+    {
+      "find": "从别处更重要的任务中，抽调",
+      "replace": "从别处更重要的任务中抽调",
+      "source_page_context": 742
+    },
+    {
+      "find": "有影响的共和党参议员与参谋长联席会议，力主",
+      "replace": "有影响的共和党参议员与参谋长联席会议力主",
+      "source_page_context": 742
+    },
+    {
+      "find": "蒋相信，大陆溃败的一个重要原因，是缺乏",
+      "replace": "蒋相信，大陆溃败的一个重要原因是缺乏",
+      "source_page_context": 743
+    },
+    {
+      "find": "总统及其顾问，把1950年6月",
+      "replace": "总统及其顾问把1950年6月",
+      "source_page_context": 744
+    },
+    {
+      "find": "用一句令人难忘的话形容该岛",
+      "replace": "用一句令人难忘的话形容台湾",
+      "source_page_context": 745
+    },
+    {
+      "find": "一月之内，封锁被突破。",
+      "replace": "一个月内，封锁被突破。",
+      "source_page_context": 746
+    },
+    {
+      "find": "同盟既有正面，也有负面影响。",
+      "replace": "同盟既有正面影响，也有负面影响。",
+      "source_page_context": 747
+    },
+    {
+      "find": "中华人民共和国也开始重新考虑，切断台湾同沿海岛屿的联系，是否明智。",
+      "replace": "中华人民共和国也开始重新考虑，切断台湾同沿海岛屿的联系是否明智。",
+      "source_page_context": 747
+    },
+    {
+      "find": "在台湾的中华民国，前景比",
+      "replace": "在台湾的中华民国前景比",
+      "source_page_context": 749
+    },
+    {
+      "find": "这些人的利益，同不断扩大的",
+      "replace": "这些人的利益同不断扩大的",
+      "source_page_context": 749
+    },
+    {
+      "find": "美国在世界各地同类军事顾问团中规模最大的顾问团之一",
+      "replace": "美国在世界各地同类军事顾问团中规模最大的之一",
+      "source_page_context": 750
+    },
+    {
+      "find": "现代化的集中财务制度，终结了",
+      "replace": "现代化的集中财务制度终结了",
+      "source_page_context": 750
+    },
+    {
+      "find": "国民党在中国大陆的失败，既是军事失败，也同样是政治失败。",
+      "replace": "国民党在中国大陆的失败既是军事失败，也是政治失败。",
+      "source_page_context": 750
+    },
+    {
+      "find": "抵台的高级政治人物，失去了",
+      "replace": "抵台的高级政治人物失去了",
+      "source_page_context": 751
+    },
+    {
+      "find": "多数人在地位和生计上，都严重依赖",
+      "replace": "多数人在地位和生计上都严重依赖",
+      "source_page_context": 751
+    },
+    {
+      "find": "台湾的许多条件，有利于国民党重新开始。",
+      "replace": "台湾的许多条件有利于国民党重新开始。",
+      "source_page_context": 751
+    },
+    {
+      "find": "国民党把原有政府结构，原封不动地",
+      "replace": "国民党把原有政府结构原封不动地",
+      "source_page_context": 751
+    },
+    {
+      "find": "因此，改造国民党，是在台湾开创新政治局面不可缺少的先声。",
+      "replace": "因此，改造国民党是在台湾开创新政治局面不可缺少的先声。",
+      "source_page_context": 752
+    },
+    {
+      "find": "对政治稳定最严重的威胁，是两百万",
+      "replace": "对政治稳定最严重的威胁是两百万",
+      "source_page_context": 752
+    },
+    {
+      "find": "但“二二八事件”，已使本省人",
+      "replace": "但“二二八事件”已使本省人",
+      "source_page_context": 753
+    },
+    {
+      "find": "在对自身生活作出最重要决定的中央政府中，只能扮演",
+      "replace": "在对自身生活作出最重要决定的中央政府中只能扮演",
+      "source_page_context": 753
+    },
+    {
+      "find": "改善了购买自己所耕土地的农民的生计；其人数，远远多于",
+      "replace": "改善了购买自己所耕土地的农民的生计；这些农民的人数远远多于",
+      "source_page_context": 754
+    },
+    {
+      "find": "其结果，是确保农村稳定、日益繁荣。",
+      "replace": "其结果是确保农村稳定并日益繁荣。",
+      "source_page_context": 754
+    },
+    {
+      "find": "国民党修改规定，把有投票权的会员资格，限定于",
+      "replace": "国民党修改规定，把有投票权的会员资格限定于",
+      "source_page_context": 755
+    },
+    {
+      "find": "省与地方选举，为本省人",
+      "replace": "省与地方选举为本省人",
+      "source_page_context": 755
+    },
+    {
+      "find": "受任省政府、甚至中央政府职位的跳板",
+      "replace": "受任省政府乃至中央政府职位的跳板",
+      "source_page_context": 755
+    },
+    {
+      "find": "本省人与外省人有效口头交流的障碍，逐渐消退。",
+      "replace": "本省人与外省人有效口头交流的障碍逐渐消退。",
+      "source_page_context": 756
+    },
+    {
+      "find": "美国轰炸机，使台湾",
+      "replace": "美国轰炸机使台湾",
+      "source_page_context": 757
+    },
+    {
+      "find": "大批经理、工程师和技术人员，接替了",
+      "replace": "大批经理、工程师和技术人员接替了",
+      "source_page_context": 758
+    },
+    {
+      "find": "大多数土地不足两公顷。",
+      "replace": "多数地块不足两公顷。",
+      "source_page_context": 758
+    },
+    {
+      "find": "土地改革与农复会农业发展计划共同推动下",
+      "replace": "在土地改革与农复会农业发展计划共同推动下",
+      "source_page_context": 759
+    },
+    {
+      "find": "台湾当局早期其他经济决策，也有助于",
+      "replace": "台湾当局早期其他经济决策也有助于",
+      "source_page_context": 760
+    },
+    {
+      "find": "为制成品出口更快扩张打开大门",
+      "replace": "为制成品出口加快增长打开大门",
+      "source_page_context": 761
+    },
+    {
+      "find": "越南战争与中国文化大革命，使官方推迟了",
+      "replace": "越南战争与中国文化大革命使官方推迟了",
+      "source_page_context": 763
+    },
+    {
+      "find": "壮观的秦始皇陵",
+      "replace": "宏伟的秦始皇陵",
+      "source_page_context": 784
+    },
+    {
+      "find": "“奈基—赫丘利斯”（Nike-Hercules）与“霍克”（Hawk）导弹，加强台湾防空能力",
+      "replace": "“奈基—赫丘利斯”（Nike-Hercules）与“霍克”（Hawk）导弹加强台湾防空能力",
+      "source_page_context": 764
+    },
+    {
+      "find": "其中工业品比重，从1960年的32%",
+      "replace": "其中工业品比重从1960年的32%",
+      "source_page_context": 764
+    },
+    {
+      "find": "城乡收入提高所带来的扩大中的国内市场",
+      "replace": "城乡收入提高而不断扩大的国内市场",
+      "source_page_context": 765
+    },
+    {
+      "find": "劳动力供应充足，以及农村收入上涨，虽然稍慢于城市，都同台湾工业布局相对分散密切相关。",
+      "replace": "劳动力供应充足，以及虽略慢于城市、却仍不断提高的农村收入，都同台湾工业布局相对分散密切相关。",
+      "source_page_context": 765
+    },
+    {
+      "find": "制造业就业所占比重，实际上有所下降；农村制造业就业，则从总数的47%",
+      "replace": "制造业就业所占比重实际上有所下降；农村制造业就业则从总数的47%",
+      "source_page_context": 765
+    },
+    {
+      "find": "政治稳定，为台湾经济快速增长提供",
+      "replace": "政治稳定为台湾经济快速增长提供",
+      "source_page_context": 766
+    },
+    {
+      "find": "致力于台湾经济发展的技术官僚，其计划和政策，获得蒋介石越来越多的支持。",
+      "replace": "致力于台湾经济发展的技术官僚所拟定的计划和政策，获得蒋介石越来越多的支持。",
+      "source_page_context": 767
+    },
+    {
+      "find": "海外反国民党运动，未能在台湾取得",
+      "replace": "海外反国民党运动未能在台湾取得",
+      "source_page_context": 768
+    },
+    {
+      "find": "高玉树（Henry Kao），以巧妙策略",
+      "replace": "高玉树（Henry Kao）以巧妙策略",
+      "source_page_context": 768
+    },
+    {
+      "find": "使台湾五大城市中的三个，由非国民党政治人物任市长",
+      "replace": "使台湾五大城市中的三个由非国民党政治人物任市长",
+      "source_page_context": 768
+    },
+    {
+      "find": "而接受中等与高等教育者的比例，都增加了一倍。",
+      "replace": "而接受中等与高等教育者的比例都增加了一倍。",
+      "source_page_context": 769
+    },
+    {
+      "find": "6岁及以上人口中的文盲比例，从27.1%",
+      "replace": "6岁及以上人口中的文盲比例从27.1%",
+      "source_page_context": 770
+    },
+    {
+      "find": "把免费公立教育，从六年延长为九年",
+      "replace": "把免费公立教育从六年延长为九年",
+      "source_page_context": 770
+    },
+    {
+      "find": "使其能供战略空军司令部的B-52轰炸机应急降落回收",
+      "replace": "使其能作为战略空军司令部B-52轰炸机的紧急备降基地",
+      "source_page_context": 749
+    },
+    {
+      "find": "罪名是要对不满军官在一次阅兵时向蒋介石提出要求负责。",
+      "replace": "当局指控他须对不满军官在一次阅兵时向蒋介石提出要求的事件负责。",
+      "source_page_context": 757
+    },
+    {
+      "find": "它的农业并非一个大规模现代部门，同大量落后农民并存，而几乎全部由小农户组成，多数识字，效率相对较高。",
+      "replace": "台湾农业几乎全由小农户组成，经营者多数识字，生产效率相对较高；并非大规模现代农业部门与大批落后农民并存的局面。",
+      "source_page_context": 761
+    },
+    {
+      "find": "吸收如此大量的高教育人才",
+      "replace": "吸收如此大量受过高等教育的人才",
+      "source_page_context": 770
+    },
+    {
+      "find": "对家庭生活与传统价值的冲击，比别处小",
+      "replace": "对家庭生活与传统价值的冲击比别处小",
+      "source_page_context": 771
+    },
+    {
+      "find": "研究生仍继续赴美求学",
+      "replace": "研究生仍陆续赴美求学",
+      "source_page_context": 775
+    },
+    {
+      "find": "台湾为高教育专家提供更多就业机会",
+      "replace": "台湾为受过高等教育的专家提供更多就业机会",
+      "source_page_context": 775
+    },
+    {
+      "find": "原来仍同它维持外交关系的大多数国家，先后断交",
+      "replace": "原来仍同它维持外交关系的大多数国家先后断交",
+      "source_page_context": 772
+    },
+    {
+      "find": "“一个中国，一个台湾”，同“两个中国”一样，令北京领导人反感。",
+      "replace": "“一个中国，一个台湾”同“两个中国”一样令北京领导人反感。",
+      "source_page_context": 772
+    },
+    {
+      "find": "日本与台湾，便同意以非官方安排",
+      "replace": "日本与台湾便同意以非官方安排",
+      "source_page_context": 772
+    },
+    {
+      "find": "这一变化，反映政府需要",
+      "replace": "这一变化反映政府需要",
+      "source_page_context": 776
+    },
+    {
+      "find": "对基础设施，以及规模过大、私人企业家无力筹资的工业项目，投入更多",
+      "replace": "对基础设施以及规模过大、私人企业家无力筹资的工业项目投入更多",
+      "source_page_context": 776
+    },
+    {
+      "find": "培养蒋经国接班的工作，已经进展很深。",
+      "replace": "培养蒋经国接班的工作已取得很大进展。",
+      "source_page_context": 777
+    },
+    {
+      "find": "七十年代的一件大事，是台湾",
+      "replace": "七十年代的一件大事是台湾",
+      "source_page_context": 775
+    },
+    {
+      "find": "台湾石油完全依赖进口",
+      "replace": "台湾的石油完全依赖进口",
+      "source_page_context": 775
+    },
+    {
+      "find": "政府出资的“十大建设”，包括",
+      "replace": "政府出资的“十大建设”包括",
+      "source_page_context": 777
+    },
+    {
+      "find": "台湾双向贸易总额，从1971年",
+      "replace": "台湾双向贸易总额从1971年",
+      "source_page_context": 777
+    },
+    {
+      "find": "大陆中国人承受的那种压迫性控制",
+      "replace": "大陆民众承受的那种压迫性控制",
+      "source_page_context": 786
+    },
+    {
+      "find": "政治体制的威权性质，并未立即改变",
+      "replace": "政治体制的威权性质并未立即改变",
+      "source_page_context": 777
+    },
+    {
+      "find": "他任救国团主任二十一年，对青年活动的兴趣延续至今，又任命年轻人出任高职。",
+      "replace": "他在担任救国团主任的二十一年间，对青年活动培养起兴趣，执政后仍继续关注，并任命年轻人出任高职。",
+      "source_page_context": 778
+    },
+    {
+      "find": "有些题目，依然是禁区。",
+      "replace": "有些题目依然是禁区。",
+      "source_page_context": 778
+    },
+    {
+      "find": "中央民意机关中，当年在大陆选出的成员，加速凋零，愈发迫切地表明，有必要重新考虑一项基本国策：",
+      "replace": "中央民意机关中，当年在大陆选出的成员去世的速度加快，使人们愈发迫切地感到，有必要重新考虑一项基本国策：",
+      "source_page_context": 778
+    },
+    {
+      "find": "政府与党小心、却有效地回应",
+      "replace": "政府与党谨慎而有效地回应",
+      "source_page_context": 778
+    },
+    {
+      "find": "当局为支持同中国共产党争夺生存的斗争",
+      "replace": "当局为在同中国共产党的斗争中求得生存",
+      "source_page_context": 779
+    },
+    {
+      "find": "台湾领导人，把台湾描绘为",
+      "replace": "台湾领导人把台湾描绘为",
+      "source_page_context": 780
+    },
+    {
+      "find": "学术生活，由五四一代尚健在的人物领导。",
+      "replace": "学术生活由五四一代尚健在的人物领导。",
+      "source_page_context": 780
+    },
+    {
+      "find": "总理衙门档案中，有关帝国主义战争与中国国内运动的文献出版，对世界各地的历史研究，都有贡献。",
+      "replace": "总理衙门档案中有关帝国主义战争与中国国内运动的文献出版，对世界各地的历史研究都有贡献。",
+      "source_page_context": 780
+    },
+    {
+      "find": "一些大陆大学，在台湾重新建立。",
+      "replace": "一些大陆大学在台湾重新建立。",
+      "source_page_context": 781
+    },
+    {
+      "find": "随着时间推移，把台湾知识分子熔铸为整齐划一的反共阵线、充当中国传统文化卫士的努力，同西方，尤其美国，涌入的思想，日益冲突。",
+      "replace": "随着时间推移，把台湾知识分子熔铸为整齐划一的反共阵线、充当中国传统文化卫士的努力，日益同从西方、尤其美国涌入的思想发生冲突。",
+      "source_page_context": 781
+    },
+    {
+      "find": "台湾文化转变最显著的特征，是现代技术促成的新旧交融的大众文化，广泛传播。",
+      "replace": "台湾文化转变最显著的特征是新旧交融的大众文化广泛传播，而这种传播有赖于现代技术。",
+      "source_page_context": 781
+    },
+    {
+      "find": "全岛数百万人，得以收听",
+      "replace": "全岛数百万人得以收听",
+      "source_page_context": 781
+    },
+    {
+      "find": "所有报纸的总发行量，在400万至500万份之间",
+      "replace": "所有报纸的总发行量在400万至500万份之间",
+      "source_page_context": 782
+    },
+    {
+      "find": "恢复中国民间舞蹈，并使之现代化，形成一股风气。",
+      "replace": "恢复中国民间舞蹈并使之现代化，形成一股风气。",
+      "source_page_context": 782
+    },
+    {
+      "find": "台湾创作的中文小说，发生剧变。",
+      "replace": "台湾创作的中文小说发生剧变。",
+      "source_page_context": 783
+    },
+    {
+      "find": "一群才华出众的台湾大学青年学生",
+      "replace": "一群才华出众的台湾青年大学生",
+      "source_page_context": 783
+    },
+    {
+      "find": "他与同辈王文兴、陈若曦、欧阳子的作品，摆脱五十年代的陈规",
+      "replace": "他与同辈王文兴、陈若曦、欧阳子的作品摆脱五十年代的陈规",
+      "source_page_context": 783
+    },
+    {
+      "find": "通俗小说作家的销量，远超过",
+      "replace": "通俗小说作家的作品销量远超过",
+      "source_page_context": 784
+    },
+    {
+      "find": "但画家、雕塑家，可以自由试验。",
+      "replace": "但画家、雕塑家可以自由试验。",
+      "source_page_context": 785
+    },
+    {
+      "find": "却容易在识途者知道的地方，买到香港出版书籍的盗印本。",
+      "replace": "但熟悉门路的人，很容易找到香港出版书籍的盗印本。",
+      "source_page_context": 785
+    },
+    {
+      "find": "该法最关键的条款，是共同防御条约终止后，保障台湾安全的规定。",
+      "replace": "该法最关键的条款，是保障台湾在共同防御条约终止后安全的规定。",
+      "source_page_context": 788
+    },
+    {
+      "find": "很担忧美国政策骤变，对台湾未来的影响",
+      "replace": "很担忧美国政策骤变对台湾未来的影响",
+      "source_page_context": 788
+    },
+    {
+      "find": "中华人民共和国领导人，对美国同台湾的关系，越来越担忧。",
+      "replace": "中华人民共和国领导人越来越担忧美国同台湾的关系。",
+      "source_page_context": 788
+    },
+    {
+      "find": "对台军售，很大程度上，是依据",
+      "replace": "对台军售，很大程度上是依据",
+      "source_page_context": 789
+    },
+    {
+      "find": "中华人民共和国媒体，也开始以“台湾当局”，取代“蒋帮”，称呼台湾领导人。",
+      "replace": "中华人民共和国媒体也开始以“台湾当局”取代“蒋帮”，称呼台湾领导人。",
+      "source_page_context": 789
+    },
+    {
+      "find": "全国人大常委会委员长叶剑英，提出全面的九点统一建议",
+      "replace": "全国人大常委会委员长叶剑英提出全面的九点统一建议",
+      "source_page_context": 790
+    },
+    {
+      "find": "政府以涉嫌同一名共产党特工有联系，把一位本省籍反对派政治人物及其儿子监禁",
+      "replace": "政府以涉嫌同一名共产党特工有联系为由，监禁一位本省籍反对派政治人物及其儿子",
+      "source_page_context": 791
+    },
+    {
+      "find": "又停职一位无党籍县长，部分原因，是他",
+      "replace": "又将一位无党籍县长停职，部分原因是他",
+      "source_page_context": 791
+    },
+    {
+      "find": "它实际上成为一个潜在政党",
+      "replace": "它实际上成为一个“影子政党”",
+      "source_page_context": 792
+    },
+    {
+      "find": "美丽岛集团的主要目标，是产生由台湾人民选出的新政府；其隐含意义，是建立",
+      "replace": "美丽岛集团的主要目标是产生由台湾人民选出的新政府；其隐含意义是建立",
+      "source_page_context": 792
+    },
+    {
+      "find": "多数本省人虽赞成，本省人在中央政府中应有更大影响",
+      "replace": "多数本省人虽赞成本省人在中央政府中应有更大影响",
+      "source_page_context": 792
+    },
+    {
+      "find": "高雄事件及随后的判刑，开启",
+      "replace": "高雄事件及随后的判刑开启",
+      "source_page_context": 793
+    },
+    {
+      "find": "台湾政府由外省人主导的局面，终将结束",
+      "replace": "台湾政府由外省人主导的局面终将结束",
+      "source_page_context": 785
+    },
+    {
+      "find": "些台湾小说家的作品，已在大陆出版。",
+      "replace": "些台湾小说家的作品已在大陆出版。",
+      "source_page_context": 785
+    },
+    {
+      "find": "美国断交，并未对经济造成",
+      "replace": "美国断交并未对经济造成",
+      "source_page_context": 793
+    },
+    {
+      "find": "台湾取得外国贷款，没有困难。",
+      "replace": "台湾取得外国贷款没有困难。",
+      "source_page_context": 793
+    },
+    {
+      "find": "同一百多个国家的双向贸易总额，超过390亿美元",
+      "replace": "同一百多个国家的双向贸易总额超过390亿美元",
+      "source_page_context": 793
+    },
+    {
+      "find": "只要美国第七舰队决心阻止，中华人民共和国军队，就不可能",
+      "replace": "只要美国第七舰队决心阻止，中华人民共和国军队就不可能",
+      "source_page_context": 794
+    },
+    {
+      "find": "美国顾及新建的对中华人民共和国关系",
+      "replace": "美国顾及同中华人民共和国新建立的关系",
+      "source_page_context": 794
+    },
+    {
+      "find": "西太平洋“四小虎”",
+      "replace": "西太平洋“四小龙”（原书称four tigers）",
+      "source_page_context": 794
+    },
+    {
+      "find": "稳定的政治环境，使经济进步成为可能；政治稳定，又在相当程度上",
+      "replace": "稳定的政治环境使经济进步成为可能；政治稳定又在相当程度上",
+      "source_page_context": 795
+    },
+    {
+      "find": "最高领导人的正当性为人接受",
+      "replace": "最高领导人的统治合法性为人接受",
+      "source_page_context": 795
+    },
+    {
+      "find": "面对日益富裕的中产阶级，以及受过良好教育的年轻一代施压",
+      "replace": "在日益富裕的中产阶级及受过良好教育的年轻一代的压力下",
+      "source_page_context": 795
+    },
+    {
+      "find": "将使越来越多本省人，进入国民党与政府最高职位",
+      "replace": "将使越来越多本省人进入国民党与政府最高职位",
+      "source_page_context": 796
+    },
+    {
+      "find": "领导层的“台湾化”，提出一个问题",
+      "replace": "领导层的“台湾化”提出一个问题",
+      "source_page_context": 796
+    },
+    {
+      "find": "若这一趋势，因任何原因逆转，美国，以及中国双方，都将面对艰难抉择。",
+      "replace": "若这一趋势因任何原因逆转，美国和海峡两岸双方都将面对艰难抉择。",
+      "source_page_context": 796
+    },
+    {
+      "find": "美国干预、支持台湾国民党政府的安全措施，还得到外交支持的加强，即支持中华民国继续留在联合国；",
+      "replace": "美国为支持台湾国民党政府而采取的安全措施，又有外交支持相配合：美国支持中华民国继续留在联合国；",
+      "source_page_context": 748
+    }
+  ],
+  "targeted_source_recheck_pages": [
+    748,
+    749,
+    757,
+    758,
+    759,
+    761,
+    783,
+    787,
+    796
+  ],
+  "targeted_review": "孙立人原书指控措辞、B-52应急备降、土改地块/农户、农业结构、大学生非指定台大、原注33书名及预测时态定向回核；其余为句法、用词、指代与标点整理。",
+  "verification": {
+    "anchors_unchanged": true,
+    "note_references_unchanged": true,
+    "definitions_unchanged": true,
+    "all_body_numbers_unchanged": true,
+    "map_label_table_unchanged": true
+  },
+  "historical_partial_language_record": "data/volume15/chapter12-block-language-edits.json",
+  "independent_professional_review": false,
+  "pdf_review_pending": true
+}

@@ -1,0 +1,633 @@
+{
+  "date": "2026-11-08",
+  "scope": "主卷物理121—139（第2章末）原图/原注/OCR技术审计；不翻译，不改中文及进度，不改历史报告。",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "rendering": {
+    "generated_png_pdf_pages": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "resolution_dpi": 130,
+    "directory": "tmp/volume15/main-visual",
+    "body_contacts": [
+      "tmp/volume15/main-visual/main-contact-121-125.jpg",
+      "tmp/volume15/main-visual/main-contact-126-130.jpg",
+      "tmp/volume15/main-visual/main-contact-131-135.jpg",
+      "tmp/volume15/main-visual/main-contact-136-139.jpg"
+    ],
+    "detail_png_pdf_pages": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "detail_resolution_dpi": 260
+  },
+  "actual_visual_review": {
+    "body_contact_pdf_pages": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "lower_page_contact_pdf_pages": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "lower_page_contacts": [
+      "tmp/volume15/main-visual/main-lower-121-124.jpg",
+      "tmp/volume15/main-visual/main-lower-125-128.jpg",
+      "tmp/volume15/main-visual/main-lower-129-132.jpg",
+      "tmp/volume15/main-visual/main-lower-133-136.jpg",
+      "tmp/volume15/main-visual/main-lower-137-139.jpg"
+    ],
+    "detail_note_crop_pdf_pages": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      129,
+      132,
+      133,
+      134
+    ],
+    "scope_limit": "正文联系表用于结构/边界；下半页和列明细图用于注号及明确OCR，非逐句语义复审。其余已生成细图未计为实际查看。"
+  },
+  "note_inventory": [
+    {
+      "pdf_page": 121,
+      "printed_page": 199,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 122,
+      "printed_page": 200,
+      "original_note_numbers": [
+        139,
+        140,
+        141
+      ]
+    },
+    {
+      "pdf_page": 123,
+      "printed_page": 201,
+      "original_note_numbers": [
+        142,
+        143,
+        144
+      ]
+    },
+    {
+      "pdf_page": 124,
+      "printed_page": 202,
+      "original_note_numbers": [
+        145
+      ]
+    },
+    {
+      "pdf_page": 125,
+      "printed_page": 203,
+      "original_note_numbers": [
+        146,
+        147
+      ],
+      "continued_note_from_previous_page": 145
+    },
+    {
+      "pdf_page": 126,
+      "printed_page": 204,
+      "original_note_numbers": [
+        148,
+        149,
+        150
+      ]
+    },
+    {
+      "pdf_page": 127,
+      "printed_page": 205,
+      "original_note_numbers": [
+        151
+      ]
+    },
+    {
+      "pdf_page": 128,
+      "printed_page": 206,
+      "original_note_numbers": [
+        152,
+        153,
+        154
+      ]
+    },
+    {
+      "pdf_page": 129,
+      "printed_page": 207,
+      "original_note_numbers": [
+        155,
+        156
+      ]
+    },
+    {
+      "pdf_page": 130,
+      "printed_page": 208,
+      "original_note_numbers": [
+        157
+      ]
+    },
+    {
+      "pdf_page": 131,
+      "printed_page": 209,
+      "original_note_numbers": [
+        158
+      ]
+    },
+    {
+      "pdf_page": 132,
+      "printed_page": 210,
+      "original_note_numbers": [
+        159,
+        160,
+        161,
+        162
+      ]
+    },
+    {
+      "pdf_page": 133,
+      "printed_page": 211,
+      "original_note_numbers": [
+        163
+      ]
+    },
+    {
+      "pdf_page": 134,
+      "printed_page": 212,
+      "original_note_numbers": [
+        164,
+        165,
+        166
+      ]
+    },
+    {
+      "pdf_page": 135,
+      "printed_page": 213,
+      "original_note_numbers": [
+        167
+      ]
+    },
+    {
+      "pdf_page": 136,
+      "printed_page": 214,
+      "original_note_numbers": [
+        168,
+        169
+      ]
+    },
+    {
+      "pdf_page": 137,
+      "printed_page": 215,
+      "original_note_numbers": []
+    },
+    {
+      "pdf_page": 138,
+      "printed_page": 216,
+      "original_note_numbers": [
+        170
+      ]
+    },
+    {
+      "pdf_page": 139,
+      "printed_page": 217,
+      "original_note_numbers": []
+    }
+  ],
+  "note_result": {
+    "first": 139,
+    "last": 170,
+    "definitions": 32,
+    "gaps": [],
+    "duplicate_definitions": 0,
+    "cross_page_note_definitions": [
+      {
+        "original_note": 145,
+        "start_pdf_page": 124,
+        "continued_pdf_page": 125,
+        "printed_page_range": [
+          202,
+          203
+        ],
+        "start_fragment": "Shao Hua-tse, “Kuan-yü...",
+        "page124_last_fragment": "Secretariat of the National Work Conference on Party Historical Materials and the",
+        "page125_first_fragment": "Academic Conference in Commemoration of the Sixtieth Anniversary of the Chinese Communist",
+        "last_fragment": "Tang-shih hui-i pao-kao-chi (Collected reports from the Conference on Party History),353."
+      }
+    ]
+  },
+  "section_boundaries": [
+    {
+      "pdf_page": 122,
+      "printed_page": 200,
+      "title": "Conclusions",
+      "position": "页首大节；121末已结束前一段及小节"
+    },
+    {
+      "pdf_page": 123,
+      "printed_page": 201,
+      "title": "Origins",
+      "position": "页中居中小节"
+    },
+    {
+      "pdf_page": 131,
+      "printed_page": 209,
+      "title": "Consequences",
+      "position": "页中居中小节"
+    }
+  ],
+  "chapter_end": {
+    "chapter": 2,
+    "last_pdf_page": 139,
+    "last_printed_page": 217,
+    "last_original_note": 170,
+    "last_note_pdf_page": 138,
+    "last_sentence_ending": "even after the inoculatory effects have worn off.",
+    "next_chapter_pdf_page": 140,
+    "next_chapter_printed_page": 218
+  },
+  "correction_layer": {
+    "path": "data/volume15/volume15-extraction-corrections.json",
+    "sha256": "28d85891cc8a4f42e47e895ee9042d2b43912c3afaafcc86f129bfee865ffd0b",
+    "applied_in_this_range": [
+      {
+        "pdf_page": 122,
+        "find": "1969), z i .",
+        "replace": "1969), 21.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-122.png，原注139；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 122,
+        "find": "(Documents), j 1—j 2.",
+        "replace": "(Documents), 51-52.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-122.png，原注140；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 122,
+        "find": "1979, i j , 18, 19.",
+        "replace": "1979, 15, 18, 19.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-122.png，原注141；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 123,
+        "find": "145 These quotations",
+        "replace": "143 These quotations",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-123.png，原注143；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 123,
+        "find": "China, i July",
+        "replace": "China, 1 July",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-123.png，原注142；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 123,
+        "find": "By \"destroying]",
+        "replace": "By \"destroy[ing]",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-123.png，已看图正文；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 123,
+        "find": "wipfing]",
+        "replace": "wip[ing]",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-123.png，已看图正文；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 123,
+        "find": "wrecking]",
+        "replace": "wreck[ing]",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-123.png，已看图正文；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 124,
+        "find": "{chieh-chi ken-",
+        "replace": "(chieh-chi ken-",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-124.png，已看图正文；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 124,
+        "find": "Kuan-yii",
+        "replace": "Kuan-yü",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-124.png，原注145；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 125,
+        "find": "Tang-shih bui-ipao-kao-cbi",
+        "replace": "Tang-shih hui-i pao-kao-chi",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-125.png，原注145；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 125,
+        "find": "3H-",
+        "replace": "353.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-125.png，原注145；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 125,
+        "find": "Kuan-yii",
+        "replace": "Kuan-yü",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-125.png，原注146；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 126,
+        "find": "IJO Frederick",
+        "replace": "150 Frederick",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-126.png，原注150；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 126,
+        "find": "andconflict",
+        "replace": "and conflict",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-126.png，原注150；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 127,
+        "find": "1 j 1 Liang",
+        "replace": "151 Liang",
+        "evidence": "tmp/volume15/main-visual/main-lower-125-128.jpg，PDF127下半页，原注151；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 128,
+        "find": "1; 2 JMJP",
+        "replace": "152 JMJP",
+        "evidence": "tmp/volume15/main-visual/main-lower-125-128.jpg，PDF128下半页，原注152；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 128,
+        "find": "1 j 3 Teng",
+        "replace": "153 Teng",
+        "evidence": "tmp/volume15/main-visual/main-lower-125-128.jpg，PDF128下半页，原注153；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 128,
+        "find": "1J4 Lieberthal",
+        "replace": "154 Lieberthal",
+        "evidence": "tmp/volume15/main-visual/main-lower-125-128.jpg，PDF128下半页，原注154；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 129,
+        "find": "15 j Chin",
+        "replace": "155 Chin",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-129.png，原注155；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 129,
+        "find": "chueh-ichuan-chi",
+        "replace": "chueh-i chuan-chi",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-129.png，原注155；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 129,
+        "find": "1)9-60",
+        "replace": "159-60",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-129.png，原注155；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 131,
+        "find": "1 j 8 Witke",
+        "replace": "158 Witke",
+        "evidence": "tmp/volume15/main-visual/main-lower-129-132.jpg，PDF131下半页，原注158；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 132,
+        "find": "Cultural devolution",
+        "replace": "Cultural Revolution",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-132.png，原注159；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 132,
+        "find": "1980, Li.",
+        "replace": "1980, L1.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-132.png，原注160；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 133,
+        "find": "16—4J.",
+        "replace": "16-45.",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-133.png，原注163；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 134,
+        "find": "China's Higkth",
+        "replace": "China's Eighth",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-134.png，原注165；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 134,
+        "find": "CQ, 4*",
+        "replace": "CQ, 42",
+        "evidence": "tmp/volume15/main-visual/detail-notes-p-134.png，原注166；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 135,
+        "find": "Hat Jut",
+        "replace": "Hai Jui",
+        "evidence": "tmp/volume15/main-visual/main-lower-133-136.jpg，PDF135下半页，已看图正文；实际查看原图，不按外部书目推算"
+      },
+      {
+        "pdf_page": 135,
+        "find": "GangofFour",
+        "replace": "Gang of Four",
+        "evidence": "tmp/volume15/main-visual/main-lower-133-136.jpg，PDF135下半页，原注167；实际查看原图，不按外部书目推算"
+      }
+    ],
+    "raw_fields_preserved": true
+  },
+  "detail_numeric_readings": [
+    {
+      "pdf_page": 122,
+      "note": 139,
+      "reading": "21"
+    },
+    {
+      "pdf_page": 122,
+      "note": 140,
+      "reading": "51–52"
+    },
+    {
+      "pdf_page": 122,
+      "note": 141,
+      "reading": "15,18,19"
+    },
+    {
+      "pdf_page": 123,
+      "note": 143,
+      "reading": "原号143；132–41"
+    },
+    {
+      "pdf_page": 125,
+      "note": 145,
+      "reading": "353（跨页注续文末）"
+    },
+    {
+      "pdf_page": 125,
+      "note": 146,
+      "reading": "356"
+    },
+    {
+      "pdf_page": 126,
+      "note": 148,
+      "reading": "370"
+    },
+    {
+      "pdf_page": 126,
+      "note": 149,
+      "reading": "223"
+    },
+    {
+      "pdf_page": 128,
+      "note": 152,
+      "reading": "K1–4"
+    },
+    {
+      "pdf_page": 128,
+      "note": 153,
+      "reading": "329–30"
+    },
+    {
+      "pdf_page": 128,
+      "note": 154,
+      "reading": "243,249"
+    },
+    {
+      "pdf_page": 129,
+      "note": 155,
+      "reading": "159–60；378"
+    },
+    {
+      "pdf_page": 132,
+      "note": 159,
+      "reading": "367–476"
+    },
+    {
+      "pdf_page": 132,
+      "note": 160,
+      "reading": "FBIS L1"
+    },
+    {
+      "pdf_page": 132,
+      "note": 161,
+      "reading": "1.104；27–28"
+    },
+    {
+      "pdf_page": 132,
+      "note": 162,
+      "reading": "1.239–83"
+    },
+    {
+      "pdf_page": 133,
+      "note": 163,
+      "reading": "16–45"
+    },
+    {
+      "pdf_page": 134,
+      "note": 166,
+      "reading": "CQ42(April–June1970),65–87"
+    },
+    {
+      "pdf_page": 136,
+      "note": 168,
+      "reading": "21"
+    },
+    {
+      "pdf_page": 136,
+      "note": 169,
+      "reading": "348"
+    },
+    {
+      "pdf_page": 138,
+      "note": 170,
+      "reading": "214–17 and222–24,passim"
+    }
+  ],
+  "source_cautions": [
+    {
+      "pdf_page": 124,
+      "printed_page": 202,
+      "kind": "原书可见月份，非OCR修正",
+      "visible_text": "Tenth Plenum in January1962",
+      "handling": "保留January1962，任何外部年代核查与原文转写分开。"
+    },
+    {
+      "pdf_page": 132,
+      "printed_page": 210,
+      "kind": "原书印刷拼字，非OCR修正",
+      "visible_text": "Industrial ouput in1969",
+      "handling": "原图缺t的ouput保留于源层。"
+    }
+  ],
+  "limits": [
+    "原注编号连续只证明展示结构，不证明正文语义及译文完整。",
+    "原PDF、中文稿、翻译进度及历史报告未改。"
+  ]
+}

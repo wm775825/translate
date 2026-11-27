@@ -1,0 +1,213 @@
+{
+  "table_number": 10,
+  "pdf_page": 404,
+  "printed_page": 482,
+  "caption": "Transport and commerce during the Cultural Revolution",
+  "caption_style": "italic",
+  "years": [
+    "1957",
+    "1962",
+    "1965",
+    "1966",
+    "1967",
+    "1968",
+    "1969",
+    "1970",
+    "1975"
+  ],
+  "left_column_header": null,
+  "group_headers": [
+    {
+      "text": "Retail sales",
+      "unit": "billion yuan",
+      "style": "ordinary"
+    },
+    {
+      "text": "Foreign trade",
+      "unit": "billion U.S. $",
+      "style": "ordinary"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Freight traffic",
+      "values": [
+        "181.0",
+        "223.6",
+        "346.3",
+        "390.1",
+        "305.0",
+        "310.9",
+        "375.3",
+        "456.5",
+        "729.7"
+      ],
+      "unit_as_printed": "billion ton/km"
+    },
+    {
+      "label": "Railroad traffic",
+      "values": [
+        "134.6",
+        "172.1",
+        "269.8",
+        "301.9",
+        "226.9",
+        "223.9",
+        "278.5",
+        "349.6",
+        "425.6"
+      ],
+      "unit_as_printed": "billion ton/km"
+    },
+    {
+      "label": "Urban",
+      "values": [
+        "23.84",
+        "31.85",
+        "33.89",
+        "36.28",
+        "38.20",
+        "37.32",
+        "39.35",
+        "40.00",
+        "60.69"
+      ],
+      "unit_as_printed": "billion yuan",
+      "group": "Retail sales"
+    },
+    {
+      "label": "Rural",
+      "values": [
+        "23.58",
+        "28.55",
+        "33.14",
+        "37.00",
+        "38.85",
+        "36.41",
+        "40.80",
+        "45.80",
+        "66.42"
+      ],
+      "unit_as_printed": "billion yuan",
+      "group": "Retail sales"
+    },
+    {
+      "label": "Farm products purchases",
+      "values": [
+        "21.75",
+        "21.11",
+        "30.71",
+        "34.59",
+        "34.48",
+        "33.82",
+        "32.40",
+        "34.78",
+        "47.86"
+      ],
+      "unit_as_printed": "billion yuan"
+    },
+    {
+      "label": "Grain purchases",
+      "values": [
+        "45.97",
+        "32.42",
+        "39.22",
+        "41.42",
+        "41.38",
+        "40.41",
+        "38.45",
+        "46.49",
+        "52.62"
+      ],
+      "unit_as_printed": "million tons"
+    },
+    {
+      "label": "Exports",
+      "values": [
+        "1.60",
+        "1.49",
+        "2.23",
+        "2.37",
+        "2.14",
+        "2.10",
+        "2.20",
+        "2.26",
+        "7.26"
+      ],
+      "unit_as_printed": "billion U.S. $",
+      "group": "Foreign trade"
+    },
+    {
+      "label": "Imports",
+      "values": [
+        "1.51",
+        "1.17",
+        "2.02",
+        "2.25",
+        "2.02",
+        "1.95",
+        "1.83",
+        "2.33",
+        "7.49"
+      ],
+      "unit_as_printed": "billion U.S. $",
+      "group": "Foreign trade"
+    }
+  ],
+  "notes": [],
+  "source_note": "Source: State Statistical Bureau, Statistical yearbook of China, 1981, 283, 333, 345, 357.",
+  "source_note_italic_segments": [
+    "Source:",
+    "Statistical yearbook of China, 1981"
+  ],
+  "source_cautions": [
+    "Freight and railroad units are literally printed billion ton/km; no inferred change to ton-km.",
+    "The source-note second page number is 333, not the raw OCR 353."
+  ],
+  "body_outside_table_begins": "flected policies started in the 1950s designed to relocate Chinese industry",
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "status": "已核定并授权采用的英文原表技术资源；不含中文翻译。",
+  "source_assets": {
+    "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+    "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+    "source_pdf_page": 404,
+    "nominal_printed_page": 482,
+    "xobject_resource": "/Im0",
+    "xobject_filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1798,
+      2732
+    ],
+    "bits_per_component": 1,
+    "original_xobject_stream_sha256": "d6a52925b2060b1cf2f0743ab86b2b3d7625399a9e620ec4a1a473818307d1ce",
+    "original_xobject_stream_bytes": 37583,
+    "tiff_strip_bytes_equal_original_stream": true,
+    "original_stream_preserved": true,
+    "pdf_rotate": 0,
+    "table_number": 10,
+    "full_original_page_asset": "第十五卷/assets/table-10-source-page-p404.tiff",
+    "full_asset_sha256": "bbe9e8a1a89eec9338d86adf82848c6b670c8b95b44e4b7de14e46947c53fb75",
+    "cropped_table_asset": "第十五卷/assets/table-10-source-p404.png",
+    "cropped_table_asset_sha256": "a09f0689a096d3102b0d534ec46ffc9ca7f4798ec57f9a676522241da574fa7f",
+    "crop_box_native_pixels": [
+      160,
+      300,
+      1640,
+      1390
+    ],
+    "crop_dimensions": [
+      1480,
+      1090
+    ],
+    "crop_pixels_sha256": "59e6e8988a87d4ae82e327482e05df2fd64f7ac9d5c50899ad51145fc77ed8b4",
+    "resampled": false,
+    "crop_png_lossless_roundtrip_verified": true,
+    "crop_equal_actually_reviewed_preview": true,
+    "english_transcription": "data/volume15/chapter06-table10-english.json",
+    "note": "完整页TIFF只包裹原CCITT流；PNG按明确原像素坐标裁取表号、图题、表体及全部表注/来源，不重采样、不改字形和原数值。"
+  },
+  "historical_candidate_file": "data/volume15/chapter06-tables08-11-english-candidates.json",
+  "historical_candidate_sha256": "0cce6482fbbe89a0a8a9bcf3fc4df467fa0f6840990e7a10e473f5de04c8cedd",
+  "audit_report": "reports/volume15/2026-11-08_第6章397-425技术审计及候选合并.json"
+}

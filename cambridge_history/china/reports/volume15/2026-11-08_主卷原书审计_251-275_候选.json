@@ -1,0 +1,397 @@
+{
+  "source_file": "15 中华人民共和国下册（英文原书·缺第1章）.pdf",
+  "source_sha256": "786f8b295c7c1984d8ab08e90ab83e1bb69dec938c70464731e5537bfbb26b53",
+  "date": "2026-11-08",
+  "chapter": 4,
+  "pdf_page_range": [
+    251,
+    275
+  ],
+  "printed_page_range": [
+    329,
+    353
+  ],
+  "type": "主卷原书技术审计；候选未应用",
+  "scope": "原注定义与跨页边界、标题、明显OCR数字/转写及表6版面核对。251—263由技术第二读者据图核对，264—275由主技术代理据图核对；不是全段正文逐字符校净、逐句语义审计或中文校核。",
+  "outputs": {
+    "independent_candidates": "data/volume15/chapter04-corrections-candidates-p251-275.json",
+    "note_inventory": "data/volume15/chapter04-note-inventory-p251-275.json",
+    "table6_english_candidate": "data/volume15/chapter04-table06-candidate-english.json"
+  },
+  "candidate_count": 179,
+  "candidate_count_by_reviewer": {
+    "technical_second_reader_251_263": 88,
+    "primary_source_auditor_264_275": 91
+  },
+  "application_state": {
+    "applied": false,
+    "shared_pages_modified": false,
+    "shared_corrections_modified": false,
+    "english_manuscript_rebuilt": false,
+    "chinese_or_progress_or_readme_modified": false,
+    "original_pdf_modified": false,
+    "git_commit_made": false,
+    "reason": "根代理安排227—250代理先独占应用；本轮等待通知串行应用。"
+  },
+  "validation": {
+    "raw_unique_match_for_every_candidate": true,
+    "sequential_in_memory_unique_match_for_every_candidate": true,
+    "shared_files_written": false,
+    "rebuild_run": false
+  },
+  "original_notes": {
+    "first": 83,
+    "last": 181,
+    "count": 99,
+    "continuous": true,
+    "cross_page_definitions": [
+      {
+        "note": 104,
+        "pdf_pages": [
+          255,
+          256
+        ],
+        "split_fragments": [
+          "Lin Li-",
+          "kuo, who took over the controls."
+        ]
+      },
+      {
+        "note": 110,
+        "pdf_pages": [
+          257,
+          258
+        ],
+        "split_fragments": [
+          "one senior his-",
+          "torian recounted the following episode:"
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "pdf_page": 252,
+      "printed_page": 330,
+      "text": "The 13 September Incident",
+      "level": "subsection"
+    },
+    {
+      "pdf_page": 256,
+      "printed_page": 334,
+      "text": "The impact of the fall of Lin Piao",
+      "level": "subsection"
+    },
+    {
+      "pdf_page": 258,
+      "printed_page": 336,
+      "text": "The rise and fall of the Gang of Four",
+      "level": "major section"
+    },
+    {
+      "pdf_page": 258,
+      "printed_page": 336,
+      "text": "The succession problem",
+      "level": "subsection"
+    },
+    {
+      "pdf_page": 262,
+      "printed_page": 340,
+      "text": "Chou En-lai’s anti-leftist offensive",
+      "level": "subsection"
+    },
+    {
+      "pdf_page": 264,
+      "printed_page": 342,
+      "text": "The Tenth Party Congress",
+      "level": "subsection"
+    },
+    {
+      "pdf_page": 265,
+      "printed_page": 343,
+      "text": "“P’i Lin, p’i K’ung”",
+      "level": "subsection"
+    },
+    {
+      "pdf_page": 269,
+      "printed_page": 347,
+      "text": "The return of Teng Hsiao-p’ing",
+      "level": "subsection"
+    },
+    {
+      "pdf_page": 273,
+      "printed_page": 351,
+      "text": "Teng Hsiao-p’ing’s year in charge",
+      "level": "subsection"
+    }
+  ],
+  "complex_layout": {
+    "maps": [],
+    "tables": [
+      {
+        "number": 6,
+        "pdf_page": 266,
+        "printed_page": 344,
+        "title": "Leadership changes, April 1969 – August 1973",
+        "column_entry_counts": [
+          25,
+          25
+        ],
+        "boldface_new_entrants": 9,
+        "capitalized_promotions": 7,
+        "original_image_preserved_only_in_tmp": true,
+        "source_bitmap_dimensions": [
+          1785,
+          2714
+        ],
+        "original_compressed_strip_preserved": true,
+        "native_pixel_preview": "tmp/volume15/main-visual/table-06-source-page-p266.png",
+        "font_markers_and_blank_positions_recorded": true
+      }
+    ],
+    "body_across_table": [
+      {
+        "from": 265,
+        "to": 266,
+        "visible_fragments": [
+          "...Mao’s remark in March 1973 at",
+          "[table 6]",
+          "a central work conference..."
+        ],
+        "status": "表插于正文句中；表后正文续同一句，不作遗漏。"
+      },
+      {
+        "from": 266,
+        "to": 267,
+        "visible_fragments": [
+          "principal tor-",
+          "mentor, China’s First Emperor..."
+        ],
+        "status": "原书跨页断词tor-mentor，保留来源定位。"
+      }
+    ]
+  },
+  "preserved_source_anomalies": [
+    {
+      "pdf_page": 262,
+      "note": 122,
+      "visible": "Repulic",
+      "handling": "原图确漏b，保留，不作OCR修正。"
+    },
+    {
+      "pdf_page": 266,
+      "location": "body below table 6",
+      "visible": "critize",
+      "handling": "原图实印；保留，不改为criticize。",
+      "evidence": "tmp/volume15/main-visual/table-06-source-page-p266.png"
+    },
+    {
+      "pdf_page": 267,
+      "note": 137,
+      "visible": "Offce",
+      "handling": "520dpi细图确认漏i；保留，不改为Office。",
+      "evidence": "tmp/volume15/main-visual/ch04-note137-p267-520.png"
+    },
+    {
+      "pdf_page": 268,
+      "note": 145,
+      "visible": "diffuse",
+      "handling": "原图实印；保留，不凭语境改defuse。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-268.png"
+    },
+    {
+      "pdf_page": 268,
+      "note": 148,
+      "visible": "CQ, 58 (April-May 1974)",
+      "handling": "原图实印月份区间，保留，不按外部期刊信息补June。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-268.png"
+    },
+    {
+      "pdf_page": 269,
+      "location": "first line of body",
+      "visible": "familes",
+      "handling": "原图实印漏i；保留，不改为families。",
+      "evidence": "tmp/volume15/main-visual/ch04-upper-p-269.png"
+    },
+    {
+      "pdf_page": 269,
+      "note": 149,
+      "visible": "58 (April-May 1974)",
+      "handling": "原图实印，保留。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-269.png"
+    },
+    {
+      "pdf_page": 272,
+      "location": "first line of body",
+      "visible": "suble",
+      "handling": "原图实印漏t；保留，不改为subtle。",
+      "evidence": "tmp/volume15/main-visual/ch04-upper-p-272.png"
+    },
+    {
+      "pdf_page": 272,
+      "note": 163,
+      "visible": "CQ, 58 (April-May 1974)",
+      "handling": "原图实印，保留。",
+      "evidence": "tmp/volume15/main-visual/detail-notes-p-272.png"
+    }
+  ],
+  "uncertainties_not_in_candidates": [
+    {
+      "pdf_page": 260,
+      "note": 114,
+      "raw_fragment": "chii'-ta-ti",
+      "evidence": "tmp/volume15/main-visual/detail-note114-word-p260-520.png",
+      "handling": "已看520dpi但ü后是否另有撇号仍不作删除决定；此片段未纳入候选，不按常见转写推改。",
+      "primary_auditor_additional_review": "主技术代理亦实际看该520dpi单词及整句裁片；不擅删撇号或改ü，保留raw这一词。"
+    }
+  ],
+  "generated_images": {
+    "130dpi_pdf_pages": [
+      251,
+      275
+    ],
+    "260dpi_full_and_note_crop_pdf_pages": [
+      251,
+      275
+    ],
+    "body_contact_sheets": [
+      "tmp/volume15/main-visual/main-contact-251-255.jpg",
+      "tmp/volume15/main-visual/main-contact-256-260.jpg",
+      "tmp/volume15/main-visual/main-contact-261-265.jpg",
+      "tmp/volume15/main-visual/main-contact-266-270.jpg",
+      "tmp/volume15/main-visual/main-contact-271-275.jpg"
+    ],
+    "lower_contact_sheets": [
+      "tmp/volume15/main-visual/main-lower-251-254.jpg",
+      "tmp/volume15/main-visual/main-lower-255-258.jpg",
+      "tmp/volume15/main-visual/main-lower-259-262.jpg",
+      "tmp/volume15/main-visual/main-lower-263-266.jpg",
+      "tmp/volume15/main-visual/main-lower-267-270.jpg",
+      "tmp/volume15/main-visual/main-lower-271-274.jpg",
+      "tmp/volume15/main-visual/main-lower-275-275.jpg"
+    ],
+    "520dpi_full_pdf_pages_generated_by_primary": [
+      267,
+      274
+    ]
+  },
+  "actually_viewed": {
+    "technical_second_reader": {
+      "body_contact_pdf_pages": [
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260
+      ],
+      "full_130dpi_pdf_pages": [
+        252,
+        260,
+        261,
+        262,
+        263
+      ],
+      "detail_260dpi_note_crop_pdf_pages": [
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263
+      ],
+      "detail_520dpi_images": [
+        "tmp/volume15/main-visual/detail-note101-p255-520.png",
+        "tmp/volume15/main-visual/detail-note114-transliteration-p260-520.png",
+        "tmp/volume15/main-visual/detail-note114-word-p260-520.png"
+      ]
+    },
+    "primary_source_auditor": {
+      "body_contacts_pdf_pages": [
+        261,
+        275
+      ],
+      "lower_contacts": [
+        "tmp/volume15/main-visual/main-lower-263-266.jpg"
+      ],
+      "260dpi_full_pdf_pages": [
+        264,
+        265,
+        266,
+        267,
+        268,
+        270,
+        275
+      ],
+      "260dpi_note_crop_pdf_pages": [
+        264,
+        265,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275
+      ],
+      "260dpi_upper_crops_pdf_pages": [
+        269,
+        272,
+        273
+      ],
+      "520dpi_crops": [
+        "tmp/volume15/main-visual/ch04-note137-p267-520.png",
+        "tmp/volume15/main-visual/ch04-note170-p274-520.png",
+        "tmp/volume15/main-visual/ch04-note170-p274-520b.png",
+        "tmp/volume15/main-visual/ch04-note173-p274-520.png",
+        "tmp/volume15/main-visual/detail-note114-word-p260-520.png",
+        "tmp/volume15/main-visual/detail-note114-transliteration-p260-520.png"
+      ],
+      "native_original_preview": "tmp/volume15/main-visual/table-06-source-page-p266.png",
+      "not_claimed": "生成过但没有实际打开的图片不自动列为已查看；260dpi全页输出显示缩放至1273×1952，密集脚注另以原尺寸裁片查看。"
+    }
+  },
+  "table6_evidence": {
+    "tmp_original_page_tiff": "tmp/volume15/main-visual/table-06-source-page-p266.tiff",
+    "original_page_preview_png": "tmp/volume15/main-visual/table-06-source-page-p266.png",
+    "xobject": "/Im0",
+    "filter": "/CCITTFaxDecode",
+    "pixel_dimensions": [
+      1785,
+      2714
+    ],
+    "stream_sha256": "3d23cebb5686d04ca5ab3c5d18d7fb44eef916e0d62dcd25ea7feeeb08edf86f",
+    "stream_bytes": 27569,
+    "tiff_sha256": "5db1330909c761f61078b88f94c9b24634d65cccb204b11ee9c204c544ecf4f5",
+    "original_strip_bytes_equal_source": true,
+    "resampled": false,
+    "actually_viewed": [
+      "tmp/volume15/main-visual/detail-p-266.png"
+    ]
+  },
+  "shared_source_snapshot_at_report": {
+    "pages_sha256": "b0ce44333c702eb5bcbe8592ca5b175721fe7aa778d53b7092bab9881cb81ae3",
+    "correction_layer_sha256": "9cbc2541d170d5f7b0145346b53223c92337c6e420102e2676168a418c3856d2",
+    "existing_applied_correction_count": 406
+  },
+  "claim_limits": [
+    "无外部书目推算数字。",
+    "未翻译中文。",
+    "未声称本章或本范围正文语义全审。",
+    "原图可见拼写与日期疑误另列，不静默改写。",
+    "候选替换仅在内存模拟检验，未写回共有数据。"
+  ]
+}
