@@ -11,14 +11,35 @@
   "complete_chinese_file": "新教伦理与资本主义精神_中文终校稿.md",
   "maintenance_format": "whole_book_markdown",
   "edition_label_from_original_project": "中文终校稿",
-  "status": "existing_translation_imported",
+  "status": "中文校订版已导出并核验，底本缺后段注文本",
   "imported_on": "2026-11-01",
   "source_repository": "https://github.com/wm775825/translate",
   "source_commit": "139c43560e1920e4e0754bd95912c3376736bfef",
-  "current_chinese_sha256": "15033c96a1765973897f2ee7a313970afd13e2a7662ff420b1469c732850a1e4",
-  "current_pdf": null,
-  "pdf_status": "远端未提供中文PDF，本次未生成。",
-  "review_scope": "本次仅迁移目录、适配脚本并核验文件身份及Seite 1—96页标题；未重新翻译或开展新的语义校订。",
+  "current_chinese_sha256": "05cfe90fe8ec5d264b92cada1a926527686e092d0f7654a49c935f2ae6bbe106",
+  "current_pdf": {
+    "pages": 110,
+    "bytes": 1052147,
+    "sha256": "ee98a9ea790d2ec92171ca9c985b820d4220e53c09ece308d0ab2b3ae42dd66d",
+    "path": "output/pdf/新教伦理与资本主义精神（中文校订版）.pdf"
+  },
+  "pdf_status": "正式中文PDF已通过自动和视觉核验。",
+  "review_scope": "核查96个Seite的外文候选及既有译名，在导言、论资本主义精神、天职观念、禁欲主义职业伦理、美国教派论述及原注中定点修订。保留第17页表格和第94—96页索引全文。",
   "historical_chunks_are_current_editing_source": false,
-  "import_manifest": "reports/import/manifest.json"
+  "import_manifest": "reports/import/manifest.json",
+  "last_completed_position": "Seite 96；索引末条茨温利",
+  "original_note_texts": 58,
+  "original_note_callouts": 465,
+  "original_source_limits": "共465个正文呼应，展示号1—466，第78号底本无可见呼应。1—58有注文本；59—466均无注文本。对照底本28、44页图像，在维护稿补回原有的52、84号呼应。55页按中文既有语序先149后148，均紧随各自释义。少数中文完整句跨Seite而先后相差一页，两种位置分录于data/原注定位.json。索引按既有标目与数码保留，有超出96的页码。",
+  "optimization_report": "reports/专名与德文底本校核.json",
+  "automatic_report": "reports/PDF自动校核.json",
+  "visual_report": "reports/PDF视觉校核.json",
+  "independent_professional_review": false,
+  "next_step": "后续在整本中文终校稿维护；暂存PDF通过两类核验后再更新正式成品。",
+  "import_baseline": {
+    "status": "existing_translation_imported",
+    "current_chinese_sha256": "15033c96a1765973897f2ee7a313970afd13e2a7662ff420b1469c732850a1e4",
+    "current_pdf": null,
+    "review_scope": "本次仅迁移目录、适配脚本并核验文件身份及Seite 1—96页标题；未重新翻译或开展新的语义校订。",
+    "pdf_status": "远端未提供中文PDF，本次未生成。"
+  }
 }

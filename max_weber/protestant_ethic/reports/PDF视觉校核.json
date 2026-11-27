@@ -1,0 +1,388 @@
+{
+  "file": "output/pdf/新教伦理与资本主义精神（中文校订版）.pdf",
+  "sha256": "ee98a9ea790d2ec92171ca9c985b820d4220e53c09ece308d0ab2b3ae42dd66d",
+  "pages": 110,
+  "all_checks_passed": true,
+  "generated_full_pages": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    12,
+    13,
+    14,
+    18,
+    19,
+    20,
+    21,
+    23,
+    26,
+    31,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    49,
+    50,
+    51,
+    53,
+    57,
+    68,
+    71,
+    75,
+    76,
+    77,
+    80,
+    82,
+    84,
+    86,
+    88,
+    93,
+    94,
+    95,
+    99,
+    101,
+    105,
+    108,
+    110
+  ],
+  "contact_sheets_actually_viewed": [
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/contact-001-012.png",
+      "sha256": "5ae53760257709aa7d095bca66c45d7584efdab38ec51f392cfd2251ae9394b3"
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/contact-013-024.png",
+      "sha256": "75be463cde99882500208271b60561c46ba50784c5484dffdeb69f91df54e0b7"
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/contact-025-036.png",
+      "sha256": "d039437ae37fe4a99af7c239c9facd1dca0e611466032e1f370fa17368215fc1"
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/contact-037-048.png",
+      "sha256": "12bbc0f50fd78b07087bb6dac36e387a9371898bc2518d40f49ca736d02699e5"
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/contact-049-060.png",
+      "sha256": "03e4d689ab65f3b211e7e536885565011d19adcf244cdaa3e679a5a2716dc848"
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/contact-061-072.png",
+      "sha256": "e72d94b756f5627dae5c894cfdf141b054762f2f45ffff9e0af4e783cf0e9a09"
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/contact-073-084.png",
+      "sha256": "0b9140fd3fc0e5c4a2063ec12ebc9059d4251313fcb161c55bd13ab6fa80b651"
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/contact-085-096.png",
+      "sha256": "4db98a33c6eceae7a00ecd68931998b057f00a04c666cd0f753e3e9a0efe5076"
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/contact-097-108.png",
+      "sha256": "51db8ef340ca773c88751265de9cde85da5fef12d43d181db67e2583d9ef85f7"
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/contact-109-110.png",
+      "sha256": "ba775057f81847e179fa3bc6af0dd3cba0f40a4fb8d71d0408e96789a33fd017"
+    }
+  ],
+  "contact_sheet_pages_actually_viewed": [
+    [
+      1,
+      110
+    ]
+  ],
+  "enlarged_regions_actually_viewed": [
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-01.png",
+      "sha256": "8cb3f88a81aea787125c32eb5d407b9874596edeffd89e81846f6831e9db87c7",
+      "pages_and_y": [
+        [
+          1,
+          330
+        ],
+        [
+          2,
+          99
+        ],
+        [
+          3,
+          477
+        ],
+        [
+          4,
+          99
+        ]
+      ]
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-02.png",
+      "sha256": "471c618ed5015df1419993a7ac967b69539f600d9a48ef395b86e49631c94e8f",
+      "pages_and_y": [
+        [
+          7,
+          668
+        ],
+        [
+          12,
+          831
+        ],
+        [
+          13,
+          311
+        ],
+        [
+          14,
+          99
+        ]
+      ]
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-03.png",
+      "sha256": "45e515dc85baac67830e408a32b1a0e9841be324fe539c6a3113ae7c8d0566bd",
+      "pages_and_y": [
+        [
+          18,
+          98
+        ],
+        [
+          19,
+          490
+        ],
+        [
+          20,
+          907
+        ],
+        [
+          21,
+          1102
+        ]
+      ]
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-04.png",
+      "sha256": "0d4f76f665cb479c1947047c9fd72fe04f4add24ce1dff47f9ff4a70c9c426ae",
+      "pages_and_y": [
+        [
+          23,
+          182
+        ],
+        [
+          26,
+          661
+        ],
+        [
+          31,
+          970
+        ],
+        [
+          38,
+          131
+        ]
+      ]
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-05.png",
+      "sha256": "112e7fd04b73be7b4b3a5fe6482b7ed02066beadc28a2c0efffb8dc4902a3f25",
+      "pages_and_y": [
+        [
+          39,
+          604
+        ],
+        [
+          40,
+          970
+        ],
+        [
+          41,
+          1051
+        ],
+        [
+          42,
+          311
+        ]
+      ]
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-06.png",
+      "sha256": "d200fe5f9982bf473d886ef318004ce4d4a012802523992fda0ca70a1136e8b1",
+      "pages_and_y": [
+        [
+          43,
+          1285
+        ],
+        [
+          44,
+          879
+        ],
+        [
+          45,
+          925
+        ],
+        [
+          46,
+          462
+        ]
+      ]
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-07.png",
+      "sha256": "29861b50c89256d1cda074d648c7543231a5ab460e551f1d6f26efc5e76e24ec",
+      "pages_and_y": [
+        [
+          49,
+          646
+        ],
+        [
+          50,
+          594
+        ],
+        [
+          51,
+          970
+        ],
+        [
+          53,
+          170
+        ]
+      ]
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-08.png",
+      "sha256": "64bc414594aa338cf3e0f02211423b3d29b5bf18146b376fcb30761196073b70",
+      "pages_and_y": [
+        [
+          57,
+          172
+        ],
+        [
+          68,
+          970
+        ],
+        [
+          71,
+          298
+        ],
+        [
+          75,
+          446
+        ]
+      ]
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-09.png",
+      "sha256": "8b820d996bf2a6eee43adcaacb167248447473ee37c625532fe0fd90116ff21a",
+      "pages_and_y": [
+        [
+          76,
+          209
+        ],
+        [
+          77,
+          446
+        ],
+        [
+          80,
+          908
+        ],
+        [
+          82,
+          135
+        ]
+      ]
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-10.png",
+      "sha256": "6a23f61a8f07a7ad6d8aa46a439b37b674c3bff81c12e97fe9a70ea112a59d43",
+      "pages_and_y": [
+        [
+          84,
+          920
+        ],
+        [
+          86,
+          555
+        ],
+        [
+          88,
+          646
+        ],
+        [
+          93,
+          431
+        ]
+      ]
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-11.png",
+      "sha256": "65dfb92461672a6c5e1056d303b51ed830c1b32937cf3f0be186e9f193b8673d",
+      "pages_and_y": [
+        [
+          94,
+          172
+        ],
+        [
+          95,
+          742
+        ],
+        [
+          99,
+          135
+        ],
+        [
+          101,
+          224
+        ]
+      ]
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/proof-12.png",
+      "sha256": "e19a1d14587e84451ae4f6bcb67b9f6346c8453143bb6322d4660d522912d2e2",
+      "pages_and_y": [
+        [
+          105,
+          99
+        ],
+        [
+          108,
+          525
+        ],
+        [
+          110,
+          853
+        ]
+      ]
+    }
+  ],
+  "whole_pages_actually_viewed": [
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/whole-001.png",
+      "sha256": "580c76b334ebfbd7bfef3ff2a31920a55cbdbbd039d5a2bfc02aa166eb16305b",
+      "page": 1
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/whole-003.png",
+      "sha256": "c8aedda0f084c0179c0546ffbe793d60c6874d04328fd3386682db97d89bef7c",
+      "page": 3
+    },
+    {
+      "path": "tmp/pdfs/render/ee98a9ea790d/whole-020.png",
+      "sha256": "8ef6e5dd04943c70c29edca6ddf443a24d5efc673e617cb9af6551e8a875b6f5",
+      "page": 20
+    }
+  ],
+  "findings": [
+    "封面及源1页的原书资料卡和中译可辨，目录两列页码对齐。",
+    "第20页统计表六行数据与列标题在同一页，原百分数保留。",
+    "放大区的中外文、希腊文、引号及上标可辨。章首页、注释、索引分页未见裁切、叠字或无内容的整页。第13、52、104页末尾留白对应分部或索引换页。"
+  ],
+  "scope": "通看110页缩略图，在47页查看选定区域。另看封面、原书资料卡及统计表所在的三张整页。页号为中文PDF物理页。"
+}
