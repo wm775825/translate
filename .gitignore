@@ -16,3 +16,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+# These two complete local originals are published as upper and lower volumes.
+/kodansha/history_of_japan/日文原书/01 縄文の生活誌（改訂版）.pdf
+/kodansha/history_of_japan/日文原书/10 蒙古襲来と徳政令.pdf
