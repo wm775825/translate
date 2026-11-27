@@ -123,7 +123,16 @@
       },
       "translated_source_pages": 14,
       "translated_notes": 18,
-      "review_status": "source_and_note_checked"
+      "review_status": "source_and_note_checked",
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "复核日内瓦主教、萨伏依公爵和市政议会的权力关系，区别当地出生者、市民与外来居民，核对牧职和济贫制度。",
+        "source_language_revision_chapters": [
+          6
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
+      }
     },
     {
       "chapter": 7,
@@ -180,7 +189,16 @@
       },
       "translated_source_pages": 17,
       "translated_notes": 19,
-      "review_status": "source_and_note_checked"
+      "review_status": "source_and_note_checked",
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "按特伦托历次会期及原文术语复核称义、圣事与改革法令，校核神职教育和海外传教之间的关系。",
+        "source_language_revision_chapters": [
+          9
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
+      }
     },
     {
       "chapter": 10,
@@ -201,7 +219,16 @@
       "translated_notes": 0,
       "review_status": "source_and_note_checked",
       "source_note_calls": 0,
-      "editorial_note_calls": []
+      "editorial_note_calls": [],
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "区分神学院与修会住处，复核各会誓愿、会士出身、教育和传教任务，保留原书数字与比较对象。",
+        "source_language_revision_chapters": [
+          10
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
+      }
     },
     {
       "chapter": 11,
@@ -226,7 +253,16 @@
       "editorial_note_calls": [
         "p210-27"
       ],
-      "review_status": "source_and_note_checked"
+      "review_status": "source_and_note_checked",
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "对照女性圣德的不同模式，恢复使徒生活、预言、殉道与修会圣德的不同制度条件。保留原注p210-27的编辑性呼应。",
+        "source_language_revision_chapters": [
+          11
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
+      }
     },
     {
       "chapter": 12,
@@ -343,6 +379,15 @@
         "reviewed_at": "2026-10-31T22:43:34",
         "scope": "逐页阅读英文，恢复完整中文句法、论证、例证与限定，保留全部来源页及原注。",
         "han_characters": 11598
+      },
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "整理各教派对迫害与殉道的不同解释，复核数字约五千人的适用范围。",
+        "source_language_revision_chapters": [
+          15
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
       }
     },
     {
@@ -370,6 +415,15 @@
         "reviewed_at": "2026-10-31T22:43:34",
         "scope": "逐页阅读英文，恢复完整中文句法、论证、例证与限定，保留全部来源页及原注。",
         "han_characters": 10412
+      },
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "整理各地宗教裁判所制度、定罪与处刑比例，重读纳瓦拉危机和委员会采用指引的段落。",
+        "source_language_revision_chapters": [
+          16
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
       }
     },
     {
@@ -397,6 +451,15 @@
         "reviewed_at": "2026-10-31T22:43:34",
         "scope": "逐页阅读英文，恢复完整中文句法、论证、例证与限定，保留全部来源页及原注。",
         "han_characters": 9896
+      },
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "厘清宽容与宗派和谐、按领土划分宗教与法国宗派共存的区别。保留作者对古今概念之别的限制。",
+        "source_language_revision_chapters": [
+          17
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
       }
     },
     {
@@ -424,6 +487,15 @@
         "reviewed_at": "2026-10-31T22:43:34",
         "scope": "逐页阅读英文，恢复完整中文句法、论证、例证与限定，保留全部来源页及原注。",
         "han_characters": 10779
+      },
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "疏通东正教与罗马、东正教与新教的关系，复核教会合一的各方条件，以及兄弟会对平信徒、教士的纪律权限。",
+        "source_language_revision_chapters": [
+          18
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
       }
     },
     {
@@ -532,6 +604,15 @@
         "reviewed_at": "2026-10-31T22:43:35",
         "scope": "逐页阅读英文，恢复完整中文句法、论证、例证与限定，保留全部来源页及原注。",
         "han_characters": 11693
+      },
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "疏通恶魔学争论、巫术指控及对审判程序的批评，区分作者分析与时人指控。核对结尾有关自然哲学、法学与修辞的不同论证。",
+        "source_language_revision_chapters": [
+          22
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
       }
     },
     {
@@ -613,6 +694,15 @@
         "reviewed_at": "2026-10-31T22:43:35",
         "scope": "逐页阅读英文，恢复完整中文句法、论证、例证与限定，保留全部来源页及原注。",
         "han_characters": 11847
+      },
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "整理各宗派妇女的家庭、修院、讲道与写作活动，复核德肋撒的引语、作者的保罗书信归属及结语。",
+        "source_language_revision_chapters": [
+          25
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
       }
     },
     {
@@ -682,7 +772,16 @@
       "translated_notes": 0,
       "source_note_calls": 0,
       "editorial_note_calls": [],
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "复核15%的分母为堂区，疏通多瑙河流域的跨境教会管辖、统治者与地方信徒的宗派权利。",
+        "source_language_revision_chapters": [
+          28
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
+      }
     },
     {
       "chapter": 29,
@@ -729,7 +828,16 @@
       "translated_notes": 76,
       "source_note_calls": 76,
       "editorial_note_calls": [],
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-28T00:20:25+08:00",
+        "scope": "按英文核对印度各宗教的称谓、耶稣会士对明清佛教的看法与归属、官员名册、安文思的数字和李明的引语。",
+        "source_language_revision_chapters": [
+          30
+        ],
+        "current_round_report": "../reports/optimization/volume6-p1.json",
+        "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139"
+      }
     }
   ],
   "other_sections": [
@@ -976,7 +1084,7 @@
   "source_note_definitions": 1197,
   "source_conversion_status": "converted_source_checked_during_translation_and_targeted_revision",
   "next_chapter": null,
-  "current_stage": "逐页对照英文修订第12、13、14、29章，共77个源PDF页，核对183条原注。",
+  "current_stage": "阶段4对照英文复核第6、9—11、28、30章，修订第15—18、22、25章句读并回查原文。",
   "translated_chapters": 30,
   "translated_other_sections": [
     "front_matter",
@@ -992,19 +1100,19 @@
     "index"
   ],
   "translated_notes": 1197,
-  "updated_at": "2026-11-27T19:19:01+08:00",
+  "updated_at": "2026-11-28T00:20:25+08:00",
   "current_chinese_file": "06 改革与扩张（中文全译）.md",
   "current_pdf": "../output/pdf/06 改革与扩张（中文校订版）.pdf",
-  "current_pdf_pages": 650,
+  "current_pdf_pages": 653,
   "current_pdf_chapters": 30,
   "current_stage_record": "全卷校核记录.json",
   "translated_source_pdf_pages": 774,
-  "next_work": "阶段1转入第一卷第13章。本卷12个P1章在阶段4处理。",
+  "next_work": "本卷指南所列P0、P1章均已完成。",
   "complete_chinese_file": "06 改革与扩张（中文全译）.md",
   "index_entries": 3107,
   "index_translated_labels": 2311,
   "index_original_names": 796,
-  "quality_notice": "本套“中文校订版”表示已完成译文整理、主要术语一致性检查、重点原文复核以及结构和版面校核；未进行全卷独立专业逐句精校，也未据其他史料逐项核定原书事实。逐页对照英文修订第12、13、14、29章，共77个源PDF页，核对183条原注。",
+  "quality_notice": "本套“中文校订版”表示已完成译文整理、主要术语一致性检查、重点原文复核以及结构和版面校核；未进行全卷独立专业逐句精校，也未据其他史料逐项核定原书事实。阶段4对照英文复核第6、9—11、28、30章，修订第15—18、22、25章句读并回查原文。",
   "revision_alignment_complete": true,
   "version_label": "中文校订版",
   "common_review_scope": "本套“中文校订版”表示已完成译文整理、主要术语一致性检查、重点原文复核以及结构和版面校核；未进行全卷独立专业逐句精校，也未据其他史料逐项核定原书事实。",
@@ -1014,23 +1122,31 @@
   "final_pdf_verified": true,
   "source_language_revision_pending_chapters": [],
   "source_language_revision_chapters": [
-    12,
-    13,
-    14,
-    29
+    6,
+    9,
+    10,
+    11,
+    15,
+    16,
+    17,
+    18,
+    22,
+    25,
+    28,
+    30
   ],
-  "current_pdf_sha256": "7c8545efc8f558a7fddf27ec4ba047926a0269c340d96dc30ba7320adc20ecd2",
-  "last_alignment_checked_at": "2026-11-27T19:19:01+08:00",
+  "current_pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139",
+  "last_alignment_checked_at": "2026-11-28T00:20:25+08:00",
   "pdf_export": {
     "status": "complete",
     "file": "../output/pdf/06 改革与扩张（中文校订版）.pdf",
-    "pages": 650,
-    "bytes": 7647905,
-    "sha256": "7c8545efc8f558a7fddf27ec4ba047926a0269c340d96dc30ba7320adc20ecd2",
-    "date": "2026-11-27T19:19:01+08:00",
+    "pages": 653,
+    "bytes": 7666263,
+    "sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139",
+    "date": "2026-11-28",
     "qa": {
-      "pages": 650,
-      "sha256": "7c8545efc8f558a7fddf27ec4ba047926a0269c340d96dc30ba7320adc20ecd2",
+      "pages": 653,
+      "sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139",
       "text_fragments_checked": 8095,
       "links": 7533,
       "missing_paragraphs": [],
@@ -1042,101 +1158,127 @@
       "font_preflight": {}
     },
     "visual_review": {
-      "checked_at": "2026-11-27T19:19:01+08:00",
-      "pdf_sha256": "7c8545efc8f558a7fddf27ec4ba047926a0269c340d96dc30ba7320adc20ecd2",
-      "rendered": {
-        "contact_sheets": [
-          "contact-01.png",
-          "contact-02.png",
-          "contact-03.png",
-          "contact-04.png",
-          "contact-05.png",
-          "contact-06.png",
-          "contact-07.png",
-          "contact-08.png",
-          "contact-09.png",
-          "contact-10.png",
-          "contact-11.png"
-        ],
-        "enlarged_pages": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          16,
-          17,
-          24,
-          25,
-          40,
-          55,
-          71,
-          82,
-          83,
-          94,
-          104,
-          120,
-          132,
-          133,
-          145,
-          157,
-          161,
-          172,
-          174,
-          182,
-          190,
-          191,
-          192,
-          193,
-          195,
-          201,
-          207,
-          208,
-          209,
-          211,
-          216,
-          221,
-          222,
-          223,
-          239,
-          254,
-          268,
-          286,
-          287,
-          296,
-          297,
-          299,
-          301,
-          302,
-          304,
-          305,
-          306,
-          309,
-          312,
-          324,
-          340,
-          355,
-          371,
-          387,
-          401,
-          402,
-          417,
-          441,
-          456,
-          458,
-          463,
-          469,
-          470,
-          471,
-          486,
-          531,
-          602,
-          610,
-          626,
-          650
-        ]
-      },
+      "checked_at": "2026-11-28T00:20:25+08:00",
+      "pdf_sha256": "b1718003239dc5d2a8774a8bbb8aee2f2306d9a0bd01fa4f57e1034e93097139",
+      "contact_sheets_rendered": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png",
+        "contact-10.png",
+        "contact-11.png"
+      ],
+      "enlarged_pages_rendered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        16,
+        17,
+        24,
+        25,
+        40,
+        55,
+        71,
+        82,
+        83,
+        94,
+        96,
+        98,
+        101,
+        103,
+        104,
+        120,
+        132,
+        133,
+        135,
+        139,
+        143,
+        145,
+        146,
+        148,
+        152,
+        156,
+        158,
+        159,
+        161,
+        166,
+        171,
+        173,
+        174,
+        194,
+        195,
+        211,
+        225,
+        227,
+        232,
+        238,
+        240,
+        241,
+        243,
+        248,
+        253,
+        255,
+        256,
+        258,
+        262,
+        267,
+        269,
+        270,
+        272,
+        278,
+        285,
+        287,
+        288,
+        289,
+        298,
+        299,
+        301,
+        303,
+        304,
+        306,
+        307,
+        308,
+        311,
+        314,
+        326,
+        342,
+        344,
+        349,
+        354,
+        356,
+        357,
+        373,
+        389,
+        391,
+        395,
+        400,
+        402,
+        403,
+        404,
+        419,
+        443,
+        445,
+        450,
+        455,
+        457,
+        458,
+        473,
+        475,
+        480,
+        486,
+        488,
+        489,
+        605,
+        653
+      ],
       "contact_sheets_actually_viewed": [
         "contact-01.png",
         "contact-02.png",
@@ -1150,8 +1292,7 @@
         "contact-10.png",
         "contact-11.png"
       ],
-      "all_pages_contact_reviewed": true,
-      "thumbnail_pages_viewed": 650,
+      "thumbnail_pages_viewed": 653,
       "enlarged_pages_actually_viewed": [
         1,
         2,
@@ -1169,75 +1310,104 @@
         82,
         83,
         94,
+        96,
+        98,
+        101,
+        103,
         104,
         120,
         132,
         133,
+        135,
+        139,
+        143,
         145,
-        157,
+        146,
+        148,
+        152,
+        156,
+        158,
+        159,
         161,
-        172,
+        166,
+        171,
+        173,
         174,
-        182,
-        190,
-        191,
-        192,
-        193,
+        194,
         195,
-        201,
-        207,
-        208,
-        209,
         211,
-        216,
-        221,
-        222,
-        223,
-        239,
-        254,
-        268,
-        286,
+        225,
+        227,
+        232,
+        238,
+        240,
+        241,
+        243,
+        248,
+        253,
+        255,
+        256,
+        258,
+        262,
+        267,
+        269,
+        270,
+        272,
+        278,
+        285,
         287,
-        296,
-        297,
+        288,
+        289,
+        298,
         299,
         301,
-        302,
+        303,
         304,
-        305,
         306,
-        309,
-        312,
-        324,
-        340,
-        355,
-        371,
-        387,
-        401,
+        307,
+        308,
+        311,
+        314,
+        326,
+        342,
+        344,
+        349,
+        354,
+        356,
+        357,
+        373,
+        389,
+        391,
+        395,
+        400,
         402,
-        417,
-        441,
-        456,
+        403,
+        404,
+        419,
+        443,
+        445,
+        450,
+        455,
+        457,
         458,
-        463,
-        469,
-        470,
-        471,
+        473,
+        475,
+        480,
         486,
-        531,
-        602,
-        610,
-        626,
-        650
+        488,
+        489,
+        605,
+        653
       ],
-      "method": "逐张查看全卷11张缩略联系表，并在19张放大拼图中检查76页。首次看页发现卷首仍称10月修订为“本轮”，由排版源修正两处版本文字，重新导出、自动校核及渲染。重看有变化的首张联系表和第1—4页拼图；其余联系表和放大拼图与已核看图像逐一比对，文件哈希一致。",
-      "result": "第1—2页已区分10月和11月的修订范围。第208页和222页是前章末注续页。第296、297页是一组木刻，九幅插图与说明相邻。双栏索引完整，实际查看范围未见裁切或遮盖。"
-    }
+      "observations": "逐张看完覆盖653页的11张联系表，26张放大拼图实看104页。阅读说明第2页已列本轮范围；171页保留原注27的编辑性说明及可见呼应，298—299页两幅木刻与图说相连，301、303、304、306—308、311页的绘画及雕塑照片均完整。第488页末注和489页书目衔接，605及653页双栏索引清楚，未见正文出界、重叠或图注错位。"
+    },
+    "internal_links": 7533
   },
-  "final_checked_at": "2026-11-27T19:19:01+08:00",
+  "final_checked_at": "2026-11-28T00:20:25+08:00",
   "conversion_issues_explained": {
     "p210-27": "原书该注未见正文呼应；保留原注，并已有明确标记的译校呼应，未丢弃原注。"
   },
   "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。",
-  "current_round_report": "../reports/optimization/volume6-p0.json"
+  "current_round_report": "../reports/optimization/volume6-p1.json",
+  "last_updated": "2026-11-28T00:20:25+08:00"
 }
