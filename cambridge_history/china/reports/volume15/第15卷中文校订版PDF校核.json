@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "date": "2026-11-09",
+  "date": "2026-11-28",
   "formal_pdf": {
     "path": "output/pdf/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.pdf",
     "pages": 873,
-    "bytes": 7629100,
-    "sha256": "ecedb270b56fc93c55eebbd4ea01b3799591cb24468c0c0f5e701a1ad8d9da5a"
+    "bytes": 7629227,
+    "sha256": "8947a049741f5ee87c20e3baa98098e96e83c1e58feb483122b84e2dbb1a0a21"
   },
   "verified_candidate": {
-    "path": "tmp/volume15/pdfs/full-release-final/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.pdf",
-    "sha256": "ecedb270b56fc93c55eebbd4ea01b3799591cb24468c0c0f5e701a1ad8d9da5a",
-    "bytes": 7629100
+    "path": "tmp/volume15/pdfs/local-review/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.pdf",
+    "sha256": "8947a049741f5ee87c20e3baa98098e96e83c1e58feb483122b84e2dbb1a0a21",
+    "bytes": 7629227
   },
   "scope": "第1章另版补译；第2—12章、卷首、分部页、尾声、附录、书目述评及参考书目。",
   "coverage": {
@@ -29,13 +29,13 @@
   "inputs": [
     {
       "path": "第十五卷/卷首（中文）.md",
-      "sha256": "3c8d44eec7b3e9a2d6713a977ec0c98e084214a4738e03487cce255f5d446b5a",
-      "bytes": 40124
+      "sha256": "8721fdb09e27b5b2427886bc0eb1e08f0ad75e09db5c435c929611e0cf996ea3",
+      "bytes": 40127
     },
     {
       "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·中文）.md",
-      "sha256": "78598df78a150f04a0e329586c3c50d02ab66d3aa3a06cf91df6555827e98268",
-      "bytes": 265154
+      "sha256": "ae26b1f00039a873125f286a87354b28414252c9fea1256578d728ebd640ce9f",
+      "bytes": 265076
     },
     {
       "path": "第十五卷/第一部分 文化大革命：中国陷入动荡，1966—1969年（中文）.md",
@@ -59,8 +59,8 @@
     },
     {
       "path": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
-      "sha256": "fd4cc6638882fdf02ee32c2c4a8299b7d868b3829f3fa1b0fcc58f3213251fe4",
-      "bytes": 250859
+      "sha256": "b4fd18ed612ae68c184a0eef7c468db87e55b0c7d6111451f33caacd9a921628",
+      "bytes": 250841
     },
     {
       "path": "第十五卷/第05章 向美国开放（中文）.md",
@@ -74,13 +74,13 @@
     },
     {
       "path": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
-      "sha256": "3c5a5b75e021c6e1ce4c024658273ed04e8386e0309b6678189bea7fec265ed7",
-      "bytes": 159268
+      "sha256": "bc5bdcc8d01a1e8924feac352854c3a79c86c6fc18a2a6079b54960bfed342a8",
+      "bytes": 159166
     },
     {
       "path": "第十五卷/第07章 教育（中文）.md",
-      "sha256": "8efaa89d8a60482ef7c234f9dc5f20bc7cf2a09d6db7ea69f972851df19076b2",
-      "bytes": 124417
+      "sha256": "3bfe0579b86df176b8e1dd29d5900541c91ca7feb2db562fcd9c14f2ea8969bf",
+      "bytes": 124486
     },
     {
       "path": "第十五卷/第08章 创作与政治（中文）.md",
@@ -94,8 +94,8 @@
     },
     {
       "path": "第十五卷/第09章 共产主义体制下的农村（中文）.md",
-      "sha256": "96b437925c0e66020c603be0a03423c251b5a60335495d939269754d47241147",
-      "bytes": 142386
+      "sha256": "e725fc12730cc20d8d7c7da2f3a7296049f07e1164c6814a3a34583ac1b99a01",
+      "bytes": 142389
     },
     {
       "path": "第十五卷/第10章 中华人民共和国的城市生活（中文）.md",
@@ -140,12 +140,12 @@
   ],
   "collection": {
     "path": "第十五卷/15 中华人民共和国下册（中文合订稿·缺索引·第1章另附补译）.md",
-    "sha256": "59f6b3a6a345c3c664477649a6c4caf49695a35b4c9258a1305887bf31d735bf",
-    "bytes": 2560863
+    "sha256": "6173ebac55f950ff4e61a47edb3a408cfb1f1510456c4df89ec0bdaf92c74d19",
+    "bytes": 2560740
   },
   "reading_page_map": {
     "path": "data/volume15/阅读页码映射.json",
-    "sha256": "c4772a238d994306549bb6d8fabe7f3b798fb7e5cb76978f9a8b311a04a72694",
+    "sha256": "15866ef6a19edccc4db1f29ba02f794b5c21c601e3ddd0dca23d2c75963fcb90",
     "bytes": 176777
   },
   "automatic": {
@@ -155,6 +155,7 @@
     "text_units_not_found": 0,
     "source_markdown_units_checked": 12699,
     "source_markdown_units_not_found": 0,
+    "source_anchors": 2808,
     "named_destinations": 6416,
     "notes": 1624,
     "note_references": 1686,
@@ -285,15 +286,16 @@
         "subtype": "/TrueType"
       }
     },
+    "text_coverage_method": "Cropped geometric extraction; source table cells may additionally match consecutive content-stream text when wrapped headers interleave geometrically.",
     "build_record": {
-      "path": "tmp/volume15/pdfs/full-release-final/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.build.json",
-      "sha256": "ec739a41aaa4eea0a8de0821304b2d36891ff9710403d2f89e82e580b527f1d6",
-      "bytes": 2564474
+      "path": "tmp/volume15/pdfs/local-review/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.build.json",
+      "sha256": "ba2fa0b8be2fcd13900cee01b5af58081528f2df582c580321cf4ab77d6c69bc",
+      "bytes": 2564342
     },
     "detailed_qa": {
-      "path": "tmp/volume15/pdfs/full-release-final/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.qa.json",
-      "sha256": "3ec954cab87b3b3bc14acb4d629f4159971e91b7c00ffa70a827b2f7ea4cf691",
-      "bytes": 7637
+      "path": "tmp/volume15/pdfs/local-review/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.qa.json",
+      "sha256": "6b1ed8069b180e57898a0b4ebfda55194d86b5c8a7b7575fe88c9fb56f937192",
+      "bytes": 7625
     },
     "missing_glyphs": {},
     "embedded_image_verification": {
@@ -435,344 +437,256 @@
   },
   "visual": {
     "passed": true,
-    "pdf_sha256": "ecedb270b56fc93c55eebbd4ea01b3799591cb24468c0c0f5e701a1ad8d9da5a",
+    "pdf_sha256": "8947a049741f5ee87c20e3baa98098e96e83c1e58feb483122b84e2dbb1a0a21",
+    "comparison_pdf_sha256": "ecedb270b56fc93c55eebbd4ea01b3799591cb24468c0c0f5e701a1ad8d9da5a",
     "comparison_record": {
-      "path": "tmp/volume15/pdfs/full-release-final/visual/release-visual-inventory.json",
-      "sha256": "af50cb347f24ddd3763a93e4777df8065583d3f79a2c4cc65e28fd255b350165",
-      "bytes": 1390
+      "path": "tmp/volume15/optimization/visual/inventory.json",
+      "sha256": "85b0bcdcc3e67dfb0d8c250c634ae460e0d16fdb784f6068ccf30e1d92434d45",
+      "bytes": 15162
     },
-    "initial_version": {
-      "sha256": "489851285909aa7179f3833035e7189714cd3dcd2fc5f7ab03f32e92f1a28308",
-      "pages": 873,
-      "render_inventory": {
-        "path": "tmp/volume15/pdfs/full-review-final/visual/render-inventory.json",
-        "sha256": "39ed521a3dcc3a99b8a56b1eb97a368a0a8ea95cfff7d86947e913c633b86a19",
-        "bytes": 4887
-      },
-      "actual_contact_count": 44,
-      "actual_contact_page_ranges": [
-        [
-          1,
-          20
-        ],
-        [
-          21,
-          40
-        ],
-        [
-          41,
-          60
-        ],
-        [
-          61,
-          80
-        ],
-        [
-          81,
-          100
-        ],
-        [
-          101,
-          120
-        ],
-        [
-          121,
-          140
-        ],
-        [
-          141,
-          160
-        ],
-        [
-          161,
-          180
-        ],
-        [
-          181,
-          200
-        ],
-        [
-          201,
-          220
-        ],
-        [
-          221,
-          240
-        ],
-        [
-          241,
-          260
-        ],
-        [
-          261,
-          280
-        ],
-        [
-          281,
-          300
-        ],
-        [
-          301,
-          320
-        ],
-        [
-          321,
-          340
-        ],
-        [
-          341,
-          360
-        ],
-        [
-          361,
-          380
-        ],
-        [
-          381,
-          400
-        ],
-        [
-          401,
-          420
-        ],
-        [
-          421,
-          440
-        ],
-        [
-          441,
-          460
-        ],
-        [
-          461,
-          480
-        ],
-        [
-          481,
-          500
-        ],
-        [
-          501,
-          520
-        ],
-        [
-          521,
-          540
-        ],
-        [
-          541,
-          560
-        ],
-        [
-          561,
-          580
-        ],
-        [
-          581,
-          600
-        ],
-        [
-          601,
-          620
-        ],
-        [
-          621,
-          640
-        ],
-        [
-          641,
-          660
-        ],
-        [
-          661,
-          680
-        ],
-        [
-          681,
-          700
-        ],
-        [
-          701,
-          720
-        ],
-        [
-          721,
-          740
-        ],
-        [
-          741,
-          760
-        ],
-        [
-          761,
-          780
-        ],
-        [
-          781,
-          800
-        ],
-        [
-          801,
-          820
-        ],
-        [
-          821,
-          840
-        ],
-        [
-          841,
-          860
-        ],
-        [
-          861,
-          873
-        ]
-      ],
-      "actual_zoom_pages": [
-        1,
-        2,
-        7,
-        10,
-        17,
-        24,
-        25,
-        26,
-        112,
-        197,
-        270,
-        352,
-        407,
-        483,
-        524,
-        542,
-        586,
-        626,
-        414,
-        431,
-        512,
-        676,
-        734,
-        739,
-        741,
-        742,
-        743,
-        785,
-        873
+    "same_page_pixel_comparison": "同一渲染器以72 dpi逐页比较全卷前后RGB像素。",
+    "identical_pages": 808,
+    "changed_pages": [
+      1,
+      4,
+      11,
+      47,
+      54,
+      56,
+      61,
+      65,
+      74,
+      81,
+      86,
+      92,
+      94,
+      95,
+      278,
+      287,
+      290,
+      291,
+      293,
+      299,
+      301,
+      304,
+      309,
+      318,
+      323,
+      328,
+      410,
+      411,
+      443,
+      446,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      462,
+      463,
+      465,
+      466,
+      483,
+      487,
+      491,
+      495,
+      500,
+      506,
+      514,
+      515,
+      517,
+      518,
+      547,
+      548,
+      550,
+      558,
+      559,
+      563,
+      567,
+      569,
+      573,
+      574,
+      575,
+      576,
+      578,
+      579
+    ],
+    "named_destination_page_changes": {
+      "pdf-448": [
+        457,
+        456
       ]
     },
-    "final_version": {
-      "pixel_identical_pages": 868,
-      "changed_pages": [
-        483,
-        524,
-        626,
-        685,
-        873
-      ],
-      "named_destination_page_changes": {},
-      "generated_contact_ranges": [
-        [
-          481,
-          500,
-          "pages-481-500.png"
-        ],
-        [
-          521,
-          540,
-          "pages-521-540.png"
-        ],
-        [
-          621,
-          640,
-          "pages-621-640.png"
-        ],
-        [
-          681,
-          700,
-          "pages-681-700.png"
-        ],
-        [
-          861,
-          873,
-          "pages-861-873.png"
-        ]
-      ],
-      "actual_viewed_final_contact_ranges": [],
-      "generated_zoom_pages": [
-        1,
-        2,
-        7,
-        10,
-        14,
-        17,
-        24,
-        25,
-        26,
-        97,
-        111,
-        112,
-        113,
-        142,
-        143,
-        197,
-        222,
-        223,
-        269,
-        270,
-        352,
-        381,
-        406,
-        407,
-        408,
-        414,
-        416,
-        417,
-        431,
-        437,
-        439,
-        483,
-        512,
-        524,
-        541,
-        542,
-        579,
-        586,
-        626,
-        659,
-        676,
-        683,
-        684,
-        685,
-        686,
-        728,
-        733,
-        734,
-        739,
-        741,
-        742,
-        743,
-        785,
-        866,
-        873
-      ],
-      "actual_zoom_pages": [
-        1,
-        2,
-        10,
-        408,
-        483,
-        524,
-        626,
-        685,
-        686,
-        733,
-        739,
-        742,
-        785,
-        873
-      ]
+    "generated_contact_sheets": 17,
+    "actual_contact_sheets_viewed": 17,
+    "actual_thumbnail_pages_viewed": [
+      1,
+      873
+    ],
+    "generated_detail_sheets": 18,
+    "actual_detail_sheets_viewed": 18,
+    "actual_detail_pages": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      10,
+      11,
+      14,
+      17,
+      24,
+      25,
+      26,
+      47,
+      54,
+      56,
+      61,
+      65,
+      74,
+      81,
+      86,
+      92,
+      94,
+      95,
+      97,
+      111,
+      112,
+      142,
+      197,
+      223,
+      269,
+      270,
+      278,
+      287,
+      290,
+      291,
+      293,
+      299,
+      301,
+      304,
+      309,
+      318,
+      323,
+      328,
+      352,
+      389,
+      406,
+      407,
+      410,
+      411,
+      414,
+      431,
+      443,
+      446,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      462,
+      463,
+      465,
+      466,
+      483,
+      487,
+      491,
+      495,
+      500,
+      506,
+      512,
+      514,
+      515,
+      517,
+      518,
+      524,
+      541,
+      542,
+      547,
+      548,
+      550,
+      558,
+      559,
+      563,
+      567,
+      569,
+      573,
+      574,
+      575,
+      576,
+      578,
+      579,
+      586,
+      626,
+      659,
+      676,
+      684,
+      685,
+      728,
+      733,
+      734,
+      739,
+      741,
+      743,
+      785,
+      873
+    ],
+    "actual_single_page_zoom": [
+      290,
+      408,
+      411,
+      456,
+      579,
+      733
+    ],
+    "visual_evidence_files": {
+      "all-01.jpg": "781fb14ebf559cb01c64f35f9f8f4f9ed325a22a22d495bb93b9b560d1ce9e09",
+      "all-02.jpg": "b37e9a89c9f5f0cdc427c80726b4efd4d9d0bfd62c7fbf2a2dfff2209ec3b359",
+      "all-03.jpg": "58772d11217e75e04b0a6ea8c43880f2b2dcb31c1492412af8b06b0434cebf1c",
+      "all-04.jpg": "b495d0f1f742f31c59e16a08d99d37b23a862dab30365c8de7afdc3e352d1651",
+      "all-05.jpg": "8a88d379d718e87c4463a686fd4875d2000ef9b937c0f9d77ec5abe940fc8f76",
+      "all-06.jpg": "06e824ce43ca3fe4f03e7208f95b994952c240736245d9a82a44cb8056d56216",
+      "all-07.jpg": "74062e97853f8c2d587d252acb7529d789698575e1a651244037c2a9365ad28c",
+      "all-08.jpg": "d6d454663b1df020de4cd0c0f1a776d1b8a0a66c1a48ce632220510ff5c320ab",
+      "all-09.jpg": "795adfd64b7ceaa2c8ea18dbbd93f3592fc16d266bf2f23de8579525021dcce8",
+      "all-10.jpg": "cd2bf69db837b03679eb4db65ce1b7b7f87621a8e164e20d83ec473de2ee1fb0",
+      "all-11.jpg": "6f40150381186a20edd46d50a8d5b42abe4910db21515a1a76590db09c660fd9",
+      "all-12.jpg": "7eaf041a068006f1e5984a2f7c813f81f16cc08d370529006d7f82de0cfe2868",
+      "all-13.jpg": "2ae349e7394a8b9fc66af216817c6f67e5ca790be8c721063bff86ef06349166",
+      "all-14.jpg": "a95ecdc2ce1d781744e0e1fb91b50dade2b252351b578cad10cd0006e9a3c750",
+      "all-15.jpg": "0f22cae2442855fa8d4640c23b9d3507293952c5001bfce2948c8301a7c0e0e5",
+      "all-16.jpg": "8d4a67820b4f0655eae03d0143202e6bf824145ab02732bb5e50e4c277e42ec9",
+      "all-17.jpg": "89ab42ba324c9b52165db61b5071846a2bbae136bbc2e38f58668897ccceb18b",
+      "detail-01.jpg": "c75a401b26cb5ff8e304d0209a27bc674b4fe7e858e1e35752bc885da11a19fd",
+      "detail-02.jpg": "5851cedcab8141e0a25dd780aa54ef41e8f28d7f0b5276daffc782d8c35d9176",
+      "detail-03.jpg": "7866efe3ee7fe1d44e204709e5f743ef13abeaf13b6d2c11d363d63956e6d6f7",
+      "detail-04.jpg": "e3332873e517330d0259489171812698b33167ca02e7d92e9c86bd951464e462",
+      "detail-05.jpg": "295755770119bda93b96316f1953aa041168209fe8c9794bf97587f6ebb8caab",
+      "detail-06.jpg": "d1724b95fe04bb0563408577f405b511bebd788dc07cc27b24a8816f28cb0a0d",
+      "detail-07.jpg": "8436fbba668d036c2b10c1b3e2f02cb59a7b0e08e6fccd92d6ae0f571009355b",
+      "detail-08.jpg": "54cc3110018dddb9e4b9be8e27ab432a5d9a42f34ac2409acedc4625147847b3",
+      "detail-09.jpg": "1d3684b4a31fb99465dc69cdd82d0ff2274cc3749838de59b157da235785151f",
+      "detail-10.jpg": "0fad0e75376a7ad704d9dc039d1891a94492a88e87315dc2e9c8e33aebbed461",
+      "detail-11.jpg": "1b914b6afe111e0d91c36056c7b2405e173994390390fd9a2da20f6e08acbc02",
+      "detail-12.jpg": "5a840b70539ad1c2d6dc59c22734b9ef8756b1bf363bf532ed3250f4d468908a",
+      "detail-13.jpg": "3813bb7980d6a29843fcc754d1da2bddcc1405dfa09c742e18d28d1fdd6bc7c9",
+      "detail-14.jpg": "ce48618110acd2f8040cfb102a23252877c3d855b8cbaab8fb4cc13489cfd473",
+      "detail-15.jpg": "799fb1fd7712158d42bf95b8e71011d2dd9ad633d58b6bc15d760ecdf3eb843a",
+      "detail-16.jpg": "abd16eb7bc7abf7db7107a08f19768580f89589a5ace4d7782ccfec7833ace65",
+      "detail-17.jpg": "3a264b51875ad236410dc5976782e6c1240b2a148749cc2578a0735c76e51513",
+      "detail-18.jpg": "0cbe5dacea7d5ccbbb432768b556e86fd00cc30506fbfc647cde019b9c1cf369",
+      "zoom-290.jpg": "7482ed973ec025b5a0f0e97e9ecc132a48409e56dc816b972925c6bd75e08275",
+      "zoom-408.jpg": "d46d8e244af2f10c51a56430350f5a883073d346962dcfb312b45e0e78985f0e",
+      "zoom-411.jpg": "f86a53a12acbfe5c20860af2099e82758ffb2e0ec0e939944801cefe27c6ed89",
+      "zoom-456.jpg": "906055eebd5d4dab27f89c18477912afe482c18616211ec65c41959e4ce4a887",
+      "zoom-579.jpg": "7a528f0dc8c7a6634b438d7b4870baf6c455a47d7531beb1d517c495224d94e9",
+      "zoom-733.jpg": "7ca5258246e90556266e1e92566df1261761b52c2d3d5cfcf83b779c964a0a90"
     },
-    "observations": "前版44张全卷联系表及29页放大图已实际查看；修正版所有5个变化页均逐页放大复查，另复查封面、阅读与原书目录、图7和图12、尾声原注、附录表及参考书目起页。所查页未见裁切、异常空白、重叠或文字越界。图7清晰度受出版方预览限制。"
+    "observations": "全卷17张缩略联系表和18张较大六页拼图逐张目视。65个变化页均入细看范围，另检封面、两套目录、章节起始、原注、跨页表格与书目首末。第290页进一步理顺主语后重新试排和渲染，复看三个有差异的图像文件，其余38张已看图逐字节相同。阅读第408页显示图7固有的低清限制，表8行列、尾声缺注4说明和原书页448的新定位可读。未见新裁切、重叠或文字越界。"
   },
   "translation_review": {
     "path": "reports/volume15/全卷术语及合订前校订.json",
@@ -805,5 +719,20 @@
     "尾声原注4释文缺失，保留说明。"
   ],
   "independent_professional_review": false,
-  "review_limit": "按章翻译及中文通读，原文重点复核、原注图表和来源结构核对，另做整卷定向术语及排版校核；未做独立专业逐句复审。"
+  "review_limit": "按章翻译及中文通读，原文重点复核、原注图表和来源结构核对，另做整卷定向术语及排版校核；未做独立专业逐句复审。",
+  "previous_edition": {
+    "formal_pdf": {
+      "path": "output/pdf/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.pdf",
+      "pages": 873,
+      "bytes": 7629100,
+      "sha256": "ecedb270b56fc93c55eebbd4ea01b3799591cb24468c0c0f5e701a1ad8d9da5a"
+    },
+    "review_record_sha256": "0769ddce5a07da6234fdb007a30f5c5122b4608e9223a8f7c848d2520f806ab1",
+    "base_commit": "0dc3a496bdc0e22b71aec637007173c61997f42e"
+  },
+  "language_revision": {
+    "path": "reports/volume15/五章句读修订.json",
+    "sha256": "7587814654739bdba800b037fb38f0b01c1ffbe0eb0de6a365f26f4c30b5433a",
+    "bytes": 22348
+  }
 }

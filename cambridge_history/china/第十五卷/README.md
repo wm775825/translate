@@ -4,6 +4,8 @@
 
 译文已按章通读并重点对照原文，完成全卷术语整理。PDF经文字覆盖、目录与原注链接、字体、图像和版面检查，核验记录见[正式PDF校核](<../reports/volume15/第15卷中文校订版PDF校核.json>)。[中文合订稿](<15 中华人民共和国下册（中文合订稿·缺索引·第1章另附补译）.md>)与[原书至中文阅读页映射](<../data/volume15/阅读页码映射.json>)一并保存；分章中文稿仍是维护源。
 
+2026年11月28日修订第7、9、6、4章及另版补译第1章的句读和少数直译措辞，共62处。卷首原书目录同步第6章小节标题。新版仍为873页，65个变化页已逐页查看。逐章前后指标、来源页锚和修订对照见[五章句读修订](<../reports/volume15/五章句读修订.json>)。
+
 ## 分章与卷首卷末维护稿
 
 - [第1章中文维护稿（补译）](<第01章 毛泽东思想：1949—1976（补译·中文）.md>)：已译补充源物理105—203页，即书内95—193页，264条原注完整保留；已完成章节整理和阶段PDF核验，非独立专业精校。
@@ -53,7 +55,7 @@
 ```powershell
 python -X utf8 scripts/extract_volume15.py
 python -X utf8 scripts/audit_volume15.py
-python -X utf8 scripts/build_volume15_stage.py --edition --date 2026-11-09 --output 'tmp/volume15/pdfs/local-review/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.pdf'
+python -X utf8 scripts/build_volume15_stage.py --edition --date 2026-11-28 --output 'tmp/volume15/pdfs/local-review/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.pdf'
 python -X utf8 scripts/qa_volume15_stage.py 'tmp/volume15/pdfs/local-review/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.build.json'
 ```
 

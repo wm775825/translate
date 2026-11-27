@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "generated_by": "scripts/check_volume15.py",
-  "checked_at": "2026-11-09T09:05:57.146535+08:00",
+  "checked_at": "2026-11-28T01:48:09.165501+08:00",
   "passed": true,
   "current_chapter": {
     "number": 12,
@@ -106,7 +106,7 @@
     {
       "path": "第十五卷/卷首（中文）.md",
       "number": null,
-      "sha256": "3c8d44eec7b3e9a2d6713a977ec0c98e084214a4738e03487cce255f5d446b5a",
+      "sha256": "8721fdb09e27b5b2427886bc0eb1e08f0ad75e09db5c435c929611e0cf996ea3",
       "source_anchors": {
         "main": {
           "first": 1,
@@ -317,7 +317,7 @@
     {
       "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·中文）.md",
       "number": 1,
-      "sha256": "78598df78a150f04a0e329586c3c50d02ab66d3aa3a06cf91df6555827e98268",
+      "sha256": "ae26b1f00039a873125f286a87354b28414252c9fea1256578d728ebd640ce9f",
       "source_anchors": {
         "schram": {
           "first": 105,
@@ -2084,7 +2084,7 @@
     {
       "path": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
       "number": 4,
-      "sha256": "fd4cc6638882fdf02ee32c2c4a8299b7d868b3829f3fa1b0fcc58f3213251fe4",
+      "sha256": "b4fd18ed612ae68c184a0eef7c468db87e55b0c7d6111451f33caacd9a921628",
       "source_anchors": {
         "main": {
           "first": 227,
@@ -3233,7 +3233,7 @@
     {
       "path": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
       "number": 6,
-      "sha256": "3c5a5b75e021c6e1ce4c024658273ed04e8386e0309b6678189bea7fec265ed7",
+      "sha256": "bc5bdcc8d01a1e8924feac352854c3a79c86c6fc18a2a6079b54960bfed342a8",
       "source_anchors": {
         "main": {
           "first": 397,
@@ -3479,7 +3479,7 @@
     {
       "path": "第十五卷/第07章 教育（中文）.md",
       "number": 7,
-      "sha256": "8efaa89d8a60482ef7c234f9dc5f20bc7cf2a09d6db7ea69f972851df19076b2",
+      "sha256": "3bfe0579b86df176b8e1dd29d5900541c91ca7feb2db562fcd9c14f2ea8969bf",
       "source_anchors": {
         "main": {
           "first": 462,
@@ -3768,7 +3768,7 @@
     {
       "path": "第十五卷/第09章 共产主义体制下的农村（中文）.md",
       "number": 9,
-      "sha256": "96b437925c0e66020c603be0a03423c251b5a60335495d939269754d47241147",
+      "sha256": "e725fc12730cc20d8d7c7da2f3a7296049f07e1164c6814a3a34583ac1b99a01",
       "source_anchors": {
         "main": {
           "first": 541,
@@ -4922,7 +4922,7 @@
         ],
         "notes": 264,
         "status": "另版补译全文完成，分块原文回看及中文通读、术语整理、结构校核和阶段PDF自动与实际视觉检查完成；非独立专业精校",
-        "markdown_sha256": "78598df78a150f04a0e329586c3c50d02ab66d3aa3a06cf91df6555827e98268",
+        "markdown_sha256": "ae26b1f00039a873125f286a87354b28414252c9fea1256578d728ebd640ce9f",
         "same_edition_original_restored": false
       }
     ]
@@ -4930,8 +4930,8 @@
   "stage_pdf": null,
   "formal_pdf": {
     "path": "output/pdf/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.pdf",
-    "sha256": "ecedb270b56fc93c55eebbd4ea01b3799591cb24468c0c0f5e701a1ad8d9da5a",
-    "bytes": 7629100,
+    "sha256": "8947a049741f5ee87c20e3baa98098e96e83c1e58feb483122b84e2dbb1a0a21",
+    "bytes": 7629227,
     "roles": [
       "formal_pdf"
     ],
@@ -4943,8 +4943,8 @@
   "bound_files": [
     {
       "path": "第十五卷/翻译进度.json",
-      "sha256": "cdd2d18ca5c7a97439aa7cc10ccfeee1226d830152eff2eb4ea40507d8210197",
-      "bytes": 24122,
+      "sha256": "5b0669c55bc8016cc56085d5f8f8ae0213a1810920bec7ac21570f4fbc3164a5",
+      "bytes": 25016,
       "roles": [
         "translation_progress"
       ]
@@ -5015,8 +5015,8 @@
     },
     {
       "path": "第十五卷/卷首（中文）.md",
-      "sha256": "3c8d44eec7b3e9a2d6713a977ec0c98e084214a4738e03487cce255f5d446b5a",
-      "bytes": 40124,
+      "sha256": "8721fdb09e27b5b2427886bc0eb1e08f0ad75e09db5c435c929611e0cf996ea3",
+      "bytes": 40127,
       "roles": [
         "chinese_editing_source"
       ]
@@ -5047,8 +5047,8 @@
     },
     {
       "path": "第十五卷/第01章 毛泽东思想：1949—1976（补译·中文）.md",
-      "sha256": "78598df78a150f04a0e329586c3c50d02ab66d3aa3a06cf91df6555827e98268",
-      "bytes": 265154,
+      "sha256": "ae26b1f00039a873125f286a87354b28414252c9fea1256578d728ebd640ce9f",
+      "bytes": 265076,
       "roles": [
         "chinese_editing_source"
       ]
@@ -5111,8 +5111,8 @@
     },
     {
       "path": "第十五卷/第04章 毛泽东的接班问题与毛主义的终结（中文）.md",
-      "sha256": "fd4cc6638882fdf02ee32c2c4a8299b7d868b3829f3fa1b0fcc58f3213251fe4",
-      "bytes": 250859,
+      "sha256": "b4fd18ed612ae68c184a0eef7c468db87e55b0c7d6111451f33caacd9a921628",
+      "bytes": 250841,
       "roles": [
         "chinese_editing_source"
       ]
@@ -5135,8 +5135,8 @@
     },
     {
       "path": "第十五卷/第06章 中国经济政策及其成效（中文）.md",
-      "sha256": "3c5a5b75e021c6e1ce4c024658273ed04e8386e0309b6678189bea7fec265ed7",
-      "bytes": 159268,
+      "sha256": "bc5bdcc8d01a1e8924feac352854c3a79c86c6fc18a2a6079b54960bfed342a8",
+      "bytes": 159166,
       "roles": [
         "chinese_editing_source"
       ]
@@ -5183,8 +5183,8 @@
     },
     {
       "path": "第十五卷/第07章 教育（中文）.md",
-      "sha256": "8efaa89d8a60482ef7c234f9dc5f20bc7cf2a09d6db7ea69f972851df19076b2",
-      "bytes": 124417,
+      "sha256": "3bfe0579b86df176b8e1dd29d5900541c91ca7feb2db562fcd9c14f2ea8969bf",
+      "bytes": 124486,
       "roles": [
         "chinese_editing_source"
       ]
@@ -5199,8 +5199,8 @@
     },
     {
       "path": "第十五卷/第09章 共产主义体制下的农村（中文）.md",
-      "sha256": "96b437925c0e66020c603be0a03423c251b5a60335495d939269754d47241147",
-      "bytes": 142386,
+      "sha256": "e725fc12730cc20d8d7c7da2f3a7296049f07e1164c6814a3a34583ac1b99a01",
+      "bytes": 142389,
       "roles": [
         "chinese_editing_source"
       ]
@@ -5287,31 +5287,31 @@
     },
     {
       "path": "output/pdf/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.pdf",
-      "sha256": "ecedb270b56fc93c55eebbd4ea01b3799591cb24468c0c0f5e701a1ad8d9da5a",
-      "bytes": 7629100,
+      "sha256": "8947a049741f5ee87c20e3baa98098e96e83c1e58feb483122b84e2dbb1a0a21",
+      "bytes": 7629227,
       "roles": [
         "formal_pdf"
       ]
     },
     {
       "path": "reports/volume15/第15卷中文校订版PDF校核.json",
-      "sha256": "0769ddce5a07da6234fdb007a30f5c5122b4608e9223a8f7c848d2520f806ab1",
-      "bytes": 21109,
+      "sha256": "d164c534783925c46a24ccc3ed154a07ec4a0744478cd459e33b175c2d6feafa",
+      "bytes": 23634,
       "roles": [
         "formal_pdf_review"
       ]
     },
     {
       "path": "第十五卷/15 中华人民共和国下册（中文合订稿·缺索引·第1章另附补译）.md",
-      "sha256": "59f6b3a6a345c3c664477649a6c4caf49695a35b4c9258a1305887bf31d735bf",
-      "bytes": 2560863,
+      "sha256": "6173ebac55f950ff4e61a47edb3a408cfb1f1510456c4df89ec0bdaf92c74d19",
+      "bytes": 2560740,
       "roles": [
         "collection"
       ]
     },
     {
       "path": "data/volume15/阅读页码映射.json",
-      "sha256": "c4772a238d994306549bb6d8fabe7f3b798fb7e5cb76978f9a8b311a04a72694",
+      "sha256": "15866ef6a19edccc4db1f29ba02f794b5c21c601e3ddd0dca23d2c75963fcb90",
       "bytes": 176777,
       "roles": [
         "reading_page_map"
@@ -5319,8 +5319,8 @@
     },
     {
       "path": "第十五卷/README.md",
-      "sha256": "e6dcb678f3fdb346ccc22f3ad303477403754805535c52427ff577756a41f267",
-      "bytes": 10052,
+      "sha256": "0e782d96f790af3f1deef81a9afaf513db1a13dc63d37354c0ab59298e4e86f0",
+      "bytes": 10382,
       "roles": [
         "volume_readme"
       ]

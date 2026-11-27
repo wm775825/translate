@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-09",
+  "date": "2026-11-28",
   "pdf": {
     "path": "output/pdf/15 中华人民共和国下册（中文校订版·缺索引·第1章另附补译）.pdf",
     "pages": 873,
-    "bytes": 7629100,
-    "sha256": "ecedb270b56fc93c55eebbd4ea01b3799591cb24468c0c0f5e701a1ad8d9da5a"
+    "bytes": 7629227,
+    "sha256": "8947a049741f5ee87c20e3baa98098e96e83c1e58feb483122b84e2dbb1a0a21"
   },
   "main_source_page_map": {
     "path": "data/volume15/page-map.json",
@@ -2722,7 +2722,7 @@
         {
           "source_pdf_page": 448,
           "original_printed_page": "526",
-          "reading_pdf_page": 457,
+          "reading_pdf_page": 456,
           "destination": "pdf-448"
         },
         {
