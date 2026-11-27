@@ -7,9 +7,9 @@
     211
   ],
   "chinese_file": "chapters/第07章 历史趋势（中文）.md",
-  "chinese_sha256": "f1f4a15b68c2be845d0b43caca40bc766f12b66f8c20f0424b866f1f4c05474d",
+  "chinese_sha256": "72e3aaa70eb5c5dc17fa197556ad2118df27cd0c79d4123f95b353653be0532f",
   "source_blocks_read_and_mapped": 14,
-  "chinese_characters": 2112,
+  "chinese_characters": 2217,
   "original_notes": 2,
   "translation_scope": "全部正文、标题与原注；实质性说明译成中文，纯书目信息保留原文。",
   "review_scope": {
@@ -40,5 +40,23 @@
     }
   ],
   "heading_hierarchy_checked": [],
-  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。"
+  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。",
+  "本轮优化": {
+    "范围": "通读本章中文，校订句读并回查疑难原文。",
+    "指标": {
+      "before": {
+        "ratio": 1.502,
+        "chars_per_clause": 10.04,
+        "commas_per_period": 3.22,
+        "short_clause_percent": 16.7
+      },
+      "after": {
+        "ratio": 1.579,
+        "chars_per_clause": 13.15,
+        "commas_per_period": 2.08,
+        "short_clause_percent": 11.0
+      }
+    },
+    "总记录": "reports/本轮译文优化.json"
+  }
 }

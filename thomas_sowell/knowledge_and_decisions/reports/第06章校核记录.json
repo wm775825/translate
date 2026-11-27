@@ -7,9 +7,9 @@
     205
   ],
   "chinese_file": "chapters/第06章 总览（中文）.md",
-  "chinese_sha256": "b41d8cb5e3b6ddbfa0fdec8c1635bd13bd96403a84337c88b4bac436cb221917",
+  "chinese_sha256": "f14925ef7974a8ed6d20721d640415996591ddb455abe7b0a78e46aa83863505",
   "source_blocks_read_and_mapped": 35,
-  "chinese_characters": 6170,
+  "chinese_characters": 6299,
   "original_notes": 16,
   "translation_scope": "全部正文、标题与原注；实质性说明译成中文，纯书目信息保留原文。",
   "review_scope": {
@@ -105,5 +105,23 @@
     "issue": "重读原文，对照第十章intelligence与intellectual process之别，将三个intellectual译法统一为智识，保留其他原意。"
   },
   "heading_hierarchy_checked": [],
-  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。"
+  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。",
+  "本轮优化": {
+    "范围": "通读本章中文，校订句读并回查疑难原文。",
+    "指标": {
+      "before": {
+        "ratio": 1.513,
+        "chars_per_clause": 9.78,
+        "commas_per_period": 3.22,
+        "short_clause_percent": 17.0
+      },
+      "after": {
+        "ratio": 1.545,
+        "chars_per_clause": 11.74,
+        "commas_per_period": 2.45,
+        "short_clause_percent": 11.8
+      }
+    },
+    "总记录": "reports/本轮译文优化.json"
+  }
 }

@@ -7,10 +7,10 @@
     115
   ],
   "chinese_file": "chapters/第03章 经济权衡（中文）.md",
-  "chinese_sha256": "3e7609ceda7bc12c49ffa51b48fdf7879ca0ca3d91bd6ca9af3585d4a33e01f3",
+  "chinese_sha256": "e4a5981fab9f25022a847b91ef9fbba2e821de81939862c3d04948db967bb0c0",
   "source_blocks_read_and_mapped": 142,
   "source_english_words": 16393,
-  "chinese_characters": 25992,
+  "chinese_characters": 26003,
   "original_notes": 11,
   "translation_scope": "本章全部正文、标题和原注；解释性原注已译，纯书目信息保留原文。",
   "review_scope": {
@@ -172,5 +172,23 @@
       "markdown_level": 2
     }
   ],
-  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。"
+  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。",
+  "本轮优化": {
+    "范围": "全书检索后定点调整措辞和标点。",
+    "指标": {
+      "before": {
+        "ratio": 1.533,
+        "chars_per_clause": 11.61,
+        "commas_per_period": 2.55,
+        "short_clause_percent": 13.2
+      },
+      "after": {
+        "ratio": 1.533,
+        "chars_per_clause": 11.64,
+        "commas_per_period": 2.55,
+        "short_clause_percent": 13.1
+      }
+    },
+    "总记录": "reports/本轮译文优化.json"
+  }
 }

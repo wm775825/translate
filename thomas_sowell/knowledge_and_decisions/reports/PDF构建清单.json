@@ -1,9 +1,9 @@
 {
   "pdf": "output/pdf/知识与决策（中文校订版）.pdf",
-  "sha256": "6c069c73fa6d3e8d8cc4b62b54ac51c3b9885f2c056f06f5ed49609bf103f5fb",
-  "bytes": 2921168,
-  "pages": 376,
-  "markdown_sha256": "a56dc1a146e94dbd44cdfcb70ba7d728b9bc186dae2b13a26b7b97baa4caafc3",
+  "sha256": "784602b292b99157aef80031a004a3a6a46000e866c8d86c6607f40e2cb61286",
+  "bytes": 2980795,
+  "pages": 388,
+  "markdown_sha256": "8930c65a2a29a0152366134d82c5b226289fa9326f2bbf69d214d03cc4ead927",
   "original_notes": 1001,
   "note_references": 1002,
   "source_anchors": 568,
@@ -547,283 +547,283 @@
       "title": "言论自由",
       "key": "heading-088",
       "level": 1,
-      "page": 193
+      "page": 194
     },
     {
       "title": "种族",
       "key": "heading-089",
       "level": 1,
-      "page": 198
+      "page": 200
     },
     {
       "title": "州行为",
       "key": "heading-090",
       "level": 2,
-      "page": 199
+      "page": 201
     },
     {
       "title": "平权行动",
       "key": "heading-091",
       "level": 2,
-      "page": 201
+      "page": 203
     },
     {
       "title": "学校种族融合",
       "key": "heading-092",
       "level": 2,
-      "page": 208
+      "page": 212
     },
     {
       "title": "种族的特殊性",
       "key": "heading-093",
       "level": 2,
-      "page": 212
+      "page": 217
     },
     {
       "title": "犯罪",
       "key": "heading-094",
       "level": 1,
-      "page": 214
+      "page": 219
     },
     {
       "title": "犯罪率",
       "key": "heading-095",
       "level": 2,
-      "page": 217
+      "page": 222
     },
     {
       "title": "刑事法律程序",
       "key": "heading-096",
       "level": 2,
-      "page": 218
+      "page": 224
     },
     {
       "title": "刑罚",
       "key": "heading-097",
       "level": 2,
-      "page": 221
+      "page": 228
     },
     {
       "title": "宪法解释",
       "key": "heading-098",
       "level": 1,
-      "page": 226
+      "page": 235
     },
     {
       "title": "司法能动主义",
       "key": "heading-099",
       "level": 2,
-      "page": 227
+      "page": 236
     },
     {
       "title": "正当程序",
       "key": "heading-100",
       "level": 2,
-      "page": 231
+      "page": 241
     },
     {
       "title": "总结与含义",
       "key": "heading-101",
       "level": 1,
-      "page": 232
+      "page": 243
     },
     {
       "title": "第10章 政治领域的趋势",
       "key": "heading-102",
       "level": 0,
-      "page": 236
+      "page": 248
     },
     {
       "title": "政府的规模与活动范围",
       "key": "heading-103",
       "level": 1,
-      "page": 236
+      "page": 248
     },
     {
       "title": "规模",
       "key": "heading-104",
       "level": 2,
-      "page": 236
+      "page": 248
     },
     {
       "title": "极权主义",
       "key": "heading-105",
       "level": 2,
-      "page": 237
+      "page": 249
     },
     {
       "title": "宪政民主",
       "key": "heading-106",
       "level": 2,
-      "page": 244
+      "page": 256
     },
     {
       "title": "扩张权力的理由",
       "key": "heading-107",
       "level": 1,
-      "page": 252
+      "page": 264
     },
     {
       "title": "危机",
       "key": "heading-108",
       "level": 2,
-      "page": 252
+      "page": 264
     },
     {
       "title": "知识分子的政治作用",
       "key": "heading-109",
       "level": 1,
-      "page": 256
+      "page": 268
     },
     {
       "title": "智识过程",
       "key": "heading-110",
       "level": 2,
-      "page": 258
+      "page": 270
     },
     {
       "title": "作为社会阶层的知识分子",
       "key": "heading-111",
       "level": 2,
-      "page": 262
+      "page": 274
     },
     {
       "title": "“切合现实”",
       "key": "heading-112",
       "level": 2,
-      "page": 263
+      "page": 275
     },
     {
       "title": "权力",
       "key": "heading-113",
       "level": 2,
-      "page": 270
+      "page": 282
     },
     {
       "title": "知识分子的图景",
       "key": "heading-114",
       "level": 2,
-      "page": 272
+      "page": 284
     },
     {
       "title": "总结：受到围攻的自由",
       "key": "heading-115",
       "level": 1,
-      "page": 284
+      "page": 296
     },
     {
       "title": "军事“平衡”",
       "key": "heading-116",
       "level": 2,
-      "page": 286
+      "page": 298
     },
     {
       "title": "自由的未来",
       "key": "heading-117",
       "level": 2,
-      "page": 291
+      "page": 303
     },
     {
       "title": "原注",
       "key": "heading-118",
       "level": 0,
-      "page": 296
+      "page": 308
     },
     {
       "title": "1996年版序言原注",
       "key": "heading-119",
       "level": 1,
-      "page": 296
+      "page": 308
     },
     {
       "title": "知识的作用原注",
       "key": "heading-120",
       "level": 1,
-      "page": 297
+      "page": 309
     },
     {
       "title": "决策过程原注",
       "key": "heading-121",
       "level": 1,
-      "page": 297
+      "page": 309
     },
     {
       "title": "经济权衡原注",
       "key": "heading-122",
       "level": 1,
-      "page": 298
+      "page": 310
     },
     {
       "title": "社会权衡原注",
       "key": "heading-123",
       "level": 1,
-      "page": 299
+      "page": 311
     },
     {
       "title": "政治权衡原注",
       "key": "heading-124",
       "level": 1,
-      "page": 300
+      "page": 312
     },
     {
       "title": "总览原注",
       "key": "heading-125",
       "level": 1,
-      "page": 302
+      "page": 314
     },
     {
       "title": "历史趋势原注",
       "key": "heading-126",
       "level": 1,
-      "page": 303
+      "page": 315
     },
     {
       "title": "经济领域的趋势原注",
       "key": "heading-127",
       "level": 1,
-      "page": 303
+      "page": 315
     },
     {
       "title": "法律领域的趋势原注",
       "key": "heading-128",
       "level": 1,
-      "page": 310
+      "page": 322
     },
     {
       "title": "政治领域的趋势原注",
       "key": "heading-129",
       "level": 1,
-      "page": 327
+      "page": 339
     },
     {
       "title": "索引",
       "key": "heading-130",
       "level": 0,
-      "page": 339
+      "page": 351
     },
     {
       "title": "封底",
       "key": "heading-131",
       "level": 0,
-      "page": 374
+      "page": 386
     },
     {
       "title": "电子版导航目录",
       "key": "heading-132",
       "level": 0,
-      "page": 376
+      "page": 388
     },
     {
       "title": "电子版导航目录",
       "key": "heading-133",
       "level": 1,
-      "page": 376
+      "page": 388
     },
     {
       "title": "电子版导航目录（重复）",
       "key": "heading-134",
       "level": 1,
-      "page": 376
+      "page": 388
     }
   ],
   "sections": {
@@ -843,11 +843,11 @@
     "第7章 历史趋势": 140,
     "第8章 经济领域的趋势": 143,
     "第9章 法律领域的趋势": 187,
-    "第10章 政治领域的趋势": 236,
-    "原注": 296,
-    "索引": 339,
-    "封底": 374,
-    "电子版导航目录": 376
+    "第10章 政治领域的趋势": 248,
+    "原注": 308,
+    "索引": 351,
+    "封底": 386,
+    "电子版导航目录": 388
   },
   "layout_passes": 2,
   "rendered_text_units": 3316

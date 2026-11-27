@@ -1,0 +1,435 @@
+{
+  "基线提交": "2390f27e4789a78c2644bba4326c63e7fd172ad8",
+  "原书SHA256": "05bb3a4e3a1aef903a6cfb69300d2014ed98c83a331de8238038d4aa4642b09c",
+  "本版PDF": {
+    "path": "output/pdf/知识与决策（中文校订版）.pdf",
+    "pages": 388,
+    "bytes": 2980795,
+    "sha256": "784602b292b99157aef80031a004a3a6a46000e866c8d86c6607f40e2cb61286"
+  },
+  "上版PDF": {
+    "页数": 376,
+    "sha256": "6c069c73fa6d3e8d8cc4b62b54ac51c3b9885f2c056f06f5ed49609bf103f5fb"
+  },
+  "维护源": "chapters/*（中文）.md",
+  "范围": "第9章逐段回核源PDF物理页283—369及其判例、论证与限定；第4—7章通读中文、核对疑难段落；1996年版序言与第1、2、3、10章定点润色。第8章未改。",
+  "统计口径": "分节英文底稿按英文字母词统计；中文正文汉字数除以同一英文词数。剔除标题、结构标记、译校说明和原注。按，。；切分，按含有汉字的小句计算；句读为中文逗号数除以句号数。合计按底层数量加权。",
+  "逐章": {
+    "0": {
+      "before": {
+        "ratio": 1.405,
+        "chars_per_clause": 11.9,
+        "commas_per_period": 2.46,
+        "short_clause_percent": 13.5
+      },
+      "after": {
+        "ratio": 1.411,
+        "chars_per_clause": 12.0,
+        "commas_per_period": 2.43,
+        "short_clause_percent": 13.3
+      },
+      "counts": [
+        {
+          "zh": 9081,
+          "en": 6463,
+          "clauses": 763,
+          "short": 103,
+          "commas": 506,
+          "periods": 206
+        },
+        {
+          "zh": 9118,
+          "en": 6463,
+          "clauses": 760,
+          "short": 101,
+          "commas": 502,
+          "periods": 207
+        }
+      ]
+    },
+    "1": {
+      "before": {
+        "ratio": 1.722,
+        "chars_per_clause": 12.45,
+        "commas_per_period": 2.63,
+        "short_clause_percent": 15.1
+      },
+      "after": {
+        "ratio": 1.722,
+        "chars_per_clause": 12.49,
+        "commas_per_period": 2.61,
+        "short_clause_percent": 15.1
+      },
+      "counts": [
+        {
+          "zh": 13132,
+          "en": 7624,
+          "clauses": 1055,
+          "short": 159,
+          "commas": 710,
+          "periods": 270
+        },
+        {
+          "zh": 13131,
+          "en": 7624,
+          "clauses": 1051,
+          "short": 159,
+          "commas": 706,
+          "periods": 270
+        }
+      ]
+    },
+    "2": {
+      "before": {
+        "ratio": 1.711,
+        "chars_per_clause": 12.3,
+        "commas_per_period": 2.56,
+        "short_clause_percent": 13.6
+      },
+      "after": {
+        "ratio": 1.711,
+        "chars_per_clause": 12.32,
+        "commas_per_period": 2.55,
+        "short_clause_percent": 13.6
+      },
+      "counts": [
+        {
+          "zh": 17654,
+          "en": 10317,
+          "clauses": 1435,
+          "short": 195,
+          "commas": 977,
+          "periods": 382
+        },
+        {
+          "zh": 17655,
+          "en": 10317,
+          "clauses": 1433,
+          "short": 195,
+          "commas": 975,
+          "periods": 382
+        }
+      ]
+    },
+    "3": {
+      "before": {
+        "ratio": 1.533,
+        "chars_per_clause": 11.61,
+        "commas_per_period": 2.55,
+        "short_clause_percent": 13.2
+      },
+      "after": {
+        "ratio": 1.533,
+        "chars_per_clause": 11.64,
+        "commas_per_period": 2.55,
+        "short_clause_percent": 13.1
+      },
+      "counts": [
+        {
+          "zh": 25075,
+          "en": 16359,
+          "clauses": 2160,
+          "short": 286,
+          "commas": 1455,
+          "periods": 570
+        },
+        {
+          "zh": 25086,
+          "en": 16359,
+          "clauses": 2156,
+          "short": 283,
+          "commas": 1451,
+          "periods": 570
+        }
+      ]
+    },
+    "4": {
+      "before": {
+        "ratio": 1.536,
+        "chars_per_clause": 10.55,
+        "commas_per_period": 2.92,
+        "short_clause_percent": 16.0
+      },
+      "after": {
+        "ratio": 1.543,
+        "chars_per_clause": 12.08,
+        "commas_per_period": 2.41,
+        "short_clause_percent": 13.5
+      },
+      "counts": [
+        {
+          "zh": 22245,
+          "en": 14480,
+          "clauses": 2109,
+          "short": 338,
+          "commas": 1482,
+          "periods": 507
+        },
+        {
+          "zh": 22339,
+          "en": 14480,
+          "clauses": 1850,
+          "short": 250,
+          "commas": 1222,
+          "periods": 508
+        }
+      ]
+    },
+    "5": {
+      "before": {
+        "ratio": 1.488,
+        "chars_per_clause": 9.98,
+        "commas_per_period": 3.05,
+        "short_clause_percent": 18.2
+      },
+      "after": {
+        "ratio": 1.505,
+        "chars_per_clause": 11.46,
+        "commas_per_period": 2.49,
+        "short_clause_percent": 14.8
+      },
+      "counts": [
+        {
+          "zh": 23213,
+          "en": 15604,
+          "clauses": 2327,
+          "short": 424,
+          "commas": 1651,
+          "periods": 542
+        },
+        {
+          "zh": 23488,
+          "en": 15604,
+          "clauses": 2049,
+          "short": 304,
+          "commas": 1370,
+          "periods": 551
+        }
+      ]
+    },
+    "6": {
+      "before": {
+        "ratio": 1.513,
+        "chars_per_clause": 9.78,
+        "commas_per_period": 3.22,
+        "short_clause_percent": 17.0
+      },
+      "after": {
+        "ratio": 1.545,
+        "chars_per_clause": 11.74,
+        "commas_per_period": 2.45,
+        "short_clause_percent": 11.8
+      },
+      "counts": [
+        {
+          "zh": 5966,
+          "en": 3944,
+          "clauses": 610,
+          "short": 104,
+          "commas": 447,
+          "periods": 139
+        },
+        {
+          "zh": 6095,
+          "en": 3944,
+          "clauses": 519,
+          "short": 61,
+          "commas": 353,
+          "periods": 144
+        }
+      ]
+    },
+    "7": {
+      "before": {
+        "ratio": 1.502,
+        "chars_per_clause": 10.04,
+        "commas_per_period": 3.22,
+        "short_clause_percent": 16.7
+      },
+      "after": {
+        "ratio": 1.579,
+        "chars_per_clause": 13.15,
+        "commas_per_period": 2.08,
+        "short_clause_percent": 11.0
+      },
+      "counts": [
+        {
+          "zh": 2038,
+          "en": 1357,
+          "clauses": 203,
+          "short": 34,
+          "commas": 148,
+          "periods": 46
+        },
+        {
+          "zh": 2143,
+          "en": 1357,
+          "clauses": 163,
+          "short": 18,
+          "commas": 106,
+          "periods": 51
+        }
+      ]
+    },
+    "8": {
+      "before": {
+        "ratio": 1.47,
+        "chars_per_clause": 11.09,
+        "commas_per_period": 2.6,
+        "short_clause_percent": 14.9
+      },
+      "after": {
+        "ratio": 1.47,
+        "chars_per_clause": 11.09,
+        "commas_per_period": 2.6,
+        "short_clause_percent": 14.9
+      },
+      "counts": [
+        {
+          "zh": 40757,
+          "en": 27735,
+          "clauses": 3674,
+          "short": 549,
+          "commas": 2513,
+          "periods": 965
+        },
+        {
+          "zh": 40757,
+          "en": 27735,
+          "clauses": 3674,
+          "short": 549,
+          "commas": 2513,
+          "periods": 965
+        }
+      ]
+    },
+    "9": {
+      "before": {
+        "ratio": 1.291,
+        "chars_per_clause": 9.73,
+        "commas_per_period": 2.84,
+        "short_clause_percent": 20.9
+      },
+      "after": {
+        "ratio": 1.697,
+        "chars_per_clause": 14.0,
+        "commas_per_period": 1.67,
+        "short_clause_percent": 10.1
+      },
+      "counts": [
+        {
+          "zh": 43922,
+          "en": 34018,
+          "clauses": 4512,
+          "short": 942,
+          "commas": 3146,
+          "periods": 1107
+        },
+        {
+          "zh": 57729,
+          "en": 34018,
+          "clauses": 4124,
+          "short": 416,
+          "commas": 2562,
+          "periods": 1535
+        }
+      ]
+    },
+    "10": {
+      "before": {
+        "ratio": 1.598,
+        "chars_per_clause": 11.55,
+        "commas_per_period": 2.66,
+        "short_clause_percent": 14.1
+      },
+      "after": {
+        "ratio": 1.599,
+        "chars_per_clause": 11.6,
+        "commas_per_period": 2.64,
+        "short_clause_percent": 14.0
+      },
+      "counts": [
+        {
+          "zh": 56620,
+          "en": 35433,
+          "clauses": 4902,
+          "short": 693,
+          "commas": 3324,
+          "periods": 1251
+        },
+        {
+          "zh": 56647,
+          "en": 35433,
+          "clauses": 4883,
+          "short": 684,
+          "commas": 3305,
+          "periods": 1251
+        }
+      ]
+    }
+  },
+  "主要五章": {
+    "before": {
+      "ratio": 1.403,
+      "chars_per_clause": 9.98,
+      "commas_per_period": 2.94,
+      "short_clause_percent": 18.9
+    },
+    "after": {
+      "ratio": 1.611,
+      "chars_per_clause": 12.84,
+      "commas_per_period": 2.01,
+      "short_clause_percent": 12.1
+    }
+  },
+  "定向检索全文字面出现次数": {
+    "，的": [
+      3,
+      0
+    ],
+    "，来": [
+      44,
+      6
+    ],
+    "整个办法": [
+      1,
+      0
+    ],
+    "这种办法": [
+      8,
+      3
+    ],
+    "内在地更开放于反馈": [
+      1,
+      0
+    ]
+  },
+  "保护项": "逐分节与基线比对页锚、来源定位、章标题、注号、原注定义全文、译校说明与表格行。1001条原注，1002处呼应；第9章保留63a及90的两处呼应。第5章注29、30及第10章源402页的底本问题保留。",
+  "修订分节": [
+    "1996年版序言（中文）.md",
+    "第01章 知识的作用（中文）.md",
+    "第02章 决策过程（中文）.md",
+    "第03章 经济权衡（中文）.md",
+    "第04章 社会权衡（中文）.md",
+    "第05章 政治权衡（中文）.md",
+    "第06章 总览（中文）.md",
+    "第07章 历史趋势（中文）.md",
+    "第09章 法律领域的趋势（中文）.md",
+    "第10章 政治领域的趋势（中文）.md"
+  ],
+  "全书核验": {
+    "源页锚": 568,
+    "来源块": 1640,
+    "校核文字单元": 3315,
+    "缺失文字": 0,
+    "链接": {
+      "internal": 2041,
+      "external": 34
+    },
+    "命名目的地": 2706,
+    "边界越界": 0,
+    "缺字": {},
+    "视觉记录": "reports/PDF视觉校核.json"
+  },
+  "独立专业逐句精校": false
+}

@@ -10,8 +10,8 @@
   "source_blocks_read_and_translated": 304,
   "chapter_total_blocks": 304,
   "chinese_file": "chapters/第10章 政治领域的趋势（中文）.md",
-  "chinese_sha256": "a862b0fbc7ae21442eada8b9ac781b12bf107426eacfc421fa9b8cadbd5b60c7",
-  "chinese_characters": 57543,
+  "chinese_sha256": "0c6287224234cca9a1a0d6eb80c17d8fbf1a2ed018ee70e7cd4f99e40a1f038d",
+  "chinese_characters": 57570,
   "notes_translation_file": "data/第10章说明性原注译文.json",
   "notes_translation_sha256": "455d9807243b6ce081a00ed65dbb7046f13fc292aac33f2c60eb665e13bfa18b",
   "original_notes_after_repairs": 311,
@@ -1448,5 +1448,23 @@
     "p455—p458：恢复283、284、290、292、294、297、298、305、306、308、310；211及288分别按引文恢复297和298。"
   ],
   "limitation": "第十章译齐与结构检查；全书中文通读及PDF校核仍待进行，未经独立专业译者复审。",
-  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。"
+  "current_file_followup": "中文维护稿为UTF-8/LF；标题层级、来源标识和原注保留。全书通读、合订、自动及视觉排版校核已完成，范围分别见全书记录。",
+  "本轮优化": {
+    "范围": "全书检索后定点调整措辞和标点。",
+    "指标": {
+      "before": {
+        "ratio": 1.598,
+        "chars_per_clause": 11.55,
+        "commas_per_period": 2.66,
+        "short_clause_percent": 14.1
+      },
+      "after": {
+        "ratio": 1.599,
+        "chars_per_clause": 11.6,
+        "commas_per_period": 2.64,
+        "short_clause_percent": 14.0
+      }
+    },
+    "总记录": "reports/本轮译文优化.json"
+  }
 }
