@@ -137,7 +137,16 @@
       },
       "translated_source_pages": 8,
       "translated_notes": 23,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-27T23:26:49+08:00",
+        "scope": "对照堂区教堂、私人小堂和什一税的例证，厘清小堂所有者、司铎及教民各自的义务。",
+        "source_language_revision_chapters": [
+          7
+        ],
+        "current_round_report": "../reports/optimization/volume4-p1.json",
+        "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+      }
     },
     {
       "chapter": 8,
@@ -156,7 +165,16 @@
       },
       "translated_source_pages": 7,
       "translated_notes": 18,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-27T23:26:49+08:00",
+        "scope": "复核修院受赠、纪念亡者的礼仪和赞助关系，疏通土地与收入来源的变化。",
+        "source_language_revision_chapters": [
+          8
+        ],
+        "current_round_report": "../reports/optimization/volume4-p1.json",
+        "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+      }
     },
     {
       "chapter": 9,
@@ -194,7 +212,16 @@
       },
       "translated_source_pages": 14,
       "translated_notes": 42,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-27T23:26:49+08:00",
+        "scope": "核对基督徒社会内部争论与反犹指控的联系，区分作者的历史解释和中世纪材料中的指控。",
+        "source_language_revision_chapters": [
+          10
+        ],
+        "current_round_report": "../reports/optimization/volume4-p1.json",
+        "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+      }
     },
     {
       "chapter": 11,
@@ -251,7 +278,16 @@
       },
       "translated_source_pages": 13,
       "translated_notes": 50,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-27T23:26:49+08:00",
+        "scope": "对照男女形象及礼仪实践的论述，保留原书经文出处疑点的译校说明。",
+        "source_language_revision_chapters": [
+          13
+        ],
+        "current_round_report": "../reports/optimization/volume4-p1.json",
+        "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+      }
     },
     {
       "chapter": 14,
@@ -461,7 +497,16 @@
       },
       "translated_source_pages": 17,
       "translated_notes": 21,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-27T23:26:49+08:00",
+        "scope": "区分迫害的实施机构和社会分类，复核作者以八千乘五推估人数的依据及限定。",
+        "source_language_revision_chapters": [
+          23
+        ],
+        "current_round_report": "../reports/optimization/volume4-p1.json",
+        "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+      }
     },
     {
       "chapter": 24,
@@ -480,7 +525,16 @@
       },
       "translated_source_pages": 22,
       "translated_notes": 53,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-27T23:26:49+08:00",
+        "scope": "核对学校、大学、1277年受谴责的219条命题及炼金术在知识分类中的位置。",
+        "source_language_revision_chapters": [
+          24
+        ],
+        "current_round_report": "../reports/optimization/volume4-p1.json",
+        "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+      }
     },
     {
       "chapter": 25,
@@ -499,7 +553,16 @@
       },
       "translated_source_pages": 11,
       "translated_notes": 39,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-27T23:26:49+08:00",
+        "scope": "疏通古典学艺与神学方法的关系，复核经院论辩的问答关系及引述。",
+        "source_language_revision_chapters": [
+          25
+        ],
+        "current_round_report": "../reports/optimization/volume4-p1.json",
+        "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+      }
     },
     {
       "chapter": 26,
@@ -518,7 +581,16 @@
       },
       "translated_source_pages": 13,
       "translated_notes": 33,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-27T23:26:49+08:00",
+        "scope": "区分不同团体的身份、半修道生活和共同生活姊妹的实践，复核阅读与写作的关系。",
+        "source_language_revision_chapters": [
+          26
+        ],
+        "current_round_report": "../reports/optimization/volume4-p1.json",
+        "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+      }
     },
     {
       "chapter": 27,
@@ -537,7 +609,16 @@
       },
       "translated_source_pages": 13,
       "translated_notes": 31,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-27T23:26:49+08:00",
+        "scope": "核对十二条论点、教俗法庭的区别与年代；保留作者关于猎巫何以较晚发生的假说及其措辞。",
+        "source_language_revision_chapters": [
+          27
+        ],
+        "current_round_report": "../reports/optimization/volume4-p1.json",
+        "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+      }
     },
     {
       "chapter": 28,
@@ -575,7 +656,16 @@
       },
       "translated_source_pages": 12,
       "translated_notes": 28,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-27T23:26:49+08:00",
+        "scope": "区分各修会严规改革的支派、组织及年代，恢复女性发起或传播改革的具体行动。",
+        "source_language_revision_chapters": [
+          29
+        ],
+        "current_round_report": "../reports/optimization/volume4-p1.json",
+        "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+      }
     },
     {
       "chapter": 30,
@@ -618,7 +708,16 @@
       },
       "translated_source_pages": 22,
       "translated_notes": 102,
-      "review_status": "source_checked_during_translation"
+      "review_status": "source_checked_during_translation",
+      "optimization_review": {
+        "date": "2026-11-27T23:26:49+08:00",
+        "scope": "核对读写能力的范围、普通读者参与争论的方式，保留原书研究时点和读书目的引文中英译与拉丁文的差异。",
+        "source_language_revision_chapters": [
+          31
+        ],
+        "current_round_report": "../reports/optimization/volume4-p1.json",
+        "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d"
+      }
     }
   ],
   "other_sections": [
@@ -882,13 +981,13 @@
     "index"
   ],
   "translated_notes": 1086,
-  "updated_at": "2026-11-27T18:48:02+08:00",
+  "updated_at": "2026-11-27T23:26:49+08:00",
   "complete_chinese_file": "04 西欧基督教（中文全译）.md",
   "proofreading_status": "consistency_and_targeted_source_review_complete",
   "proofreading_scope": "逐章对照翻译、术语一致性校订、重点引文与原书疑点复核、结构及版面校核",
   "pdf_status": "complete",
   "pdf_file": "../output/pdf/04 西欧基督教（中文校订版）.pdf",
-  "pdf_pages": 529,
+  "pdf_pages": 538,
   "final_verification_file": "最终校核记录.json",
   "revision_alignment_complete": true,
   "version_label": "中文校订版",
@@ -897,21 +996,310 @@
   "comprehensive_independent_sentence_review": false,
   "alignment_record": "版本对齐记录.json",
   "current_pdf": "../output/pdf/04 西欧基督教（中文校订版）.pdf",
-  "current_pdf_pages": 529,
-  "current_pdf_sha256": "fbfec5f5fe55013571b736d2cc45b3badb895e217ec172ff89afc1e5a11e1183",
+  "current_pdf_pages": 538,
+  "current_pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d",
   "final_pdf_verified": true,
-  "current_stage": "阶段1第四卷五章修订并核验发布。",
-  "next_work": "阶段1转入第六卷。阶段4再复核本卷第7、8、10、13、23—27、29、31章。",
-  "last_alignment_checked_at": "2026-11-27T18:48:02+08:00",
+  "current_stage": "阶段4对照英文修订第7、8、10、13、23—27、29、31章。",
+  "next_work": "本卷指南所列P0、P1章均已完成。",
+  "last_alignment_checked_at": "2026-11-27T23:26:49+08:00",
   "pdf_export": {
     "status": "complete",
     "file": "../output/pdf/04 西欧基督教（中文校订版）.pdf",
-    "pages": 529,
-    "bytes": 25937715,
-    "sha256": "fbfec5f5fe55013571b736d2cc45b3badb895e217ec172ff89afc1e5a11e1183",
-    "checked_at": "2026-11-27T18:48:02+08:00",
-    "record": "../reports/optimization/volume4-p0.json"
+    "pages": 538,
+    "bytes": 25976840,
+    "sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d",
+    "checked_at": "2026-11-27T23:26:49+08:00",
+    "record": "../reports/optimization/volume4-p1.json",
+    "date": "2026-11-27",
+    "qa": {
+      "pages": 538,
+      "sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d",
+      "text_fragments_checked": 5751,
+      "links": 5823,
+      "missing_paragraphs": [],
+      "broken_internal_links": [],
+      "link_rectangles_outside_page": [],
+      "words_outside_page": [],
+      "words_outside_margins": [],
+      "outline_roots": 44,
+      "font_preflight": {}
+    },
+    "internal_links": 5823,
+    "visual_review": {
+      "checked_at": "2026-11-27T23:26:49+08:00",
+      "pdf_sha256": "cf65f8e54e5b88be8a419e0f102e4861a7bb687bfacd9dd582d6d89b7f2ca68d",
+      "contact_sheets_rendered": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png"
+      ],
+      "enlarged_pages_rendered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        11,
+        16,
+        18,
+        22,
+        23,
+        28,
+        33,
+        37,
+        43,
+        44,
+        53,
+        67,
+        79,
+        93,
+        94,
+        104,
+        112,
+        114,
+        115,
+        116,
+        117,
+        118,
+        120,
+        121,
+        122,
+        123,
+        124,
+        137,
+        138,
+        140,
+        143,
+        147,
+        148,
+        149,
+        166,
+        178,
+        180,
+        183,
+        187,
+        188,
+        189,
+        191,
+        198,
+        202,
+        203,
+        204,
+        220,
+        223,
+        224,
+        225,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        238,
+        243,
+        245,
+        249,
+        253,
+        255,
+        258,
+        266,
+        278,
+        287,
+        288,
+        300,
+        311,
+        320,
+        321,
+        323,
+        327,
+        332,
+        333,
+        334,
+        336,
+        342,
+        349,
+        350,
+        351,
+        353,
+        356,
+        359,
+        360,
+        361,
+        362,
+        364,
+        367,
+        370,
+        371,
+        372,
+        374,
+        377,
+        381,
+        382,
+        383,
+        394,
+        396,
+        399,
+        402,
+        403,
+        404,
+        416,
+        418,
+        426,
+        434,
+        435,
+        436,
+        458,
+        503,
+        511,
+        520,
+        538
+      ],
+      "contact_sheets_actually_viewed": [
+        "contact-01.png",
+        "contact-02.png",
+        "contact-03.png",
+        "contact-04.png",
+        "contact-05.png",
+        "contact-06.png",
+        "contact-07.png",
+        "contact-08.png",
+        "contact-09.png"
+      ],
+      "thumbnail_pages_viewed": 538,
+      "enlarged_pages_actually_viewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        11,
+        16,
+        18,
+        22,
+        23,
+        28,
+        33,
+        37,
+        43,
+        44,
+        53,
+        67,
+        79,
+        93,
+        94,
+        104,
+        112,
+        114,
+        115,
+        116,
+        117,
+        118,
+        120,
+        121,
+        122,
+        123,
+        124,
+        137,
+        138,
+        140,
+        143,
+        147,
+        148,
+        149,
+        166,
+        178,
+        180,
+        183,
+        187,
+        188,
+        189,
+        191,
+        198,
+        202,
+        203,
+        204,
+        220,
+        223,
+        224,
+        225,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        238,
+        243,
+        245,
+        249,
+        253,
+        255,
+        258,
+        266,
+        278,
+        287,
+        288,
+        300,
+        311,
+        320,
+        321,
+        323,
+        327,
+        332,
+        333,
+        334,
+        336,
+        342,
+        349,
+        350,
+        351,
+        353,
+        356,
+        359,
+        360,
+        361,
+        362,
+        364,
+        367,
+        370,
+        371,
+        372,
+        374,
+        377,
+        381,
+        382,
+        383,
+        394,
+        396,
+        399,
+        402,
+        403,
+        404,
+        416,
+        418,
+        426,
+        434,
+        435,
+        436,
+        458,
+        503,
+        511,
+        520,
+        538
+      ],
+      "observations": "实际查看全卷9张联系表及120个放大页。第16和23页地图与中文图例、第204页三联画、第227—233页歌词及双语表、第258页念珠图及图说均可读。修订各章起讫、章末注、书目及第503、511、520、538页双栏索引未见遮盖、裁切或越界。第123页仅余章末注，下一章另页起排。"
+    }
   },
   "editing_source": "分章中文Markdown；合订稿由分章稿生成，旧分块不再作为发布输入。",
-  "current_round_report": "../reports/optimization/volume4-p0.json"
+  "current_round_report": "../reports/optimization/volume4-p1.json",
+  "last_updated": "2026-11-27T23:26:49+08:00",
+  "final_checked_at": "2026-11-27T23:26:49+08:00"
 }
