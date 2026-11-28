@@ -134,7 +134,7 @@ def grid(block, pending):
     elif n == 5:
         fractions = (.28, .24, .18, .15, .15)
     elif n == 7:
-        fractions = (.22, .17, .17, .12, .10, .10, .12)
+        fractions = (.21, .17, .17, .14, .09, .09, .13)
     else:
         raise ValueError(f"未定义的表格栏数 {n}")
     obj = Table(cells, colWidths=[WIDTH*x for x in fractions], repeatRows=1)
