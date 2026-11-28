@@ -104,13 +104,25 @@ def table_rows(block):
 
 def grid(block, pending):
     raw = table_rows(block)
-    cells = [[textblock(c, CELL, pending if (i,j)==(0,0) else "") for j,c in enumerate(row)]
-             for i,row in enumerate(raw)]
+    chrono = raw[0][0] == "西历及年号"
+    def cell(i, j, c):
+        head = pending if (i,j)==(0,0) else ""
+        if chrono and i > 0 and j == 0 and "\u3000" in c:
+            year, era = c.split("\u3000", 1)
+            lines = [year]
+            if "／" in era:
+                a, b = era.split("／", 1)
+                lines.extend([a + "／", b])
+            else:
+                lines.append(era)
+            return Paragraph(head + "<br/>".join(rich(part, CELL.fontName) for part in lines), CELL)
+        return textblock(c, CELL, head)
+    cells = [[cell(i, j, c) for j,c in enumerate(row)] for i,row in enumerate(raw)]
     n = len(raw[0])
     if n == 2:
         fractions = (.30, .70)
-    elif raw[0][0] == "西历及年号":
-        fractions = (.16, .11, .73)
+    elif chrono:
+        fractions = (.19, .08, .73)
     elif raw[0][0] == "卷":
         fractions = (.08, .49, .43)
     elif n == 3:

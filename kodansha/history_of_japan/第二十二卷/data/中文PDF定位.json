@@ -1,6 +1,6 @@
 {
  "pdf": "output/pdf/第二十二卷 政党政治与天皇 中文校订版.pdf",
- "sha256": "7bd3261056d74e6f26a65149359caac957aa6d27e765c0851740c6c5da51c225",
+ "sha256": "b83607c513c69b22067de9e6592bfbd37c4ffd89db52d45d44dc45a091bb5a3b",
  "titles": [
   "卷首彩页与目录",
   "序章　1929年6月27日",
@@ -2477,7 +2477,7 @@
  },
  "fonts": {
   "Hei": 613,
-  "Song": 2873,
+  "Song": 2865,
   "Japanese": 2
  }
 }
