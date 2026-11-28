@@ -6,21 +6,25 @@
 
 | 系列／作者 | 主题／书籍 | 内容 |
 |---|---|---|
-| [剑桥历史系列](<cambridge_history/README.md>) | [基督教史](<cambridge_history/christianity/README.md>) | 九卷中文PDF、原书和中文校订稿 |
-| [剑桥历史系列](<cambridge_history/README.md>) | [中国史](<cambridge_history/china/README.md>) | 英文原书、卷册清单及补充来源；从第15卷开始倒序翻译，第15卷中文校订版已交付（缺索引，第1章另附补译） |
-| [讲谈社](<kodansha/README.md>) | [日本的历史](<kodansha/history_of_japan/README.md>) | 已收8卷，含7卷日文原书和3份中文译本；第21卷《明治人的才干》中文校订版330页 |
-| [马克斯·韦伯](<max_weber/README.md>) | [新教伦理与资本主义精神](<max_weber/protestant_ethic/README.md>) | 德文原书、既有中文终校稿、历次底稿及工具 |
-| [托马斯·索维尔](<thomas_sowell/README.md>) | [知识与决策](<thomas_sowell/knowledge_and_decisions/README.md>) | 原书、完整中文校订稿及376页中文PDF |
+| [剑桥历史系列](<cambridge_history/README.md>) | [基督教史](<cambridge_history/christianity/README.md>) | 九卷中文校订版PDF、原书和中文分章维护稿 |
+| [剑桥历史系列](<cambridge_history/README.md>) | [中国史](<cambridge_history/china/README.md>) | 英文原书、卷册清单及补充来源；从第15卷开始倒序翻译，第15卷873页中文校订版已交付（缺索引，第1章另附补译） |
+| [讲谈社](<kodansha/README.md>) | [日本的历史](<kodansha/history_of_japan/README.md>) | 全套26卷书目（含已出版中文版豆瓣链接）；已收8卷（7卷日文原书、3份本地中文译本），其中第21卷《明治人的才干》中文校订版330页 |
+| [马克斯·韦伯](<max_weber/README.md>) | [新教伦理与资本主义精神](<max_weber/protestant_ethic/README.md>) | 德文原书、中文终校稿、110页中文校订版PDF、历次底稿及工具 |
+| [托马斯·索维尔](<thomas_sowell/README.md>) | [知识与决策](<thomas_sowell/knowledge_and_decisions/README.md>) | 原书、完整中文校订稿及388页中文校订版PDF |
 
 ~~~text
 translations/
 ├── AGENTS.md
+├── docs/
+│   ├── codex_translation_optimization_guide.md
+│   └── codex_optimization_prompts.md
 ├── cambridge_history/
 │   ├── china/
 │   │   ├── 英文原书PDF及施拉姆补充来源
 │   │   ├── 第十五卷/
 │   │   ├── data/
-│   │   └── reports/
+│   │   ├── reports/
+│   │   └── output/pdf/
 │   └── christianity/
 │       ├── 01 起源至君士坦丁.pdf … 09 世界基督教（1914-2000）.pdf
 │       ├── 第一卷/ … 第九卷/
@@ -31,7 +35,8 @@ translations/
 ├── kodansha/
 │   └── history_of_japan/
 │       ├── 日文原书/
-│       └── 中文译本/
+│       ├── 中文译本/
+│       └── 第二十一卷/
 ├── max_weber/
 │   └── protestant_ethic/
 │       ├── 新教伦理与资本主义精神.pdf
@@ -39,7 +44,8 @@ translations/
 │       ├── 新教伦理与资本主义精神_中文终校稿.md
 │       ├── data/
 │       ├── scripts/
-│       └── reports/
+│       ├── reports/
+│       └── output/pdf/
 └── thomas_sowell/
     └── knowledge_and_decisions/
         ├── 知识与决策.pdf
