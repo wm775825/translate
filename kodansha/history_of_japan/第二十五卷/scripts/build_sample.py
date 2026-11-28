@@ -26,7 +26,7 @@ ACCENT = colors.HexColor('#49605c')
 INK = colors.HexColor('#242824')
 NOTE = re.compile(r'\[\^ch1-(\d+)\]')
 DEFINITION = re.compile(r'^\[\^ch1-(\d+)\]: (.+)$', re.M)
-ANCHOR = re.compile(r'<a id="pdf-\d+"></a>|<!--.*?-->', re.S)
+ANCHOR = re.compile(r'<a id="(?:pdf|call)-\d+"></a>|<!--.*?-->', re.S)
 
 
 def style(name, font, size, leading, **kwargs):
@@ -73,11 +73,9 @@ def article(text):
             marks, heading = block.split(' ', 1)
             yield Paragraph(rich(heading, 'Hei'), [TITLE, SECTION, SUB][len(marks)-1])
         elif block.startswith('!['):
-            path = re.fullmatch(r'!\[.*?\]\((.+)\)', block).group(1)
+            caption, path = re.fullmatch(r'!\[(.*?)\]\((.+)\)', block).groups()
             img = Image(str(CHAPTER.parent / path))
             img._restrictSize(FRAME * .83, 69 * mm)
-            caption = next(blocks)
-            assert caption.startswith('图　')
             yield KeepTogether([img, Paragraph(rich(caption), SMALL)])
         elif block == '比屋根照夫' or block.endswith('译成日文'):
             yield Paragraph(rich(block), BYLINE)
