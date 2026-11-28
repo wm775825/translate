@@ -21,7 +21,7 @@ def read_page(archive, number):
             continue
         if h < w:
             horizontal.append((y, x, value))
-        elif (x < width * .13 or x > width * .88) and re.match(r"^[―—ー\s]*(第.{1,3}章|序章|終章)", value):
+        elif (x < width * .13 or x > width * .88) and re.match(r"^[―—ー一\s]*(第.{1,3}章|序章|終章)", value):
             continue
         else:
             vertical.append((-x, y, y + h, value))
