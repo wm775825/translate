@@ -8,7 +8,7 @@
 |---|---|---|
 | [剑桥历史系列](<cambridge_history/README.md>) | [基督教史](<cambridge_history/christianity/README.md>) | 九卷中文校订版PDF、原书和中文分章维护稿 |
 | [剑桥历史系列](<cambridge_history/README.md>) | [中国史](<cambridge_history/china/README.md>) | 英文原书、卷册清单及补充来源；从第15卷开始倒序翻译，第15卷873页中文校订版已交付（缺索引，第1章另附补译） |
-| [讲谈社](<kodansha/README.md>) | [日本的历史](<kodansha/history_of_japan/README.md>) | 全套26卷书目（含已出版中文版豆瓣链接）；已收8卷（7卷日文原书、7份本地中文译本）。第21卷《明治人的才干》中文校订版330页；[第22卷《政党政治与天皇》中文校订版309页](<kodansha/history_of_japan/第二十二卷/output/pdf/第二十二卷 政党政治与天皇 中文校订版.pdf>)；[第25卷《日本何去何从》中文校订版259页](<kodansha/history_of_japan/第二十五卷/output/pdf/第二十五卷 日本何去何从 中文校订版.pdf>) |
+| [讲谈社](<kodansha/README.md>) | [日本的历史](<kodansha/history_of_japan/README.md>) | 全套26卷书目（含已出版中文版豆瓣链接）；已收8卷（7卷日文原书、8份本地中文译本）。[第10卷《蒙古袭来与德政令》中文校订版302页](<kodansha/history_of_japan/第十卷/output/pdf/第十卷 蒙古袭来与德政令 中文校订版.pdf>)；第21卷《明治人的才干》中文校订版330页；[第22卷《政党政治与天皇》中文校订版309页](<kodansha/history_of_japan/第二十二卷/output/pdf/第二十二卷 政党政治与天皇 中文校订版.pdf>)；[第25卷《日本何去何从》中文校订版259页](<kodansha/history_of_japan/第二十五卷/output/pdf/第二十五卷 日本何去何从 中文校订版.pdf>) |
 | [马克斯·韦伯](<max_weber/README.md>) | [新教伦理与资本主义精神](<max_weber/protestant_ethic/README.md>) | 德文原书、中文终校稿、110页中文校订版PDF、历次底稿及工具 |
 | [托马斯·索维尔](<thomas_sowell/README.md>) | [知识与决策](<thomas_sowell/knowledge_and_decisions/README.md>) | 原书、完整中文校订稿及388页中文校订版PDF |
 
