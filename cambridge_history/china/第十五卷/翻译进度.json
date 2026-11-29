@@ -117,7 +117,8 @@
         139
       ],
       "translation_status": "主卷PDF29—139全文、170条原注与三图译齐；章节语言整理及合并阶段PDF自动、实际视觉检查完成；非独立专业精校；已收入正式PDF",
-      "same_edition_original_status": "present, not semantically audited"
+      "same_edition_original_status": "present, not semantically audited",
+      "current_markdown_sha256": "f3a292f28bbbd4bef6e0cfc584ea885256600fded5a3c23f15c76682c0554267"
     },
     {
       "number": 3,
@@ -240,7 +241,8 @@
         664
       ],
       "translation_status": "604—664可得全文及78原注译齐，147个中文单元与全部原注通读、138段标点整理和108项措辞修订、结构复核完成；已收入正式PDF",
-      "same_edition_original_status": "present, not semantically audited"
+      "same_edition_original_status": "present, not semantically audited",
+      "current_markdown_sha256": "a1833950d7509dca13a82b346f60583d30104f8812bcf9a9b75cca6f56013203"
     },
     {
       "number": 11,
@@ -433,7 +435,7 @@
         "34": "a–n",
         "35": "a–j"
       },
-      "status": "805至810四表、33条字母表注译齐，中文整理与逐表结构复核完成；待PDF，已收入正式PDF。",
+      "status": "805至810四表、33条字母表注译齐，中文整理与逐表结构复核完成，已收入正式PDF。",
       "markdown_sha256": "03830bbb1a920ac3a2ed0ef743b51177791887a13d5ea24acbaf8fcdebf06961",
       "next": "可得内容已收录正式阅读版；历史接续位置见对应校核记录。",
       "review_record": "reports/volume15/附录阶段校核.json"
